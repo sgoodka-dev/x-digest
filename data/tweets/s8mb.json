@@ -18100,6 +18100,150 @@
     "created_at": "Fri Nov 27 07:31:08 +0000 2026"
    },
    "enriched": 3
+  },
+  "2126750677724704955": {
+   "id": "2126750677724704955",
+   "url": "https://x.com/s8mb/status/2126750677724704955",
+   "text": "If you think we can't build beautiful things today, please visit St Edmundsbury Cathedral. Everything pictured below was built from 1959-2010. https://t.co/DCvCXVaSGC",
+   "created_at": "Sat Nov 28 18:50:49 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TeatherEdward",
+   "rt_author_name": "Edward Teather",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2077046648090292224/gLNfzSaj_normal.jpg",
+   "rt_id": "2126727685715923393",
+   "likes": 66,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhsBiXoAABfcM.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhtiAXEAEtHzn.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhwOPWMAAezNp.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhxwQWsAAQykj.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh2IAWYAEBp2C.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh4bVWcAAbq3U.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh6p_WQAAiwNz.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhsBiXoAABfcM.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhtiAXEAEtHzn.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhwOPWMAAezNp.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOhxwQWsAAQykj.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh2IAWYAEBp2C.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh4bVWcAAbq3U.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOh6p_WQAAiwNz.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/DCvCXVaSGC": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-28T18:57:49.560568+00:00",
+   "enriched": 3
+  },
+  "2126731388606960124": {
+   "id": "2126731388606960124",
+   "url": "https://x.com/s8mb/status/2126731388606960124",
+   "text": "@brunellaism That’s very interesting, thanks for sharing. I’m not actually saying that people should be permitted to use AI to edit their writing - I agree with the rule you are arguing for. I’m saying I don’t think the rule is obvious, so I feel bad for people who get punished for unwittingly breaking it.",
+   "created_at": "Sat Nov 28 17:34:10 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "brunellaism",
+   "reply_to_id": "2126729287256399899",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-28T18:57:49.560568+00:00",
+   "parent": {
+    "id": "2126729287256399899",
+    "author_handle": "brunellaism",
+    "author_name": "Brunella",
+    "text": "i actually am fascinated by this question so I took the first draft of a piece of text I wrote very quickly last night and ran an experiment. fwiw I don’t use LLMs to edit my work and I am posting this for fun and enrichment - at the end of this I’ll attach the actual version I sent, artisanally edited by myself\n\nif you tell ChatGPT to “copyedit and tighten the prose of this passage”, it rewrites 53% of it, though Pangram flags it as 100% human. most of my voice disappears - since this passage was written very quickly, ChatGPT deleted a lot of bumbling repetitions (though not the major one in the second paragraph), and made my phrasing much more generic\n\nif you tell ChatGPT to “make [the passage] more concise and improve [its] ideas”, a more drastic prompt, it basically rewrites the whole thing (96%) and triggers Pangram (which flags this version as 57% AI-written). it reads like slop and changes the subject of my passage from institutions to “the public”. the “sharper question” ChatGPT highlights and edits toward is one I find very boring, and that deforms my original argument imo. so not only is the form more generic, but also the substance\n\nwhen I edited the passage by myself last night (took me ~10 minutes), I still brought down the word count (from ~300 to ~255, exactly how much ChatGPT was able to cut in the second answer). I was also able to discover a few more things in the process - what “ex nihilo” actually means, what my actual argument was. i also was fascinated by this question of what institutions allow certain art forms to persist (I wrote it on pure intuition but obviously there is a big body of work on this question) and only realized that via editing. it’s not perfect by any means / still a long way to anything I’d publish in a formal essay, but I found the process helpful in thinking through the first version of these ideas\n\nthere are less drastic prompts available; when you tell ChatGPT to “very lightly copyedit, only looking at grammar / punctuation / typos”, it rewrites 8% of the passage, most of it changing punctuation and breaking up sentences - though I still would argue that is invasive (I’ve had long arguments with editors on whether or not I should break up a sentence, but also I’m fussy). we will eventually have AI-written prose in a lot of casual contexts and these tools can be helpful etc etc etc. but in literary writing / ideas writing it seems obvious to me that this is not acceptable\n\nmy conclusion is that when you use AI as a copyediting tool you make your ideas generic and slop them down. an accurate description of what you’d be doing is indeed “using AI to write for you”!",
+    "links": {
+     "https://t.co/Nmyyq6pJ5J": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnYieWEAIp-1w.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnd3zWUAAUEtC.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnf2fXMAAs0ed.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnhgnWgAAGL-j.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnm43WEAA669O.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOnxNUXcAAPcjs.png"
+     }
+    ],
+    "url": "https://x.com/brunellaism/status/2126729287256399899",
+    "created_at": "Sat Nov 28 17:25:49 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
