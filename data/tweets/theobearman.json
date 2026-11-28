@@ -15228,6 +15228,37 @@
    "quoted": null,
    "fetched_at": "2026-11-27T23:27:58.315280+00:00",
    "enriched": 3
+  },
+  "2126575669106618805": {
+   "id": "2126575669106618805",
+   "url": "https://x.com/theobearman/status/2126575669106618805",
+   "text": "Expanding on this with a few more personal takes. \n\nA popular argument lately is that compute caps are the best way to pace AI progress because they avoid an algorithmic overhang. If you directly cap how capable frontier models can get, the argument goes, labs can keep banking compute efficiency wins they can’t use. Then you could get an even bigger, scarier jump if the cap lifts or someone steals the underlying ideas.\n\nI think there’s something to this, especially when it comes to the compute you need to test a new idea at scale. But what about finding the idea in the first place? Take a look at this chart from OpenAI's Navier–Stokes post. If you were trying to solve a Millennium problem, would you pick GPT-6 Astra and a huge pile of compute, or the internal model and a tenth as much? I have no inside knowledge of what it would’ve taken GPT-6 Astra to solve NS, but based on these curves, I know I'd pick the internal model even with a 100x compute handicap. \n\nSo, if finding transformer++ is anything like solving a Millennium problem, a lag on using the newest models for internal R&D might slow algorithmic progress substantially more than even a very aggressive cap on R&D compute. \n\nTrying to get the same effect with a compute cap feels like swinging a pretty big hammer, and I’m not sure it’d even hit the nail -- while potentially causing a lot of collateral damage. All else equal, I think we should prefer policies which incentivize work on making today's levels of raw intelligence more aligned, economically valuable, and useful for solving important societal problems, over pushing forward raw intelligence.  (I'd still take a compute cap over nothing, and think caps may be a useful part of a portfolio of strategies which ideally include output-based pacing as well)",
+   "created_at": "Sat Nov 28 07:15:24 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "w01fe",
+   "rt_author_name": "Jason Wolfe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1966534318077194240/NyhJ0EPD_normal.jpg",
+   "rt_id": "2126557986957238292",
+   "likes": 78,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYMJVqAaMAAsVBm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/g7zpF0I2XD": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
   }
  }
 }

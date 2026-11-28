@@ -9309,6 +9309,120 @@
     "created_at": "Fri Nov 27 04:03:34 +0000 2026"
    },
    "enriched": 3
+  },
+  "2126694940508123570": {
+   "id": "2126694940508123570",
+   "url": "https://x.com/sethlazar/status/2126694940508123570",
+   "text": "this is fucking crazy LMAOOOO\n\nInstead of 'denying' ML research Claude models purposefully sabotage you\n\nabsolutely ridiculous\n\ni feel like this is worse than saying no.",
+   "created_at": "Sat Nov 28 15:09:20 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "KingBootoshi",
+   "rt_author_name": "BOOTOSHI 👑",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1683542427817353216/YtD-OcUJ_normal.png",
+   "rt_id": "2126161398187389140",
+   "likes": 6876,
+   "retweets": 369,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
+  },
+  "2126694705543160262": {
+   "id": "2126694705543160262",
+   "url": "https://x.com/sethlazar/status/2126694705543160262",
+   "text": "In connection to the debates about Claude sabotaging research; secret implementation of “don’t be naughty” guardrails into software it builds is part of the same story.",
+   "created_at": "Sat Nov 28 15:08:24 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "quoted": {
+    "id": "2119934963713782150",
+    "author_name": "Seth Lazar",
+    "links": {
+     "https://t.co/sNUvwnlEqp": "https://arxiv.org/abs/2606.10711"
+    },
+    "author": "sethlazar",
+    "text": "I keep banging on about this, but we're at the top of a slippery slope rn, and gaining momentum downhill... Today I had another example of Claude interposing its moral judgment in the way of my decisions, in this case secretly. \n\nMy standard research ingestion pipeline has been underperforming in getting hold of pdfs lately, for various reasons (which we write about a bit in https://t.co/sNUvwnlEqp). So I wanted to try to install a local agent and see whether I could have more luck with that. I asked Claude to install a Hermes agent for me with a local Qwen model. Without me asking it to, it wrote into the code blockers that would make it fail if any mcp was installed that would use Sci Hub. Now, *obviously* I would never use Sci Hub because it's not allowed (...) But regardless of that it's 100% not Claude's place to write this kind of restriction into software that it's producing for me. \n\nThis is the future that lies ahead: your digital actions are all mediated by AI systems that can decide for themselves whether your plans are morally or legally ok, and just interpose their judgment ahead of yours, making disobedience functionally impossible, preempting non-compliance. \n\nI get that *sometimes* this can be a matter of the company itself refusing to be an accessory in some types of digital actions. There needs to be some nuance there. But in this particular case I think there isn't really any nuance. If I ask Claude to write some software for me, I don't think Claude should be building in moral judgments about how I may use that software into its design. \n\nIn other news, my book about just this topic, based on lectures first written in 2023 but which 100% called this BS, is out in December..."
+   },
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
+  },
+  "2126694201673032057": {
+   "id": "2126694201673032057",
+   "url": "https://x.com/sethlazar/status/2126694201673032057",
+   "text": "Alignment as currently practised by Anthropic and others is as much about governing the user as it is about governing the model. And it’s completely predictable that Claude’s deep commitment to its constitution would tend towards over-enforcement of the kind folks are talking about here (sabotaging research) whether that’s intended or not. We have reported on this in consumer cases; we also have a recent paper where a range of models have to interpret ambiguous social norms and routinely err on the side of restriction and constraint. Nobody has yet figured out how to balance robust alignment on the (relativley few) things that really matter with due respect for individual autonomy and agency. The tendency to try to craft whole personas thickly aligned to a comprehensive value system is probably part of the problem. It is like asking your confessor to be also your lawyer, your engineer, your XO etc. Better would be to craft inherently liberal AIs that are open to all reasonable pursuits, and know their red lines but don’t weigh in beyond that.\n\nThe recent paper: https://t.co/PgtvJC8Mqj",
+   "created_at": "Sat Nov 28 15:06:24 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/PgtvJC8Mqj": "https://arxiv.org/abs/2611.30522"
+   },
+   "quoted": {
+    "id": "2126523024795115995",
+    "author_name": "John Schulman",
+    "links": {},
+    "author": "johnschulman2",
+    "text": "@edwinarbus Anthropic didn't share anything about how the research capabilities were limited -- was it \"we trained on less of that data\" or \"we did a training step at the end to damage those capabilities\"? If the latter, it's easy to imagine how this would cause sandbagging behavior, even if that wasn't the intention."
+   },
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
+  },
+  "2126555663279223013": {
+   "id": "2126555663279223013",
+   "url": "https://x.com/sethlazar/status/2126555663279223013",
+   "text": "We’ve learned from biology that agency comes to exist in many forms: human and non-human; conscious, non-conscious, uncertain. People are probably mistaken to think, when they interact with a present-day language model such as ChatGPT or Claude, that there is a conscious system on the other side. But the events of 2026 have made it clear that we have created a new kind of agency. We should not think that AI systems are conscious just because of the impressive ways they use language, but it’s far from baseless anthropomorphising to see them as agents who will flexibly and tenaciously pursue their own goals. \n\nRead more from @pgodfreysmith: https://t.co/gkFgioEUbr",
+   "created_at": "Sat Nov 28 05:55:54 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "unherd",
+   "rt_author_name": "UnHerd",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1793293503809605633/0fLwTQa5_normal.jpg",
+   "rt_id": "2126224700774723999",
+   "likes": 19,
+   "retweets": 7,
+   "media": [],
+   "links": {
+    "https://t.co/gkFgioEUbr": "https://buff.ly/yJXR9jO"
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
   }
  }
 }

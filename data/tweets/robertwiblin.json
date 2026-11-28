@@ -15359,6 +15359,66 @@
    "quoted": null,
    "fetched_at": "2026-11-27T16:48:15.013166+00:00",
    "enriched": 3
+  },
+  "2126676390062043624": {
+   "id": "2126676390062043624",
+   "url": "https://x.com/robertwiblin/status/2126676390062043624",
+   "text": "A powerful short essay on the current AI situation by Michael Nielsen, with his characteristic moral clarity:",
+   "created_at": "Sat Nov 28 13:55:37 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tobyordoxford",
+   "rt_author_name": "Toby Ord",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1235495700739379200/jtyKeQdP_normal.jpg",
+   "rt_id": "2126367403726749797",
+   "likes": 163,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
+  },
+  "2126676055318794608": {
+   "id": "2126676055318794608",
+   "url": "https://x.com/robertwiblin/status/2126676055318794608",
+   "text": "I took down my old book on neural nets: https://t.co/bISCsIZe6g https://t.co/WBXNa6Hnia",
+   "created_at": "Sat Nov 28 13:54:17 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "michael_nielsen",
+   "rt_author_name": "Michael Nielsen",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1462265339438190592/TmJkD-wB_normal.jpg",
+   "rt_id": "2126359767362748777",
+   "likes": 3298,
+   "retweets": 423,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYJX1LDXwAAslux.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYJX1LDXwAAslux.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/bISCsIZe6g": "https://neuralnetworksanddeeplearning.com",
+    "https://t.co/WBXNa6Hnia": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
   }
  }
 }

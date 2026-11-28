@@ -5314,6 +5314,75 @@
    "quoted": null,
    "fetched_at": "2026-11-27T19:57:21.906882+00:00",
    "enriched": 3
+  },
+  "2126492870878355585": {
+   "id": "2126492870878355585",
+   "url": "https://x.com/mentalgeorge/status/2126492870878355585",
+   "text": "@aqib_zakaria What would be your quick take on this q?",
+   "created_at": "Sat Nov 28 01:46:23 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "aqib_zakaria",
+   "reply_to_id": "2126491664684638248",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "parent": {
+    "id": "2126491664684638248",
+    "author_handle": "aqib_zakaria",
+    "author_name": "Aqib Zakaria",
+    "text": "@mentalgeorge Notable that neither of them, though very respectable when it comes to AI, do not have a background in China.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/aqib_zakaria/status/2126491664684638248",
+    "created_at": "Sat Nov 28 01:41:35 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2126473225819299861": {
+   "id": "2126473225819299861",
+   "url": "https://x.com/mentalgeorge/status/2126473225819299861",
+   "text": "Both Ege and Daniel take the view that the US's adversarial position vis a vis China makes negotiation harder but like - is that actually true? \n\nDoesn't seem obvious to me. You could make the opposite argument - that chip controls give the US extra leverage. Eg maybe Reagan only got the INF because the US had Pershings to trade away. \n\nNonetheless, I agree that promoting \"eternal 1991\" seems bad if you want to avoid future desperation from the other side",
+   "created_at": "Sat Nov 28 00:28:19 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 32,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYK-DlVWEAAjC5X.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYK-L7BW8AA1KVm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/4BAUfwRsw6": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-28T15:40:09.362119+00:00",
+   "enriched": 3
   }
  }
 }
