@@ -6912,6 +6912,200 @@
    "quoted": null,
    "fetched_at": "2026-11-27T19:57:21.906882+00:00",
    "enriched": 3
+  },
+  "2126838737975832990": {
+   "id": "2126838737975832990",
+   "url": "https://x.com/NateWitkin/status/2126838737975832990",
+   "text": "We ran Situational Awareness LP's investor letter through @RefineDotInk, a SOTA harness for technical review.\n\nThe letter (167 pages) makes a case for 2028 superintelligence. We checked whether its arguments, models, and charts hold together.\n\nRefine found some issues. 🧵\n\n1/",
+   "created_at": "Sun Nov 29 00:40:44 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ben_golub",
+   "rt_author_name": "Ben Golub",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1677074123619483648/xjOYUqdk_normal.jpg",
+   "rt_id": "2126792052361076931",
+   "likes": 729,
+   "retweets": 81,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "thread": [
+    {
+     "id": "2126793707315683526",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "First, a logic problem: \n\nSALP interprets low equity multiples as markets wrongly expecting an AI stall.\n\nBut later, the report argues ASI cuts corporate lifespans to \"years rather than decades.\"\n\nIf true. that implies low multiples! \n\n2/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ben_golub/status/2126793707315683526",
+     "created_at": "Sat Nov 28 21:41:48 +0000 2026"
+    },
+    {
+     "id": "2126794211299356735",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "SALP treats nearly all co's -- e.g. AAPL, MSFT, and NVDA -- as short-lived under ASI, implying low multiples.\n\nAI labs get a pass.\n\nEspecially its top holding Anthropic, benchmarked like long-lived software at 9.3x 2027 revenue and a \"$100T+\" TAM (who's paying?)\n\n3/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ben_golub/status/2126794211299356735",
+     "created_at": "Sat Nov 28 21:43:48 +0000 2026"
+    },
+    {
+     "id": "2126794694021816799",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "To compute how much value ASI will cancel, it prices US assets minus corporate tangibles and IP ($77T-$33T) as \"people, know-how, relationships.\"\n\nIn econ, that's a Tobin's q residual. It went negative in 2002–03 and 2008–12.\n\nPerhaps not a great measure of human capital.\n\n4/ https://t.co/pnZ48nW23w",
+     "links": {
+      "https://t.co/pnZ48nW23w": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYPkfhjWQAAhy0M.jpg"
+      }
+     ],
+     "url": "https://x.com/ben_golub/status/2126794694021816799",
+     "created_at": "Sat Nov 28 21:45:43 +0000 2026"
+    },
+    {
+     "id": "2126794798363214029",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "The letter states Claude \"will\" fully automate half of R&amp;D by 6/27 and 95% by 11/27.\n\nThe figure labels the curve \"an assumption, not a fit.\" It's obtained by taking a curve for a lower level of capability and shifting it 7 months.\n\n5/ https://t.co/CzQyw4ZACA",
+     "links": {
+      "https://t.co/CzQyw4ZACA": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYPklTcXMAACMBk.jpg"
+      }
+     ],
+     "url": "https://x.com/ben_golub/status/2126794798363214029",
+     "created_at": "Sat Nov 28 21:46:08 +0000 2026"
+    },
+    {
+     "id": "2126794966789714179",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "SALP highlights inference revenue rising from $2.40 (OpenAI) to ~$11/kWh (Anthropic).\n\nHalf that gain is a shift in the assumed % of compute going to serve customers.\n\nThe report assumes 50% inference share for OpenAI, but puts Anthropic at ~25% - unexplained.\n\n6/ https://t.co/Ef5zA5LxyB",
+     "links": {
+      "https://t.co/Ef5zA5LxyB": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYPkopiXEAAuEMZ.jpg"
+      }
+     ],
+     "url": "https://x.com/ben_golub/status/2126794966789714179",
+     "created_at": "Sat Nov 28 21:46:48 +0000 2026"
+    },
+    {
+     "id": "2126795269333524922",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "Robotics: report says scaling to billions of robots is \"highly economically attractive\" today.\n\nYet notes that a robot today costs $22 per hour of human work: more than janitors or warehouse staff.\n\nLater assumes speed and scale cut that to $1/hr, with no rationale.\n\n7/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ben_golub/status/2126795269333524922",
+     "created_at": "Sat Nov 28 21:48:00 +0000 2026"
+    },
+    {
+     "id": "2126795403555479970",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "Even if robot costs do hit $1/hr, comparing that to today's $15–$30/hr wages isn't right.\n\nDeploying billions of robots moves prices: wages can fall where robots compete.\n\nRobot prices will also adjust, in complex ways.\n\nYou can't just ignore that!\n\n8/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ben_golub/status/2126795403555479970",
+     "created_at": "Sat Nov 28 21:48:32 +0000 2026"
+    },
+    {
+     "id": "2126795742186729632",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "Issues like these accumulate in almost every long document. Our audit of 100 top-five economics papers found serious errors in at least 10%.\n\nRefine checks arguments, models, and charts end to end to help readers decide what to trust.\n\nFull post: \n\nhttps://t.co/qcb9swJM46\n\n9/",
+     "links": {
+      "https://t.co/qcb9swJM46": "https://www.refine.ink/blog/situational-awareness-lp-q3-2026-letter"
+     },
+     "media": [],
+     "url": "https://x.com/ben_golub/status/2126795742186729632",
+     "created_at": "Sat Nov 28 21:49:53 +0000 2026"
+    },
+    {
+     "id": "2126830168580751441",
+     "author_handle": "ben_golub",
+     "author_name": "Ben Golub",
+     "text": "Correction to 5/: we said SALP's \"fully automated\" curve was a lower level's curve shifted 7 months.\n\nIn fact it's the curve from two levels down AL3+, shifted 15 months.\n\nWe apologize for the error. https://t.co/e4yokdnyv9",
+     "links": {
+      "https://t.co/e4yokdnyv9": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYQExE6XwAARK8u.jpg"
+      }
+     ],
+     "url": "https://x.com/ben_golub/status/2126830168580751441",
+     "created_at": "Sun Nov 29 00:06:41 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2126838493410181304": {
+   "id": "2126838493410181304",
+   "url": "https://x.com/NateWitkin/status/2126838493410181304",
+   "text": "so much of AI risk discourse feels like this to me, just hypothetical powerscaling oneupsmanship. “nuh uh, my superpersuader would totally beat your airgap!” alright man",
+   "created_at": "Sun Nov 29 00:39:46 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "confusionm8trix",
+   "rt_author_name": "machine yearning engineer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2119876636703080448/pi9rpRQG_normal.jpg",
+   "rt_id": "2126563967141052658",
+   "likes": 446,
+   "retweets": 29,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "enriched": 3
+  },
+  "2126836160664416529": {
+   "id": "2126836160664416529",
+   "url": "https://x.com/NateWitkin/status/2126836160664416529",
+   "text": "If we get to 2030 or, say, 2035 and, despite the absence of a pause or deliberate slowdown, nothing remotely like God-like superintelligence or catastrophic misalignment has emerged, this will have pretty bad reputational consequences for parts of the rationalist, effective altruist, and AI safety world, not to mention many at the frontier AI companies themselves.\n\nI've seen some claim that this would be unfair on the grounds that almost nobody in these communities is predicting such outcomes with 100% confidence. That's true, and some of the discrediting would be unfair, but mostly I think it would be reasonable. Their models typically assign a low-ish probability to this outcome, and, more importantly, their explicit acknowledgements of uncertainty are often at odds with their public communications and the general vibe they convey, which is what they will - appropriately - be judged by.\n\nI will also point out that many such people are happy to claim vindication from the rapid capabilities progress we've seen in recent years, even though almost nobody predicted such progress with certainty either.\n\nI think it's important to be clear about this because these reputational stakes are what lend credibility to many of the people now predicting imminent superintelligence or doom. It is precisely because they are making huge reputational bets that their claims provide a costly - and so credible - signal of sincerity. It's not just immersive cosplay.",
+   "created_at": "Sun Nov 29 00:30:30 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danwilliamsphil",
+   "rt_author_name": "Dan Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122086703057793024/Fzgv0Hss_normal.jpg",
+   "rt_id": "2126641389513351306",
+   "likes": 246,
+   "retweets": 15,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "enriched": 3
   }
  }
 }

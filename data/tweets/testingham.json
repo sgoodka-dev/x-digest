@@ -3778,6 +3778,40 @@
    "quoted": null,
    "fetched_at": "2026-11-26T17:03:28.364412+00:00",
    "enriched": 3
+  },
+  "2126904387352297870": {
+   "id": "2126904387352297870",
+   "url": "https://x.com/testingham/status/2126904387352297870",
+   "text": "@Afinetheorem Update coming soon from @dpaleka",
+   "created_at": "Sun Nov 29 05:01:36 +0000 2026",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": true,
+   "reply_to": "Afinetheorem",
+   "reply_to_id": "2126878800072024558",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "parent": {
+    "id": "2126878800072024558",
+    "author_handle": "Afinetheorem",
+    "author_name": "Kevin A. Bryan",
+    "text": "@testingham (Btw, the original METR post and its methodology are great, and I'd love to see this expanded, and to include 'proposed new questions'. But it won't be easy!)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Afinetheorem/status/2126878800072024558",
+    "created_at": "Sun Nov 29 03:19:56 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -6172,6 +6172,71 @@
    "quoted": null,
    "fetched_at": "2026-11-28T15:40:09.362119+00:00",
    "enriched": 3
+  },
+  "2126897563936989683": {
+   "id": "2126897563936989683",
+   "url": "https://x.com/dwarkesh_sp/status/2126897563936989683",
+   "text": "@robinhanson I don't think they'd switch. I think billions of new humans showing up would also be really scary and potentially lead to violent takeover.\n\nIt seems like you think I'm imagining these AIs as having totally alien drives whereas I'm imagining a pattern that's basically been the default for most of human history - something that's closer to the Spanish Empire meeting the New World.\n\nOf course, there's a difference - we (at least in principle) can hopefully shape these minds' drives, and make them less like Cortez. But if that (alignment) doesn't work, then I'm worried it looks a lot like the human-history base case, which would be very scary.",
+   "created_at": "Sun Nov 29 04:34:29 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "robinhanson",
+   "reply_to_id": "2126677494296387925",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 84,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "parent": {
+    "id": "2126677494296387925",
+    "author_handle": "robinhanson",
+    "author_name": "Robin Hanson",
+    "text": "@dwarkesh_sp And why would those billions of minds switch to genocide?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/robinhanson/status/2126677494296387925",
+    "created_at": "Sat Nov 28 14:00:01 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2126895502646264208": {
+   "id": "2126895502646264208",
+   "url": "https://x.com/dwarkesh_sp/status/2126895502646264208",
+   "text": "People underestimate how good current AIs are compared to humans even in hard-to-verify domains.\n\n“If I talk to Claude Fable 5.2, or Gemini 4.0 Neon, or Astra 6.2, all of them have an understanding of concepts in economics, and an ability to think through the problems in a good way and come to reasonable conclusions, or find errors in papers, or see if the logic of a paper is sound, that is far superior to the median professional economist.\n\nIt’s not even close.”\n\n- @EgeErdil2",
+   "created_at": "Sun Nov 29 04:26:18 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dwarkeshpodcast",
+   "rt_author_name": "Dwarkesh Podcast",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1915048486505971712/H2jFRoW6_normal.jpg",
+   "rt_id": "2126693251587485853",
+   "likes": 260,
+   "retweets": 20,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2126692266836144128/img/huYgm9vmaLcB7T94.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ymHvPQBEa6": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-29T15:41:14.058156+00:00",
+   "enriched": 3
   }
  }
 }
