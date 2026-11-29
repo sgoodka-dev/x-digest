@@ -15443,6 +15443,71 @@
    "quoted": null,
    "fetched_at": "2026-11-29T15:41:14.058156+00:00",
    "enriched": 3
+  },
+  "2127096632395108847": {
+   "id": "2127096632395108847",
+   "url": "https://x.com/robertwiblin/status/2127096632395108847",
+   "text": "@r_tallarita This joke is properly reserved for @EgeErdil2 to make!",
+   "created_at": "Sun Nov 29 17:45:31 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "r_tallarita",
+   "reply_to_id": "2127092940577308789",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 22,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T19:14:04.203367+00:00",
+   "parent": {
+    "id": "2127092940577308789",
+    "author_handle": "r_tallarita",
+    "author_name": "Roberto Tallarita",
+    "text": "@robertwiblin But, Doctor, I am Ege Erdil!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/r_tallarita/status/2127092940577308789",
+    "created_at": "Sun Nov 29 17:30:51 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127080647512486112": {
+   "id": "2127080647512486112",
+   "url": "https://x.com/robertwiblin/status/2127080647512486112",
+   "text": "Man: I'm racked with anxiety about how AI will play out. I can’t eat, I can’t sleep.\n\nDoctor: Treatment is simple. Great AI researcher Ege Erdil was just on the Dwarkesh Podcast.\n\nGo and watch. He's known for optimism and longer timelines.\n\nEge Erdil:",
+   "created_at": "Sun Nov 29 16:42:00 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 515,
+   "retweets": 38,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127055076116033536/img/VJX_kTJH8SNwQnjF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yBdu7xlLUV": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-29T19:14:04.203367+00:00",
+   "enriched": 3
   }
  }
 }
