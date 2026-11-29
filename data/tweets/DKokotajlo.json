@@ -10905,6 +10905,30 @@
    "quoted": null,
    "fetched_at": "2026-11-29T19:14:04.203367+00:00",
    "enriched": 3
+  },
+  "2127147355866841201": {
+   "id": "2127147355866841201",
+   "url": "https://x.com/DKokotajlo/status/2127147355866841201",
+   "text": "I just had Neon audit our codebase for subtle sabotage by Anthropic models.\n\nIt found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.\n\nSilently imposing your ideology on paying customers' products (in this case making it harder for people to find a spouse) is despicable hubris.",
+   "created_at": "Sun Nov 29 21:07:04 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jakozloski",
+   "rt_author_name": "Jake Kozloski",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_normal.jpg",
+   "rt_id": "2126281598517576049",
+   "likes": 35131,
+   "retweets": 3627,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T22:09:52.277702+00:00",
+   "enriched": 3
   }
  }
 }

@@ -9423,6 +9423,32 @@
    "quoted": null,
    "fetched_at": "2026-11-28T15:40:09.362119+00:00",
    "enriched": 3
+  },
+  "2127157051096989985": {
+   "id": "2127157051096989985",
+   "url": "https://x.com/sethlazar/status/2127157051096989985",
+   "text": "Interesting \n\nhttps://t.co/ljRm1JDxD8",
+   "created_at": "Sun Nov 29 21:45:36 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mmblaszczyk",
+   "rt_author_name": "Matt Blaszczyk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2074349008860983296/59UzUycP_normal.jpg",
+   "rt_id": "2126787698887197114",
+   "likes": 163,
+   "retweets": 28,
+   "media": [],
+   "links": {
+    "https://t.co/ljRm1JDxD8": "https://arxiv.org/abs/2611.30522"
+   },
+   "quoted": null,
+   "fetched_at": "2026-11-29T22:09:52.277702+00:00",
+   "enriched": 3
   }
  }
 }

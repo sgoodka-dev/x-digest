@@ -7106,6 +7106,30 @@
    "quoted": null,
    "fetched_at": "2026-11-29T15:41:14.058156+00:00",
    "enriched": 3
+  },
+  "2127121141190025287": {
+   "id": "2127121141190025287",
+   "url": "https://x.com/NateWitkin/status/2127121141190025287",
+   "text": "One noteworthy and (in my view) unfortunate thing about AI discourse is how the belief that rapid capabilities progress will lead to extremely capable AI is so often packaged with the specific threat model of AI takeover. Not only are these logically distinct ideas that turn on different kinds of evidence; they turn on different epistemologies.\n\nThe belief in rapid capabilities progress is rooted in brute-force empiricism. It means focusing on robust empirical trends and doing simple extrapolations. Line goes up. Judgement and interpretation are still needed, but \"theory\" is basically a hindrance here. This is the world of the scaling laws and the bitter lesson. Don't overthink things. Don't succumb to subjectively plausible theoretical arguments about why this must hit a wall.\n\nThe belief in AI takeover, in contrast, emerges largely from a world of a priori arguments, intuition pumps, parables, analogies, thought experiments, cryptic intellectual gurus, and theoretical speculation: orthogonality, instrumental convergence, the training game, etc. You can't do \"line goes up\" for these arguments. Not only are there seemingly no consistent lines trending towards the motivations posited in AI takeover scenarios; the actual base rate of behaviour suggesting such motivations seems vanishingly low.\n\nSo, the worries are rooted in highly theoretical arguments, on the basis of which people treat outlier incidents (e.g., Hugging Face) as carrying enormous weight whilst discounting most of the actual empirical evidence we have as uninformative (e.g., perhaps the daily evidence of extremely well-aligned AI systems is merely deceptive, or merely reflects their limited capabilities).\n\nTo be clear, maybe it is simply true that brute-force empiricism is the correct approach to AI capabilities progress while the theoretical arguments for AI takeover are also persuasive. But I do find it noteworthy how the whole style of discourse and argumentation flips when it comes to these discussions.\n\nTo the extent that very different epistemologies are involved, you might conclude that some people's reliability in tracking AI progress isn't good evidence of their reliability in thinking about AI takeover. And if AI takeover discussions are anchored less on robust empirical trends than on highly theoretical arguments, you might worry that cognitive biases and sociological factors are likely to play a bigger role here.",
+   "created_at": "Sun Nov 29 19:22:54 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danwilliamsphil",
+   "rt_author_name": "Dan Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122086703057793024/Fzgv0Hss_normal.jpg",
+   "rt_id": "2126987684996387276",
+   "likes": 200,
+   "retweets": 27,
+   "media": [],
+   "links": {},
+   "quoted": null,
+   "fetched_at": "2026-11-29T22:09:52.277702+00:00",
+   "enriched": 3
   }
  }
 }
