@@ -15,6 +15,7 @@ Rules (Shahil's spec):
     under its own author instead.
 """
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -165,7 +166,7 @@ def art_ref(art, name, handle):
     of the email if there's room ({ARTNOTE:key} is filled in by main())."""
     if not art:
         return ""
-    key = f"{handle}|{art.get('title')}"
+    key = hashlib.md5(f"{handle}|{art.get('title')}".encode()).hexdigest()[:12]
     prev = ARTICLES.get(key)
     if not prev or _CTX["likes"] > prev["likes"]:
         ARTICLES[key] = {"art": art, "name": name, "handle": handle,
@@ -420,7 +421,7 @@ def main():
         else:
             notes[k] = " &#183; too long to include this time"
     for tid in cards:
-        cards[tid] = re.sub(r"\{ARTNOTE:(.*?)\}", lambda m: notes.get(m.group(1), ""),
+        cards[tid] = re.sub(r"\{ARTNOTE:(\w+)\}", lambda m: notes.get(m.group(1), ""),
                             cards[tid])
 
     sections, shown_total, hidden_total = [], 0, 0
