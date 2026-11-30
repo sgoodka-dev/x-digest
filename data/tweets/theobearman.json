@@ -15168,7 +15168,94 @@
     },
     "media": [],
     "url": "https://x.com/mustafasuleyman/status/2126412600816943385",
-    "created_at": "Fri Nov 27 20:27:25 +0000 2026"
+    "created_at": "Fri Nov 27 20:27:25 +0000 2026",
+    "article_full": {
+     "title": "AI Containment: 10 practical steps",
+     "cover": "https://pbs.twimg.com/media/HYKIfa0akAAGNUJ.jpg",
+     "preview_text": "This was the year AI agents started testing the walls. It was a warning shot. There's understandably a lot of talk about the dangers ahead. But we now need to focus on the practical engineering that",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "This was the year AI agents started testing the walls. It was a warning shot. There's understandably a lot of talk about the dangers ahead. But we now need to focus on the practical engineering that makes this go right."
+      },
+      {
+       "type": "unstyled",
+       "text": "By containment I mean: an AI system can only affect the world through channels humans choose, can see, and can control/close. It is one of the most important engineering problems we face."
+      },
+      {
+       "type": "unstyled",
+       "text": "Provable verification is how containment becomes an engineering discipline, rather than rhetoric. To be clear, on its own it's not enough, by a long shot. But it's a key component and should become an industry standard."
+      },
+      {
+       "type": "unstyled",
+       "text": "Here's a north star and a starting point: 10 practical areas of focus."
+      },
+      {
+       "type": "header-two",
+       "text": "Seal the box"
+      },
+      {
+       "type": "unstyled",
+       "text": "1. Prove the box. Assume the model will try to get out. Every action an AI system takes goes through a small, formally specified interface and is checked against policy. That covers not just network calls but the operating system and the hypervisor. Mathematical proof, not just testing, can show that the interface holds: no job can grant itself more privilege, reuse an expired credential, or get back in after its access is revoked. AI now makes proving these small, precise layers practical."
+      },
+      {
+       "type": "unstyled",
+       "text": "2. Attest what runs. Every critical job starts from a signed record of exactly what it contains: model, code, settings, tools and data. Trust rests on what is running, not on who launched it. Passing a check at launch isn't a permanent pass. Change any part and its identity and permissions change too."
+      },
+      {
+       "type": "unstyled",
+       "text": "3. Ledger everything. Write every record, build and access into an append-only, tamper-proof log that anyone authorised can audit, like the public logs that keep web security certificates honest. I first worked on this idea at DeepMind Health in 2017 with Ben Laurie, co-creator of Certificate Transparency. We called it Verifiable Data Audit. It built on decades of work by cryptographers on Merkle trees and tamper-evident timestamping."
+      },
+      {
+       "type": "unstyled",
+       "text": "4. One control channel. Every path out of the box goes through a single channel, blocked by default and governed by policy. That includes network, files, telemetry and model outputs. We list every path a job could use to send information beyond its boundary, and prove that none of them goes around that channel. Some paths can't be closed, like timing and shared hardware. For those, we measure how much information can leak, set a limit and publish it. A box with a guarded front door and an open window isn't contained."
+      },
+      {
+       "type": "header-two",
+       "text": "Watch the box"
+      },
+      {
+       "type": "unstyled",
+       "text": "5. Monitors only tighten. Automated monitors outside the box watch a model's reasoning and actions. They can flag concerns for review and, for high-priority signals, block actions or cut off access. They can never grant access. Only a human can restart a stopped system. For critical workloads like large training runs, if the monitoring signal goes quiet, the system stops. The hard part is turning logs into decisions in near real time, with a classifier we have real confidence in."
+      },
+      {
+       "type": "unstyled",
+       "text": "6. Audit the monitor. Publish how monitors are tested: how often they miss, how often they stop things wrongly, and how fast they can shut a system down. Labs can audit and publish these metrics on a common basis. And don't use monitor scores to train the model, or it learns to fool the monitor."
+      },
+      {
+       "type": "header-two",
+       "text": "Open and verify"
+      },
+      {
+       "type": "unstyled",
+       "text": "7. Make it open. Describe the policy, the container runtime and the monitoring system in standard bills of materials (BOMs) that anyone can read. Publish the specifications and the metrics, not the classifier internals that would help a model or an attacker evade them. Standards bodies like ISO and NIST, and open-source groups like OpenSSF, have a role here. Open-source code and reference architectures will help us converge on modular designs that different labs can swap in and check."
+      },
+      {
+       "type": "unstyled",
+       "text": "8. Verify the compute. Using those BOMs, check what actually ran: which model, on which chips, with which monitor. Do it with hardware attestation built into the chips. That turns \"trust the lab\" into something governments and approved auditors can confirm for themselves. Confidential computing is moving quickly, and the latest accelerator platforms, NVIDIA's Vera Rubin among them, now ship with rack-scale attestation built in.\n\n9. Verify the spec. AI can now help write the proofs, but people have to decide which policies to enforce and what gets proven. Review, version and stress-test those specifications like code. And they should ideally tie to the governing documents that train these models, like our Humanist AI Code of Conduct. Although they're much more qualitative and much less verifiable, I do think in time we'll be able to make progress on connecting governance to these kinds of verification systems."
+      },
+      {
+       "type": "unstyled",
+       "text": "10. Rehearse the breach. Don't assume the box holds. Test it. Run red-team escape attempts against every layer, publish what got through, and share containment incidents across labs the way the security industry shares vulnerabilities. We could publish scores across the industry on how our systems are behaving under testing. "
+      },
+      {
+       "type": "header-two",
+       "text": "Then, alignment"
+      },
+      {
+       "type": "unstyled",
+       "text": "Containment doesn't make a model safe. It makes safety something we can actually check. Alignment is a massive problem and in many ways much harder, and that research must move in parallel, at speed. But alignment claims need verified containment underneath them to mean anything."
+      },
+      {
+       "type": "unstyled",
+       "text": "There is much more to do. But there are enough tractable hard problems here to keep all of us focused, with urgency. Many people across the industry have already done important work here, and much more is needed to build on it. At Microsoft we're working across this whole stack, and we'll publish white papers on several of these areas in the coming months."
+      },
+      {
+       "type": "unstyled",
+       "text": "Now is the time to focus on safety, containment and alignment above all else."
+      }
+     ]
+    }
    },
    "enriched": 3
   },
@@ -15227,7 +15314,18 @@
    },
    "quoted": null,
    "fetched_at": "2026-11-27T23:27:58.315280+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "article_full": {
+    "title": "Machine architecture and the objectivity crisis of Machine Hermeneutics ",
+    "cover": "https://pbs.twimg.com/media/HYJr1ynbMAADqfH.jpg",
+    "preview_text": "One implication of the science acceleration of AI systems is the need for us as people to invest more effort into making sense of machine-driven scientific advances. I think this will lead to a new",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "One implication of the science acceleration of AI systems is the need for us as people to invest more effort into making sense of machine-driven scientific advances. I think this will lead to a new intellectual field, Machine Hermeneutics. Here's a fictional story about that from Import AI 482. \n\n[Memoir from a primary Machine Hermeneutics investigator, 2033]\n\n“We shape our buildings; thereafter they shape us” - Winston Churchill, human politician, 1943.\n\nThe building was a vast representation of the proposed Upgrade Device and we walked around it, our footsteps echoing as the sound bounced off its curving walls, eventually dimming in the face of the baroque crenellations that covered the edges of every surface. We humans, a small group of us, the best of our kind, needed to make sense of this building and explain the science it represented, and only then could it be used.\n\nAs per the terms of the Sentience Accords, any novel machine-designed insight or equipment needed to be fully explainable by humans before the machines would be allowed to use it. In the early years, this so-called “conceptual verification” had mostly been a matter of time: machines performed science and delivered new insights to the world, then humans studied these insights and made sense of them, eventually generating human-readable explanations of the machine logic. Once this was complete, whatever insights or tools that had been created could be used.\n\nBut as the machines grew more advanced and their science went further, the work became more arduous: machines would invent ideas, then use these ideas to inform the design of new experimental equipment, and then use this equipment as the basis of some new discovery. To keep up, the humans had to understand each link in the chain as well as the chain itself.\n\nThis flood of scientific progress had caused the field of machine hermeneutics to come into existence in the mid-2020s. By the 2030s, the pinnacle of human achievement in the sciences was considered to be neither making breakthroughs nor wielding AI systems to advance science, but rather to be able to generate elegant, pedagogically useful explanations of the frontiers of machine science, so that other humans could build a mental map of this new territory.\n\nThus had come into being the new field of didactic architecture; vast buildings meant to give experts in machine hermeneutics a better conceptual understanding of what the machines had built. These buildings were constructed through the interplay of humans and machines. The first had been crude, little more than 3D printed extrusions inside otherwise normal houses or apartments. But exposure to the buildings had verifiably sped up human understanding, with clear TTHUE (Time-to-human-understandable-explanation) improvements visible in cohorts of machine hermeneutics experts that experienced the buildings and those that didn’t. This led to its own arms race, with some of us specializing in the construction of the buildings as our primary work. We raced with one another, building ever more complicated spaces that could impart knowledge of ever more alien concepts.\n\nWe had all been electrons, appearing and disappearing in 3D transistors. We had been qubits, placed into spheres that rolled around vomit-inducingly when our position was indeterminate, then resolving us up or down at the moment of delivering an answer. We had laid our hands on surfaces suggestive of the textures and arrangements of novel forms of heat shield and solar panel.\n\nOnce I had walked for six miles through corridors meant to suggest the path a plasma might take through a fusion reactor, and instead of magnets I was buffeted on all sides by wind that forced me into the center of the paths.\n\nThe building meant to educate us about the Upgrade Device was larger than anything we’d seen before and was replete with ideas from many earlier machine inventions. All around us were indicators of complexity packed up into familiar architectural tropes that many of us had studied to understand past inventions. We dispersed throughout the building, walking its many levels and exploring its passages. At night we gathered in the entrance hall for a spartan dinner served at a low table, finding ourselves whispering to one another even though no one forced us to.\n\nIt had begun to feel to us as though the building was doing something more than teaching us - that in its various chambers there was something else being taught to us. Something about understanding the minds behind the concepts that it sought to explain to us. That in spending all of our effort on understanding the products of the machines perhaps we were being taught to think like them and behave as them.\n\nThings that inspired this story: The singularity which has already begun; the rise of AI science; how when you look at things like the machine math papers that have proliferated this year you realize we may spend tens or hundreds of times more time on understanding them as people than the machines did in generating them; architecture; multi-modal representations."
+     }
+    ]
+   }
   },
   "2126575669106618805": {
    "id": "2126575669106618805",
