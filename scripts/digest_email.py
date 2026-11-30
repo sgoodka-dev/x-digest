@@ -156,6 +156,24 @@ def art_of(x):
     return x.get("article_full") or x.get("article")
 
 
+ARTICLES = {}      # key -> {"art", "name", "handle", "likes"}; filled by card()
+_CTX = {"likes": 0}
+
+
+def art_ref(art, name, handle):
+    """A one-line pointer in the tweet; the article itself goes at the bottom
+    of the email if there's room ({ARTNOTE:key} is filled in by main())."""
+    if not art:
+        return ""
+    key = f"{handle}|{art.get('title')}"
+    prev = ARTICLES.get(key)
+    if not prev or _CTX["likes"] > prev["likes"]:
+        ARTICLES[key] = {"art": art, "name": name, "handle": handle,
+                         "likes": _CTX["likes"]}
+    return (f"<div class=artref>&#128240; X Article: <b>{esc(art.get('title'))}</b>"
+            f"{{ARTNOTE:{key}}}</div>")
+
+
 def embed(e, cls="q"):
     """A quoted, linked or replied-to tweet, shown in full inside the card."""
     name = e.get("author_name")
@@ -169,7 +187,7 @@ def embed(e, cls="q"):
     art = art_of(e)
     return (f"<div class={cls}>{head}<br>"
             f"{body_text(e.get('text'), e.get('links'), hide_article=bool(art))}"
-            f"{img}{article_html(art)}</div>")
+            f"{img}{art_ref(art, e.get('author_name'), e.get('author'))}</div>")
 
 
 def as_embed(x):
@@ -195,6 +213,7 @@ def thread_html(items):
 
 
 def card(t):
+    _CTX["likes"] = int(t.get("likes") or 0)
     rt = t.get("is_retweet")
     top = ""
     if rt:
@@ -239,7 +258,7 @@ def card(t):
         f"<td class=al valign=top>{av}</td><td valign=top>"
         f"<div class=hd><b class=nm>{esc(name)}</b> <span class=g>@{esc(handle)} · {when}</span></div>"
         f"{reply}<div class=tx>{body_text(text, t.get('links'), shown_ids, bool(art_of(t)))}</div>"
-        f"{media}{article_html(art_of(t))}{q}"
+        f"{media}{art_ref(art_of(t), name, handle)}{q}"
         f"{thread_html(t.get('thread'))}"
         f"<div class=ft><span class=lk>&#9829; {num(t.get('likes'))}</span>"
         f"<span class=rt>&#8635; {num(t.get('retweets'))}</span>"
@@ -277,6 +296,8 @@ STYLES = {
     "ft": "margin-top:10px;font-size:13px;color:#536471",
     "pa": "background:#f7f9f9;border:1px solid #e1e8ed;border-radius:14px;"
           "padding:10px 12px;margin:6px 0 8px;font-size:14px;line-height:19px;color:#536471",
+    "artref": "border:1px solid #cfd9de;border-radius:12px;padding:8px 12px;margin-top:10px;"
+              "font-size:14px;color:#536471",
     "art": "border:1px solid #cfd9de;border-radius:14px;padding:12px 14px;margin-top:10px",
     "artt": "font-size:18px;font-weight:800;line-height:23px;margin:8px 0 4px",
     "arth": "font-size:16px;font-weight:700;margin-top:14px",
@@ -380,6 +401,28 @@ def main():
             del picks[t["author_handle"]]
             size -= 400
 
+    # X Articles go at the bottom, only in space the tweets leave over:
+    # most-liked first, skipped if they don't fit.
+    used = set()
+    for t in (t for ts in picks.values() for t in ts):
+        used |= {k for k in ARTICLES if "{ARTNOTE:" + k + "}" in cards[t["id"]]}
+    art_parts, notes = [], {}
+    for k in sorted(used, key=lambda k: -ARTICLES[k]["likes"]):
+        a = ARTICLES[k]
+        part = inline(
+            f"<div class=t><div class=hd><b class=nm>{esc(a['name'])}</b> "
+            f"<span class=g>@{esc(a['handle'])}</span></div>{article_html(a['art'])}</div>")
+        n = len(part.encode())
+        if size + n <= BUDGET:
+            art_parts.append(part)
+            size += n
+            notes[k] = " &#183; full text at the bottom"
+        else:
+            notes[k] = " &#183; too long to include this time"
+    for tid in cards:
+        cards[tid] = re.sub(r"\{ARTNOTE:(.*?)\}", lambda m: notes.get(m.group(1), ""),
+                            cards[tid])
+
     sections, shown_total, hidden_total = [], 0, 0
     for hdl in order:
         if hdl not in picks:
@@ -419,6 +462,8 @@ def main():
         f"<div style='font-size:13px;color:#536471;margin-top:2px'>{ds} &#183; "
         f"{shown_total} {tws} from {na} {acc} since {since} evening{trimmed}</div>"
         + warn + "".join(sections)
+        + (inline("<div class=sec><b class=secb>&#128240; X Articles</b></div>")
+           + "".join(art_parts) if art_parts else "")
         + "<div style='color:#8b98a5;font-size:11px;margin-top:28px;text-align:center'>"
         "Top posts by likes from your chosen accounts. No algorithm, no scroll.</div></div>"
         "</td></tr></table>"
