@@ -32,6 +32,8 @@ MAX_FETCH = 300        # linked + parent tweets fetched per run
 MAX_THREADS = 20       # threads walked per run
 MAX_THREAD_CALLS = 12  # API calls per thread (one per post, roughly)
 MAX_THREAD_LEN = 25
+MAX_ARTICLES = 40      # X Articles fetched per run (100 credits each)
+ARTICLE = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/i/article/\d+")
 VERSION = 3
 
 _cache = {}
@@ -112,7 +114,7 @@ def main():
     provider = importlib.import_module(f"providers.{settings['provider']}")
     cutoff = now_utc() - timedelta(days=DAYS)
     budget = [MAX_RESOLVE]
-    archives, todo = {}, []
+    archives, todo, recent = {}, [], []
     self_replied = set()          # (author, tweet id) the author replied to
 
     for handle in load_accounts():
@@ -123,8 +125,10 @@ def main():
                     and (t.get("reply_to") or "").lower() == handle.lower()):
                 self_replied.add((handle.lower(), t["reply_to_id"]))
             dt = parse_created(t.get("created_at"))
-            if dt and dt >= cutoff and t.get("enriched") != VERSION:
-                todo.append(t)
+            if dt and dt >= cutoff:
+                recent.append(t)
+                if t.get("enriched") != VERSION:
+                    todo.append(t)
 
     failed = set()                # tweet ids whose work didn't finish
     wanted = {}                   # tweet id to fetch -> [(tweet, kind)]
@@ -198,6 +202,36 @@ def main():
             print(f"  thread fetch failed for {root}: {e}", file=sys.stderr)
             failed.add(t["id"])
 
+    # X Articles: fetch the full text for any tweet (or its repost, quote,
+    # parent or linked tweet) that shares one. Independent of VERSION, so it
+    # also backfills tweets enriched before articles were supported.
+    articles, art_cache = 0, {}
+    for t in recent:
+        targets = [(t, t.get("rt_id") if t.get("is_retweet") else t.get("id"))]
+        for key in ("quoted", "parent"):
+            if isinstance(t.get(key), dict):
+                targets.append((t[key], t[key].get("id")))
+        targets += [(x, x.get("id")) for x in t.get("linked") or []]
+        for obj, tid in targets:
+            if not tid or obj.get("article_full") or obj.get("article_none"):
+                continue
+            hay = [obj.get("text") or ""] + list((obj.get("links") or {}).values())
+            if not (obj.get("article") or any(ARTICLE.search(h or "") for h in hay)):
+                continue
+            if tid not in art_cache:
+                if articles >= MAX_ARTICLES:
+                    continue
+                articles += 1
+                try:
+                    art_cache[tid] = provider.fetch_article(tid) or False
+                except Exception as e:  # noqa: BLE001
+                    print(f"  article fetch failed for {tid}: {e}", file=sys.stderr)
+                    continue
+            if art_cache[tid]:
+                obj["article_full"] = art_cache[tid]
+            else:
+                obj["article_none"] = True
+
     done = 0
     for t in todo:
         if t["id"] not in failed:
@@ -206,7 +240,8 @@ def main():
     for handle, arch in archives.items():
         save_archive(handle, arch)
     print(f"Enriched {done}/{len(todo)} tweets; {MAX_RESOLVE - budget[0]} t.co lookups; "
-          f"{len(fetched)}/{len(ids)} linked/parent tweets; {threads} threads.")
+          f"{len(fetched)}/{len(ids)} linked/parent tweets; {threads} threads; "
+          f"{articles} articles.")
 
 
 if __name__ == "__main__":

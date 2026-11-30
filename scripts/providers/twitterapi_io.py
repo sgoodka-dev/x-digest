@@ -78,6 +78,15 @@ def _links(t):
     return out
 
 
+def _article(t):
+    """The short preview X attaches to a tweet that shares an X Article."""
+    a = t.get("article") if isinstance(t, dict) else None
+    if not isinstance(a, dict) or not (a.get("title") or a.get("preview_text")):
+        return None
+    return {"title": a.get("title") or "", "preview_text": a.get("preview_text") or "",
+            "cover": a.get("cover_media_img_url") or ""}
+
+
 def _norm_tweet(t, fallback_handle=""):
     """Normalise one tweet defensively. For reposts, store the FULL original
     text and the original author so the digest can show it in full."""
@@ -101,11 +110,13 @@ def _norm_tweet(t, fallback_handle=""):
         display_text = _text(rt)
         media = _media(rt) or _media(t)
         links = _links(rt)
+        article = _article(rt)
     else:
         rt_author = rt_author_name = rt_avatar = rt_id = ""
         display_text = _text(t)
         media = _media(t)
         links = _links(t)
+        article = _article(t)
 
     return {
         "id": tid,
@@ -130,7 +141,9 @@ def _norm_tweet(t, fallback_handle=""):
         "retweets": t.get("retweetCount") or t.get("retweet_count") or 0,
         "media": media,
         "links": links,
+        "article": article,
         "quoted": {
+            "article": _article(quoted),
             "id": str(quoted.get("id") or ""),
             "author_name": (quoted.get("author") or {}).get("name") or "",
             "links": _links(quoted),
@@ -192,6 +205,28 @@ def fetch_tweets_by_ids(ids):
             if n["id"]:
                 out[n["id"]] = n
     return out
+
+
+def fetch_article(tweet_id):
+    """Full text of the X Article shared by tweet_id, or None if it isn't one.
+    Blocks keep only what the digest shows: type, text, image url."""
+    payload = _get("/twitter/article", {"tweet_id": tweet_id})
+    a = payload.get("article") if isinstance(payload, dict) else None
+    if not isinstance(a, dict) or payload.get("status") not in (None, "success"):
+        return None
+    blocks = []
+    for b in a.get("contents") or []:
+        if not isinstance(b, dict):
+            continue
+        item = {"type": b.get("type") or "unstyled"}
+        if b.get("text"):
+            item["text"] = b["text"]
+        if b.get("url") and item["type"] == "image":
+            item["url"] = b["url"]
+        if len(item) > 1 or item["type"] == "divider":
+            blocks.append(item)
+    return {"title": a.get("title") or "", "cover": a.get("cover_media_img_url") or "",
+            "preview_text": a.get("preview_text") or "", "blocks": blocks}
 
 
 def fetch_thread(tweet_id, max_pages=3):

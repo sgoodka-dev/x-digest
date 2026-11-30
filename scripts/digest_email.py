@@ -59,10 +59,11 @@ def esc(s):
 
 
 URL_RE = re.compile(r"https?://[^\s<]+")
+ARTICLE_RE = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/i/article/\d+")
 STATUS_RE = re.compile(r"https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/\w+/status(?:es)?/(\d+)")
 
 
-def body_text(s, links=None, shown_ids=()):
+def body_text(s, links=None, shown_ids=(), hide_article=False):
     """Tweet text -> HTML. t.co links become their real destination; links to
     the tweet's own media or to tweets already shown inline are dropped."""
     links = links or {}
@@ -77,6 +78,8 @@ def body_text(s, links=None, shown_ids=()):
             if not dest or (sm and sm.group(1) in shown_ids):
                 continue
             u = dest
+        if hide_article and ARTICLE_RE.match(u):
+            continue
         shown = re.sub(r"^https?://(www\.)?", "", u)
         if len(shown) > 32:
             shown = shown[:30] + "…"
@@ -113,6 +116,46 @@ def avatar(url, name):
     return f"<div class=avl style='background:{colour}'>{initial}</div>"
 
 
+def article_html(a):
+    """An X Article in full: title, cover, then its paragraphs, headings,
+    lists, quotes and images. Falls back to the preview if that's all we have."""
+    if not a:
+        return ""
+    out = ["<div class=art>"]
+    if a.get("cover"):
+        out.append(f"<img class=med src='{esc(a['cover'])}' alt=''>")
+    out.append(f"<div class=artt>{esc(a.get('title'))}</div>")
+    blocks = a.get("blocks")
+    if not blocks:
+        out.append(f"<div class=artp>{body_text(a.get('preview_text'))}</div>")
+    n = 0
+    for b in blocks or []:
+        ty, tx = b.get("type") or "unstyled", b.get("text") or ""
+        n = n + 1 if ty == "ordered-list-item" else 0
+        if ty == "image" and b.get("url"):
+            out.append(f"<img class=med src='{esc(b['url'])}' alt=''>")
+        elif ty == "divider":
+            out.append("<div class=arthr></div>")
+        elif tx:
+            txt = body_text(tx)
+            if ty.startswith("header"):
+                out.append(f"<div class=arth>{txt}</div>")
+            elif ty == "unordered-list-item":
+                out.append(f"<div class=artl>&#8226; {txt}</div>")
+            elif ty == "ordered-list-item":
+                out.append(f"<div class=artl>{n}. {txt}</div>")
+            elif ty == "blockquote":
+                out.append(f"<div class=artq>{txt}</div>")
+            else:
+                out.append(f"<div class=artp>{txt}</div>")
+    out.append("<div class=mc>X Article</div></div>")
+    return "".join(out)
+
+
+def art_of(x):
+    return x.get("article_full") or x.get("article")
+
+
 def embed(e, cls="q"):
     """A quoted, linked or replied-to tweet, shown in full inside the card."""
     name = e.get("author_name")
@@ -123,14 +166,17 @@ def embed(e, cls="q"):
     if pics:
         img = (f"<a href='{esc(pics[0]['url'])}'><img class=med "
                f"src='{esc(pics[0]['url'])}' alt=''></a>")
-    return (f"<div class={cls}>{head}<br>{body_text(e.get('text'), e.get('links'))}"
-            f"{img}</div>")
+    art = art_of(e)
+    return (f"<div class={cls}>{head}<br>"
+            f"{body_text(e.get('text'), e.get('links'), hide_article=bool(art))}"
+            f"{img}{article_html(art)}</div>")
 
 
 def as_embed(x):
     return {"id": x.get("id"), "author": x.get("author_handle"),
             "author_name": x.get("author_name"), "text": x.get("text"),
-            "links": x.get("links"), "media": x.get("media")}
+            "links": x.get("links"), "media": x.get("media"),
+            "article": x.get("article"), "article_full": x.get("article_full")}
 
 
 def thread_html(items):
@@ -192,7 +238,8 @@ def card(t):
         f"<div class=t>{top}<table cellpadding=0 cellspacing=0 width='100%'><tr>"
         f"<td class=al valign=top>{av}</td><td valign=top>"
         f"<div class=hd><b class=nm>{esc(name)}</b> <span class=g>@{esc(handle)} · {when}</span></div>"
-        f"{reply}<div class=tx>{body_text(text, t.get('links'), shown_ids)}</div>{media}{q}"
+        f"{reply}<div class=tx>{body_text(text, t.get('links'), shown_ids, bool(art_of(t)))}</div>"
+        f"{media}{article_html(art_of(t))}{q}"
         f"{thread_html(t.get('thread'))}"
         f"<div class=ft><span class=lk>&#9829; {num(t.get('likes'))}</span>"
         f"<span class=rt>&#8635; {num(t.get('retweets'))}</span>"
@@ -230,6 +277,13 @@ STYLES = {
     "ft": "margin-top:10px;font-size:13px;color:#536471",
     "pa": "background:#f7f9f9;border:1px solid #e1e8ed;border-radius:14px;"
           "padding:10px 12px;margin:6px 0 8px;font-size:14px;line-height:19px;color:#536471",
+    "art": "border:1px solid #cfd9de;border-radius:14px;padding:12px 14px;margin-top:10px",
+    "artt": "font-size:18px;font-weight:800;line-height:23px;margin:8px 0 4px",
+    "arth": "font-size:16px;font-weight:700;margin-top:14px",
+    "artp": "margin-top:8px;word-wrap:break-word",
+    "artl": "margin-top:4px;padding-left:12px;word-wrap:break-word",
+    "artq": "border-left:3px solid #cfd9de;padding-left:10px;margin-top:8px;color:#536471",
+    "arthr": "border-top:1px solid #eff3f4;margin:12px 0",
     "thh": "margin-top:12px;font-size:13px;font-weight:600;color:#536471",
     "th": "border-top:1px solid #eff3f4;padding-top:8px;margin-top:8px;word-wrap:break-word",
     "lk": "color:#f91880;margin-right:16px",
