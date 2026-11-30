@@ -15508,6 +15508,430 @@
    "quoted": null,
    "fetched_at": "2026-11-29T19:14:04.203367+00:00",
    "enriched": 3
+  },
+  "2127464398205657237": {
+   "id": "2127464398205657237",
+   "url": "https://x.com/robertwiblin/status/2127464398205657237",
+   "text": "Honestly, I'll go one further [said in a purely personal capacity]. \n\nI think its time, maybe the next two weeks, and certainly in the first weeks of Jan, for members of the Anthropic (and other AI companies) safety teams to take a few days of annual leave, fly to DC, and actually give policymakers the view from the inside. \n\nNot filtered through company policy teams or PR. Just your own, genuine, personal worries, fears etc.\n\nWhat you say doesn't have to leave the meeting room. But it does need to be said at a certain point. \n\nCompanies have for too long kept their concerned employees siloed from policymakers, letting them play both sides - expressing genuine fear in SF, while lobbying against real action in DC. Employees acting independently of the company is the way to cause that whole edifice to collapse.\n\nAnd don't just talk about misuse. Talk about RSI. talk about loss of control. Talk about genuine vatsly super human AI, and why you feel this way. \n\nYou have an obligation to your fellow citizen, to the human race, and the whole future to do so.",
+   "created_at": "Mon Nov 30 18:06:53 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GFuterman",
+   "rt_author_name": "Gideon Futerman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1640102659771232257/73zMlGYI_normal.jpg",
+   "rt_id": "2127444044619858033",
+   "likes": 36,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127462790478868762": {
+   "id": "2127462790478868762",
+   "url": "https://x.com/robertwiblin/status/2127462790478868762",
+   "text": "Reports of our death have been greatly exaggerated. https://t.co/dRW6FufR7g",
+   "created_at": "Mon Nov 30 18:00:30 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 88,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZECqUXMAA8nrt.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZECqUXMAA8nrt.png"
+    }
+   ],
+   "links": {
+    "https://t.co/dRW6FufR7g": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127461260316856722": {
+   "id": "2127461260316856722",
+   "url": "https://x.com/robertwiblin/status/2127461260316856722",
+   "text": "AISI primer on RSI: https://t.co/draOYCpoyJ\n\nTheir letter to the PM here: https://t.co/dPxWmnAC86",
+   "created_at": "Mon Nov 30 17:54:25 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2127460134104289598",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/draOYCpoyJ": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+    "https://t.co/dPxWmnAC86": "https://x.com/AISecurityInst/status/2127436946569822580"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127436946569822580",
+    "author_name": "AI Security Institute (AISI)",
+    "links": {
+     "https://t.co/3JrpqKRxAl": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+     "https://t.co/CttcoZjRa5": ""
+    },
+    "author": "AISecurityInst",
+    "text": "AISI’s directors (@HZoete & @NateBurnikell) wrote to the Prime Minister about the pace of AI progress and risks arising from AI being used to create AI. \n \nThis letter is published at the Prime Minister’s request, following his appearance at today’s Liaison Committee.\n\nhttps://t.co/3JrpqKRxAl"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "parent": {
+    "id": "2127460134104289598",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "The UK PM just came out swinging about recursive self-improvement and the need for \"global guardrails for superintelligent AI\":\n\n\" We need to  see today as the start of a new conversation about AI. It's that significant. ...\n\nWe believe, though remain highly uncertain, that on the current course, AI capabilities could advance faster than the ability to oversee and control them, with potentially significant consequences for harm. ...\n\n There were more AI-assisted cyberattacks reported to the National Cybersecurity Centre in November alone,  than in the previous six months combined. ...\n\n We are drawing that line in the sand today and saying very clearly that humans have to remain in control  of this technology.\n\n I'm not coming here today and just giving you off-the-cuff  comments.\n\nThis is  drawing from conversations that I've been having recently with  the leading players  in the labs including Anthropic.\n\nEven they are becoming worried that things are accelerating and there aren't  the guardrails.\n\n>  Is your aim to seek a global agreement  to create these global guardrails for superintelligent AI?\n\n Yes. That is  our aim, and it starts now. ...\n\n If I could just be honest, it's unbelievable how the salience of this issue has changed within my four months in office.\"\n\nAll middle powers should speak out similarly.",
+    "links": {
+     "https://t.co/jts0Wazt00": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127459386993885184/img/ZrMQaEZx05wM9FVq.jpg"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2127460134104289598",
+    "created_at": "Mon Nov 30 17:49:56 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127460134104289598": {
+   "id": "2127460134104289598",
+   "url": "https://x.com/robertwiblin/status/2127460134104289598",
+   "text": "The UK PM just came out swinging about recursive self-improvement and the need for \"global guardrails for superintelligent AI\":\n\n\" We need to  see today as the start of a new conversation about AI. It's that significant. ...\n\nWe believe, though remain highly uncertain, that on the current course, AI capabilities could advance faster than the ability to oversee and control them, with potentially significant consequences for harm. ...\n\n There were more AI-assisted cyberattacks reported to the National Cybersecurity Centre in November alone,  than in the previous six months combined. ...\n\n We are drawing that line in the sand today and saying very clearly that humans have to remain in control  of this technology.\n\n I'm not coming here today and just giving you off-the-cuff  comments.\n\nThis is  drawing from conversations that I've been having recently with  the leading players  in the labs including Anthropic.\n\nEven they are becoming worried that things are accelerating and there aren't  the guardrails.\n\n>  Is your aim to seek a global agreement  to create these global guardrails for superintelligent AI?\n\n Yes. That is  our aim, and it starts now. ...\n\n If I could just be honest, it's unbelievable how the salience of this issue has changed within my four months in office.\"\n\nAll middle powers should speak out similarly.",
+   "created_at": "Mon Nov 30 17:49:56 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 117,
+   "retweets": 23,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127459386993885184/img/ZrMQaEZx05wM9FVq.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jts0Wazt00": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "thread": [
+    {
+     "id": "2127461260316856722",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "AISI primer on RSI: https://t.co/draOYCpoyJ\n\nTheir letter to the PM here: https://t.co/dPxWmnAC86",
+     "links": {
+      "https://t.co/draOYCpoyJ": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "https://t.co/dPxWmnAC86": "https://x.com/AISecurityInst/status/2127436946569822580"
+     },
+     "media": [],
+     "url": "https://x.com/robertwiblin/status/2127461260316856722",
+     "created_at": "Mon Nov 30 17:54:25 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2127431535699869963": {
+   "id": "2127431535699869963",
+   "url": "https://x.com/robertwiblin/status/2127431535699869963",
+   "text": "@kk1694 It's true the public is cautious in general but I agree with Nate that there's no way most new products poll anywhere near this poorly: https://t.co/fsvigPVREB",
+   "created_at": "Mon Nov 30 15:56:18 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "kk1694",
+   "reply_to_id": "2127430809586155934",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/fsvigPVREB": "https://x.com/NateSilver538/status/2127163541069177229"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127163541069177229",
+    "author_name": "Nate Silver",
+    "links": {},
+    "author": "NateSilver538",
+    "text": "Yeah both based on my priors having spent a lot of time studying public opinon and (ironically enough) some quick GPT/Claude prompts I'm pretty confident Ruxandra is right here and most new technologies aren't nearly as unpopular as AI."
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "parent": {
+    "id": "2127430809586155934",
+    "author_handle": "kk1694",
+    "author_name": "Krisztian Kovacs",
+    "text": "@robertwiblin True for most new technologies though",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/kk1694/status/2127430809586155934",
+    "created_at": "Mon Nov 30 15:53:25 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127429010166538531": {
+   "id": "2127429010166538531",
+   "url": "https://x.com/robertwiblin/status/2127429010166538531",
+   "text": "55% of Americans would push a button to stop any further AI advances.\n\n26% wouldn't.\n\n(19% undecided.)",
+   "created_at": "Mon Nov 30 15:46:16 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 49,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2126903583484551612",
+    "author_name": "Ruxandra Teslo 🧬",
+    "links": {
+     "https://t.co/5BpMMtWKJb": ""
+    },
+    "author": "RuxandraTeslo",
+    "text": "@nytimes 23/ So what should we do? I'm not an expert on AI policy. It all depends on how hard coded into the tech itself these outcomes are. I'll note many economists don't find the job loss scenario likely. \n\nThat being said, it's worth noting that most people support a pause. https://t.co/5BpMMtWKJb"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127426292412989596": {
+   "id": "2127426292412989596",
+   "url": "https://x.com/robertwiblin/status/2127426292412989596",
+   "text": "https://t.co/NrZhIg8X5y",
+   "created_at": "Mon Nov 30 15:35:28 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 17,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYi4K5XMAAri7c.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYi4K5XMAAri7c.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NrZhIg8X5y": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127395811915145423",
+    "author_name": "Dario Amodei",
+    "links": {
+     "https://t.co/YWi0uQQ7Te": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    "author": "DarioAmodei",
+    "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127424851791274091": {
+   "id": "2127424851791274091",
+   "url": "https://x.com/robertwiblin/status/2127424851791274091",
+   "text": "Dario says he'll do this though is focused on Federal level (which would be ideal except it's much harder to get through).\n\nI think we have to really hold Anthropic's feet to the fire on doing this with as much energy as they put into building Claude. https://t.co/QptMbpbOY6",
+   "created_at": "Mon Nov 30 15:29:44 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2127418281589940509",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYhUHeWMAAaoux.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYhUHeWMAAaoux.png"
+    }
+   ],
+   "links": {
+    "https://t.co/QptMbpbOY6": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "parent": {
+    "id": "2127418281589940509",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "Right now there is very strong potential to get laws for 'pacing the frontier' passed in California.\n\nIf Anthropic and OpenAI backed it hard they could likely get it through - the new governor and legislature are sympathetic, and can be shown the evidence that most scares insiders.\n\nIf they don't attempt to do that I will think of any stated support for pacing as half-hearted.",
+    "links": {
+     "https://t.co/67JIfRl620": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYYbVWMW4AEsHG7.png"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2127418281589940509",
+    "created_at": "Mon Nov 30 15:03:38 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127418281589940509": {
+   "id": "2127418281589940509",
+   "url": "https://x.com/robertwiblin/status/2127418281589940509",
+   "text": "Right now there is very strong potential to get laws for 'pacing the frontier' passed in California.\n\nIf Anthropic and OpenAI backed it hard they could likely get it through - the new governor and legislature are sympathetic, and can be shown the evidence that most scares insiders.\n\nIf they don't attempt to do that I will think of any stated support for pacing as half-hearted.",
+   "created_at": "Mon Nov 30 15:03:38 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 144,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYbVWMW4AEsHG7.png"
+    }
+   ],
+   "links": {
+    "https://t.co/67JIfRl620": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127395811915145423",
+    "author_name": "Dario Amodei",
+    "links": {
+     "https://t.co/YWi0uQQ7Te": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    "author": "DarioAmodei",
+    "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "thread": [
+    {
+     "id": "2127424851791274091",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "Dario says he'll do this though is focused on Federal level (which would be ideal except it's much harder to get through).\n\nI think we have to really hold Anthropic's feet to the fire on doing this with as much energy as they put into building Claude. https://t.co/QptMbpbOY6",
+     "links": {
+      "https://t.co/QptMbpbOY6": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYYhUHeWMAAaoux.png"
+      }
+     ],
+     "url": "https://x.com/robertwiblin/status/2127424851791274091",
+     "created_at": "Mon Nov 30 15:29:44 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2127404382128157057": {
+   "id": "2127404382128157057",
+   "url": "https://x.com/robertwiblin/status/2127404382128157057",
+   "text": "I was so excited about Sam’s tweet, and while I am excited about these engagements, I also find this outcome deeply disappointing. I hope we can do better in the (near) future.",
+   "created_at": "Mon Nov 30 14:08:24 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "w01fe",
+   "rt_author_name": "Jason Wolfe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1966534318077194240/NyhJ0EPD_normal.jpg",
+   "rt_id": "2122536841677283784",
+   "likes": 289,
+   "retweets": 35,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
   }
  }
 }

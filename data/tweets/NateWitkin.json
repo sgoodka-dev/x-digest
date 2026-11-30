@@ -7155,6 +7155,67 @@
    "quoted": null,
    "fetched_at": "2026-11-30T01:44:04.880769+00:00",
    "enriched": 3
+  },
+  "2127464656369520649": {
+   "id": "2127464656369520649",
+   "url": "https://x.com/NateWitkin/status/2127464656369520649",
+   "text": "Very good chart from new OpenRouter report (released on Thanksgiving, which is interesting) showing that Jevons paradox dynamics in AI are fading... https://t.co/zPe8rqacOH",
+   "created_at": "Mon Nov 30 18:07:55 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "econcallum",
+   "rt_author_name": "Callum Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1218114839278686208/DLv8gqdi_normal.jpg",
+   "rt_id": "2127447024492835176",
+   "likes": 49,
+   "retweets": 11,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYY1xIRbwAAcaJU.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYY1xIRbwAAcaJU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zPe8rqacOH": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127229328232460537": {
+   "id": "2127229328232460537",
+   "url": "https://x.com/NateWitkin/status/2127229328232460537",
+   "text": "My Leopold take: trading on ASI instead of AGI is structurally harder and a less compelling investment.\n\nThe SALP fund was originally attractive to LPs as a call option on AGI and the compute supply chain. This was a differentiated offering at a time when few others were paying attention. \n\nThere were also great reasons Leo could give for why investing in 2024 would be better than buying NVDA: with enough analyst effort, the compute supply chain is quite easily modelable, and changes predictably in response to changes in AI (eg memory demand from agents). One need not forecast dramatic changes to the world or economy in order to do well, just model AI development and its upstream inputs in sufficient detail.\n\nNow though, in 2026 the market has caught up, and there are many good investors betting on the upstream inputs to AGI, with less alpha to be found. The game is now about: how does AI affect the labor market, how fast does it diffuse, moats, consumer cyclicity, etc. Leopold is no longer betting on the effects of a capital cycle on its direct beneficiaries, he is forced to bet on the effects of intelligence upon the world. \n\nThis is notoriously difficult, and many words have been written about how little SF AI circles understand the broader economy or enterprise markets. Historical comparison is favorable for Leopold when looking at SF's ability to see the future of AI capabilities, and unfavorable if we look at predictions of how the world changes in response.\n\nBut how can SALP be differentiated, and remain appealing to LPs as a scarce investment product? There are many players trading on the labs and how their products will affect the economy. \nThe answer is clear in the letter: by pitching an extraordinarily aggressive view of ASI—arguably much more aggressive than a sensible median scenario.\n\nThis starts to run into some internal contradictions: if you're going to be so aggressive and only the AI labs will do well, why is it better to invest in SALP vs just buy Ant? For that matter, how will neoclouds have durability when SpaceX is apparently going to 0 because ASI will clone Elon?\n\nLeopold has to thread the narrow path between pitching a scenario which just reduces everything to 0, including the AI labs (because of rapid commoditization of intelligence), and scenarios without world-shaking transformation (which would have greatly reduced alpha). He doesn't entirely pull this off IMO.\n\nI enjoyed reading the letter, but I think it's best to treat it as a low probability scenario and a bucket of ideas for the option space with a mountain of hidden assumptions.",
+   "created_at": "Mon Nov 30 02:32:48 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "herbiebradley",
+   "rt_author_name": "Herbie Bradley",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1247457895622545408/RUTWiWCl_normal.jpg",
+   "rt_id": "2127194313415344572",
+   "likes": 378,
+   "retweets": 29,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
   }
  }
 }

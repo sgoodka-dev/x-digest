@@ -6124,6 +6124,40 @@
     }
    ],
    "enriched": 3
+  },
+  "2127261555691606243": {
+   "id": "2127261555691606243",
+   "url": "https://x.com/DaveRBanerjee/status/2127261555691606243",
+   "text": "I got into AI policy after reading an old Luke Muehlhauser essay on why cybersecurity will be important for AGI safety, which led me to take a cyber course and become obsessed with the field\n\nI then used my cyber background to work on a hardware security project through SPAR, where I learned a lot about compute governance, which led me to the IAPS compute policy team\n\nBut then, I became very interested in preventing concentration of power, since it seemed like ~no one was working on it\n\nAnd now I'm working on that full time\n\nI think the main reason I didn't get into the field sooner was crippling imposter syndrome. I really didn't think I was good enough to get into the various fellowships yet here we are",
+   "created_at": "Mon Nov 30 04:40:52 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 103,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127156424992293310",
+    "author_name": "Dylan Bowman",
+    "links": {
+     "https://t.co/l9X9fY3Dsq": "https://x.com/cfgeek/status/2100243094847512787?a=uSm6K02lW3shzrK1-ps&s=46"
+    },
+    "author": "dylanbowmanSF",
+    "text": "Looking back, the main factors that led to me getting a job in a technical role at an AI safety company were\n1) working a very demanding and outcome-driven project lead role for my previous job at an AI data startup\n2) talking a lot about AI macrostrategy with friends who were in the AI safety community or adjacent (maybe 200-300 hours of relevant live discussion with various people, especially @GovindPimpale )\n\nBut I did end up wasting a lot of time prior to this trying to apply to fellowships and upskill (I never did a fellowship and my skills were mostly built on the job as opposed to doing projects on my own). I think the things that could have gotten me a job even faster would be\n1) meeting more AI safety community members sooner and talking to them more\n2) writing publicly about various topics in AI (e.g. Charles has a thread about how discussing SB 1047 online led to him working at METR https://t.co/l9X9fY3Dsq). This helps for both reach and building your own understanding.\n3) should generally have tried to place myself in more demanding roles surrounded by competent people sooner (agnostic of whether the job was AI safety related)"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
   }
  }
 }

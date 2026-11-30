@@ -2933,6 +2933,122 @@
    },
    "fetched_at": "2026-11-27T23:27:58.315280+00:00",
    "enriched": 3
+  },
+  "2127435392722907227": {
+   "id": "2127435392722907227",
+   "url": "https://x.com/anton_d_leicht/status/2127435392722907227",
+   "text": "@robertwrighter They're not a very tractable response to the most immediate version of the problem; but a very reasonable idea for 'what comes after whatever ad-hoc pacing we end up with'. That latter question is also very important; even a compute input stopgap only gets us so far. I think there's phases to this, and it's still important to start work on the later phases now.\n\nSome more thoughts on that sequential version here: https://t.co/VlsIgELQVg",
+   "created_at": "Mon Nov 30 16:11:38 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": true,
+   "reply_to": "robertwrighter",
+   "reply_to_id": "2127404892277154153",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/VlsIgELQVg": "https://writing.antonleicht.me/p/pacing"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "parent": {
+    "id": "2127404892277154153",
+    "author_handle": "robertwrighter",
+    "author_name": "Robert Wright",
+    "text": "@anton_d_leicht Given the qualifiers you add--that by Dario's own RSI timetable, his proposal won't do the job, and in fact will just eat up people's time until it's too late (the word 'stall' comes to mind)--is \"reasonable\" really the right word in the first place?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/robertwrighter/status/2127404892277154153",
+    "created_at": "Mon Nov 30 14:10:26 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127424283878047955": {
+   "id": "2127424283878047955",
+   "url": "https://x.com/anton_d_leicht/status/2127424283878047955",
+   "text": "it's a good report: I really appreciate the compute goals, and it's right that industrial assets matter a lot.\n\nit's a bit too bullish on 'world models'. our plan A should assume that US frontier models eat industry use cases, and negotiate frontier access+integration accordingly",
+   "created_at": "Mon Nov 30 15:27:29 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 36,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127342960278720613",
+    "author_name": "Ursula von der Leyen",
+    "links": {
+     "https://t.co/LEvACUyPyp": "https://x.com/i/broadcasts/2OdQrkebYzgNyK"
+    },
+    "author": "vonderleyen",
+    "text": "I welcome the new blueprint by our Special Envoy on AI.\n\nWe have 3 priorities going forward\n \n1. Europe must accelerate AI uptake in key sectors.\n\n2. We must strengthen our position in the AI tech stack.\n\nFrom models, energy and compute to semiconductors.\n\n3. Build AI people can trust and equip them with the skills to make the best of it.\nhttps://t.co/LEvACUyPyp"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
+  },
+  "2127402116645822641": {
+   "id": "2127402116645822641",
+   "url": "https://x.com/anton_d_leicht/status/2127402116645822641",
+   "text": "Dario endorses legislated safety-gate pacing over stopgap compute limitations. I think that's reasonable, but legislation and developing appropriate evals takes a lot of time.\n\nSeems extremely unlikely for Dario's pacing proposal to be mandatory by when Anthropic expects RSI. https://t.co/h9iUHRXfpf",
+   "created_at": "Mon Nov 30 13:59:24 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 35,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYLP3oWgAApYO3.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYLP3oWgAApYO3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/h9iUHRXfpf": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127395811915145423",
+    "author_name": "Dario Amodei",
+    "links": {
+     "https://t.co/YWi0uQQ7Te": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    "author": "DarioAmodei",
+    "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te"
+   },
+   "fetched_at": "2026-11-30T19:28:15.144814+00:00",
+   "enriched": 3
   }
  }
 }
