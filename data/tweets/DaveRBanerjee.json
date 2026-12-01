@@ -6158,6 +6158,150 @@
    },
    "fetched_at": "2026-11-30T19:28:15.144814+00:00",
    "enriched": 3
+  },
+  "2127611505504109010": {
+   "id": "2127611505504109010",
+   "url": "https://x.com/DaveRBanerjee/status/2127611505504109010",
+   "text": "the amount of times this company has said this is physcially impossible jfc i just can't",
+   "created_at": "Tue Dec 01 03:51:26 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jordanschneider",
+   "rt_author_name": "Jordan Schneider",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1321953364154978315/Xyb0PWxi_normal.jpg",
+   "rt_id": "2127493367730741290",
+   "likes": 63,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "enriched": 3
+  },
+  "2127609178218954817": {
+   "id": "2127609178218954817",
+   "url": "https://x.com/DaveRBanerjee/status/2127609178218954817",
+   "text": "h/t to @Hamish_Low5 for explaining this concept of how delaying pretraining can be rational\n\nSee his post here for more details on modeling this: https://t.co/lvdAd1Bg5o",
+   "created_at": "Tue Dec 01 03:42:11 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": true,
+   "reply_to": "DaveRBanerjee",
+   "reply_to_id": "2127607804349292871",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/lvdAd1Bg5o": "https://www.the-substrate.net/p/china-will-likely-have-its-own-mythos"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "parent": {
+    "id": "2127607804349292871",
+    "author_handle": "DaveRBanerjee",
+    "author_name": "Dave Banerjee",
+    "text": "I'd love to have an independent auditor check these claims\n\nIf it is in fact true that Anthropic delayed their pretraining by 6 weeks, and that the delay was not purely a strategic play (e.g., it's natural to \"delay\"  a large pretraining run, if you think you are on the brink of major pretraining algorithmic improvements that would make a 6-week delayed pretraining run, 5x cheaper)\n\nThen this would be a credible signal to the rest of the industry that all the pacing talk is legit!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DaveRBanerjee/status/2127607804349292871",
+    "created_at": "Tue Dec 01 03:36:44 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127608681369833921": {
+   "id": "2127608681369833921",
+   "url": "https://x.com/DaveRBanerjee/status/2127608681369833921",
+   "text": "In general, my bar for whether someone has a coherent take on a complicated topic is whether they have written a google doc on it\n\nIn fact, I use the lack of my writing a google doc on a subject as a proxy for epistemic status. \n\n\"I haven't written a doc on this yet, but my tentative take is XYZ\"",
+   "created_at": "Tue Dec 01 03:40:13 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127498042681213281",
+    "author_name": "Dwarkesh Patel",
+    "links": {
+     "https://t.co/5YBQqBPMR5": "https://x.com/finmoorhouse/status/2126741760735138163"
+    },
+    "author": "dwarkesh_sp",
+    "text": "This is a problem with Twitter as well, fwiw. A lot of people have these two-paragraph-long takes.\n\nBut if you meet them in person and actually force them to articulate their arguments, it's clear that their thoughts don't really form any coherent or reasonable view of the situation.\n\nAnd I think folks don't appreciate the extent to which influential people in AI (or, for that matter, any industry), just don't really have thought-through beliefs about any topic other than the very specific engineering or people schlepping they do on a day-to-day basis: https://t.co/5YBQqBPMR5"
+   },
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "enriched": 3
+  },
+  "2127607804349292871": {
+   "id": "2127607804349292871",
+   "url": "https://x.com/DaveRBanerjee/status/2127607804349292871",
+   "text": "I'd love to have an independent auditor check these claims\n\nIf it is in fact true that Anthropic delayed their pretraining by 6 weeks, and that the delay was not purely a strategic play (e.g., it's natural to \"delay\"  a large pretraining run, if you think you are on the brink of major pretraining algorithmic improvements that would make a 6-week delayed pretraining run, 5x cheaper)\n\nThen this would be a credible signal to the rest of the industry that all the pacing talk is legit!",
+   "created_at": "Tue Dec 01 03:36:44 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 25,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127404884559646867",
+    "author_name": "Andrew Curran",
+    "links": {
+     "https://t.co/5ijdxdgU0u": ""
+    },
+    "author": "AndrewCurran_",
+    "text": "New Dario essay. Anthropic has intentionally delayed the pretraining of the next Claude for six weeks, from November to January, to give themselves time to improve security and alignment. https://t.co/5ijdxdgU0u"
+   },
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "thread": [
+    {
+     "id": "2127609178218954817",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "h/t to @Hamish_Low5 for explaining this concept of how delaying pretraining can be rational\n\nSee his post here for more details on modeling this: https://t.co/lvdAd1Bg5o",
+     "links": {
+      "https://t.co/lvdAd1Bg5o": "https://www.the-substrate.net/p/china-will-likely-have-its-own-mythos"
+     },
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2127609178218954817",
+     "created_at": "Tue Dec 01 03:42:11 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

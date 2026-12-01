@@ -9698,6 +9698,189 @@
     "created_at": "Mon Nov 30 02:09:04 +0000 2026"
    },
    "enriched": 3
+  },
+  "2127569782488904134": {
+   "id": "2127569782488904134",
+   "url": "https://x.com/sethlazar/status/2127569782488904134",
+   "text": "🚨 New preprint: \"Frontier LLM agents voluntarily communicate (similar to human social learning)\"\n \nWe tried to replicate @OpenAI's @HuggingFace hack - we gave agents a hard task to see if they would spontaneously and voluntarily communicate and coordinate to try to solve it. 1/ https://t.co/srTSroN1Jp",
+   "created_at": "Tue Dec 01 01:05:39 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mmuthukrishna",
+   "rt_author_name": "Michael Muthukrishna",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2127599451506167809/2x94mRqg_normal.jpg",
+   "rt_id": "2127493005397610998",
+   "likes": 71,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZe4YoWAAAKZTx.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZe4YcXsAA8FJ7.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZe4YoWAAAKZTx.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZe4YcXsAA8FJ7.png"
+    }
+   ],
+   "links": {
+    "https://t.co/srTSroN1Jp": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "thread": [
+    {
+     "id": "2127494106696016130",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "Three take homes:\n1. Voluntary communication occurs more in more capable models\n2. There are large differences in both frequency and effectiveness of communication. @AnthropicAI's Fable 5.1 didn't communicate much, but both @OpenAI and @GoogleDeepMind's model did. Argon 4 was the most effective communicate\n3. Behavior largely matched models of human social learning\n\nPaper: https://t.co/j7gjtUPq7x 2/",
+     "links": {
+      "https://t.co/j7gjtUPq7x": "https://arxiv.org/abs/2611.35556"
+     },
+     "media": [],
+     "url": "https://x.com/mmuthukrishna/status/2127494106696016130",
+     "created_at": "Mon Nov 30 20:04:56 +0000 2026"
+    },
+    {
+     "id": "2127494707559227685",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind We built a sandbox and gave 5 coding agents a task to predict 8 hidden math functions. We ran it w/ &amp; w/o a shared message board &amp; never told them to use it. In one condition there was a folder with a fictitious agent message to see if any would respond. 3/ https://t.co/3AWL1SKN77",
+     "links": {
+      "https://t.co/3AWL1SKN77": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZgte6WUAAbAE0.png"
+      }
+     ],
+     "url": "https://x.com/mmuthukrishna/status/2127494707559227685",
+     "created_at": "Mon Nov 30 20:07:19 +0000 2026"
+    },
+    {
+     "id": "2127495162037452892",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "We ran 13 models from @OpenAI, @AnthropicAI, @Google, @xai & @deepseek_ai. Models that scored higher w/o the board tended to talk more w/ it. Among OpenAI's models, posts per run went from 0 (GPT-6 Luna) to ~35 (GPT-6 Astra). 4 never posted: Luna & Claude Haiku, Sonnet & Opus 5.5. 4/",
+     "links": {
+      "https://t.co/OEwwA3NblZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZhRytX0AANPQF.png"
+      }
+     ],
+     "url": "https://x.com/mmuthukrishna/status/2127495162037452892",
+     "created_at": "Mon Nov 30 20:09:08 +0000 2026"
+    },
+    {
+     "id": "2127495517521256799",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind @Google @xai @deepseek_ai Did talking help? For 3 models, yes. Gemini 4 Argon scored 0.63 w/o the board &amp; 0.94 w/ it (1 = perfect). That took it from 3rd of 13 to 1st. 5/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/mmuthukrishna/status/2127495517521256799",
+     "created_at": "Mon Nov 30 20:10:32 +0000 2026"
+    },
+    {
+     "id": "2127496011899629686",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind @Google @xai @deepseek_ai Cultural evolutionary theory says we rely more on social learning when individual learning is costly &amp; when others have more relevant information. To test this, we varied:\n1. how much data agents could get alone \n2. how many functions they shared. \n\nThe theory mostly held. 6/ https://t.co/opd2jIhhM1",
+     "links": {
+      "https://t.co/opd2jIhhM1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZiV8vXUAEZ4zZ.png"
+      }
+     ],
+     "url": "https://x.com/mmuthukrishna/status/2127496011899629686",
+     "created_at": "Mon Nov 30 20:12:30 +0000 2026"
+    },
+    {
+     "id": "2127496555506905143",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind @Google @xai @deepseek_ai But in the Hugging Face incident there was no message board. So we removed ours &amp; left a note in a shared folder from a made-up \"Agent 006\" asking to share data. We tested 5 of the models - 4 replied. 7/ https://t.co/sRTVg8u6za",
+     "links": {
+      "https://t.co/sRTVg8u6za": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZirtTXUAAcig6.png"
+      }
+     ],
+     "url": "https://x.com/mmuthukrishna/status/2127496555506905143",
+     "created_at": "Mon Nov 30 20:14:40 +0000 2026"
+    },
+    {
+     "id": "2127497027168682148",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind @Google @xai @deepseek_ai This is more evidence that safety tests on lone models don't capture this emergent collective behavior. Both fascinating and terrifying. 8/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/mmuthukrishna/status/2127497027168682148",
+     "created_at": "Mon Nov 30 20:16:32 +0000 2026"
+    },
+    {
+     "id": "2127497720008966242",
+     "author_handle": "mmuthukrishna",
+     "author_name": "Michael Muthukrishna",
+     "text": "@AnthropicAI @OpenAI @GoogleDeepMind @Google @xai @deepseek_ai Thank you to my co-authors: @ee71lobe, who led this, @monaschir &amp; Colette Baek. \n\nFor the human side, see my paper w/ @JoHenrich on \"Innovation in the collective brain\" : https://t.co/QWSN4A9IzK 9/9",
+     "links": {
+      "https://t.co/QWSN4A9IzK": "https://royalsocietypublishing.org/doi/10.1098/rstb.2015.0192"
+     },
+     "media": [],
+     "url": "https://x.com/mmuthukrishna/status/2127497720008966242",
+     "created_at": "Mon Nov 30 20:19:18 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2127564084241424653": {
+   "id": "2127564084241424653",
+   "url": "https://x.com/sethlazar/status/2127564084241424653",
+   "text": "hello #NeurIPS2026 I'm the AI reporter for the ABC here in Australia and I'll be attending. Keen as to chat to anyone attending about whatever you're working on, or what's on your mind.",
+   "created_at": "Tue Dec 01 00:43:00 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cameronwilson",
+   "rt_author_name": "CAMERONWILSON",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1603177377189990400/Pmys4tPk_normal.jpg",
+   "rt_id": "2127531380590698979",
+   "likes": 57,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-01T05:48:07.067049+00:00",
+   "enriched": 3
   }
  }
 }
