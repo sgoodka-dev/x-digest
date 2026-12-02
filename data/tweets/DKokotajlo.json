@@ -11358,6 +11358,73 @@
    "quoted": null,
    "fetched_at": "2026-12-02T02:58:29.692376+00:00",
    "enriched": 3
+  },
+  "2128024693483667814": {
+   "id": "2128024693483667814",
+   "url": "https://x.com/DKokotajlo/status/2128024693483667814",
+   "text": "@FayazsalimMoha @lexfridman It was a while ago I think",
+   "created_at": "Wed Dec 02 07:13:18 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "FayazsalimMoha",
+   "reply_to_id": "2128007898295136549",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "parent": {
+    "id": "2128007898295136549",
+    "author_handle": "FayazsalimMoha",
+    "author_name": "Mohammed Fayaz Salim",
+    "text": "@lexfridman @DKokotajlo When was this recorded? I don't see the november METR report mentioned here (I'm an hour in now but gemini says there's no mention of it at all).",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/FayazsalimMoha/status/2128007898295136549",
+    "created_at": "Wed Dec 02 06:06:34 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127993036806172956": {
+   "id": "2127993036806172956",
+   "url": "https://x.com/DKokotajlo/status/2127993036806172956",
+   "text": "AIs might want to sabotage our safety research. I don't think we'd be able to stop them.\n\nAIs may sabotage safety research to prevent us from discovering their misalignment or aligning their successors. OpenAI has already found that GPT-6 Astra underperformed on safety tasks, though this probably wasn’t a strategic play. Catching more intelligent research saboteurs will be much harder than current safety problems. In a new post, I argue that preventing sabotage would need massive improvements in our mitigation techniques.\n\nTraining away research sabotage looks quite similar to mitigating current reward hacking, but much harder. If developers haven’t succeeded yet at removing reward hacking, we should expect them to really struggle with sabotage. Moreover, in all the empirical tests so far, sabotage has been challenging to identify. I think both current techniques and the pace of technique development are insufficient to the challenge.\n\nModel developers and external safety researchers aren’t prepared. We will need to carefully consider how our strategies rely on automated safety research and publicly discuss how we can do AI safety research in a way that is robust to sabotage attempts.\n\nWe also release a second post with a list of concrete directions in mitigating research sabotage.",
+   "created_at": "Wed Dec 02 05:07:30 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kshenoy_",
+   "rt_author_name": "keshav shenoy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2079683581409202176/JJu0WG4q_normal.jpg",
+   "rt_id": "2127882913756877088",
+   "likes": 178,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYfBpPJbsAAYRwc.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/o6m2FNu2R0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
   }
  }
 }

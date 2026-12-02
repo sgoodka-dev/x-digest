@@ -1,46 +1,46 @@
 {
  "last_run": {
-  "started": "2026-12-02T02:58:29.692376+00:00",
+  "started": "2026-12-02T09:01:37.474546+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 202
    },
    "add_hawk": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 105
    },
    "ajeya_cotra": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 138
    },
    "alxndrdavies": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 118
    },
    "curl_justin": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 131
    },
    "DaveRBanerjee": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 256
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 4,
-    "total": 426
+    "new": 2,
+    "total": 428
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 0,
-    "total": 244
+    "new": 1,
+    "total": 245
    },
    "jkcarlsmith": {
     "ok": true,
@@ -54,7 +54,7 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 220
    },
    "ohlennart": {
@@ -64,7 +64,7 @@
    },
    "sayashk": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 167
    },
    "testingham": {
@@ -79,8 +79,8 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 22,
-    "total": 758
+    "new": 1,
+    "total": 759
    },
    "random_walker": {
     "ok": true,
@@ -89,18 +89,18 @@
    },
    "sethlazar": {
     "ok": true,
-    "new": 13,
+    "new": 0,
     "total": 438
    },
    "robertwiblin": {
     "ok": true,
-    "new": 11,
+    "new": 0,
     "total": 576
    },
    "deanwball": {
     "ok": true,
-    "new": 5,
-    "total": 720
+    "new": 2,
+    "total": 722
    },
    "nabeelqu": {
     "ok": true,
@@ -109,8 +109,8 @@
    },
    "theobearman": {
     "ok": true,
-    "new": 18,
-    "total": 555
+    "new": 5,
+    "total": 560
    },
    "peterwilderford": {
     "ok": true,
@@ -129,7 +129,7 @@
    },
    "charnock_jacob": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 18
    },
    "jasminewsun": {
@@ -138,7 +138,7 @@
     "total": 97
    }
   },
-  "new_tweets": 87,
-  "finished": "2026-12-02T03:00:02.472422+00:00"
+  "new_tweets": 11,
+  "finished": "2026-12-02T09:02:52.930174+00:00"
  }
 }

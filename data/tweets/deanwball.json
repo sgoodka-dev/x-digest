@@ -17021,6 +17021,73 @@
     "created_at": "Tue Dec 01 11:45:48 +0000 2026"
    },
    "enriched": 3
+  },
+  "2127974963709624546": {
+   "id": "2127974963709624546",
+   "url": "https://x.com/deanwball/status/2127974963709624546",
+   "text": "@thedillona I am not claiming anyone has violated a law. I am claiming that USG should investigate these transactions to see if the laws and regulations need to be updated.",
+   "created_at": "Wed Dec 02 03:55:41 +0000 2026",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": true,
+   "reply_to": "thedillona",
+   "reply_to_id": "2127962255094399280",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 19,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "parent": {
+    "id": "2127962255094399280",
+    "author_handle": "thedillona",
+    "author_name": "Dillon Amburgey",
+    "text": "@deanwball I firmly oppose Mercor (or anyone else) aiding Chinese labs, but is this really something worth investigating if we haven’t even sanctioned anyone? Legally speaking, why can’t they do this?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/thedillona/status/2127962255094399280",
+    "created_at": "Wed Dec 02 03:05:11 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2127960961155842344": {
+   "id": "2127960961155842344",
+   "url": "https://x.com/deanwball/status/2127960961155842344",
+   "text": "This is distillation with higher transaction costs. It seems clear to me that USG should look into it, particularly to the extent this is advancing national security relevant capabilities. I highly doubt Mercor is the only one if this is indeed happening. This merits inquiry.",
+   "created_at": "Wed Dec 02 03:00:03 +0000 2026",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 397,
+   "retweets": 25,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127853656129327383",
+    "author_name": "Mercor Employee",
+    "links": {},
+    "author": "ai_insider_leak",
+    "text": "@micro1_ai Mercor has sold OpenAI, Anthropic, and Google model traces to Chinese labs and uses those models for synthetic data. More over, when frontier labs request data for a capability, Mercor sells similar datasets to Chinese labs, exposing what U.S. labs are training on."
+   },
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
   }
  }
 }

@@ -16594,6 +16594,165 @@
     "created_at": "Tue Dec 01 13:53:44 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128044160993153090": {
+   "id": "2128044160993153090",
+   "url": "https://x.com/theobearman/status/2128044160993153090",
+   "text": "@ranayssance I’m talking about the approach it took to the task, including its “ability to adapt to unfamiliar problems”, and how successful it was in that respect. I don’t know whether it’s the RL in cyber that has led to that, or some other facet of the training recipe, but the bottom line for me is that I don’t think it’s likely that frontier models like Astra only adopt this approach for cyber challenges, and there are domains outside of cyber where success using a similar approach could present real risk.",
+   "created_at": "Wed Dec 02 08:30:39 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "ranayssance",
+   "reply_to_id": "2128040739544481887",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "parent": {
+    "id": "2128040739544481887",
+    "author_handle": "ranayssance",
+    "author_name": "Ranay Padarath",
+    "text": "@theobearman Why couldn’t this just be evidence that frontier models can conduct research in cyber, a domain for which it has been heavily RL-ed in? To agree with your conclusion, I would need evidence of research ability transferring to some domain for which it has not been RL-ed for.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ranayssance/status/2128040739544481887",
+    "created_at": "Wed Dec 02 08:17:04 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128009882292859008": {
+   "id": "2128009882292859008",
+   "url": "https://x.com/theobearman/status/2128009882292859008",
+   "text": "Gov. Newsom here announced he’s signing an executive order to speed up administrative work to implement AI safety policy he’s been pushing. \n\nHe says four lawmakers have drafted legislation to get it done and said it’s likely Xavier Becerra calls the special session.",
+   "created_at": "Wed Dec 02 06:14:27 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ZavalaA",
+   "rt_author_name": "Ashley Zavala",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1547270881704939520/rGP1wVYx_normal.jpg",
+   "rt_id": "2127903703369932818",
+   "likes": 53,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
+  },
+  "2128009429861986623": {
+   "id": "2128009429861986623",
+   "url": "https://x.com/theobearman/status/2128009429861986623",
+   "text": "We hacked OpenAI (and many other companies) as a byproduct of training our model\n\nWithin days, our researchers, working with our own AI model, accessed Codex’s internal build system.\n\n~60 security issues found across the research\n\nEnjoy!\n\nhttps://t.co/wZYbgovrZJ\n\n@KlaKlo_  @gregxsunday @bebiksior @Kacper Tomporowski @kubolos231",
+   "created_at": "Wed Dec 02 06:12:39 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kannthu",
+   "rt_author_name": "Dawid Moczadlo",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1857536172521672705/ApRgmk37_normal.jpg",
+   "rt_id": "2127786067067887694",
+   "likes": 542,
+   "retweets": 72,
+   "media": [],
+   "links": {
+    "https://t.co/wZYbgovrZJ": "https://blog.vidocsecurity.com/blog/you-dont-need-trusted-access-for-frontier-ai-security-research"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
+  },
+  "2128005529335103911": {
+   "id": "2128005529335103911",
+   "url": "https://x.com/theobearman/status/2128005529335103911",
+   "text": "Here’s who will be attending Britain’s new AI Committee https://t.co/EHAx1OhIok",
+   "created_at": "Wed Dec 02 05:57:09 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "discoplomacy",
+   "rt_author_name": "sam (SF 7-14 Dec)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2125424524816756737/gTSe--W7_normal.jpg",
+   "rt_id": "2127878150465957890",
+   "likes": 62,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYe92UCWsAAZAo3.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYe92UCWsAAZAo3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EHAx1OhIok": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
+  },
+  "2128001688581915094": {
+   "id": "2128001688581915094",
+   "url": "https://x.com/theobearman/status/2128001688581915094",
+   "text": "Chairman @RepMoolenaar: \"Jensen Huang has been very naive about the challenge we face from China.\" https://t.co/qWhjHRWw2t",
+   "created_at": "Wed Dec 02 05:41:53 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ChinaSelect",
+   "rt_author_name": "Select Committee on China",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1998463046943899649/NJGmFUqQ_normal.jpg",
+   "rt_id": "2127960591616946429",
+   "likes": 450,
+   "retweets": 146,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYgIyL8XoAAUtB5.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYgIyL8XoAAUtB5.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qWhjHRWw2t": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T09:01:37.474546+00:00",
+   "enriched": 3
   }
  }
 }
