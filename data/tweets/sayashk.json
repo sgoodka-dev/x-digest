@@ -3842,6 +3842,38 @@
    "quoted": null,
    "fetched_at": "2026-11-30T01:44:04.880769+00:00",
    "enriched": 3
+  },
+  "2127925740041875498": {
+   "id": "2127925740041875498",
+   "url": "https://x.com/sayashk/status/2127925740041875498",
+   "text": "In 2010, most of the web ran on insecure HTTP connections: this was an important vulnerability that cybersecurity researchers had warned about for a long time. Yet large companies and platforms dragged their feet and for years neglected investing in stronger cyber measures. As a result, 'sidejacking' was relatively easy; but because it was not very widespread few companies invested in adopting full-site HTTPS - at best they used it for login pages only.\n\nIn October that year, developers Eric Butler and Ian Gallagher released the Firesheep open source code, and an associated browser extension at the ToorCon 12 security conference. The extension allowed anyone to just open up Firefox and whenever someone nearby on the same wi-fi connection browsed any of 26 supported major sites out of the box (e.g. Facebook, Twitter, and Amazon), their name and photo appeared on the extension and allowed the user to log straight into their account. Any user could fully takeover someone's private messages, files, email, or shopping accounts with no password and no alert to the victim. The app went viral with over 100k downloads in its first 24 hours.\n\nButler's associated post explained: \"Websites have a responsibility to protect the people who depend on their services. They've been ignoring this responsibility for too long, and it's time for everyone to demand a more secure web. My hope is that Firesheep will help the users win.\" \n\nThis new capability effectively obliterated the barriers to spying on someone else at a coffee shop. Some journalists ran dramatic headlines, while others would camp Starbucks to try it out and see how effortless identity hijacking had become. Critics accused Butler of recklessly democratising a digital weapon to hundreds of thousands of bored script kiddies, leaving innocent public wi-fi users as collateral damage. Defenders argued that years of private warnings had failed, and that only real pressure and public embarrassment (incentives!) would move platforms to internalize costs and adopt full encryption.\n\nMozilla explicitly opposed a 'kill switch' for Firesheep: \"[Firesheep] demonstrates a security weakness in a number of popular websites, but does not exploit any vulnerability in Firefox or other Web browsers.\" They also later argued that simply removing it would have limited impact, as anyone could easily use the open source code to create a standalone app. Even if Firesheep wasn't around, the HTTP vulnerability was well known if you dabbled in the dark arts.\n\nThe consensus amongst security experts was that killing Firesheep would only sweep a systemic architectural failure back under the rug while leaving the exact same vulnerability open to anyone using other methods. Nor was it useful to try to ban things like packet-capture tools, given the legitimate defensive uses they also enabled. Digital rights advocates (including the EFF) largely backed Mozilla. \n\nRather than proposing a bill to ban Firesheep, Senator Schumer sent public letters directly to major tech companies. And indeed within months, the pressure forced the world's largest websites onto sitewide HTTPS (first via opt-in, then by default), rendering Firesheep obsolete. Banning or slowing down the diffusion of the tool would have effectively 'subsidized' insecure cyber practices. In addition, the next version of Firefox was designed with native support for HSTS (helping website developers tell browsers to enforce HTTPS). \n\nThe endogenous societal response to technology is often ignored in public discussions. This is an excellent example of this kind of adaptation. In AI, we should expect cyber incidents to go up in the short run as capabilities diffuse. But it's also likely that in this process, industry will evolve from insecure defaults to far more resilient architecture. Focusing solely on restricting AI diffusion risks subsidizing the same legacy cyber debt today.\n\nNaturally this is not a reason for complacency: the Firesheep incident also showed the consequences of years of underinvestment in cybersecurity. Both governments and industry play an important role in accelerating defensive measures: the state of cyber hygiene today isn't exactly great, and a lot of legacy rot remains tolerated. Luckily, unlike the 2010s, AI will also massively help develop and diffuse patches, and run cyber audits on companies at a much lower cost than would otherwise be available. Time to get to work!",
+   "created_at": "Wed Dec 02 00:40:06 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2127812198458126546",
+   "likes": 567,
+   "retweets": 90,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYd85NxXsAA0amF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HaiPIkLJGa": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "enriched": 3
   }
  }
 }

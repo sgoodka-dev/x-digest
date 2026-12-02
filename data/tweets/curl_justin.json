@@ -2782,6 +2782,49 @@
     "created_at": "Wed Nov 25 15:07:21 +0000 2026"
    },
    "enriched": 3
+  },
+  "2127833187611193427": {
+   "id": "2127833187611193427",
+   "url": "https://x.com/curl_justin/status/2127833187611193427",
+   "text": "@echinaceous @quadrillionlabs @audacious @conviction congrats!!!",
+   "created_at": "Tue Dec 01 18:32:19 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": true,
+   "reply_to": "echinaceous",
+   "reply_to_id": "2127825053349769663",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "parent": {
+    "id": "2127825053349769663",
+    "author_handle": "echinaceous",
+    "author_name": "e chi",
+    "text": "We’re launching @quadrillionlabs, the platform for autoresearch, with $18.5M led by @Audacious + @Conviction so that everyone can do frontier RSI on their own problems.\n\nFor the next 24 hours, we’re giving everyone 50 free GPU-hours to vibe research at https://t.co/lAb7ttTUxE. https://t.co/o4zfjKfKGy",
+    "links": {
+     "https://t.co/lAb7ttTUxE": "https://q.ua/x",
+     "https://t.co/o4zfjKfKGy": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/media/HYeMkM6XkAAdmTV.jpg"
+     }
+    ],
+    "url": "https://x.com/echinaceous/status/2127825053349769663",
+    "created_at": "Tue Dec 01 18:00:00 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -5456,6 +5456,48 @@
     "created_at": "Wed Nov 25 01:22:25 +0000 2026"
    },
    "enriched": 3
+  },
+  "2127740123886354686": {
+   "id": "2127740123886354686",
+   "url": "https://x.com/mentalgeorge/status/2127740123886354686",
+   "text": "@enjeeneer @hanshalgoyal @_Mantic_AI Nice. I'd be interested in effects on (1) very general capability, as measured by idk GDPval - tbc, I'd expect very little change here; or (2) ability of the model to predict the results of an experiment in advance\n\nmotivation here is that Paul talks about \"prediction training\" as a central way to increase general AI capabilities in his latest appearance on dwarkesh. (i realise what he's envisioning is still a way off what mantic is doing, but given we're talking 12 months timelines here i'm curious what the current state of play is lol)",
+   "created_at": "Tue Dec 01 12:22:31 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "enjeeneer",
+   "reply_to_id": "2127375673379487988",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdAML7WEAAuY-g.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/H7DrlHNB49": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "parent": {
+    "id": "2127375673379487988",
+    "author_handle": "enjeeneer",
+    "author_name": "Scott Jeen",
+    "text": "@mentalgeorge @hanshalgoyal @_Mantic_AI Open to other suggestions if you have any!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/enjeeneer/status/2127375673379487988",
+    "created_at": "Mon Nov 30 12:14:19 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

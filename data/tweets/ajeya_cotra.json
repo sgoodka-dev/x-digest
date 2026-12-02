@@ -2876,6 +2876,81 @@
     }
    ],
    "enriched": 3
+  },
+  "2127655848302493737": {
+   "id": "2127655848302493737",
+   "url": "https://x.com/ajeya_cotra/status/2127655848302493737",
+   "text": "I’ve been thinking about why writing is so painfully slow.\nIf I have some high-level understanding of a topic, I can talk effortlessly about it extemporaneously.\n\nBut the moment I sit down to write something about it, it can take an agonizing hour to simply get a single paragraph onto the page.\n\nI think the core reason is that the questions, \"What specifically is your claim? Why exactly do you believe it? What are the logical connections between all your individual arguments?\", are actually extremely demanding.\n\nWhen you're talking, it is extremely easy to skirt these questions. But when you write (especially for an intelligent and skeptical reader) your failure to address them is conspicuously obvious.\n\nTo offer an analogy, think of a jigsaw puzzle. Within a few seconds of glancing at the scattered pieces, it can be pretty obvious at a high level what the scene is (a bridge against a sunset, for example).\n\nBut it can take days to make every single piece click into the proper place. And whenever you force a flawed connection, you then have to unwind hours of work spent building up that faulty link.\n\nTo mix metaphors a bit, any big topic is a big tangled knot. Our understanding of that topic is mediated by intuitions and half-formed hunches, which may not stand up to scrutiny on their own terms, and even if reasonable, don't obviously slot into an overall thesis in a clear way. Writing is the painstaking work of untangling that knot into a single, unbroken thread.\n\nWhen I'm writing a long essay, less than 10% of my time is spent coming up with new arguments. The other 90%+ is spent trying to understand, organize, and reorganize how all of my different points actually relate to each other.\n\nYou'd think writing is like building a house brick by brick. But it's more like running a SAT solver over every single thing you think you know about a topic.",
+   "created_at": "Tue Dec 01 06:47:38 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dwarkesh_sp",
+   "rt_author_name": "Dwarkesh Patel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "rt_id": "2127492331205234698",
+   "likes": 6247,
+   "retweets": 441,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "thread": [
+    {
+     "id": "2127498042681213281",
+     "author_handle": "dwarkesh_sp",
+     "author_name": "Dwarkesh Patel",
+     "text": "This is a problem with Twitter as well, fwiw. A lot of people have these two-paragraph-long takes.\n\nBut if you meet them in person and actually force them to articulate their arguments, it's clear that their thoughts don't really form any coherent or reasonable view of the situation.\n\nAnd I think folks don't appreciate the extent to which influential people in AI (or, for that matter, any industry), just don't really have thought-through beliefs about any topic other than the very specific engineering or people schlepping they do on a day-to-day basis: https://t.co/5YBQqBPMR5",
+     "links": {
+      "https://t.co/5YBQqBPMR5": "https://x.com/finmoorhouse/status/2126741760735138163"
+     },
+     "media": [],
+     "url": "https://x.com/dwarkesh_sp/status/2127498042681213281",
+     "created_at": "Mon Nov 30 20:20:35 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2127655532974739741": {
+   "id": "2127655532974739741",
+   "url": "https://x.com/ajeya_cotra/status/2127655532974739741",
+   "text": "New post from me and @kaime at @METR_Evals:\n\nWe pilot a method to measure AI uplift by randomly assigning developers to different models on the same task. After 8h optimizing a fine-tuning script, Fable 5 scripts ran ~2x faster than Opus 4.6 ones https://t.co/Ak5N5LjAuD",
+   "created_at": "Tue Dec 01 06:46:23 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "michalbravansky",
+   "rt_author_name": "Michal Bravansky",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1843377035839762432/MprKHvHM_normal.jpg",
+   "rt_id": "2127475016111620552",
+   "likes": 296,
+   "retweets": 33,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZL0xGaAAA0EEL.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZL0xGaAAA0EEL.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Ak5N5LjAuD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "enriched": 3
   }
  }
 }

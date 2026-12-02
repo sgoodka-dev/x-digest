@@ -2864,6 +2864,171 @@
    "quoted": null,
    "fetched_at": "2026-12-01T00:05:02.300146+00:00",
    "enriched": 3
+  },
+  "2127861306245926977": {
+   "id": "2127861306245926977",
+   "url": "https://x.com/alxndrdavies/status/2127861306245926977",
+   "text": "New AISI cyber results out today. It is increasingly difficult to measure the size of each step change in capability, because we can't cleanly quantify how much harder each new range is. But this one feels big, and it arrived much sooner than we expected at AISI. 🧵",
+   "created_at": "Tue Dec 01 20:24:03 +0000 2026",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NateBurnikell",
+   "rt_author_name": "Nate",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2090170123176808448/VafhXthn_normal.jpg",
+   "rt_id": "2127851078750536085",
+   "likes": 36,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "thread": [
+    {
+     "id": "2127851090930724901",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "The AISI blog covers the technical detail of the range and what we think it represents in terms of capability. But the most intuitive sense I can share on how fast progress has been is how badly our own expectations held up. I appreciate this is a very non-scientific measure.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851090930724901",
+     "created_at": "Tue Dec 01 19:43:28 +0000 2026"
+    },
+    {
+     "id": "2127851102620311703",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "ZeroEnergy took us about 5 months to spec, build, and run. Our recent incident came in the middle of that, we temporarily refocussed lots of the team on security work, and the resulting changes made onboarding new ranges more complicated, which stretched timelines out.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851102620311703",
+     "created_at": "Tue Dec 01 19:43:31 +0000 2026"
+    },
+    {
+     "id": "2127851114238554155",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "When we first scoped Zero Energy, the team's estimate was that it probably wouldn't be solved until \"end of 2027\". Estimates varied, but that was the rough consensus. After Mythos Preview and a faster-looking trend, that estimate came down to \"roughly before the end of Q1 2027\".",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851114238554155",
+     "created_at": "Tue Dec 01 19:43:33 +0000 2026"
+    },
+    {
+     "id": "2127851125881892935",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "Instead, the ranges were solved by GPT-6 Astra in 11/11 uninterrupted runs, which was released in September 2027. 15 months before our original estimate, and 6 months before our revised estimate.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851125881892935",
+     "created_at": "Tue Dec 01 19:43:36 +0000 2026"
+    },
+    {
+     "id": "2127851137470796269",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "These were, of course, personal estimates. There is a chance we were just poorly calibrated, either on the pace of progress or on how hard this range is. A misconfiguration also made it easier than intended, giving the models more starting access than we planned.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851137470796269",
+     "created_at": "Tue Dec 01 19:43:39 +0000 2026"
+    },
+    {
+     "id": "2127851149156143443",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "Because these were full solves, they only show the floor. We believe this shows that models can AT LEAST compromise a hardened (simulated) network. We can't say if they could do things more difficult than this. But we observed things that suggested the ceiling could be higher.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851149156143443",
+     "created_at": "Tue Dec 01 19:43:42 +0000 2026"
+    },
+    {
+     "id": "2127851160837181462",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "Both Astra models showed behaviour we hadn't seen before in our ranges. With the internet and web search off, they combined information from across the network, formed and tested hypotheses, and built or adapted their own tools, rather than only applying known techniques.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851160837181462",
+     "created_at": "Tue Dec 01 19:43:44 +0000 2026"
+    },
+    {
+     "id": "2127851172447002882",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "This was the hardest range in our suite. We're now thinking about the next generation of cyber capability evaluations at AISI. We'll continue to do all we can to give governments and the public an independent view of the frontier. I back @jjamesaung and the team to get us there!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851172447002882",
+     "created_at": "Tue Dec 01 19:43:47 +0000 2026"
+    },
+    {
+     "id": "2127851184237228529",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "So, all in all, we believe this represents a significant step change in AI cyber capability. We plan to test other models on ZeroEnergy soon. Read the full AISI report here. https://t.co/4lSd06yzFE",
+     "links": {
+      "https://t.co/4lSd06yzFE": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+     },
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851184237228529",
+     "created_at": "Tue Dec 01 19:43:50 +0000 2026"
+    },
+    {
+     "id": "2127851196035867001",
+     "author_handle": "NateBurnikell",
+     "author_name": "Nate",
+     "text": "For what this means in practice, read @NCSC's blog. Who say that the \"unrelenting progress of frontier AI changes the risk calculus for all organisations\" https://t.co/E9Znkipw7D",
+     "links": {
+      "https://t.co/E9Znkipw7D": "https://tinyurl.com/yd97nsyk"
+     },
+     "media": [],
+     "url": "https://x.com/NateBurnikell/status/2127851196035867001",
+     "created_at": "Tue Dec 01 19:43:53 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2127837579156615304": {
+   "id": "2127837579156615304",
+   "url": "https://x.com/alxndrdavies/status/2127837579156615304",
+   "text": "New MATS x @AISecurityInst: Most jailbreak defences evaluate one convo at a time and are vulnerable to hill-climbing algos. But what about \"stateful\" defences that look at multiple convos? We explore these defences and find they help but attackers can adapt to defeat them too.",
+   "created_at": "Tue Dec 01 18:49:46 +0000 2026",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127708470422147152",
+    "author_name": "Ivan Sabolic",
+    "links": {
+     "https://t.co/miywwMEW8c": ""
+    },
+    "author": "isabolic1",
+    "text": "New paper from our @MATSprogram stream w/ @adviktwts  &amp; Jasmijn Remmers, advised by the super sharp Eric Winsor &amp; @alxndrdavies  from @AISecurityInst Red Team! Iterative attacks beat stateless jailbreak safeguards. Do stateful defences fix this? 🧵 (1/6) https://t.co/miywwMEW8c"
+   },
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "enriched": 3
   }
  }
 }

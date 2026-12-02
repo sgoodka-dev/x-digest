@@ -4757,6 +4757,148 @@
    "quoted": null,
    "fetched_at": "2026-11-29T19:14:04.203367+00:00",
    "enriched": 3
+  },
+  "2127802659985916134": {
+   "id": "2127802659985916134",
+   "url": "https://x.com/_achan96_/status/2127802659985916134",
+   "text": "New post from me and @kaime at @METR_Evals:\n\nWe pilot a method to measure AI uplift by randomly assigning developers to different models on the same task. After 8h optimizing a fine-tuning script, Fable 5 scripts ran ~2x faster than Opus 4.6 ones https://t.co/Ak5N5LjAuD",
+   "created_at": "Tue Dec 01 16:31:01 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "michalbravansky",
+   "rt_author_name": "Michal Bravansky",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1843377035839762432/MprKHvHM_normal.jpg",
+   "rt_id": "2127475016111620552",
+   "likes": 296,
+   "retweets": 33,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZL0xGaAAA0EEL.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZL0xGaAAA0EEL.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Ak5N5LjAuD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "enriched": 3
+  },
+  "2127733903523778700": {
+   "id": "2127733903523778700",
+   "url": "https://x.com/_achan96_/status/2127733903523778700",
+   "text": "Capable LLMs might be hard to oversee, especially with recent trends in declining monitorability.\n\nWe propose introspective oversight, a method to train LLMs to explain their own behavior, which outperforms other methods on held-out evaluations. 🧵(1/) https://t.co/b0hnYYnVdS",
+   "created_at": "Tue Dec 01 11:57:48 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TransluceAI",
+   "rt_author_name": "Transluce",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1848604619917717504/UjBzCIUP_normal.jpg",
+   "rt_id": "2127488146858521059",
+   "likes": 277,
+   "retweets": 36,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127484808716812288/img/ovKBo7GLvcmSqRg8.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2127484808716812288/img/ovKBo7GLvcmSqRg8.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/b0hnYYnVdS": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T02:58:29.692376+00:00",
+   "thread": [
+    {
+     "id": "2127488148183847043",
+     "author_handle": "TransluceAI",
+     "author_name": "Transluce",
+     "text": "Our method trains a new role into a model, the observer, that is optimized for accurately reporting the behavior of the assistant. \n\nWe construct a large number of SFT and RL tasks, verified against the assistant’s behavior, to train the observer. (2/)",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/TransluceAI/status/2127488148183847043",
+     "created_at": "Mon Nov 30 19:41:16 +0000 2026"
+    },
+    {
+     "id": "2127488150230667600",
+     "author_handle": "TransluceAI",
+     "author_name": "Transluce",
+     "text": "The observer outperforms all baselines, such as external monitoring, activation oracles, and honesty training, at detecting sycophancy, lying, and reward hacking. (3/) https://t.co/gHx4cGLbkQ",
+     "links": {
+      "https://t.co/gHx4cGLbkQ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZYSqkaYAAl38T.png"
+      }
+     ],
+     "url": "https://x.com/TransluceAI/status/2127488150230667600",
+     "created_at": "Mon Nov 30 19:41:16 +0000 2026"
+    },
+    {
+     "id": "2127488153166795068",
+     "author_handle": "TransluceAI",
+     "author_name": "Transluce",
+     "text": "We had a surprising finding: the final post-trained assistant was easier to oversee by every baseline. We aren’t sure why, but it suggests that the training could generalize to make activations more monitorable, or assistant responses more predictable. (4/) https://t.co/QJN1dt73Y0",
+     "links": {
+      "https://t.co/QJN1dt73Y0": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYZYYy2akAAsMYQ.png"
+      }
+     ],
+     "url": "https://x.com/TransluceAI/status/2127488153166795068",
+     "created_at": "Mon Nov 30 19:41:17 +0000 2026"
+    },
+    {
+     "id": "2127488155611971731",
+     "author_handle": "TransluceAI",
+     "author_name": "Transluce",
+     "text": "In general, we are optimistic about using post-training to improve oversight, as an alternative to white-box methods. \n\nOur work builds on several other post-training methods, including confessions, self-report training, honesty training, and CHIVE. (5/)",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/TransluceAI/status/2127488155611971731",
+     "created_at": "Mon Nov 30 19:41:17 +0000 2026"
+    },
+    {
+     "id": "2127488156920631349",
+     "author_handle": "TransluceAI",
+     "author_name": "Transluce",
+     "text": "See the paper for more details! \nBlog post: https://t.co/ke55iwSCHb\nCode: https://t.co/1Gx8tJZCuu\nPaper: https://t.co/xWD1kN5fi9\n\nWork done by\n@alexlinwang\n@i_lyt_g\n@damichoi95\n@ChowdhuryNeil",
+     "links": {
+      "https://t.co/ke55iwSCHb": "https://transluce.org/introspective-oversight",
+      "https://t.co/1Gx8tJZCuu": "https://github.com/TransluceAI/introspective-oversight",
+      "https://t.co/xWD1kN5fi9": "https://arxiv.org/abs/2611.23365v1"
+     },
+     "media": [],
+     "url": "https://x.com/TransluceAI/status/2127488156920631349",
+     "created_at": "Mon Nov 30 19:41:18 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
