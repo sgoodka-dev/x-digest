@@ -16305,6 +16305,250 @@
    "quoted": null,
    "fetched_at": "2026-12-02T02:58:29.692376+00:00",
    "enriched": 3
+  },
+  "2128103510755738111": {
+   "id": "2128103510755738111",
+   "url": "https://x.com/robertwiblin/status/2128103510755738111",
+   "text": "UK AISI: \"Astra can autonomously compromise a simulated, hardened enterprise network with no known attack path.\"\n\nGPT Astra solves our hardest cyber range to date:\n\nhttps://t.co/WQqoMmwdOD https://t.co/aGG2aM2hz0",
+   "created_at": "Wed Dec 02 12:26:29 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiKkCFX0AASV4i.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiKkCFX0AASV4i.png"
+    }
+   ],
+   "links": {
+    "https://t.co/WQqoMmwdOD": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "https://t.co/aGG2aM2hz0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "enriched": 3
+  },
+  "2128080280452018583": {
+   "id": "2128080280452018583",
+   "url": "https://x.com/robertwiblin/status/2128080280452018583",
+   "text": "I quit Anthropic a few months ago, in part because I no longer felt confident that the world was better off because Anthropic existed. Recent events have made me feel compelled to speak up about why. I’ve written a letter to my former colleagues. In brief:\n\nI worry that Anthropic's belief that it needs to stay ahead for the sake of AI safety has both accelerated the AI race and made it considerably harder to bring it under control. I was there when we were debating whether pushing the frontier at all was a good idea. We have come quite far from there.\n\nAnthropic has spent years trying to convince the world to take AI risks seriously. Now that its competitors are increasingly doing so, there is an extraordinary opportunity for meaningful cooperation. I worry that Anthropic is squandering that opportunity by ignoring, downplaying, or ascribing ulterior motives to its competitors' progress on safety.\n\nI believe Dario and most of the people at Anthropic are genuinely altruistic. But if you believe you're more likely than your competitors to do good in the world, staying ahead becomes an altruistic act. It also tempts you to read your competitor’s safety moves as strategic. When OpenAI publishes its pretraining loss, it’s easier to interpret this as a move rooted in competitive considerations than a sincere standard, because a sincere OpenAI forces you to question whether your own acceleration has been good for the world.\n\nI didn't fully appreciate the extent to which this kind of motivated reasoning had shaped my own judgment until I left.\n\nThe labs now agree on so much about the risks of AI, and yet they continue to talk past each other in their public proposals for how to pace the frontier. OpenAI published its pretraining loss and proposed that metric for shared limits. Dario’s recent essay gives this a one sentence response. Anthropic instead implements embedded auditors, and even delayed its pretraining run, but Sam’s essay doesn’t respond to this. This dynamic of dueling essays and tweets over the course of weeks and months does not seem on track to converge in time.\n\nVery soon, if we're going to navigate the risks of AI successfully, the labs will need to make extraordinarily difficult decisions together. Mutual trust takes time to build. We should be working backwards from that reality – thinking not just about our actions on the merits in our own local context, but whether they are fostering unity or division.\n\nTo my former colleagues: get to know more people at the other labs. Assume good intentions. Push for collaboration. Get Dario and Sam talking.\n\nI don't think it's too late for Anthropic to become the institution I hoped it would be.\n\nThe full letter is linked below.\n\nhttps://t.co/oKA5aF4NZB",
+   "created_at": "Wed Dec 02 10:54:11 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "shaya_zarkesh",
+   "rt_author_name": "Shaya Zarkesh",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126034925925392384/KTfFrxpq_normal.jpg",
+   "rt_id": "2127832540467933197",
+   "likes": 5057,
+   "retweets": 535,
+   "media": [],
+   "links": {
+    "https://t.co/oKA5aF4NZB": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "enriched": 3
+  },
+  "2128076928213254610": {
+   "id": "2128076928213254610",
+   "url": "https://x.com/robertwiblin/status/2128076928213254610",
+   "text": "If you want to get useful work out of misaligned AIs, you not only need to prevent them from hacking you, but also to stop them sabotaging their work.\n\nKeshav has been studying this problem; it seems harder to address than we'd hoped.",
+   "created_at": "Wed Dec 02 10:40:52 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "bshlgrs",
+   "rt_author_name": "Buck Shlegeris",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2089060675234791424/EqZuDatG_normal.jpg",
+   "rt_id": "2127890674452398330",
+   "likes": 127,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "enriched": 3
+  },
+  "2128059475697287545": {
+   "id": "2128059475697287545",
+   "url": "https://x.com/robertwiblin/status/2128059475697287545",
+   "text": "Americans want to \"pause AI\" by 63% to 22%.\n\nEven if it were to guarantee losing to China in AI they still favour it 40% to 36%.\n\nLab staff must realise that, unexpectedly, it extremely possible to slow AI development and get the time to do things properly without losing to other companies.\n\nThey just have to make the effort to rouse the public in time.",
+   "created_at": "Wed Dec 02 09:31:31 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 29,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYhhTA4WAAAGR1H.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/12X7Uy441M": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "enriched": 3
+  },
+  "2128057697530765331": {
+   "id": "2128057697530765331",
+   "url": "https://x.com/robertwiblin/status/2128057697530765331",
+   "text": "https://t.co/aqFMGLEN6C",
+   "created_at": "Wed Dec 02 09:24:27 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2128057652924067979",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/aqFMGLEN6C": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "parent": {
+    "id": "2128057652924067979",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "Total LessWrong cultural victory. https://t.co/7Nv3LJRznC",
+    "links": {
+     "https://t.co/7Nv3LJRznC": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYhhDT7XUAAQJFs.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYhhDT7XUAAQJFs.png"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2128057652924067979",
+    "created_at": "Wed Dec 02 09:24:16 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128057652924067979": {
+   "id": "2128057652924067979",
+   "url": "https://x.com/robertwiblin/status/2128057652924067979",
+   "text": "Total LessWrong cultural victory. https://t.co/7Nv3LJRznC",
+   "created_at": "Wed Dec 02 09:24:16 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 241,
+   "retweets": 14,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYhhDT7XUAAQJFs.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYhhDT7XUAAQJFs.png"
+    }
+   ],
+   "links": {
+    "https://t.co/7Nv3LJRznC": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "thread": [
+    {
+     "id": "2128057697530765331",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "https://t.co/aqFMGLEN6C",
+     "links": {
+      "https://t.co/aqFMGLEN6C": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1"
+     },
+     "media": [],
+     "url": "https://x.com/robertwiblin/status/2128057697530765331",
+     "created_at": "Wed Dec 02 09:24:27 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2128055871351480593": {
+   "id": "2128055871351480593",
+   "url": "https://x.com/robertwiblin/status/2128055871351480593",
+   "text": "Strongly agree \n\nSaving current people's lives is sometimes presented as the commonsense reason to rush ahead with reckless development of superintelligence \n\nBut very few normal people would want to roll the dice with humanity's future in order to get radical life extension. Most people don't want radical life extension",
+   "created_at": "Wed Dec 02 09:17:11 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TomDavidsonX",
+   "rt_author_name": "Tom Davidson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902304373084188674/2ET1vJg3_normal.jpg",
+   "rt_id": "2128021785157177837",
+   "likes": 28,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-02T13:06:35.957212+00:00",
+   "enriched": 3
   }
  }
 }
