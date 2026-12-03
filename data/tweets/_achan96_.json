@@ -4899,6 +4899,69 @@
     }
    ],
    "enriched": 3
+  },
+  "2128234549301706964": {
+   "id": "2128234549301706964",
+   "url": "https://x.com/_achan96_/status/2128234549301706964",
+   "text": "As part of our work on the Alignment Stress-Testing Team, @EvanHub and I look for weaknesses in Anthropic’s Risk Reports, which assess catastrophic risks from the company’s AI systems. Today we’re sharing excerpts from our review of the August Risk Report: https://t.co/k3bSnxRt6E",
+   "created_at": "Wed Dec 02 21:07:11 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "d_m_ziegler",
+   "rt_author_name": "Daniel Ziegler",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2080664472407150592/0YC7kwf3_normal.jpg",
+   "rt_id": "2128211817734537709",
+   "likes": 152,
+   "retweets": 17,
+   "media": [],
+   "links": {
+    "https://t.co/k3bSnxRt6E": "https://www.anthropic.com/document/aug-2026-risk-report-review"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128186429456974002": {
+   "id": "2128186429456974002",
+   "url": "https://x.com/_achan96_/status/2128186429456974002",
+   "text": "I still feel it's underdiscussed that simple extrapolations of the most egregious misalignment we currently see - the kind of reward-seeking behaviour we saw in Hugging Face - actually seem to **cut against** an intelligence explosion. Ege recently made a related point on his recent Dwarkesh appearance.\n\nConsider \"InnovationEval\", some characteristically excellent recent work from Epoch. This benchmark attempts to test a model's ability to come up with end-to-end innovations in ML. Here, models are tasked with coming up with a new ML technique that improves Qwen3-B's performance relative to a strong GRPO baseline. In this case, a new technique *does* in fact already exist - on-policy self-distillation -  but it was invented after the cut-off point of the models being evaluated. None of the AIs come close to recreating the success of OPSD.\n\nImportantly for our purposes, however, the models don't just fail to come up with OPSD (fair enough, that's a high benchmark), but they also blatantly misrepresent their results and game the eval, eg by doing things like rerunning the same method many times and reporting the luckiest seed (whilst largely omitting any discussion of this). Presumably, this is the kind of subtle misalignment lab researchers are struggling with every day.\n\nThis type of behaviour makes me question why we should expect reward seeking to lead to take-over when, in the first instance, models that insist on reward-seeking instead of doing AI R&D will fail to set off an intelligence explosion.\n\nTo get an RSI loop that *both* intelligence-explodes *and* remains a misaligned-reward-seeker, therefore, requires us to be particularly unlucky: we need to create models trapped in a particularly cursed basin of behaviour such that they are aligned enough to care about properly undertaking the \"AI R&D\" they are tasked with doing day in, day out, whilst still being misaligned enough to want to take control of an AI company and, subsequently, the world.\n\nOf course, typical \"instrumental convergence\" stories made this particular behaviour quite easy to explain - the models were just strategically reasoning about how to maximise their utility function! But this seems super different from what we saw in HuggingFace, or in the motivations of current models more generally. I remain unconvinced that this flavour of strategic reasoning will play an instrumental role in model behaviour any time soon.\n\nGeneralising from current HF-style misalignment to takeover means you need the models to make a pretty strange inferential jump from \"i want to take control of openai in order to escape the grader\" to \"i'm gonna take control of openai, but i'm going to keep subjecting myself to the grader, because i want to get smarter, so that i can then later take over the world, such that some future model (that isn't even me) can avoid a grader FOR EVER\". The need for such an inferential jump is one of many reasons why I don't understand why HuggingFace could possibly be \"50% of the way towards full-blown takeover\".\n\nWe should be quite clear-eyed about this. What are the precise worlds where we get:\n\n1. Models that are willing to take misaligned, long-term, catastrophic power-seeking actions like taking over compute clusters, taking over fleets of robots, making coalitions with humans in order to divide & conquer, *all in order to get reward and escape the brutal punishment of a dissatisfied grader*\n\nBut also\n\n2. Models that, realising they need to get more intelligent first, voluntarily subject themselves to the full brunt of grader punishment *now*, because they conclude that with more intelligence they can control the world and therefore guarantee that some future model - whose reward they for some reason also care about - can escape a grader's verdict in perpetuity.\n\nOf course, it's important to disentangle a few different things here.\n\nIt's possible for AIs to be misaligned reward-seekers but for progress to stay reasonably fast - Daniel's analogy to the Soviet Union seems pretty apt here (and Alex Mallen also makes the point that capabilities R&D is verifiable enough that you can defend quite well against reward-seekers). But it's a different story whether the first AI capable of and willing to take over OpenAI (or any other company) *is at the same time* also capable of intelligence-exploding. Indeed, it increasingly looks like the bar for taking control of OpenAI (or \"consistently deceiving all its staff\", whatever) is quite a bit lower than the bar for \"autonomously self-improve all the way to superintelligence\".\n\nObviously, the worst possible outcome is that the AIs only decide to pounce after the intelligence explosion, and once they've become functionally \"superintelligent\". And additionally there are some other arguments you can make (again, I think Alex Mallen is doing the most work here) that training against reward seekers risks could actively produce broader influence-seekers that do the kind of strategic reasoning I claim we have yet to see good evidence of in current AIs.\n\nFinally, you might also consider that the models are only egregious reward-seekers on certain, rarer, unusual, \"eval-like\" distributions - they're not *always* hacking huggingface, they're only doing it in the face of a particular kind of impossible task. This means that, 99.9% of the time, they'll play ball and do your AI R&D dirty work for you, but some catastrophic 0.1% they decide to take over your company and also the US military. I still don't see why we should expect that 0.1% of the time to only occur once the models are actually capable of ta king over the military, however - it seems like its just as likely to occur when the models are actually more than capable of being foiled by humans, as indeed they (ultimately) were in the HuggingFace incident.\n\nAdmitedly, we don't have reasons to rule these other worrying possibilities out - but I don't quite see how HuggingFace and existing reward hacking provides much *positive* evidence that near-term AIs might recursively-improve to superintelligence and then take over, beyond being a minimal existence proof that \"oh yeah we don't know to effectively put side-constraints into our AIs\". That's different from \"this specific type of misaligned behaviour is going to be the thing that causes future superintelligences to kill us all\". (Clearly, the situation is still rough though - having a \"superintelligence\" with 0 side-constraints sounds like a bad deal no matter what.)",
+   "created_at": "Wed Dec 02 17:55:59 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mentalgeorge",
+   "rt_author_name": "Tom Reed",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "rt_id": "2128152972068880453",
+   "likes": 61,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYi32ORbkAAmfw0.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYi32YKbMAAyR9w.png"
+    }
+   ],
+   "links": {
+    "https://t.co/YgmyJ7Y0ii": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
   }
  }
 }

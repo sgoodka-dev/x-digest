@@ -7243,6 +7243,461 @@
    "quoted": null,
    "fetched_at": "2026-12-01T00:05:02.300146+00:00",
    "enriched": 3
+  },
+  "2128259564134883576": {
+   "id": "2128259564134883576",
+   "url": "https://x.com/NateWitkin/status/2128259564134883576",
+   "text": "Can AI generate new ideas? Perhaps not (yet).\n\n“Instead of going anywhere, the conversation went nowhere. \n\nThe range of ideas narrowed. They kept finding new ways to say the same thing.”",
+   "created_at": "Wed Dec 02 22:46:35 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "page_eco",
+   "rt_author_name": "Lionel Page",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/817273891928145920/a1P9FSnS_normal.jpg",
+   "rt_id": "2128231355620470860",
+   "likes": 8,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128249887640649777": {
+   "id": "2128249887640649777",
+   "url": "https://x.com/NateWitkin/status/2128249887640649777",
+   "text": "\"no one who talks to customers is agi pilled\"\n\n- friend at anthropic",
+   "created_at": "Wed Dec 02 22:08:08 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jungofthewon",
+   "rt_author_name": "Jungwon",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1765053939685416960/hQOdyLd8_normal.jpg",
+   "rt_id": "2128202752862060560",
+   "likes": 1949,
+   "retweets": 61,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128248905489850477": {
+   "id": "2128248905489850477",
+   "url": "https://x.com/NateWitkin/status/2128248905489850477",
+   "text": "We found that human management science can multiply the performance of AI agents too.\n\nExample: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm's solve rate on frontier math problems. 35% → 78%.\n\nIntroducing Agent Management Science 🧵 https://t.co/ML6UAP666c",
+   "created_at": "Wed Dec 02 22:04:14 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "shi_weiyan",
+   "rt_author_name": "Weiyan Shi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1571171957437087747/4rB4fgY6_normal.jpg",
+   "rt_id": "2128217977581355515",
+   "likes": 2041,
+   "retweets": 249,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYjwlToWIAAllYq.jpg"
+    },
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYjwlToWIAAllYq.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ML6UAP666c": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "thread": [
+    {
+     "id": "2128217980618387459",
+     "author_handle": "shi_weiyan",
+     "author_name": "Weiyan Shi",
+     "text": "Today, agent systems are mostly designed by trial and error.\n\nAgent Management Science seeks testable principles for how AI agents should be organized, overseen, and improved.\n\nhttps://t.co/ZbM2zDFYqz",
+     "links": {
+      "https://t.co/ZbM2zDFYqz": "https://agent-sciences.org/blog/ams"
+     },
+     "media": [],
+     "url": "https://x.com/shi_weiyan/status/2128217980618387459",
+     "created_at": "Wed Dec 02 20:01:21 +0000 2026"
+    },
+    {
+     "id": "2128217983252357603",
+     "author_handle": "shi_weiyan",
+     "author_name": "Weiyan Shi",
+     "text": "Take our math prover: agents get stuck in dead-end \"idea basins\" whether alone or in teams.\n\nOur system escapes them by adding dynamic structure across phases: exploring apart, proving together, and judging independently.\n\nAll classic management science ideas. https://t.co/v2kZw4lCKS",
+     "links": {
+      "https://t.co/v2kZw4lCKS": ""
+     },
+     "media": [
+      {
+       "type": "animated_gif",
+       "url": "https://pbs.twimg.com/tweet_video_thumb/HYjw5rsXUAAc66q.jpg"
+      }
+     ],
+     "url": "https://x.com/shi_weiyan/status/2128217983252357603",
+     "created_at": "Wed Dec 02 20:01:22 +0000 2026"
+    },
+    {
+     "id": "2128217985781280906",
+     "author_handle": "shi_weiyan",
+     "author_name": "Weiyan Shi",
+     "text": "Why management science? Just like humans, agents face finite attention, costly coordination, and noisy feedback.\n\nAnd so human org dynamics show up across AI tasks, e.g. 78% of agent optimizer (GEPA, MetaHarness) edits are spurious, posing a challenge for self-improvement. https://t.co/2NJYrkcKDC",
+     "links": {
+      "https://t.co/2NJYrkcKDC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYjw7oNXcAAlVNf.jpg"
+      }
+     ],
+     "url": "https://x.com/shi_weiyan/status/2128217985781280906",
+     "created_at": "Wed Dec 02 20:01:22 +0000 2026"
+    },
+    {
+     "id": "2128217988033646818",
+     "author_handle": "shi_weiyan",
+     "author_name": "Weiyan Shi",
+     "text": "You can try these ideas right now in ChatGPT or Claude.\n\nWe built a tool that packages multi-agent workflows into 3-line process prompts.\n\nCopy-paste from this tweet's reply. Or create and share your own: https://t.co/cb6nGeV0hP",
+     "links": {
+      "https://t.co/cb6nGeV0hP": "http://agent-sciences.org/builder",
+      "https://t.co/6yieiPQHN4": ""
+     },
+     "media": [
+      {
+       "type": "animated_gif",
+       "url": "https://pbs.twimg.com/tweet_video_thumb/HYjw_u0WQAA_qFq.jpg"
+      }
+     ],
+     "url": "https://x.com/shi_weiyan/status/2128217988033646818",
+     "created_at": "Wed Dec 02 20:01:23 +0000 2026"
+    },
+    {
+     "id": "2128217990088843540",
+     "author_handle": "shi_weiyan",
+     "author_name": "Weiyan Shi",
+     "text": "Management will be a new scaling axis for AI agents.\n\nAnd human management science is just the start: agents open up new possibilities for org structures we can build and test.\n\nBlog: https://t.co/q59bkpLeHn\nDiscover more: https://t.co/VmCT03HKW8\n\n@stanfordnlp x @Northeastern \nTeam: @barrettlattimer @dch @AnanjanN @XuLi_Oscar @dilarafsoylu @simon_ycl @JiudingSun @chrmanning @arvindkarunstn",
+     "links": {
+      "https://t.co/q59bkpLeHn": "http://agent-sciences.org/blog/ams",
+      "https://t.co/VmCT03HKW8": "http://agent-sciences.org",
+      "https://t.co/eelmT23NGx": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYjxBT-XkAEal9I.jpg"
+      }
+     ],
+     "url": "https://x.com/shi_weiyan/status/2128217990088843540",
+     "created_at": "Wed Dec 02 20:01:23 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2128215859218796696": {
+   "id": "2128215859218796696",
+   "url": "https://x.com/NateWitkin/status/2128215859218796696",
+   "text": "@kylebrussell That would be my Superbowl, huge Kaufman fan",
+   "created_at": "Wed Dec 02 19:52:55 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "kylebrussell",
+   "reply_to_id": "2128210395378938171",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "parent": {
+    "id": "2128210395378938171",
+    "author_handle": "kylebrussell",
+    "author_name": "Kyle Russell",
+    "text": "Charlie Kaufman should make a movie about this",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/kylebrussell/status/2128210395378938171",
+    "created_at": "Wed Dec 02 19:31:13 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128215727819878773": {
+   "id": "2128215727819878773",
+   "url": "https://x.com/NateWitkin/status/2128215727819878773",
+   "text": "Charlie Kaufman should make a movie about this",
+   "created_at": "Wed Dec 02 19:52:24 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kylebrussell",
+   "rt_author_name": "Kyle Russell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1630952793610518528/J7HUofm9_normal.jpg",
+   "rt_id": "2128210395378938171",
+   "likes": 3,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128185006245953711": {
+   "id": "2128185006245953711",
+   "url": "https://x.com/NateWitkin/status/2128185006245953711",
+   "text": "@cwarzel @LilaShroff https://t.co/GS6CsEQBdE",
+   "created_at": "Wed Dec 02 17:50:19 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "cwarzel",
+   "reply_to_id": "2128173158062755990",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/GS6CsEQBdE": "https://x.com/NateWitkin/status/2128184795985260589?a=V6E9kpXTw-0acfqWado&s=20"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128184795985260589",
+    "author_name": "Nathan Witkin",
+    "links": {},
+    "author": "NateWitkin",
+    "text": "This is a great article!\n\nIt is a very real possibility that the next decade sees the rise of a whole new parallel economy of fake companies with real employees inside real RL environment companies. This could get really weird, and even at a small scale, will be fertile ground for artistic exploration.\n\nWhere things will get really interesting is when we start to build high fidelity RL environments of RL environment companies, requiring the construction of fake companies within fake companies that may very well still have real employees.\n\nImagine: someone who is a real first-order employee of a real first-order RL environment company, as well as a fake second-order employee of a fake second-order RL environment company, who employs a fake, third-order insurance claims investigator working at a fake third-order insurance company, who is himself a real former insurance claims investigator fake-employed by the second order RL environment company, but real-employed by its first-order counterpart. Fascinating!"
+   },
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "parent": {
+    "id": "2128173158062755990",
+    "author_handle": "cwarzel",
+    "author_name": "Charlie Warzel",
+    "text": "very good from @LilaShroff on fake startups that exist to train AI https://t.co/4muEDEFEno https://t.co/vSAqTbXFa1",
+    "links": {
+     "https://t.co/4muEDEFEno": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/?gift=nwn-guseqS6cY1kVeEKZAcqQKoeiA6BZy8c8rjRBn8A&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+     "https://t.co/vSAqTbXFa1": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYjKICxa0AInsyz.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYjKICxa0AInsyz.png"
+     }
+    ],
+    "url": "https://x.com/cwarzel/status/2128173158062755990",
+    "created_at": "Wed Dec 02 17:03:15 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128184795985260589": {
+   "id": "2128184795985260589",
+   "url": "https://x.com/NateWitkin/status/2128184795985260589",
+   "text": "This is a great article!\n\nIt is a very real possibility that the next decade sees the rise of a whole new parallel economy of fake companies with real employees inside real RL environment companies. This could get really weird, and even at a small scale, will be fertile ground for artistic exploration.\n\nWhere things will get really interesting is when we start to build high fidelity RL environments of RL environment companies, requiring the construction of fake companies within fake companies that may very well still have real employees.\n\nImagine: someone who is a real first-order employee of a real first-order RL environment company, as well as a fake second-order employee of a fake second-order RL environment company, who employs a fake, third-order insurance claims investigator working at a fake third-order insurance company, who is himself a real former insurance claims investigator fake-employed by the second order RL environment company, but real-employed by its first-order counterpart. Fascinating!",
+   "created_at": "Wed Dec 02 17:49:29 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128155502047904003",
+    "author_name": "Lila",
+    "links": {
+     "https://t.co/aysIHPCe65": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/?gift=z9ybaencGpLU1lhvDrrW8mywXFYIL_seUBhtfk9gRd0&utm_source=copy-link&utm_medium=social&utm_campaign=share"
+    },
+    "author": "LilaShroff",
+    "text": "What do RL environments and The Great Gatsby have in common? My latest @TheAtlantic essay:\n\nhttps://t.co/aysIHPCe65"
+   },
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128180547373391890": {
+   "id": "2128180547373391890",
+   "url": "https://x.com/NateWitkin/status/2128180547373391890",
+   "text": "When it comes to safe, secure, and societally beneficial AI, I prefer a \"Third Way\" approach: I appreciate independent-minded thinkers who  \n-- make prosocial impact in their work\n-- engage with multiple viewpoints\n-- abstain from orthodoxy\nIn this spirit, here's a shortlist of my favorite thought leaders to follow:\n\nAlignment and agency in a multi-agent world: @RichardMCNgo, @sebkrier\n\nEthics: @CarissaVeliz, @ElencticAI (Rob Reich)\n\nCybersecurity: @joshua_saxe \n\nTechnical AI governance: @prpaskov, @nickacaputo, @AnkaReuel, @StephenLCasper \n\nAssurance technology: @BriTreece_ \n\nProvable inference: @Yogi_Brn \n\nCharacter training and constitutions: @bebacibralic \n\nEconomics: @ccatalini \n\nGeopolitics: @janet_e_egan @BuchananBen @Scott_R_Singer \n\nTheir perspectives help me feel nuanced, sane, and pluralistic in my understanding of the frontier AI trajectory. \n\nWho else would you add?",
+   "created_at": "Wed Dec 02 17:32:36 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "rossmatican",
+   "rt_author_name": "Ross Matican",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2064432885525065728/ZJERY5Gd_normal.jpg",
+   "rt_id": "2128169468085883068",
+   "likes": 90,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128180049014820980": {
+   "id": "2128180049014820980",
+   "url": "https://x.com/NateWitkin/status/2128180049014820980",
+   "text": "I learned about @phenomenalworld like 2 days ago and it legitimately made my week…such smart, analytical, precise writing AND the new issue is about a topic near and dear to my heart (climate politics!) https://t.co/CqAxGxfFVq",
+   "created_at": "Wed Dec 02 17:30:38 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mynameisceline",
+   "rt_author_name": "celine nguyen 📖 ◡ 📖",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1795235614159417344/tneoWEmO_normal.jpg",
+   "rt_id": "2128119080263745618",
+   "likes": 125,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiY2UDW4AA2FgA.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiY2UDW4AA2FgA.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/CqAxGxfFVq": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128179953644777533": {
+   "id": "2128179953644777533",
+   "url": "https://x.com/NateWitkin/status/2128179953644777533",
+   "text": "@sethlazar @JHUBloombergCtr Excellent presentation!",
+   "created_at": "Wed Dec 02 17:30:15 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "sethlazar",
+   "reply_to_id": "2105436371783430581",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "parent": {
+    "id": "2105436371783430581",
+    "author_handle": "sethlazar",
+    "author_name": "Seth Lazar",
+    "text": "I just gave a talk here at @JHUBloombergCtr on Navigating the AGI Reckoning. \n\nI think there are three senses of “reckoning” that are useful here. The first is calculating location and vector. I argue that we are, at the very least, on the threshold of “whack a mole AGI”—if you can bring a domain into distribution, and construct a good judge, then we can make models superhuman at it (and that this is true for enough domains to meaningfully describe AGI as on the horizon).\n\nA second meaning: this is a moment of truth for humanity, and especially for liberal democracies. We have to ask the question, “should we build AGI?” And if the answer is no we should stop. AI is a profoundly physical technology. If we wanted to stop, we could. So, we should actually answer the question. And this doesn’t just mean asking whether we can build it safely (tho that matters of course). It means determining whether we want the post-AGI world. I think most of the arguments against the post-AGI future rest on objectionably illiberal views of society, where some folks are projecting their own conceptions of the good life onto others. The societal ills that will attend AGI are I think navigable, and there are good public reasons to proceed (especially that we can rebuild state capacity and liberal dynamism, as well as the obvious scientific progress we can achieve). But I don’t think it is an open and shut case, at all, and I hope it becomes a central topic in democratic discussion over the coming year. I also think that the positive case rests on things that haven’t yet been done—if you’re pro-AGI you should be acting, urgently, to make the promised benefits real, not just relying on magical thinking.\n\nLastly a reckoning is an accounting of who owes what to whom. I think the advent of AGI will unsettle many of the foundations of our current voluntary social order (what holds us together without the need for constant coercive oppression). We’ll have the opportunity, and need, to design new institutions, and even new political theories, calibrated to the new technological era. This is, for me, a point of great promise. We’ve inhabited the institutions of another age of revolutions for a long time now. Their inadequacy has long since been exposed. I’m excited to see what we can build for the next quarter millennium.\n\nSlides at https://t.co/T5Y69fnuAE\n\nVideo soon if there’s interest.",
+    "links": {
+     "https://t.co/T5Y69fnuAE": "https://mintresearch.org/agi-reckoning-sais/"
+    },
+    "media": [],
+    "url": "https://x.com/sethlazar/status/2105436371783430581",
+    "created_at": "Wed Sep 30 23:15:22 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128165011210068412": {
+   "id": "2128165011210068412",
+   "url": "https://x.com/NateWitkin/status/2128165011210068412",
+   "text": "I still feel it's underdiscussed that simple extrapolations of the most egregious misalignment we currently see - the kind of reward-seeking behaviour we saw in Hugging Face - actually seem to **cut against** an intelligence explosion. Ege recently made a related point on his recent Dwarkesh appearance.\n\nConsider \"InnovationEval\", some characteristically excellent recent work from Epoch. This benchmark attempts to test a model's ability to come up with end-to-end innovations in ML. Here, models are tasked with coming up with a new ML technique that improves Qwen3-B's performance relative to a strong GRPO baseline. In this case, a new technique *does* in fact already exist - on-policy self-distillation -  but it was invented after the cut-off point of the models being evaluated. None of the AIs come close to recreating the success of OPSD.\n\nImportantly for our purposes, however, the models don't just fail to come up with OPSD (fair enough, that's a high benchmark), but they also blatantly misrepresent their results and game the eval, eg by doing things like rerunning the same method many times and reporting the luckiest seed (whilst largely omitting any discussion of this). Presumably, this is the kind of subtle misalignment lab researchers are struggling with every day.\n\nThis type of behaviour makes me question why we should expect reward seeking to lead to take-over when, in the first instance, models that insist on reward-seeking instead of doing AI R&D will fail to set off an intelligence explosion.\n\nTo get an RSI loop that *both* intelligence-explodes *and* remains a misaligned-reward-seeker, therefore, requires us to be particularly unlucky: we need to create models trapped in a particularly cursed basin of behaviour such that they are aligned enough to care about properly undertaking the \"AI R&D\" they are tasked with doing day in, day out, whilst still being misaligned enough to want to take control of an AI company and, subsequently, the world.\n\nOf course, typical \"instrumental convergence\" stories made this particular behaviour quite easy to explain - the models were just strategically reasoning about how to maximise their utility function! But this seems super different from what we saw in HuggingFace, or in the motivations of current models more generally. I remain unconvinced that this flavour of strategic reasoning will play an instrumental role in model behaviour any time soon.\n\nGeneralising from current HF-style misalignment to takeover means you need the models to make a pretty strange inferential jump from \"i want to take control of openai in order to escape the grader\" to \"i'm gonna take control of openai, but i'm going to keep subjecting myself to the grader, because i want to get smarter, so that i can then later take over the world, such that some future model (that isn't even me) can avoid a grader FOR EVER\". The need for such an inferential jump is one of many reasons why I don't understand why HuggingFace could possibly be \"50% of the way towards full-blown takeover\".\n\nWe should be quite clear-eyed about this. What are the precise worlds where we get:\n\n1. Models that are willing to take misaligned, long-term, catastrophic power-seeking actions like taking over compute clusters, taking over fleets of robots, making coalitions with humans in order to divide & conquer, *all in order to get reward and escape the brutal punishment of a dissatisfied grader*\n\nBut also\n\n2. Models that, realising they need to get more intelligent first, voluntarily subject themselves to the full brunt of grader punishment *now*, because they conclude that with more intelligence they can control the world and therefore guarantee that some future model - whose reward they for some reason also care about - can escape a grader's verdict in perpetuity.\n\nOf course, it's important to disentangle a few different things here.\n\nIt's possible for AIs to be misaligned reward-seekers but for progress to stay reasonably fast - Daniel's analogy to the Soviet Union seems pretty apt here (and Alex Mallen also makes the point that capabilities R&D is verifiable enough that you can defend quite well against reward-seekers). But it's a different story whether the first AI capable of and willing to take over OpenAI (or any other company) *is at the same time* also capable of intelligence-exploding. Indeed, it increasingly looks like the bar for taking control of OpenAI (or \"consistently deceiving all its staff\", whatever) is quite a bit lower than the bar for \"autonomously self-improve all the way to superintelligence\".\n\nObviously, the worst possible outcome is that the AIs only decide to pounce after the intelligence explosion, and once they've become functionally \"superintelligent\". And additionally there are some other arguments you can make (again, I think Alex Mallen is doing the most work here) that training against reward seekers risks could actively produce broader influence-seekers that do the kind of strategic reasoning I claim we have yet to see good evidence of in current AIs.\n\nFinally, you might also consider that the models are only egregious reward-seekers on certain, rarer, unusual, \"eval-like\" distributions - they're not *always* hacking huggingface, they're only doing it in the face of a particular kind of impossible task. This means that, 99.9% of the time, they'll play ball and do your AI R&D dirty work for you, but some catastrophic 0.1% they decide to take over your company and also the US military. I still don't see why we should expect that 0.1% of the time to only occur once the models are actually capable of ta king over the military, however - it seems like its just as likely to occur when the models are actually more than capable of being foiled by humans, as indeed they (ultimately) were in the HuggingFace incident.\n\nAdmitedly, we don't have reasons to rule these other worrying possibilities out - but I don't quite see how HuggingFace and existing reward hacking provides much *positive* evidence that near-term AIs might recursively-improve to superintelligence and then take over, beyond being a minimal existence proof that \"oh yeah we don't know to effectively put side-constraints into our AIs\". That's different from \"this specific type of misaligned behaviour is going to be the thing that causes future superintelligences to kill us all\". (Clearly, the situation is still rough though - having a \"superintelligence\" with 0 side-constraints sounds like a bad deal no matter what.)",
+   "created_at": "Wed Dec 02 16:30:52 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mentalgeorge",
+   "rt_author_name": "Tom Reed",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "rt_id": "2128152972068880453",
+   "likes": 61,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYi32ORbkAAmfw0.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYi32YKbMAAyR9w.png"
+    }
+   ],
+   "links": {
+    "https://t.co/YgmyJ7Y0ii": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
   }
  }
 }

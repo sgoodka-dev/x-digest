@@ -6372,6 +6372,132 @@
     "created_at": "Tue Dec 01 03:52:06 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128287651950133732": {
+   "id": "2128287651950133732",
+   "url": "https://x.com/DaveRBanerjee/status/2128287651950133732",
+   "text": "I guess the main downside is that this makes it easier for China to distill SOTA models, thereby reducing the US lead. Are there other downsides?\n\nTBC, I think Dwarkesh's proposal is interesting and worth exploring",
+   "created_at": "Thu Dec 03 00:38:12 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128219050711134683",
+    "author_name": "Dwarkesh Patel",
+    "links": {
+     "https://t.co/nWXJG5pGgU": "http://dwarkesh.com/no-internal-external-gap",
+     "https://t.co/PtGqjSkNus": ""
+    },
+    "author": "dwarkesh_sp",
+    "text": "Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttps://t.co/nWXJG5pGgU"
+   },
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128286543907377275": {
+   "id": "2128286543907377275",
+   "url": "https://x.com/DaveRBanerjee/status/2128286543907377275",
+   "text": "I continue to feel surprised that pacing the frontier has so rapidly entered the Overton window\n\nI think the main reason I didn't really spend much time pre-summer 2026 thinking about pacing is that I simply thought it was impossible (<5% of happening)\n\nSo almost all my thinking about how to prevent AI loss of control or AI-driven extreme power concentration  was premised on the idea that slowing down was out of the picture, and that we'd have to muddle our ways through the singularity via incrementalist solutions\n\nI'm glad I was so wrong!\n\nThe big update that's most relevant for my work is that I probably shouldn't be spending much time thinking about incrementalist policy solutions for reducing extreme power concentration\n\nIt's best to go straight for the neck and focus on the most ambitious crazy ideas\n\nOnce society stares superintelligence in the eyes, those ambitious crazy ideas will start to sound like the sanest possible idea",
+   "created_at": "Thu Dec 03 00:33:48 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127644556443222242",
+    "author_name": "Tom Bibby",
+    "links": {
+     "https://t.co/m5xEozMWsH": ""
+    },
+    "author": "tombibbys",
+    "text": "Eliezer Yudkowsky says he's more optimistic than he was 5 years ago.\n\n\"I wrongly and foolishly believed [...] that when this issue came to the politicians and the truck drivers and the school teachers and the many ordinary people of the world, probably they would be less smart than the Silicon Valley venture capitalists and sage effective altruist institutions who had been screwing everything up until that point.\"\n\n\"The politicians are being more sensible. The people on the street are being more sensible  They are showing a great ability to see what is right in front of their faces.\"\n\n\"They've shown me up.\""
+   },
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128272221697376690": {
+   "id": "2128272221697376690",
+   "url": "https://x.com/DaveRBanerjee/status/2128272221697376690",
+   "text": "You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!",
+   "created_at": "Wed Dec 02 23:36:53 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "howardlutnick",
+   "rt_author_name": "Howard Lutnick",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1896561637378658305/nMYi5wIf_normal.jpg",
+   "rt_id": "2128254757085057301",
+   "likes": 6406,
+   "retweets": 897,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
+  },
+  "2128244826235674746": {
+   "id": "2128244826235674746",
+   "url": "https://x.com/DaveRBanerjee/status/2128244826235674746",
+   "text": "BREAKING: The Department of Justice is subpoenaing Nvidia in a potential criminal investigation into the illegal smuggling of advanced American AI chips to China.\n\nFox News has learned the federal subpoenas are tied to Megaspeed, a Singapore-based Nvidia cloud partner formerly led by Alice Huang, a woman suspected by U.S. officials of spying for China.\n\nProsecutors are treating Nvidia as a witness as they examine alleged criminal violations of U.S. export control laws. The move comes one day after Nvidia CEO Jensen Huang faced nearly 12 hours of closed-door questioning on Capitol Hill over his ties to Alice Huang. | @FaulknerFocus",
+   "created_at": "Wed Dec 02 21:48:02 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "FoxNews",
+   "rt_author_name": "Fox News",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2120844198169468928/DnQeiYmh_normal.jpg",
+   "rt_id": "2128175370255859823",
+   "likes": 2436,
+   "retweets": 705,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128171003238899712/img/em4QEaHX02DSdWCd.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ullGEweZcq": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T07:46:03.445958+00:00",
+   "enriched": 3
   }
  }
 }
