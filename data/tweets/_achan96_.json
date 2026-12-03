@@ -4962,6 +4962,101 @@
    "quoted": null,
    "fetched_at": "2026-12-03T07:46:03.445958+00:00",
    "enriched": 3
+  },
+  "2128411910986994037": {
+   "id": "2128411910986994037",
+   "url": "https://x.com/_achan96_/status/2128411910986994037",
+   "text": "@GuiveAssadi I guess I would group your 1 and 2 under my 1\n\nThe distinction is between actions that have a direct and indirect impact, and maybe you're quibbling with where I'm drawing the line?\n\nOn cyber specifically, hacking into things feels more direct, whereas discovering novel mathematical results that then undermine crypto systems seems more indirect\n\nMaybe a clearer hypothetical example is, AIs going out and convincing people by conversation vs AIs discovering some compound you can spray into someone's nose to make them more susceptible to other people's beliefs",
+   "created_at": "Thu Dec 03 08:51:58 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "GuiveAssadi",
+   "reply_to_id": "2128408755574558743",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "enriched": 3
+  },
+  "2128400241137537322": {
+   "id": "2128400241137537322",
+   "url": "https://x.com/_achan96_/status/2128400241137537322",
+   "text": "To practice incident investigation in a low-stakes setting, we (I, @KaivuHariharan, and @uzpg_ at @METR_Evals) investigated some of our own runs where agents did things we hadn’t intended.\n\nHere are our main takeaways: https://t.co/P4msCaXvgY",
+   "created_at": "Thu Dec 03 08:05:35 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lenishor",
+   "rt_author_name": "leni",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1933282580217925632/DYowhl6t_normal.jpg",
+   "rt_id": "2127902585579565373",
+   "likes": 126,
+   "retweets": 18,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYfTRU5bIAASYBR.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYfTRU5bIAASYBR.png"
+    }
+   ],
+   "links": {
+    "https://t.co/P4msCaXvgY": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "enriched": 3
+  },
+  "2128400006327706065": {
+   "id": "2128400006327706065",
+   "url": "https://x.com/_achan96_/status/2128400006327706065",
+   "text": "There are two ways AI can impact the world\n\n1. AI directly acts in the world\n\n2. AI develops science and tech that affect the world\n\nIs the recent cryptography stuff the first big example of 2?",
+   "created_at": "Thu Dec 03 08:04:39 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128328091781226844",
+    "author_name": "Anthropic",
+    "links": {
+     "https://t.co/9khmzkyFmr": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    "author": "AnthropicAI",
+    "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\n\nhttps://t.co/9khmzkyFmr"
+   },
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "enriched": 3
   }
  }
 }

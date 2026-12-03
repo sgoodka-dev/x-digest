@@ -19806,6 +19806,111 @@
    "quoted": null,
    "fetched_at": "2026-12-03T07:46:03.445958+00:00",
    "enriched": 3
+  },
+  "2128480754904506369": {
+   "id": "2128480754904506369",
+   "url": "https://x.com/s8mb/status/2128480754904506369",
+   "text": "One of the greatest human achievements ever, eradicating smallpox, cost *$2 billion*, inflation-adjusted. That’s absolutely insanely cheap! https://t.co/iTijW4LEJ1",
+   "created_at": "Thu Dec 03 13:25:31 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYnh9yTXYAAYtXF.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYnh9yTXYAAYtXF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/iTijW4LEJ1": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128480036042789350",
+    "author_name": "Saloni",
+    "links": {
+     "https://t.co/ihg8uH8JNY": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/"
+    },
+    "author": "salonium",
+    "text": "Big new piece by me!\n\nMost people didn’t believe smallpox could be eradicated until a few years before it happened. \n\nAttempts to eradicate other diseases were costly and less effective than hoped, budgets were tight, the United States wasn’t interested, and the infrastructure needed to reach people in the poorest and most remote places seemed unimaginable.\n\nThey were wrong. It turned out to be technologically easy and financially cheap.\n\nWiping out smallpox cost under two billion dollars in today’s money, roughly the cost of building one large bridge.\n\nBut political and operational hurdles blocked it at every step of the way.\n\nTo almost everyone’s surprise, it really was possible – not just in theory. I’d argue it was the best money ever spent.\n\nThe eradicators innovated continuously, with:\n• Ring vaccination\n• Recruiting children to report people with symptoms\n• National audits to check anything missed\n• Cash bounties to identify the last cases\n\nThis is the story of the most ambitious project in history, and how it succeeded.\nhttps://t.co/ihg8uH8JNY"
+   },
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "enriched": 3
+  },
+  "2128405672668668083": {
+   "id": "2128405672668668083",
+   "url": "https://x.com/s8mb/status/2128405672668668083",
+   "text": "@7af10f24 @Aria_Babu I do not! I like the ads.",
+   "created_at": "Thu Dec 03 08:27:10 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "7af10f24",
+   "reply_to_id": "2128404866209079806",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "parent": {
+    "id": "2128404866209079806",
+    "author_handle": "7af10f24",
+    "author_name": "Dob Bobalina",
+    "text": "@s8mb @Aria_Babu Tell me you’ve not got YouTube premium without…",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/7af10f24/status/2128404866209079806",
+    "created_at": "Thu Dec 03 08:23:58 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128403716781039974": {
+   "id": "2128403716781039974",
+   "url": "https://x.com/s8mb/status/2128403716781039974",
+   "text": "This is a good, clear summary—with ample data—on the conservatism of contemporary pop culture. \n\nBut I feel similar to this as Chayka's Filterworld, in that both are correct, but the conservatism of tastes began far earlier than algorithms and streaming etc.",
+   "created_at": "Thu Dec 03 08:19:24 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "wdavidmarx",
+   "rt_author_name": "W. David Marx",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1945076051492921345/l3uYkFPp_normal.jpg",
+   "rt_id": "2128380819354075184",
+   "likes": 90,
+   "retweets": 13,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T13:27:00.757353+00:00",
+   "enriched": 3
   }
  }
 }
