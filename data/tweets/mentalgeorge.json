@@ -5559,6 +5559,77 @@
    "quoted": null,
    "fetched_at": "2026-12-03T13:27:00.757353+00:00",
    "enriched": 3
+  },
+  "2128520999213904374": {
+   "id": "2128520999213904374",
+   "url": "https://x.com/mentalgeorge/status/2128520999213904374",
+   "text": "@xave_rg Good point. Quite a high bar - is it even possible in principle? Could we ever do this for testing human alignment",
+   "created_at": "Thu Dec 03 16:05:26 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "xave_rg",
+   "reply_to_id": "2128493076612104423",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "parent": {
+    "id": "2128493076612104423",
+    "author_handle": "xave_rg",
+    "author_name": "xavier roberts-gaal",
+    "text": "mostly, i think this because i expect theory-free predictions of model behavior to generalize poorly under adversarial conditions.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/xave_rg/status/2128493076612104423",
+    "created_at": "Thu Dec 03 14:14:29 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128486499427745983": {
+   "id": "2128486499427745983",
+   "url": "https://x.com/mentalgeorge/status/2128486499427745983",
+   "text": "Here he compares China and the USSR, and accurately predicts the downfall of Gorbachev: https://t.co/xqZ75MFXAA",
+   "created_at": "Thu Dec 03 13:48:21 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "FischerKing64",
+   "rt_author_name": "FischerKing",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1527783259727204352/tvtSB3Fw_normal.jpg",
+   "rt_id": "2128177471841595693",
+   "likes": 612,
+   "retweets": 18,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYjOFenaQAAqEPA.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYjOFenaQAAqEPA.png"
+    }
+   ],
+   "links": {
+    "https://t.co/xqZ75MFXAA": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
   }
  }
 }

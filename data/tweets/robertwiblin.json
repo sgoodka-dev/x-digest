@@ -16574,6 +16574,92 @@
    "quoted": null,
    "fetched_at": "2026-12-03T13:27:00.757353+00:00",
    "enriched": 3
+  },
+  "2128529430695850023": {
+   "id": "2128529430695850023",
+   "url": "https://x.com/robertwiblin/status/2128529430695850023",
+   "text": "What loss of control of frontier AI and 'gain of function' research on respiratory viruses have in common:\n\n1. They copy themselves, so the harm isn't capped by what you build\n\n2. They can spread invisibly before anyone notices\n\n3. Exponential growth outruns human reaction times\n\n4. If the experiment escapes the lab you can't necessarily contain the release\n\n5. They adapt to countermeasures (evolving immunity for one, intelligent adaptation in the other)\n\n6. The worst cases are rare, extreme, and unfamiliar\n\nAlso:\n\n7. Often you can't tell how dangerous the thing is before making it\n\n8. The benefits of the research are disproportionately received by the researchers (e.g. equity, Nobel Prizes, prestige) while the downside risk is borne by absolutely everyone\n\n9. Those researchers argue \"we have to build it to defend against it\"",
+   "created_at": "Thu Dec 03 16:38:57 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 15,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
+  },
+  "2128502649402077348": {
+   "id": "2128502649402077348",
+   "url": "https://x.com/robertwiblin/status/2128502649402077348",
+   "text": "Too dangerous for the public, then too dangerous for RSI\n\n\"It’s like saying your pit bull is too dangerous to bring along to the park, so you’re leaving it home alone with your baby.\" https://t.co/VRuldK8PiW",
+   "created_at": "Thu Dec 03 14:52:31 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dwarkesh_sp",
+   "rt_author_name": "Dwarkesh Patel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "rt_id": "2128239599462043966",
+   "likes": 1001,
+   "retweets": 79,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYkGbUMbgAAat21.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYkGbUMbgAAat21.png"
+    }
+   ],
+   "links": {
+    "https://t.co/VRuldK8PiW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
+  },
+  "2128502209205674445": {
+   "id": "2128502209205674445",
+   "url": "https://x.com/robertwiblin/status/2128502209205674445",
+   "text": "People sometimes argue for developing AI quickly and accepting more risk of disaster because the benefits will be so big.\n\nBut that doesn't follow.\n\nThe more AI would improve life, the more we gain by getting there sooner - and the more we give up if we die and never arrive at all.\n\nSo bigger gains from AI show up in both the benefit column and the cost column.\n\nTo a first approximation - assuming AI done well would improve people's lives many-fold, and is worth developing at all - the size of the upside cancels out and has no effect on how much risk it's worth taking to achieve the benefits sooner.\n\nIf you exclusively count people alive today, what mainly decides it is how much safer an extra year of care makes us, versus how many of them die while we wait (a bit under 1% a year).\n\n(That's a pretty extreme assumption - it gives no weight to anyone yet to be born, even indirectly via living people's care for their future children and grandchildren. Give them any weight and the case for patience is much stronger.)",
+   "created_at": "Thu Dec 03 14:50:46 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 23,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
   }
  }
 }

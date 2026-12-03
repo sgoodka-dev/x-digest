@@ -17175,6 +17175,95 @@
    },
    "fetched_at": "2026-12-03T13:27:00.757353+00:00",
    "enriched": 3
+  },
+  "2128521116201124325": {
+   "id": "2128521116201124325",
+   "url": "https://x.com/theobearman/status/2128521116201124325",
+   "text": "Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints\n\n2.74T parameters. 66B active. 1M context.\n\nBeyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.\n\nA New Frontier in Open-Weight Intelligence. Advancing capabilities across software engineering, professional knowledge work, AI self-improvement, chip design, finance, computer use, and creative workflows - from 3D modeling and game development to video production.\n\nFrontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output.\n\nBuilt to tackle your hardest problems - or become the foundation of your own frontier model.\n\nOpen weights to follow. \nIntelligence with Everyone.\n\nAPI: https://t.co/fu4jE9WKza\nM Plan: https://t.co/XfJWSyauda\nMiniMax Code: https://t.co/bNYv1BHoG2\nTech Blog: https://t.co/CuKUZn8hwx",
+   "created_at": "Thu Dec 03 16:05:54 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MiniMax_AI",
+   "rt_author_name": "MiniMax (official)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_normal.jpg",
+   "rt_id": "2128508504067436763",
+   "likes": 4512,
+   "retweets": 480,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYn7NEBXcAAeqyP.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYn7NEIXUAAr0il.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYn7NFdW8AAMm7T.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/fu4jE9WKza": "https://platform.minimax.io/docs/pricing/overview",
+    "https://t.co/XfJWSyauda": "https://www.minimax.io/m-plan",
+    "https://t.co/bNYv1BHoG2": "https://code.minimax.io/about",
+    "https://t.co/CuKUZn8hwx": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "https://t.co/c8zTFLAS8d": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
+  },
+  "2128482099975868889": {
+   "id": "2128482099975868889",
+   "url": "https://x.com/theobearman/status/2128482099975868889",
+   "text": "TIM TETER (NVIDIA GENERAL COUNSEL) TO HFAC/HOUSE CHINA SELECT COMMITTEE: Chinese Military Companies Helped Write U.S. National Security Conditions for H200 Sales to China\n\nhttps://t.co/LdRLi4lkZp https://t.co/iVguhKCZAB",
+   "created_at": "Thu Dec 03 13:30:52 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYnisUlXYAAlzZQ.jpg"
+    },
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYnjL0HXUAAcH3a.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYnisUlXYAAlzZQ.jpg"
+    },
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYnjL0HXUAAcH3a.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/LdRLi4lkZp": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "https://t.co/iVguhKCZAB": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
   }
  }
 }

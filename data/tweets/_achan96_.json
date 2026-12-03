@@ -5057,6 +5057,129 @@
    },
    "fetched_at": "2026-12-03T13:27:00.757353+00:00",
    "enriched": 3
+  },
+  "2128525988703175039": {
+   "id": "2128525988703175039",
+   "url": "https://x.com/_achan96_/status/2128525988703175039",
+   "text": "some tea leaf reading, from someone on the outside:\n\nfirstly, this is not an immediate break - dedicated attackers with access to today's technology and the new algorithmic insights would still not be able to crack encryption conducted with sensible key lengths.  However, infrastructure migration takes time and, combined with the store-now-decrypt-later threat model, this means users must be \"unreasonably\" cautious with chosen safety margins in cryptographic usage. Relatedly, the vagueposting about possible catastrophe is entirely unhelpful and burns future trust for if and when we do actually need to move extremely swiftly\n\nsecondly, there is no inherent reason that post-quantum cryptography is any more secure than the alternatives in a classical world, so it is curious that RSA and elliptic curves are both being talked about. These systems have very different SOTA attack characteristics so my expectation is one or more labs have found different attacks which lower the curve exponent or shrink the sieve constants, either of which take a meaningful chunk out of the safety margin but bring commercial usage much closer to broken than larger-parameter gov use. There is some shared structure (hence why they both fall to Shor's algorithm) but the response to a polynomial-time classical algorithm for period-finding would look a lot different, I think. In particular, this lines up with the acceptable fallbacks listed of 3072-bit RSA or P-384 curves (of course, there are several other options but I think with lower probability)\n\nthirdly, they are worried about potential improvements to the attack(s). This is very reasonable, and we have precedent - the most efficient attacks on the discrete logarithm problem in small-characteristic fields went from subexponential to quasi-polynomial within a year, after decades of stasis. Small cracks now might indicate much bigger problems in future, especially given ongoing improvements in AI cryptanalytic capabilities\n\nfinally, this appears unrelated to the Anthropic results regarding quasi-polynomial quantum attacks on lattice-based cryptosystems and the timing is merely downstream of extremely rapid recent advances in the mathematical capabilities of internal models",
+   "created_at": "Thu Dec 03 16:25:16 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TwmStone",
+   "rt_author_name": "Twm Stone",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2114056946198208512/fuy0Rd0n_normal.jpg",
+   "rt_id": "2128445660928283087",
+   "likes": 6,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "enriched": 3
+  },
+  "2128525755365642377": {
+   "id": "2128525755365642377",
+   "url": "https://x.com/_achan96_/status/2128525755365642377",
+   "text": "from https://t.co/z9jxVqtdPc",
+   "created_at": "Thu Dec 03 16:24:20 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2128525752903807398",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/z9jxVqtdPc": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "parent": {
+    "id": "2128525752903807398",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "if model performance hasn't plateaued and you haven't spent as many tokens as for previous models, I feel like you should just spend more tokens https://t.co/2nMstOf2DJ",
+    "links": {
+     "https://t.co/2nMstOf2DJ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYoKvR4WcAAlaJd.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYoKvR4WcAAlaJd.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2128525752903807398",
+    "created_at": "Thu Dec 03 16:24:20 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128525752903807398": {
+   "id": "2128525752903807398",
+   "url": "https://x.com/_achan96_/status/2128525752903807398",
+   "text": "if model performance hasn't plateaued and you haven't spent as many tokens as for previous models, I feel like you should just spend more tokens https://t.co/2nMstOf2DJ",
+   "created_at": "Thu Dec 03 16:24:20 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYoKvR4WcAAlaJd.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYoKvR4WcAAlaJd.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/2nMstOf2DJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-03T17:18:29.041116+00:00",
+   "thread": [
+    {
+     "id": "2128525755365642377",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "from https://t.co/z9jxVqtdPc",
+     "links": {
+      "https://t.co/z9jxVqtdPc": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2128525755365642377",
+     "created_at": "Thu Dec 03 16:24:20 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
