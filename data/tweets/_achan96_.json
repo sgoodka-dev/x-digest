@@ -5180,6 +5180,131 @@
     }
    ],
    "enriched": 3
+  },
+  "2128800251519869214": {
+   "id": "2128800251519869214",
+   "url": "https://x.com/_achan96_/status/2128800251519869214",
+   "text": "Here we publish our pretty large technical work which might a little dense. \n\nFor a lighter overview of where we want to take RL dynamics, please check this out:\nhttps://t.co/aA84DdCtom",
+   "created_at": "Fri Dec 04 10:35:05 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Teun_vd_Weij",
+   "rt_author_name": "Teun van der Weij",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126202232471207936/7xif1xxc_normal.jpg",
+   "rt_id": "2128800086415032397",
+   "likes": 14,
+   "retweets": 2,
+   "media": [],
+   "links": {
+    "https://t.co/aA84DdCtom": "https://www.apolloresearch.ai/science/toward-a-science-of-rl-dynamics"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
+  },
+  "2128545699126267920": {
+   "id": "2128545699126267920",
+   "url": "https://x.com/_achan96_/status/2128545699126267920",
+   "text": "hop aboard it's time to understand generalization",
+   "created_at": "Thu Dec 03 17:43:35 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 63,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128535986837819866",
+    "author_name": "Apollo Research",
+    "links": {
+     "https://t.co/qA2tQUlWdP": ""
+    },
+    "author": "ApolloResearch",
+    "text": "Reinforcement Learning shapes AIs, but we do not know how.\n\nIn our new paper with researchers from @openai, @anthropic, and @redwood_ai, we study RL dynamics: how behaviors and cognitive patterns change during RL. https://t.co/qA2tQUlWdP"
+   },
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
+  },
+  "2128545036170068427": {
+   "id": "2128545036170068427",
+   "url": "https://x.com/_achan96_/status/2128545036170068427",
+   "text": "New AI Safety paper with a very simple message: \n\nMONITORABILITY IS TRAINABLE! \n\nWith @timbbakker, @ChrLouizos, and @DavidSKrueger\n\nWe propose a post-training stage that rewards CoTs for being informative—in the mutual information sense—about the model’s own output, and show that this significantly improves CoT monitorability across various models without any need for behavioral labels or monitor feedback.\n\nPaper: https://t.co/9RJDQj28L1\nBlog post: https://t.co/9uOMYd7Eke \n\nTweetprint below.",
+   "created_at": "Thu Dec 03 17:40:57 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "usmananwar391",
+   "rt_author_name": "Usman Anwar",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1465675309378904083/Ozp0TbyJ_normal.jpg",
+   "rt_id": "2128520510749413767",
+   "likes": 271,
+   "retweets": 25,
+   "media": [],
+   "links": {
+    "https://t.co/9RJDQj28L1": "http://arxiv.org/abs/2610.29734",
+    "https://t.co/9uOMYd7Eke": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
+  },
+  "2128545024141033646": {
+   "id": "2128545024141033646",
+   "url": "https://x.com/_achan96_/status/2128545024141033646",
+   "text": "Reinforcement Learning shapes AIs, but we do not know how.\n\nIn our new paper with researchers from @openai, @anthropic, and @redwood_ai, we study RL dynamics: how behaviors and cognitive patterns change during RL. https://t.co/qA2tQUlWdP",
+   "created_at": "Thu Dec 03 17:40:54 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ApolloResearch",
+   "rt_author_name": "Apollo Research",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1663548513148633088/VbohMMpy_normal.jpg",
+   "rt_id": "2128535986837819866",
+   "likes": 636,
+   "retweets": 74,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYoTQr3WYAAPQwv.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYoTQr3WYAAPQwv.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qA2tQUlWdP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
   }
  }
 }

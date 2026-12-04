@@ -3934,6 +3934,39 @@
     "created_at": "Sun Nov 29 20:12:03 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128735854990336284": {
+   "id": "2128735854990336284",
+   "url": "https://x.com/nabeelqu/status/2128735854990336284",
+   "text": "🧙🏼 New paper! A lot of AI safety and governance debates still lean on a pre-LLM ontology that sometimes conceptualizes AI as an alien creature or a unitary rational agent. This frame often smuggles in fatalistic assumptions and implicit beliefs that I question throughout the paper.\n\nThis paper is a sort of compression of my thoughts on a number of ideas relevant to AGI safety and governance. Rather than a separate species to compete with, I think it’s more useful to think of intelligence as a resource to be harnessed, bounded, and steered.\n\nI build on K. Eric Drexler’s ‘Reframing Superintelligence’ (and his work with Mark S. Miller on agoric systems) plus institutional economics, cognitive science, cybernetics, and modular engineering to argue the following:\n\n1. Singletons aren’t inevitable, and we can learn a lot from how we govern other types of superintelligent systems such as markets and firms.\n\n2. Instrumental convergence is better understood as a principal-agent and harness-design problem.\n\n3. We should take the \"self\" out of recursive self-improvement: automating execution isn’t the same as closing the loop or surrendering human guidance.\n\n4. Safety is better approached through iterative systems engineering than ‘solving alignment’.\n\nI expect a lot of disagreements and welcome pushback/critiques from across the ideological aisle; this is still a working paper and I hope to update it further over time!\n\nhttps://t.co/TykkTVLygr (ArXiv version coming soon)",
+   "created_at": "Fri Dec 04 06:19:12 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2128696808314405271",
+   "likes": 744,
+   "retweets": 136,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYqli6PXcAAut9t.png"
+    }
+   ],
+   "links": {
+    "https://t.co/TykkTVLygr": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf",
+    "https://t.co/OUqYyMleEJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
   }
  }
 }

@@ -6562,6 +6562,31 @@
    },
    "fetched_at": "2026-12-03T17:18:29.041116+00:00",
    "enriched": 3
+  },
+  "2128589169903407516": {
+   "id": "2128589169903407516",
+   "url": "https://x.com/DaveRBanerjee/status/2128589169903407516",
+   "text": "I've lengthened my timelines over the past few weeks due to:\n\n1. Realising how much noise there is in the \"2x faster AECI progress\" claim\n\nThe estimate is hugely noisey, so it is a smaller update.\n\nMETR said \"anything from 1.3x to 3x\". The lower end of that is a priori much more plausible.\n\nAnd probably the true uncertainty interval is wider still\n\n 2. OAI not seeing accelerated AI progress. Again, this makes \"1.3x\" more likely than \"3x\"\n\n3. OAI also saw accelerated pre-training algorithmic progress but didn't think it was due to AI uplift. So maybe's Anthropic's acceleration isn't either\n\n4. Karthik's argument that 10x speedup implies Anthropic would rather fire 98% of capabilities staff than lose internally deployed AI.\n\nThanks to @karthiktadepall and @JakeMendel99 for prompting this",
+   "created_at": "Thu Dec 03 20:36:20 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TomDavidsonX",
+   "rt_author_name": "Tom Davidson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902304373084188674/2ET1vJg3_normal.jpg",
+   "rt_id": "2128550093699838080",
+   "likes": 324,
+   "retweets": 28,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
   }
  }
 }

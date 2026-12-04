@@ -7735,6 +7735,207 @@
    "quoted": null,
    "fetched_at": "2026-12-03T17:18:29.041116+00:00",
    "enriched": 3
+  },
+  "2128660688801288694": {
+   "id": "2128660688801288694",
+   "url": "https://x.com/NateWitkin/status/2128660688801288694",
+   "text": "1/ Can AI do machine learning research? It's one of the most important open questions in AI.\n\nWe built FantasticML to find out: 48 open research problems at today's ML frontier, across 7 areas, from language models to robotics to AI for science. 🧵 https://t.co/Uy4lpb5R57",
+   "created_at": "Fri Dec 04 01:20:31 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dawnsongtweets",
+   "rt_author_name": "Dawn Song",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2006976747/song-mac-small_normal.jpg",
+   "rt_id": "2128598677832998949",
+   "likes": 188,
+   "retweets": 53,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpMm8WbYAAA8Oh.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpMm8WbYAAA8Oh.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Uy4lpb5R57": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "thread": [
+    {
+     "id": "2128598680681029849",
+     "author_handle": "dawnsongtweets",
+     "author_name": "Dawn Song",
+     "text": "2/ In FantasticML, we selected problems that are among the most important ones researchers are working on right now. Each was built with at least two domain experts, who set it up so AI's solutions are judged the way experts in that field would judge them. https://t.co/9YyNay2rBJ",
+     "links": {
+      "https://t.co/9YyNay2rBJ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYpMtlwa4AADJ-4.jpg"
+      }
+     ],
+     "url": "https://x.com/dawnsongtweets/status/2128598680681029849",
+     "created_at": "Thu Dec 03 21:14:07 +0000 2026"
+    },
+    {
+     "id": "2128598682354520244",
+     "author_handle": "dawnsongtweets",
+     "author_name": "Dawn Song",
+     "text": "3/ What really sets FantasticML apart is its quality. Experts held every task to six principles: an important question, the field's best methods reproduced, tests at scale, gains that generalize, scoring data kept from the agent, and a scorer that resists cheating. https://t.co/EjzEh1QPcn",
+     "links": {
+      "https://t.co/EjzEh1QPcn": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYpM1X-aUAA8dW9.jpg"
+      }
+     ],
+     "url": "https://x.com/dawnsongtweets/status/2128598682354520244",
+     "created_at": "Thu Dec 03 21:14:07 +0000 2026"
+    },
+    {
+     "id": "2128598684862689674",
+     "author_handle": "dawnsongtweets",
+     "author_name": "Dawn Song",
+     "text": "4/ What we found: on 45 of 48 problems, at least one of 7 frontier AI agents beat the best published method. Most wins remix known techniques, but in some cases agents found genuinely new ones. Every problem still has lots of room to improve. https://t.co/KWpoopIv5l",
+     "links": {
+      "https://t.co/KWpoopIv5l": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYpM7NgbwAAh2dg.jpg"
+      }
+     ],
+     "url": "https://x.com/dawnsongtweets/status/2128598684862689674",
+     "created_at": "Thu Dec 03 21:14:08 +0000 2026"
+    },
+    {
+     "id": "2128598687677112525",
+     "author_handle": "dawnsongtweets",
+     "author_name": "Dawn Song",
+     "text": "5/ And some wins are genuinely new ideas. On how a language model's layers should share information, one agent first probed what each layer retains, then designed its wiring around what it found. The task's human expert judge was impressed at its insights. https://t.co/w89IXHWq9l",
+     "links": {
+      "https://t.co/w89IXHWq9l": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYpNAQIaQAA7Odf.jpg"
+      }
+     ],
+     "url": "https://x.com/dawnsongtweets/status/2128598687677112525",
+     "created_at": "Thu Dec 03 21:14:09 +0000 2026"
+    },
+    {
+     "id": "2128598690080469138",
+     "author_handle": "dawnsongtweets",
+     "author_name": "Dawn Song",
+     "text": "6/ Huge thanks to @Lyubh22 and all our co-authors. FantasticML stays open, and we'll keep tracking progress on each problem.\n\nSite: https://t.co/goZRYH6Khg\nPaper: https://t.co/WIpHDoLaKD\nCode: https://t.co/v2OpICqd9u",
+     "links": {
+      "https://t.co/goZRYH6Khg": "https://fantastic-ml.com",
+      "https://t.co/WIpHDoLaKD": "https://arxiv.org/abs/2612.03329",
+      "https://t.co/v2OpICqd9u": "https://github.com/imbernoulli/fantastic-ml"
+     },
+     "media": [],
+     "url": "https://x.com/dawnsongtweets/status/2128598690080469138",
+     "created_at": "Thu Dec 03 21:14:09 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2128659799479025840": {
+   "id": "2128659799479025840",
+   "url": "https://x.com/NateWitkin/status/2128659799479025840",
+   "text": "@nxthompson @LilaShroff Could get even wilder!\n\nhttps://t.co/UEhQ7sJHq8",
+   "created_at": "Fri Dec 04 01:16:59 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "nxthompson",
+   "reply_to_id": "2128594382966128865",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/UEhQ7sJHq8": "https://x.com/NateWitkin/status/2128184795985260589?a=h9GwnMLPnhcc5HfLC9k&s=20"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128184795985260589",
+    "author_name": "Nathan Witkin",
+    "links": {},
+    "author": "NateWitkin",
+    "text": "This is a great article!\n\nIt is a very real possibility that the next decade sees the rise of a whole new parallel economy of fake companies with real employees inside real RL environment companies. This could get really weird, and even at a small scale, will be fertile ground for artistic exploration.\n\nWhere things will get really interesting is when we start to build high fidelity RL environments of RL environment companies, requiring the construction of fake companies within fake companies that may very well still have real employees.\n\nImagine: someone who is a real first-order employee of a real first-order RL environment company, as well as a fake second-order employee of a fake second-order RL environment company, who employs a fake, third-order insurance claims investigator working at a fake third-order insurance company, who is himself a real former insurance claims investigator fake-employed by the second order RL environment company, but real-employed by its first-order counterpart. Fascinating!"
+   },
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "parent": {
+    "id": "2128594382966128865",
+    "author_handle": "nxthompson",
+    "author_name": "nxthompson",
+    "text": "Wild. AI companies are so desperate for new data that they are building fake companies to train on. From @LilaShroff. https://t.co/0F1hdrIZmO https://t.co/Eg4t27W5uP",
+    "links": {
+     "https://t.co/0F1hdrIZmO": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/?utm_source=twitter&utm_campaign=ntatl&utm_medium=social",
+     "https://t.co/Eg4t27W5uP": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYpJT6YWoAA0vOV.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYpJT6YWoAA0vOV.jpg"
+     }
+    ],
+    "url": "https://x.com/nxthompson/status/2128594382966128865",
+    "created_at": "Thu Dec 03 20:57:02 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128552521967050770": {
+   "id": "2128552521967050770",
+   "url": "https://x.com/NateWitkin/status/2128552521967050770",
+   "text": "It may be time to give up on the idea of the internet as a growing landscape of content and treat it as a living adversarial monstrosity that should not be traveled by humans on foot. It's time to build slop free zones, memetic filters and epistemological firewalls",
+   "created_at": "Thu Dec 03 18:10:42 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Plinz",
+   "rt_author_name": "Joscha Bach",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1924626291078389760/CXMHFvej_normal.jpg",
+   "rt_id": "2128347103873396975",
+   "likes": 2929,
+   "retweets": 299,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
   }
  }
 }

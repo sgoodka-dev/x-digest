@@ -7766,6 +7766,112 @@
    },
    "fetched_at": "2026-12-03T17:18:29.041116+00:00",
    "enriched": 3
+  },
+  "2128803875742494742": {
+   "id": "2128803875742494742",
+   "url": "https://x.com/dwarkesh_sp/status/2128803875742494742",
+   "text": "A common view of AI mathematics is that the LLM generates millions of candidate ideas and then checks them with Lean to try and luck into a correct proof. As far as I can tell, this view is just plain wrong. https://t.co/yqVSZ2yjye",
+   "created_at": "Fri Dec 04 10:49:29 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sjgoedecke",
+   "rt_author_name": "Sean Goedecke",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1866003359989436416/nCp1Mb0v_normal.jpg",
+   "rt_id": "2128701543713034561",
+   "likes": 445,
+   "retweets": 32,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYqqxWwWMAAJEj6.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYqqxf-XwAAzFzY.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYqqxWwWMAAJEj6.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYqqxf-XwAAzFzY.png"
+    }
+   ],
+   "links": {
+    "https://t.co/yqVSZ2yjye": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
+  },
+  "2128802695796740253": {
+   "id": "2128802695796740253",
+   "url": "https://x.com/dwarkesh_sp/status/2128802695796740253",
+   "text": "To predict the future of AI, listen to Carl Shulman interviews from 3 years ago.\n\nhttps://t.co/5PeaD658on",
+   "created_at": "Fri Dec 04 10:44:48 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ben_j_todd",
+   "rt_author_name": "Benjamin Todd",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2040061061106212864/pVZPxNCv_normal.jpg",
+   "rt_id": "2128726072586035444",
+   "likes": 65,
+   "retweets": 4,
+   "media": [],
+   "links": {
+    "https://t.co/5PeaD658on": "https://www.dwarkesh.com/p/carl-shulman"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "enriched": 3
+  },
+  "2128608316742107488": {
+   "id": "2128608316742107488",
+   "url": "https://x.com/dwarkesh_sp/status/2128608316742107488",
+   "text": "@ClementDelangue 🙏",
+   "created_at": "Thu Dec 03 21:52:24 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "ClementDelangue",
+   "reply_to_id": "2128607989242470803",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "parent": {
+    "id": "2128607989242470803",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "100% agree with @dwarkesh_sp's concern here! Asymmetry of power, capabilities and wealth is the biggest risk in AI",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ClementDelangue/status/2128607989242470803",
+    "created_at": "Thu Dec 03 21:51:06 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

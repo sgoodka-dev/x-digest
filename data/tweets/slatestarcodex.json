@@ -4131,6 +4131,87 @@
     "created_at": "Wed Dec 02 03:17:45 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128630366974124416": {
+   "id": "2128630366974124416",
+   "url": "https://x.com/slatestarcodex/status/2128630366974124416",
+   "text": "@realLPBeria Disappointing that my exhortations against illiberal mobocracy have lost me the \"people named Woke Beria\" contingent.",
+   "created_at": "Thu Dec 03 23:20:02 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "realLPBeria",
+   "reply_to_id": "2128603337646076054",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 216,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "parent": {
+    "id": "2128603337646076054",
+    "author_handle": "realLPBeria",
+    "author_name": "Woke Beria 🇬🇪",
+    "text": "Scott Alexander’s horrific new essay shows why it’s terrible for AI safety people to move to the Bay Area. Moving there *will corrupt you*.\n\nAn antebellum abolitionist who moves to Charleston will be tempted to decide that their new slaveowning friends can’t be *that* bad! https://t.co/zkKOUSvTSn",
+    "links": {
+     "https://t.co/zkKOUSvTSn": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYpQ4Twa8AA430Q.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYpQ4Twa8AA430Q.jpg"
+     }
+    ],
+    "url": "https://x.com/realLPBeria/status/2128603337646076054",
+    "created_at": "Thu Dec 03 21:32:37 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128613015465673013": {
+   "id": "2128613015465673013",
+   "url": "https://x.com/slatestarcodex/status/2128613015465673013",
+   "text": "@TheStalwart I'm confused - isn't Ezra talking about the safetyists? Are you accusing the safetyists of being Trump supporters who are mad that liberals made the best model?",
+   "created_at": "Thu Dec 03 22:11:05 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "TheStalwart",
+   "reply_to_id": "2128598164886127075",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 46,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T15:01:15.179905+00:00",
+   "parent": {
+    "id": "2128598164886127075",
+    "author_handle": "TheStalwart",
+    "author_name": "Joe Weisenthal",
+    "text": "There are many flavors of Anthropic hate. Much of it is VCs salty they missed out, and that their portcos have to pay the Ant Tax to use Claude. \n\nBut the real source of fury is that a lib lab made the best AI model, making tech execs look like dummies for going All-In on Trump.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TheStalwart/status/2128598164886127075",
+    "created_at": "Thu Dec 03 21:12:04 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
