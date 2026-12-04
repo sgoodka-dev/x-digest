@@ -3314,6 +3314,52 @@
     "created_at": "Sun Nov 29 22:33:54 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128941464667259111": {
+   "id": "2128941464667259111",
+   "url": "https://x.com/jasminewsun/status/2128941464667259111",
+   "text": "@kvablack kevin substack era??",
+   "created_at": "Fri Dec 04 19:56:13 +0000 2026",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": true,
+   "reply_to": "kvablack",
+   "reply_to_id": "2128919996499972173",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128919996499972173",
+    "author_handle": "kvablack",
+    "author_name": "Kevin Black",
+    "text": "Uncharacteristically, I felt compelled to throw my hat in the ring vis-à-vis the current hype cycle -- \"agentic robotics\" -- so I wrote up my thoughts here: https://t.co/6Kh6ytl9Oj",
+    "links": {
+     "https://t.co/6Kh6ytl9Oj": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtw1hfaUAAzZao.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtw1hfaUAAzZao.jpg"
+     }
+    ],
+    "url": "https://x.com/kvablack/status/2128919996499972173",
+    "created_at": "Fri Dec 04 18:30:55 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

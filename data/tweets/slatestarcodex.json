@@ -4282,6 +4282,51 @@
     "created_at": "Fri Dec 04 06:28:19 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128965539993411869": {
+   "id": "2128965539993411869",
+   "url": "https://x.com/slatestarcodex/status/2128965539993411869",
+   "text": "@realLPBeria We seem to have gotten our metaphors crossed. In this particular tweet (and the post you criticized), I was comparing the AI safety movement to the woke movement - they have a good cause, but they're starting to make illiberal-sounding arguments for it (replacing reason with a 'read the room' style appeal to a consensus of right-thinking people). \n\nI don't think Anthropic is being \"illiberal\" - even if we grant the entire argument that they're bad, the badness seems orthogonal to liberalism. It's not \"illiberal\" for fossil fuel companies to pollute even if you take a maximal view of global warming - the adjectives would be \"catastrophic\" or \"deadly\".\n\nI think to avoid accusations of inconsistency, I just need to call out bad arguments from Anthropic when I hear them, which I think I try to do (see eg https://t.co/wfD8YMkc4w ) I have also protested outside Anthropic headquarters twice (I missed the most recent protest due to other commitments).\n\nWhere I think I depart from you, aside from https://t.co/lkvUchrv0y which you've probably read, is that I don't think trying to load Anthropic with as much negative valence as possible solves anything. Donald Trump is also terrible on AI and making everything worse, but the safety community doesn't waste all its energy hating him, and sometimes it even tries to build bridges with him in the hopes that maybe we can make him 10% less bad. I think this is the right approach to take to Anthropic too. I don't think of any human as my main enemy - the enemy is the race dynamics (Moloch) that we're all caught in and disagreeing about the best way to navigate.",
+   "created_at": "Fri Dec 04 21:31:53 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "realLPBeria",
+   "reply_to_id": "2128934611862618386",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/wfD8YMkc4w": "https://x.com/slatestarcodex/status/2127450547443937347",
+    "https://t.co/lkvUchrv0y": "https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127450547443937347",
+    "author_name": "Scott Alexander",
+    "links": {},
+    "author": "slatestarcodex",
+    "text": "@DarioAmodei Thank you for taking these steps, especially the potentially-extensible waiting period on using new models. \n\nI do think you should be clearer about this section:\n\n>> \"I continue to think that stopping or pausing AI development is both infeasible and undesirable — we must not allow authoritarian states to build AI first.\"\n\nIs this about a unilateral or a multilateral pause? If unilateral, I think you should say so explicitly, lest people interpret you as trying to prevent multilateral negotiations. If multilateral, then I think you should explain your opposition in more detail, since then the argument that \"we must not allow authoritarian states to build AI first\" seems to no longer apply."
+   },
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128934611862618386",
+    "author_handle": "realLPBeria",
+    "author_name": "Woke Beria 🇬🇪",
+    "text": "@slatestarcodex Like, I can't imagine you writing an article with the same indignant tone defending social justice activists from the hostility of normie Americans, and arguing that *most* people who dislike Tumblr feminists are just dumb misogynists whose views shouldn't be taken seriously.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/realLPBeria/status/2128934611862618386",
+    "created_at": "Fri Dec 04 19:28:59 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

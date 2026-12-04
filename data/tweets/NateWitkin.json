@@ -8157,6 +8157,251 @@
    "quoted": null,
    "fetched_at": "2026-12-04T19:43:21.330148+00:00",
    "enriched": 3
+  },
+  "2128960067986923866": {
+   "id": "2128960067986923866",
+   "url": "https://x.com/NateWitkin/status/2128960067986923866",
+   "text": "Man, i’m getting tired of: the line is this steep so we are definitely getting superintelligence next year. \n\nAt a fundamental level, we do not understand what these scores correspond to in advance. It’s not like there’s some foreseeable line of pretraining loss or Epoch Capabilities Index that when reached means the model can do full recursive self improvement. Real RSI will require the AI to do a bunch of things that have never been done, so there will never be a suite of benchmarks we could make  and know how to grade that will capture in advance all the capabilities needed to do full RSI.",
+   "created_at": "Fri Dec 04 21:10:09 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GarrisonLovely",
+   "rt_author_name": "Garrison Lovely",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1824166072620032001/Si-LBcmO_normal.jpg",
+   "rt_id": "2128956688040661389",
+   "likes": 48,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
+  },
+  "2128958769266880609": {
+   "id": "2128958769266880609",
+   "url": "https://x.com/NateWitkin/status/2128958769266880609",
+   "text": "We sampled and scanned 4.7k opinions from 2026 with Pangram 4.1. AI-assisted writing appears at every court level we studied except SCOTUS (95% CI):\n\n• Federal courts of appeals: 1.95% (0.9–3.0%)\n• Federal district courts: 2.02% (0.9–3.1%)\n• State supreme courts: 3.22% (2.0–4.4%)\n• State courts of appeals: 1.22% (0.4–2.0%)\n\nIs Pangram flagging how judges naturally write? Probably not. Scanning 451 pre-2023 opinions from the same pool of flagged judges gives 0 positives.\n\n2/8",
+   "created_at": "Fri Dec 04 21:04:59 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pattpatt_liu",
+   "rt_author_name": "Patty Liu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2075268544237887488/R8X6i-WV_normal.jpg",
+   "rt_id": "2128578812636250199",
+   "likes": 186,
+   "retweets": 31,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128570697274273792/img/3Iot2Wv_I8VVCqhV.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/H9G2UXtOxs": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
+  },
+  "2128951526475600223": {
+   "id": "2128951526475600223",
+   "url": "https://x.com/NateWitkin/status/2128951526475600223",
+   "text": "I've been skeptical of claims of LLM introspection, especially the concept injection paradigm, for a while, but finally got around to really poking around with a range of models. Lots of thoughts here: https://t.co/9n9N10jX0c. A couple of takeaways:🧵",
+   "created_at": "Fri Dec 04 20:36:12 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dcshiller",
+   "rt_author_name": "Derek Shiller",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902066191931199488/IYajhxwG_normal.jpg",
+   "rt_id": "2128844930608968070",
+   "likes": 107,
+   "retweets": 20,
+   "media": [],
+   "links": {
+    "https://t.co/9n9N10jX0c": "https://blog.eleosai.org/p/llm-introspection-where-are-we-now"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "thread": [
+    {
+     "id": "2128844933415219619",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Introspection results are not robust. It is hard to find evidence of a reliable ability across models. The messiness of the results suggests that there might be other explanations.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844933415219619",
+     "created_at": "Fri Dec 04 13:32:38 +0000 2026"
+    },
+    {
+     "id": "2128844935868858771",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Post-trained models behave very differently from base models. Base models do not reliably detect concept injections -- or they are as likely to report detecting them whether or not any concept has been injected.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844935868858771",
+     "created_at": "Fri Dec 04 13:32:39 +0000 2026"
+    },
+    {
+     "id": "2128844938557460726",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Post-trained models are trained to deny having mental states. These denials come through clearly in what post-trained models say about their ability to detect concept injections.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844938557460726",
+     "created_at": "Fri Dec 04 13:32:40 +0000 2026"
+    },
+    {
+     "id": "2128844940675539075",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "They tend to say the same thing about other mental states. If you ask a model if it is conscious, a base model will say 'yes' (with some frequency); a post-trained model will reliably say 'no'.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844940675539075",
+     "created_at": "Fri Dec 04 13:32:40 +0000 2026"
+    },
+    {
+     "id": "2128844943477416409",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Reports of concept injections (true or false) pattern strikingly like other mental state questions. If you ask a model whether it is conscious, the responses both go to zero with post-training (like concept detection false-positives), but rise when a concept has been injected. https://t.co/WrqiCMHiBk",
+     "links": {
+      "https://t.co/WrqiCMHiBk": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYstDQcWgAECmjY.jpg"
+      }
+     ],
+     "url": "https://x.com/dcshiller/status/2128844943477416409",
+     "created_at": "Fri Dec 04 13:32:41 +0000 2026"
+    },
+    {
+     "id": "2128844947097067573",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "If you take the layers of a post-trained model from before the site of the concept injection, and graft on layers from the base model (which doesn't do well on concept injection tasks), it will still do well. The post-training effect comes largely from what it does pre-injection. https://t.co/11ex0OxlJi",
+     "links": {
+      "https://t.co/11ex0OxlJi": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYstHYnXQAAS_XP.jpg"
+      }
+     ],
+     "url": "https://x.com/dcshiller/status/2128844947097067573",
+     "created_at": "Fri Dec 04 13:32:42 +0000 2026"
+    },
+    {
+     "id": "2128844949638537673",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Others (@agastyasrid, @zjmiller) have explored the potential for concept injections to simply bias answers. This seems like it is a substantial part of the story, and I see little reason to doubt that it greatly distorts results.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844949638537673",
+     "created_at": "Fri Dec 04 13:32:42 +0000 2026"
+    },
+    {
+     "id": "2128844952058871956",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Basically: models are trained to talk about themselves as not having the ability to introspect, which makes them reliably deny detecting concepts. Concept injection disrupts this tendency and makes them generally answer more erratically, producing more true positives.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844952058871956",
+     "created_at": "Fri Dec 04 13:32:43 +0000 2026"
+    },
+    {
+     "id": "2128844955116581121",
+     "author_handle": "dcshiller",
+     "author_name": "Derek Shiller",
+     "text": "Finally, alternative approaches that involve injecting concepts into the conversational past, which might avoid this potential bias, seem not to have a reliable enough effect to conclude anything, and don't clearly distinguish internal access from perceptions of textual features.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dcshiller/status/2128844955116581121",
+     "created_at": "Fri Dec 04 13:32:43 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2128941192570364337": {
+   "id": "2128941192570364337",
+   "url": "https://x.com/NateWitkin/status/2128941192570364337",
+   "text": "@StephenPiment 😎\n\nhttps://t.co/zGjoMsN9QA",
+   "created_at": "Fri Dec 04 19:55:08 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "StephenPiment",
+   "reply_to_id": "2128937205796319433",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/zGjoMsN9QA": "https://x.com/NateWitkin/status/2128927022466662507?a=XM9EMkH-OabaD09i2Cs&s=20"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128927022466662507",
+    "author_name": "Nathan Witkin",
+    "links": {},
+    "author": "NateWitkin",
+    "text": "Part of the reason this is a great quote is that it cuts both ways.\n\nMost accumulated human knowledge concerns things we are still struggling to describe precisely, hence most academic fields being characterized by widespread controversy rather than consensus. There is of course some consensus, but in my experience relatively little compared to disagreement and outright mystery.\n\nTo the extent getting machines to do social science research, or write insightful philosophy or fiction, or even just run B2B SaaS companies, requires describing what is we want them to do as precisely as I believe von Nuemann is imagining here, then we should actually be quite bearish about AI relative to conventional wisdom. \n\nA major crux for more maximalist visions of AI is therefore how good models will get at things we cannot define precisely."
+   },
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128937205796319433",
+    "author_handle": "StephenPiment",
+    "author_name": "Stephen Pimentel",
+    "text": "Do not elide the weight of this “if.” https://t.co/eoddbVCPPj",
+    "links": {
+     "https://t.co/eoddbVCPPj": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtZ6hIWsAApj2f.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtZ6hIWsAApj2f.png"
+     }
+    ],
+    "url": "https://x.com/StephenPiment/status/2128937205796319433",
+    "created_at": "Fri Dec 04 19:39:18 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

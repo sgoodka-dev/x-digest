@@ -2894,6 +2894,142 @@
     }
    ],
    "enriched": 3
+  },
+  "2128973348394922307": {
+   "id": "2128973348394922307",
+   "url": "https://x.com/ohlennart/status/2128973348394922307",
+   "text": "brief interlude for this ongoing moral catastrophe",
+   "created_at": "Fri Dec 04 22:02:55 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128862891700879470",
+    "author_name": "Ezra Klein",
+    "links": {
+     "https://t.co/g6UuhehPIz": ""
+    },
+    "author": "ezraklein",
+    "text": "@Lewis_Bollard on the effects of how factory farms have selectively bred chickens:\n\n“The chickens we eat today grow faster than chickens did back in the 1940s. And not only do they grow faster, but the most valuable parts of the bird, like the breast meat, grow far faster than the rest of the animal. They grow much faster than the legs, for instance, which are nowhere near as valuable.\n\nThat has resulted in birds that are completely unbalanced and that, within their short 7- to 8-week lives, will develop severe leg problems. They’ll develop ailments of old age, like heart attacks, while they’re still 7 weeks old.\n\nThe other thing is that a lot of these birds — because they’re so heavy, because their legs are too weak — will grow lame. They’ll collapse under their own weight. I’ve seen this in broiler chicken barns where these birds can barely make it to the feeder anymore.”"
+   },
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
+  },
+  "2128967803214667922": {
+   "id": "2128967803214667922",
+   "url": "https://x.com/ohlennart/status/2128967803214667922",
+   "text": "@robertwiblin was the committee planning to release the report publicly? releasing doesn't seem smart for the reason Anthropic lists + nat sec. \n\nand keeping it to the committee won't get us a lot?",
+   "created_at": "Fri Dec 04 21:40:53 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2128955890212429842",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128955890212429842",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "The UK House of Commons Business Committee asked for the unredacted METR report.\n\nAnthropic has refused to share anything saying the info is \"highly commercially sensitive\".\n\nRefusing to meet lawmakers in the middle is a great way to get the whole thing subpoenaed by Congressional committees come Jan.",
+    "links": {
+     "https://t.co/tiDHGoahsc": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYuNadFXoAA6UQZ.png"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2128955890212429842",
+    "created_at": "Fri Dec 04 20:53:32 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128955009798971890": {
+   "id": "2128955009798971890",
+   "url": "https://x.com/ohlennart/status/2128955009798971890",
+   "text": "@joel_bkr depends on their definition? the public does not have clarity yet on the role of RL, distillation, etc.",
+   "created_at": "Fri Dec 04 20:50:03 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": true,
+   "reply_to": "joel_bkr",
+   "reply_to_id": "2128912036369408248",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128912036369408248",
+    "author_handle": "joel_bkr",
+    "author_name": "Joel Becker",
+    "text": "an extremely important strategic fact: any AI regulation that defines frontier models as &gt;=1e26 FLOPs would not have had bite on most Anthropic models released this year.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/joel_bkr/status/2128912036369408248",
+    "created_at": "Fri Dec 04 17:59:17 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128943605985489201": {
+   "id": "2128943605985489201",
+   "url": "https://x.com/ohlennart/status/2128943605985489201",
+   "text": "Quotes when I wrote the last time about training compute thresholds:\n- \"developing guidance on compute thresholds is challenging due to limited information of AI companies' internal processes\"\n- \"none have shared detailed information about their training methods or compute allocation\"\n- \"much of our guidance is based on extracting general lessons from limited data.\"\n- \"These questions are difficult to answer from a purely scientific perspective.\"\n- \"we cannot provide conclusive answers to all questions.\"\n- \"Our aim is to provide practical guidance while acknowledging uncertainties in the field.\"\n- \"require technical details that are currently unavailable.\"\n- \"development processes vary across organisations and remain largely proprietary.\"\n- \"Based on limited public information about model development timelines.\"\n- \"No standardised methodology exists for measuring training compute across different architectures and training paradigms.\"\n- \"The relationship between capabilities and systemic risk remains poorly understood.\"",
+   "created_at": "Fri Dec 04 20:04:44 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ohlennart",
+   "rt_author_name": "Lennart Heim",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "rt_id": "2128900243093889281",
+   "likes": 2,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
   }
  }
 }

@@ -11861,6 +11861,152 @@
    },
    "fetched_at": "2026-12-04T19:43:21.330148+00:00",
    "enriched": 3
+  },
+  "2128953007597580449": {
+   "id": "2128953007597580449",
+   "url": "https://x.com/sethlazar/status/2128953007597580449",
+   "text": "Landed in Sydney 🇦🇺🦘 for #NeurIPS2026 (my first time)!\n\nCatch me Tuesday 5-7 pm at my poster on the AI Observatory (#S515), or at the Anthropic social!\n\nStop by and say hi! https://t.co/XY0sgB5rGJ",
+   "created_at": "Fri Dec 04 20:42:05 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ShayneRedford",
+   "rt_author_name": "Shayne Longpre",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2004726388381933569/3u4fRJBU_normal.jpg",
+   "rt_id": "2128941498867794261",
+   "likes": 66,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuE5ZOaEAEhJhf.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuE6G9bAAIgikB.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuE5ZOaEAEhJhf.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuE6G9bAAIgikB.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/XY0sgB5rGJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
+  },
+  "2128949321869775166": {
+   "id": "2128949321869775166",
+   "url": "https://x.com/sethlazar/status/2128949321869775166",
+   "text": "Welcome to Sydney everyone that is visiting for #NeurIPS2026. \n\nPlease remember to apply sunscreen and stay hydrated.\n\nYou do not need to tip in Australia. \n\nTouch some grass at the Royal Botanic Gardens and try to catch a sunset (see pic).\n\nTry to remember that Sydney is not AI, it’s IRL.",
+   "created_at": "Fri Dec 04 20:27:26 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JJ_Hepboin",
+   "rt_author_name": "JJ Hepburn",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1398247907438989313/UwUra7TV_normal.jpg",
+   "rt_id": "2128829529498251413",
+   "likes": 7,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYsfK_ObgAAR0F1.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Y6Zx1aYhUr": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
+  },
+  "2128947852592464069": {
+   "id": "2128947852592464069",
+   "url": "https://x.com/sethlazar/status/2128947852592464069",
+   "text": "@arthur_spirling @birchlse I don't see any argument here that it is in-principle impossible to validate an AI detection system by controlling only inputs and outputs. \n\nIt's a neural network, so a measure of opacity is inherent—this is different from the kind of opacity you get w DNA matching algos (usually a matter of them being proprietary), but there is no reason, in general, to reject a detection/enforcement mechanism just because it's a NN. \n\nOn Riemann: well, I dunno. LLMs generate tokens from a particular distribution, which can be learned well enough to detect that an output is from an LLM. If this is no longer true at some future point, then we should deal with that then. I don't see why we should either aim to accelerate that moment or deprive ourselves of tools that work, when they work.",
+   "created_at": "Fri Dec 04 20:21:36 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "arthur_spirling",
+   "reply_to_id": "2128942894782595288",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128942894782595288",
+    "author_handle": "arthur_spirling",
+    "author_name": "Arthur Spirling",
+    "text": "@sethlazar @birchlse Beyond this, this is different to e.g. detecting speeding or alcohol.  Once you reveal more about how the algorithm works *exactly* (e.g. weights) humans can adjust behavior to work round them.  This is happening rn, and is v different to trying to fool a blood test (2/2)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/arthur_spirling/status/2128942894782595288",
+    "created_at": "Fri Dec 04 20:01:54 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128940629866536975": {
+   "id": "2128940629866536975",
+   "url": "https://x.com/sethlazar/status/2128940629866536975",
+   "text": "@arthur_spirling @birchlse Still tho, validation of DNA matching algos (last I checked! Haven't reviewed the lit for a long time) is not based on knowledge of the features that the models are responding to (not because they're NNs but because they are proprietary), they are functionally opaque in that sense, so it rests on evidence—internal and external—of their accuracy. \n\nI also think that the problem Pangram is working to solve is FAR easier than the problem of matching DNA sequences. \n\nAnd, last, do you think there's anything preventing us from developing the kind of statistical/scientific guarantees for AI-writing detection that would satisfy you? What makes this such a uniquely hard problem? Set Pangram aside; they're just one company—ideally we'll have a pretty decent market of competitors.",
+   "created_at": "Fri Dec 04 19:52:54 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "arthur_spirling",
+   "reply_to_id": "2128938954368094213",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "parent": {
+    "id": "2128938954368094213",
+    "author_handle": "arthur_spirling",
+    "author_name": "Arthur Spirling",
+    "text": "@sethlazar @birchlse I don't think Pangram, in it's current state, has the same scientific literature and legal framework around it as DNA detection, no.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/arthur_spirling/status/2128938954368094213",
+    "created_at": "Fri Dec 04 19:46:15 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

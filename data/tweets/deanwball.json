@@ -17674,6 +17674,41 @@
    "quoted": null,
    "fetched_at": "2026-12-04T15:01:15.179905+00:00",
    "enriched": 3
+  },
+  "2128973311996469688": {
+   "id": "2128973311996469688",
+   "url": "https://x.com/deanwball/status/2128973311996469688",
+   "text": "Really cool to see anthropic do this!",
+   "created_at": "Fri Dec 04 22:02:46 +0000 2026",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 57,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128932614069444731",
+    "author_name": "Anthropic",
+    "links": {
+     "https://t.co/u7jSSrQkbB": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "https://t.co/YSPor3KMnh": ""
+    },
+    "author": "AnthropicAI",
+    "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh"
+   },
+   "fetched_at": "2026-12-04T22:30:38.044689+00:00",
+   "enriched": 3
   }
  }
 }
