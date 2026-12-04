@@ -5305,6 +5305,39 @@
    "quoted": null,
    "fetched_at": "2026-12-04T15:01:15.179905+00:00",
    "enriched": 3
+  },
+  "2128901482737291387": {
+   "id": "2128901482737291387",
+   "url": "https://x.com/_achan96_/status/2128901482737291387",
+   "text": "⚡Today we release PreTrainBench: Can Agents Automate Pre-Training?\n\nWe give agents 16 H100 GPUs, 24 hours, and full freedom over the model size, architecture, data, etc. The goal is to train base models that score well on 22 few-shot benchmarks in language, knowledge, math, and code.\n\nWe have many important findings:\n- Gemini 4 Neon is the best model (35.6%) closely followed by GPT-6.2 Astra (34.7%),\n- perplexity/BPB is not a great predictor of benchmark scores,\n- Fable 5.2 underperforms, scoring at the level of Haiku 5.5 (!).\n\nThis is our third major benchmark, alongside PostTrainBench and InferenceBench, aimed at measuring progress toward recursive self-improvement. Our goal is to provide the public with reliable indicators of RSI, as we believe transparency around RSI is one of the key issues in AI safety.\n\nProject website: https://t.co/sZYHuUnjgE",
+   "created_at": "Fri Dec 04 17:17:21 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "maksym_andr",
+   "rt_author_name": "Maksym Andriushchenko",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2030008541520539648/jYw77mbo_normal.jpg",
+   "rt_id": "2128897445673234587",
+   "likes": 290,
+   "retweets": 30,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtLkUdXcAEj6EE.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/sZYHuUnjgE": "https://pretrainbench.org/",
+    "https://t.co/EDFcKAMIaI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
   }
  }
 }

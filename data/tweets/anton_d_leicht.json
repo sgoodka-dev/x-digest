@@ -3049,6 +3049,80 @@
    },
    "fetched_at": "2026-11-30T19:28:15.144814+00:00",
    "enriched": 3
+  },
+  "2128935943553892601": {
+   "id": "2128935943553892601",
+   "url": "https://x.com/anton_d_leicht/status/2128935943553892601",
+   "text": "@Jess_Riedel this is a really big extra provision! some of the virtue of the original idea is how easy it is to implement - but with that fix, you’re now you’re requiring verification of compute allocations etc after all, at which point you might as well pursue a more sophisticated input-based solution along the lines of @thlarsen after all. \n\nI think gameability and how it trades off against capacity building for enforcement is a huge factor for assessing these proposals - and I do think this is substantially more at risk to either be much harder to implement than expected or to be much less robust than many of the alternatives (eg safety gates or compute inputs or capability thresholds - s eg https://t.co/VlsIgELQVg)",
+   "created_at": "Fri Dec 04 19:34:17 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": true,
+   "reply_to": "Jess_Riedel",
+   "reply_to_id": "2128928325276201153",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/VlsIgELQVg": "https://writing.antonleicht.me/p/pacing"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "parent": {
+    "id": "2128928325276201153",
+    "author_handle": "Jess_Riedel",
+    "author_name": "Jess Riedel",
+    "text": "@anton_d_leicht > Gameable, because you can just release your RSI-capable models at ridiculously low rate limits and extremely high prices while using it at cost internally.\n\nDwarkesh already suggested capping the amount of compute internally at the same (or, plausibly, scaled) amount of compute used externally. There are ways to game this rule too, but all rules can be gamed to some extent and we'd need to actually compare it to the alternative rather than declare it \"gameable\".\n\nhttps://t.co/QeUBVKWjpI",
+    "links": {
+     "https://t.co/QeUBVKWjpI": "https://x.com/dwarkesh_sp/status/2128244977264419098"
+    },
+    "media": [],
+    "url": "https://x.com/Jess_Riedel/status/2128928325276201153",
+    "created_at": "Fri Dec 04 19:04:00 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128913147650077119": {
+   "id": "2128913147650077119",
+   "url": "https://x.com/anton_d_leicht/status/2128913147650077119",
+   "text": "I think this is a decent idea for an ad hoc voluntary commitment. But it strikes me as a fairly janky and ineffective approach for public policy: the pacing part is shaky, plus there’s a misuse problem, a China problem, and no strong political constituency.\n\n(1) On the face of it, the mechanism works: it makes deployment for internal AI R&D slower (a pacing mechanism) and the outside debate faster (a transparency mechanism).\n\nThe Dwarkesh Rule is charming and novel in that it combines these two things into one simple proviso, and I think that’s worth a lot: a one-sentence commitment is usually easier to agree to than a range of measures. That makes me optimistic that this could be a thing you could make CEOs agree to when you put them in a room.\n\nHowever, I think it shouldn’t be more than that: the attempt to wrap pacing, transparency, and power distribution into one rule also creates some tensions that seem fundamentally hard to resolve within one instrument. \n\n(2) The slowdown mechanism is gameable and could backfire. Gameable, because you can just release your RSI-capable models at ridiculously low rate limits and extremely high prices while using it at cost internally. \n\nAnd it could backfire, because if you’re forced to release every new model you want to use internally, you have to move even faster than before. Why? Because you keep leveling up your competitors with every release. Right now, Anthropic can pull away from the field with its internal models and pace a little bit by itself: if Anthropic thinks its internal models are three months ahead, it can take a breath - or in fact, be forced to take a breath.\n\nBut under the Dwarkesh Rule, Anthropic can’t do that and will resist force even harder, because its competitors always get to see and use and feel the internal frontier at any point. There’s no respite in the lead, your competitors always know exactly where you are, and you’re never ahead by many secrets. That sort of visibility of progress always makes a race tighter, because it allows the laggards to figure out what they’re missing and what they need to do much more easily.\n\nWhat remains, then, is the delay baked into the rule: if the models have to be public for, say, 90 days, before you use them to develop a successor, this is still an effective slowdown. That, in itself, might or might not be a good idea; but I struggle to see why you’d need the public element for that.\n\n(3) The transparency mechanism works under specific circumstances: when capabilities emerge largely from pretraining progress and generalisation. It’s much messier when models become more and more spiky; if the model just keeps getting better at AI R&D and nothing else, there’s no big salience uptick that comes from public releases. \n\nEven worse: if the models keep getting better at AI R&D, but the labs deploy them only with safeguards and classifiers that make their AI R&D uses inaccessible to the public, then things are quietly speeding up, no one can tell, but everyone thinks there’s a transparency mechanism in place.\n\nIf the models aren’t spiky, however, but just generally more capable, where exactly does the transparency effect come from? The most likely vector is harmful misuse, because that’s highly visible even if only a handful of incidents occur. But we’ll presumably try to mitigate and limit that. So what exactly is a capability that is (a) not particularly harmful and disruptive to release, but (b) likely to create much greater public and political awareness than evals, demos and benchmarks? I genuinely struggle to find a good example, given how relatively little awareness productivity-increasing capabilities seem to have created.\n\n(4) You might want certain models to remain internal - e.g. Mythos, with its outsized cyber capabilities and resulting disruptive potential. Keeping these models internal-only is already a difficult commercial decision today. If a lab finds a dangerously-misusable model quality tomorrow, you don’t want to compel the lab to release this dangerous model so that it can keep deploying it internally.\n\nIf you give labs the option to partially lobotomise their models for public release (as Fable was to Mythos), you can get around some of this problem. But that requires very sophisticated classifiers—which barely work on cyber tasks, but will get progressively more difficult to implement as we try to discriminate between more and more types of illicit and productive model use. And then we’re back to the previous problem: if all the dangerous capabilities that would create public awareness are guardrailed out, that diminishes the intended transparency effect.\n\n(5) There’s a China problem, too. You might want models that are useful for AI R&D in particular to remain very restricted! This can very quickly turn into a subsidy program for Chinese AI development in two ways. \n\nFirst, publicly servicing a model exposes the weights to greater risk of theft because they need to be hosted on more and less secure infrastructure. And second, offering the model means adversaries might straight up use the models to help their AI development, too. Now, again, you can constrain that through restricting the models’ use for AI R&D in particular. But that requires the classifiers to be on point (which they likely aren’t right now!). \n\nThere’s just a fundamental tension here: if you want capability progress on AI R&D to be visible from the outside, you can’t nerf the publicly released models too much—but then you accelerate everyone else’s model development. I think allowing for a little bit of sophon-locking is probably good. But under this regime, you basically have to stop it entirely.\n\n(6) The Dwarkesh Rule doesn’t seem politically feasible in the current environment. Very roughly, I think there are only two political constituencies that would actually drive decisive action on pacing-shaped solutions: the NatSec community through the SI force and the general executive branch; or the next, Democratic, Congress.\n\nFor a Democratic Congress, I think this idea isn’t sufficiently oversight-shaped. It compels labs to do something that, on the face of it, sounds like its good for their business - why wouldn’t they want to sell more tokens? You need the electorate to buy a lot of very specific in-the-weeds claims about vertical integration and RSI for this to look like a hit to tech at all, and so it’s much less politically attractive than basically any other intervention.\n\nAnd for the NatSec community, this is too libertarian and permissive: on the margins, this accelerates China and misuse risks. On the merits, that might be justifiable, and I’m personally sympathetic to that trade-off. But while NatSec people are getting there on taking RSI seriously, misuse and China are still extremely salient to them. I’m fairly sure they’d pick an RSI solution that’s more neutral on these issues, if they were to pick one at all.\n\n(7) I like that the Dwarkesh Rule puts a dent in power concentration and RSI risks at the same time, but I actually suspect these issues need to be dealt with at different time scales and through different processes. \n\nPreventing the world described in the SALP letter is extremely important, but I think it’ll need substantially more surgical policy. Stopping near-term RSI risks is a space where we get to come up with janky rules like this, because it’s not an infinite game and we need a response very fast. \n\nSetting the game rules for a new economy with countries of geniuses in a datacenter is a lot trickier: minimal external deployment is clearly bad for power concentration reasons, maximal external deployment is bad for misuse and moat-building reasons. There are many more players with important equities here—legacy businesses, foreign governments, financial institutions, and so on. I ultimately think the equilibrium here is a multi-tiered trusted access scheme enforced on antitrust grounds - but I’ll have more thoughts on that in a longer essay very soon.\n\nFor now, I’ll just say ‘setting the rules for a new kind of economy’ involves a great deal more complexity and many more national and international players than ‘stopping RSI’, and it’s probably a mistake to try to solve both problems with the same small cast of American decisionmakers in the same fleeting policy window. \n\nI’d still be happy if labs agreed to this tomorrow. But I think it’s a sub-par mechanism for a more substantial industry standard compared to compute limits or safety gates. I think it would be a mistake to spend much executive or legislative attention on implementing this approach.",
+   "created_at": "Fri Dec 04 18:03:42 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128219050711134683",
+    "author_name": "Dwarkesh Patel",
+    "links": {
+     "https://t.co/nWXJG5pGgU": "http://dwarkesh.com/no-internal-external-gap",
+     "https://t.co/PtGqjSkNus": ""
+    },
+    "author": "dwarkesh_sp",
+    "text": "Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttps://t.co/nWXJG5pGgU"
+   },
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
   }
  }
 }

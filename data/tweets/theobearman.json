@@ -17493,6 +17493,280 @@
    "quoted": null,
    "fetched_at": "2026-12-04T15:01:15.179905+00:00",
    "enriched": 3
+  },
+  "2128936727155024016": {
+   "id": "2128936727155024016",
+   "url": "https://x.com/theobearman/status/2128936727155024016",
+   "text": "Not as much loss as OpenAI but more progress on AI R&amp;D automation",
+   "created_at": "Fri Dec 04 19:37:24 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128932614069444731",
+    "author_name": "Anthropic",
+    "links": {
+     "https://t.co/u7jSSrQkbB": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "https://t.co/YSPor3KMnh": ""
+    },
+    "author": "AnthropicAI",
+    "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh"
+   },
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128936544346284323": {
+   "id": "2128936544346284323",
+   "url": "https://x.com/theobearman/status/2128936544346284323",
+   "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh",
+   "created_at": "Fri Dec 04 19:36:40 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AnthropicAI",
+   "rt_author_name": "Anthropic",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+   "rt_id": "2128932614069444731",
+   "likes": 1402,
+   "retweets": 179,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/u7jSSrQkbB": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://t.co/YSPor3KMnh": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128910726719058408": {
+   "id": "2128910726719058408",
+   "url": "https://x.com/theobearman/status/2128910726719058408",
+   "text": "Glad we're disclosing this -- one of my surprising updates this year was how little compute it has taken to get a particular level of performance from our models.\n\nThe trend continues. E.g. I think we could have a world of self-improving/replicating cyberoffensive models on consumer hardware, if we're not careful.",
+   "created_at": "Fri Dec 04 17:54:05 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "logangraham",
+   "rt_author_name": "Logan Graham",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2029992602830049280/OdCssEvi_normal.jpg",
+   "rt_id": "2128896160278495571",
+   "likes": 339,
+   "retweets": 31,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128910601212834074": {
+   "id": "2128910601212834074",
+   "url": "https://x.com/theobearman/status/2128910601212834074",
+   "text": "@i_haykel Think 10^26 will need amending now!",
+   "created_at": "Fri Dec 04 17:53:35 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "i_haykel",
+   "reply_to_id": "2128895782694563867",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128885908955160845",
+    "author_name": "Sam McCandlish",
+    "links": {},
+    "author": "Sam_McCandlish",
+    "text": "People tend to overestimate how much compute goes into training Anthropic’s models.\n\nMost of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.\n\nRe: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.\n\nCompute obviously still matters enormously for AI R&D. But any pacing regime has to track what models can *do* and how fast AI is speeding up research, not just how big training runs are.\n\nRe: regulation, rules that only start at 1e26 can miss really powerful models. This doesn’t look unique to us: California’s recent review says relying on that line alone kept incidents like Hugging Face out of scope. This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we’ve proposed covering large developers’ models from 1e25.\n\nThis lower line would likely hit us *harder* than most. We can’t see other developers’ numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models. We think that’s the right call.\n\nLabs usually keep these numbers private for competitive reasons, and sharing ours is costly. We think this matters too much to keep to ourselves."
+   },
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "parent": {
+    "id": "2128895782694563867",
+    "author_handle": "i_haykel",
+    "author_name": "Iskandar Haykel",
+    "text": "Targeted coverage - The proposal only covers the largest AI developers. Specifically, developers that train a model on 10^26+ operations and spend $100M+ a year on training, or those that spend $10M+ to derive one from a frontier model.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/i_haykel/status/2128895782694563867",
+    "created_at": "Fri Dec 04 16:54:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128910342918963582": {
+   "id": "2128910342918963582",
+   "url": "https://x.com/theobearman/status/2128910342918963582",
+   "text": "This is one of the reasons I think we will see unexpected advances in some areas of capability as the massive amounts of infrastructure currently being built come online over the next few years. Some estimates now project 3 OoM growth in training compute by the end of the decade. https://t.co/V03JOYOf26",
+   "created_at": "Fri Dec 04 17:52:33 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2128902694316429765",
+   "likes": 377,
+   "retweets": 28,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYthuAIbkAAd4vi.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYthuAIbkAAd4vi.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/V03JOYOf26": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128908283301785891": {
+   "id": "2128908283301785891",
+   "url": "https://x.com/theobearman/status/2128908283301785891",
+   "text": "ANTHROPIC ON THE METR REPORT: “It also estimates, with substantial uncertainty, that a majority of that acceleration is due to the use of Al to do R&amp;D. We broadly agree with the report's conclusions.”",
+   "created_at": "Fri Dec 04 17:44:22 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128888091456790714",
+    "author_name": "Liam Byrne MP",
+    "links": {
+     "https://t.co/bht8ehjMY2": ""
+    },
+    "author": "liambyrnemp",
+    "text": "Here’s our exchange with @AnthropicAI I’m publishing this afternoon \n\nOn Monday, the Prime Minister drew a line in the sand: humans must remain in control of AI. \n\nBut although Anthropic broadly accepts findings that its models are improving on tasks at almost twice the speed as before, it is refusing Parliament access to the full evidence. Yet Parliament has a duty to understand the risks facing our country and our constituents. \n\nGiven the huge risks of recursive self improvement of AI, commercial confidentiality cannot come at the expense of public safety. \n\nWe have again requested the unredacted report in confidence. \n\nIf AI companies cannot be transparent with Parliament, how can we expect them to be open with the public about the risks facing society? \n\nIf AI is accelerating, accountability must accelerate too. \n\nI strongly suspect and fear this exchange underlines precisely why we need new AI safety laws, and why we need them now."
+   },
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128894373756625145": {
+   "id": "2128894373756625145",
+   "url": "https://x.com/theobearman/status/2128894373756625145",
+   "text": "For the past 8 months I’ve modeled every way China can access AI chips. I found:\n\nExport controls have worked\nExport controls have serious gaps\nExport controls could go much further\n\nAmerica leads in compute today, but the lead will shrink  unless USG acts. \n\nKey takeaways:\n\n1. America and its allies make 73× more AI compute than China.\n\n2. America’s data centers install more compute than China’s – 11× more.\n\n3. Why is the advantage so much smaller in installed capacity? Because Chinese companies import our AI chips on a large scale, legally (RTX, H200), through smuggling, and by ordering logic dies from foreign foundries (Sophgo diversion).\n\n4. Chinese companies also rent large amounts of compute through the cloud, in data centers outside of China. For that reason, the American advantage is only 8× when measured by how much compute companies use. BIS’s November 2026 rule only partly addresses this.\n\n5. We also estimate the compute gap between key US and Chinese AI companies: ByteDance Seed has almost half as much as SpaceXSI. But DeepSeek has 50× less than OpenAI.\n\n6. America leads in compute today. But over time, our lead will shrink. We know why: China is committed to expanding its chipmaking capacity and is importing chipmaking tools like DUVi on a large scale. In the meantime, Chinese companies continue to find ways to use American AI chips – both inside of China and in the cloud.\n\n7. But policy can change that outcome. We offer 17 options that would strengthen America’s lead (see table in thread). If America adopts all of them, by 2030 its lead would grow to 71×, vs. only 6× without new controls. We also provide a scenario with only 7 targeted controls, which could roughly sustain the current lead.\n\nFind @KhanSaifM's and my paper at https://t.co/zSgFwCFI0I\nMore figures in thread.",
+   "created_at": "Fri Dec 04 16:49:06 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "KonstantinPilz",
+   "rt_author_name": "Konstantin F. Pilz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2089908678606376960/Vfwy2jtm_normal.jpg",
+   "rt_id": "2128889540051923304",
+   "likes": 120,
+   "retweets": 52,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYtTOYdWcAAnf-I.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zSgFwCFI0I": "http://techstatecraft.org/compute",
+    "https://t.co/SZq1K4Y2pR": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128893936592638394": {
+   "id": "2128893936592638394",
+   "url": "https://x.com/theobearman/status/2128893936592638394",
+   "text": "Very notable disclosure from Anthropic’s Responsible Scaling Officer on training compute and the impact that compute multipliers are having on it.",
+   "created_at": "Fri Dec 04 16:47:22 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128885908955160845",
+    "author_name": "Sam McCandlish",
+    "links": {},
+    "author": "Sam_McCandlish",
+    "text": "People tend to overestimate how much compute goes into training Anthropic’s models.\n\nMost of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.\n\nRe: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.\n\nCompute obviously still matters enormously for AI R&D. But any pacing regime has to track what models can *do* and how fast AI is speeding up research, not just how big training runs are.\n\nRe: regulation, rules that only start at 1e26 can miss really powerful models. This doesn’t look unique to us: California’s recent review says relying on that line alone kept incidents like Hugging Face out of scope. This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we’ve proposed covering large developers’ models from 1e25.\n\nThis lower line would likely hit us *harder* than most. We can’t see other developers’ numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models. We think that’s the right call.\n\nLabs usually keep these numbers private for competitive reasons, and sharing ours is costly. We think this matters too much to keep to ourselves."
+   },
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
   }
  }
 }

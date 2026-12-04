@@ -5116,6 +5116,63 @@
    "quoted": null,
    "fetched_at": "2026-12-04T15:01:15.179905+00:00",
    "enriched": 3
+  },
+  "2128932198430429476": {
+   "id": "2128932198430429476",
+   "url": "https://x.com/random_walker/status/2128932198430429476",
+   "text": "I recently reviewed the very first post I wrote in my AI blog. The opening paragraph verges on a cry for help, expressing the profound confusion I felt after reading about the bombshell release of GPT-4:\n\n\"This is the first in a series of posts in which I’ll be exploring the trajectory of AI: how capable are these systems today, where are they headed, how worried or excited should we be, and what can we do about it?\"\n\nIn the ensuing three and a half years, we have learned an enormous amount. But the questions come faster than the answers, and the uncertainty feels greater than ever. In a long-running project that has finally come to fruition, I’ve spoken with dozens of AI researchers, skeptics, economists, and other experts to map our collective uncertainty, identify the kinds of data that are needed, and brainstorm ways of obtaining that data. This work is now published, under the name AI Watersheds. I encourage you to check it out! Links ⬇️.",
+   "created_at": "Fri Dec 04 19:19:24 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "snewmanpv",
+   "rt_author_name": "Steve Newman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1868818735995437056/t8bsXPGv_normal.jpg",
+   "rt_id": "2128612251309666530",
+   "likes": 11,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpZW4BaAAAkjcW.png"
+    }
+   ],
+   "links": {
+    "https://t.co/uUbtKKdCRV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
+  },
+  "2128901035900936700": {
+   "id": "2128901035900936700",
+   "url": "https://x.com/random_walker/status/2128901035900936700",
+   "text": "In our new blog post, we find signs of AI being used to apply the law in federal and state appellate courts.\n\nSome judges use AI heavily (opinions 99% flagged by Pangram), and some use AI for very important cases (capital punishment, sexual assault, parental rights).\n\nWe hope this serves as a wake-up call for third-party monitoring of judicial uses of AI. This is an active sphere of gradual disempowerment, yet the AI safety community is largely absent.",
+   "created_at": "Fri Dec 04 17:15:34 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Michel_Liao",
+   "rt_author_name": "Michel Liao",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1800875845814243328/ikQ1s4Zj_normal.jpg",
+   "rt_id": "2128612229008289812",
+   "likes": 276,
+   "retweets": 57,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "enriched": 3
   }
  }
 }

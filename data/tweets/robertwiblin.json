@@ -17232,6 +17232,157 @@
     "created_at": "Thu Dec 03 18:34:31 +0000 2026"
    },
    "enriched": 3
+  },
+  "2128930940399313232": {
+   "id": "2128930940399313232",
+   "url": "https://x.com/robertwiblin/status/2128930940399313232",
+   "text": "Policymakers typically have little idea what people building frontier AI systems actually think, instead getting information from company government affairs people, who are absolutely not accurately representing the researchers' views of the risks: https://t.co/gCN7IKBEFC\n\nDemocracy only works if elected leaders are well-informed, which doesn't happen by default.",
+   "created_at": "Fri Dec 04 19:14:24 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GarrisonLovely",
+   "rt_author_name": "Garrison Lovely",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1824166072620032001/Si-LBcmO_normal.jpg",
+   "rt_id": "2128930840545472912",
+   "likes": 7,
+   "retweets": 4,
+   "media": [],
+   "links": {
+    "https://t.co/gCN7IKBEFC": "https://x.com/GarrisonLovely/status/2127496536250597393"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "linked": [
+    {
+     "id": "2127496536250597393",
+     "author_handle": "GarrisonLovely",
+     "author_name": "Garrison Lovely",
+     "text": "A researcher at a frontier AI company told me that when they told policymakers in DC their views, the reaction was, 'this is the opposite of what your government relations people tell us.' \n\nIf you work at an AI company, you should get in touch with policymakers directly. Your company's lobbyists do not exist to accurately represent how risky the people building this technology think it is. Letting them or your executives speak for you is letting them misrepresent the situation.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GarrisonLovely/status/2127496536250597393",
+     "created_at": "Mon Nov 30 20:14:35 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2128928420662825045": {
+   "id": "2128928420662825045",
+   "url": "https://x.com/robertwiblin/status/2128928420662825045",
+   "text": "YouTube: https://t.co/UnMUHheMlE\n\nSubstack: https://t.co/LA52ZuzyN9\n\nSpotify: https://t.co/1aPcvps7ZD\n\nApple: https://t.co/WrC4YdVJJG https://t.co/FQzC3XYxjp",
+   "created_at": "Fri Dec 04 19:04:23 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2128924070238650653",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt5C01W0AEpBUV.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt5C01W0AEpBUV.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/UnMUHheMlE": "https://youtu.be/5iHF9dFISLAS",
+    "https://t.co/LA52ZuzyN9": "https://80000hours.substack.com/p/california-has-a-solid-plan-to-stop",
+    "https://t.co/1aPcvps7ZD": "https://open.spotify.com/episode/2yotMt34MAwPAT3GXtE42b",
+    "https://t.co/WrC4YdVJJG": "https://podcasts.apple.com/us/podcast/california-has-a-solid-plan-to-stop-rogue-ai-it/id1245002988?i=1000805723720",
+    "https://t.co/FQzC3XYxjp": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "parent": {
+    "id": "2128924070238650653",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "AI lab staff should personally go to Sacramento next week to candidly brief lawmakers on the threats we face.\n\nCalifornia has proposed laws that could delay and slow RSI.\n\nMost Anthropic and OpenAI staff say they want that. It could be in place in months.\n\nIf you act you personally might get these rules in place months earlier - and make them stronger and smarter.\n\nDM me and I'll connect you with people who can help.\n\nYou could meet the relevant committee chairs, and likely even the incoming Governor. They will listen - they desperately want your technical expertise. Researchers at the coal face are among most credible sources.\n\nSacramento is a 90 minute drive. A few days off next week could make you one of the 100 most influential people in AI policy, perhaps top 10.\n\nOther Anthropic and OpenAI staff have done this, in both Sacramento and DC. What 'members of technical staff' say to lawmakers sometimes directly contradicts what your company's 'government relations' team is saying.\n\nBut none has been reprimanded. How could they be? Punishing staff for telling elected representatives about dangerous research in their own state would be an extraordinary scandal. And I don't think the companies are even against it.\n\nPer this video, I'd emphasise:\n\n1. Prepare to use the rules to delay and slow RSI as soon as possible.\n\n2. Add the option of 'internal deployment delays'.\n\n3. Pass it as an urgency bill or in a special session, so it takes effect in 2027, not 2028 (!).\n\nIf you can't go to Sacramento yourself, at least find out what your employer is saying about these rules. Are they trying to strengthen them? Are they fighting for them? If not, kick up a massive fuss. It really matters.\n\nThe public everywhere overwhelmingly wants to 'pace the frontier', if not much more. The state has the power. Once truly convinced of a threat, it can act fast.\n\nDraft legislation lands on Tuesday.\n\n00:00 The most important government in the world?\n00:56 Why California might matter most\n03:09 Five things the plan gets right\n05:15 How to get it drafted, funded, and in force\n07:49 Where I would go further\n10:52 If there’s another Hugging Face\n11:17 What AI companies and their staff should do\n13:10 Nowhere to run\n13:51 Things are turning around\n\nOn the 80,000 Hours Podcast, on YouTube and anywhere you get podcasts.",
+    "links": {
+     "https://t.co/TBDqueNjac": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2128909816672239616/img/V_sUgWTE46f0u0wO.jpg"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2128924070238650653",
+    "created_at": "Fri Dec 04 18:47:06 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128924070238650653": {
+   "id": "2128924070238650653",
+   "url": "https://x.com/robertwiblin/status/2128924070238650653",
+   "text": "AI lab staff should personally go to Sacramento next week to candidly brief lawmakers on the threats we face.\n\nCalifornia has proposed laws that could delay and slow RSI.\n\nMost Anthropic and OpenAI staff say they want that. It could be in place in months.\n\nIf you act you personally might get these rules in place months earlier - and make them stronger and smarter.\n\nDM me and I'll connect you with people who can help.\n\nYou could meet the relevant committee chairs, and likely even the incoming Governor. They will listen - they desperately want your technical expertise. Researchers at the coal face are among most credible sources.\n\nSacramento is a 90 minute drive. A few days off next week could make you one of the 100 most influential people in AI policy, perhaps top 10.\n\nOther Anthropic and OpenAI staff have done this, in both Sacramento and DC. What 'members of technical staff' say to lawmakers sometimes directly contradicts what your company's 'government relations' team is saying.\n\nBut none has been reprimanded. How could they be? Punishing staff for telling elected representatives about dangerous research in their own state would be an extraordinary scandal. And I don't think the companies are even against it.\n\nPer this video, I'd emphasise:\n\n1. Prepare to use the rules to delay and slow RSI as soon as possible.\n\n2. Add the option of 'internal deployment delays'.\n\n3. Pass it as an urgency bill or in a special session, so it takes effect in 2027, not 2028 (!).\n\nIf you can't go to Sacramento yourself, at least find out what your employer is saying about these rules. Are they trying to strengthen them? Are they fighting for them? If not, kick up a massive fuss. It really matters.\n\nThe public everywhere overwhelmingly wants to 'pace the frontier', if not much more. The state has the power. Once truly convinced of a threat, it can act fast.\n\nDraft legislation lands on Tuesday.\n\n00:00 The most important government in the world?\n00:56 Why California might matter most\n03:09 Five things the plan gets right\n05:15 How to get it drafted, funded, and in force\n07:49 Where I would go further\n10:52 If there’s another Hugging Face\n11:17 What AI companies and their staff should do\n13:10 Nowhere to run\n13:51 Things are turning around\n\nOn the 80,000 Hours Podcast, on YouTube and anywhere you get podcasts.",
+   "created_at": "Fri Dec 04 18:47:06 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 46,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128909816672239616/img/V_sUgWTE46f0u0wO.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/TBDqueNjac": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-04T19:43:21.330148+00:00",
+   "thread": [
+    {
+     "id": "2128928420662825045",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "YouTube: https://t.co/UnMUHheMlE\n\nSubstack: https://t.co/LA52ZuzyN9\n\nSpotify: https://t.co/1aPcvps7ZD\n\nApple: https://t.co/WrC4YdVJJG https://t.co/FQzC3XYxjp",
+     "links": {
+      "https://t.co/UnMUHheMlE": "https://youtu.be/5iHF9dFISLAS",
+      "https://t.co/LA52ZuzyN9": "https://80000hours.substack.com/p/california-has-a-solid-plan-to-stop",
+      "https://t.co/1aPcvps7ZD": "https://open.spotify.com/episode/2yotMt34MAwPAT3GXtE42b",
+      "https://t.co/WrC4YdVJJG": "https://podcasts.apple.com/us/podcast/california-has-a-solid-plan-to-stop-rogue-ai-it/id1245002988?i=1000805723720",
+      "https://t.co/FQzC3XYxjp": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYt5C01W0AEpBUV.jpg"
+      }
+     ],
+     "url": "https://x.com/robertwiblin/status/2128928420662825045",
+     "created_at": "Fri Dec 04 19:04:23 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
