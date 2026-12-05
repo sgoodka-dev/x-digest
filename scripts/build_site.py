@@ -8,7 +8,7 @@ import json
 import os
 from datetime import timedelta
 
-from common import (DOCS_DIR, load_accounts, load_settings, load_archive,
+from common import (DOCS_DIR, load_accounts, archive_handles, load_settings, load_archive,
                     load_status, parse_created, now_utc)
 
 TEMPLATE = """<!DOCTYPE html>
@@ -185,7 +185,7 @@ def main():
     cutoff = now_utc() - timedelta(days=settings.get("dashboard_days", 7))
 
     recent = []
-    for handle in accounts:
+    for handle in archive_handles():
         arch = load_archive(handle)
         for t in arch["tweets"].values():
             dt = parse_created(t["created_at"])

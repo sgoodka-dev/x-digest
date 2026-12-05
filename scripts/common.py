@@ -27,6 +27,11 @@ def load_accounts():
     return out
 
 
+def archive_handles():
+    """Followed accounts plus the hand-picked "_extra" archive (extras.py)."""
+    return load_accounts() + ["_extra"]
+
+
 def parse_created(s):
     """Parse the various date formats tweets arrive with -> aware UTC datetime."""
     if not s:

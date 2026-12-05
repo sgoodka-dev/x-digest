@@ -19,7 +19,7 @@ from datetime import timedelta
 
 import requests
 
-from common import (load_accounts, load_settings, load_archive, save_archive,
+from common import (load_accounts, archive_handles, load_settings, load_archive, save_archive,
                     parse_created, now_utc)
 
 TCO = re.compile(r"https?://t\.co/\w+")
@@ -117,7 +117,7 @@ def main():
     archives, todo, recent = {}, [], []
     self_replied = set()          # (author, tweet id) the author replied to
 
-    for handle in load_accounts():
+    for handle in archive_handles():
         arch = load_archive(handle)
         archives[handle] = arch
         for t in arch["tweets"].values():
