@@ -4362,6 +4362,41 @@
     "created_at": "Fri Dec 04 21:54:31 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129337065825513510": {
+   "id": "2129337065825513510",
+   "url": "https://x.com/slatestarcodex/status/2129337065825513510",
+   "text": "@shubadubadub I have the same emotional sense as you, but over the course of 2026, about 50% of safety funding has gone to alignment, compared to about 5% to activism (the rest is policy, field-building, etc). I think the energy and funding diverge partly because the biggest funders are still nervous about activism, and partly because the AI companies themselves are increasingly getting involved in funding and are a natural fit for alignment work.\n\nSo although I agree that individual planners need to pay more attention to the possibility that alignment might pay off, \"diversify funding towards alignment\" seems to me to be the wrong takeaway - funders are a rare group that still needs to diversify towards activism.",
+   "created_at": "Sat Dec 05 22:08:12 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "shubadubadub",
+   "reply_to_id": "2129241928092848139",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T22:09:16.207496+00:00",
+   "parent": {
+    "id": "2129241928092848139",
+    "author_handle": "shubadubadub",
+    "author_name": "Rishub Jain",
+    "text": "While the AI Safety world outside-labs re-calibrates to short-timelines, nearly all of them are suddenly giving up on improving Safety in favor of efforts to pause AI progress - this is bad.\n\nThere are <5% of folks at labs working on reducing reward-hacking on alignment-related tasks, although this reward-hacking is the main way we expect models to become catastrophically misaligned. Same with post-deployment monitoring - our best alignment technique that's not yet good enough. We can't expect Labs to solve this problem in time.\n\nWe need to make sure we diversify our funding and research, in the (however low) chance that it actually takes >=2 years until AI becomes generally superintelligent - please continue to make AI more safe!!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/shubadubadub/status/2129241928092848139",
+    "created_at": "Sat Dec 05 15:50:09 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
