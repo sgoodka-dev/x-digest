@@ -352,6 +352,8 @@ def main():
         if not c:
             return False
         f = pd(t.get("fetched_at"))
+        if f and t.get("added_by_you"):      # hand-picked: shown whatever its age
+            return start < f <= end
         if f:
             return start < f <= end and c >= now - datetime.timedelta(days=5)
         return start < c <= end
