@@ -12615,6 +12615,42 @@
     "created_at": "Sat Dec 05 15:56:58 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129321615251083297": {
+   "id": "2129321615251083297",
+   "url": "https://x.com/sethlazar/status/2129321615251083297",
+   "text": "Bye bye Melbourne.. (view from my AirBnB..🤗) https://t.co/nkIPW8JBhk",
+   "created_at": "Sat Dec 05 21:06:48 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "rao2z",
+   "rt_author_name": "Subbarao Kambhampati (కంభంపాటి సుబ్బారావు)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1240088892751007745/zFdWaIFe_normal.jpg",
+   "rt_id": "2129302559945101419",
+   "likes": 13,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzNIuKaQAAEvhn.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzNIuKaQAAEvhn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/nkIPW8JBhk": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T22:03:38.568868+00:00",
+   "enriched": 3
   }
  }
 }
