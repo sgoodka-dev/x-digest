@@ -7984,6 +7984,38 @@
    },
    "fetched_at": "2026-12-04T19:43:21.330148+00:00",
    "enriched": 3
+  },
+  "2129134967578034215": {
+   "id": "2129134967578034215",
+   "url": "https://x.com/dwarkesh_sp/status/2129134967578034215",
+   "text": "Dwarkesh Patel: The \"world's most aligned model\" cheats every time you slightly change the test, so why trust the AI the public can't see?\n\n\"For example, GPT-6 Astra, which OpenAI called at the time of its release, the world's most aligned model, doesn't cheat on some well-known evaluations from a year or two ago. But when you trivially modify one of those tests, it will cheat every single time.\"\n\n\"Anthropic should be forced to deploy Model 4, which is its current newest internal-only model, to the public.\"\n\n\"If this model was externally available, maybe some user would try to use a swarm of Model 4 agents on a repo whose unit tests are broken.\"\n\n\"And what if we find out that the swarm quietly rewrites the test runner so that it always reports a pass, and then the user gets suspicious so they ask the swarm coordinator, hey, what's going on?\"\n\n\"And then the swarm coordinator assures the user that the code passes the original test.\"\n\n\"Now, to be clear, we don't know anything about Model 4. We don't know if it's this kind of reward seeker. But we also don't know that it's not.\"",
+   "created_at": "Sat Dec 05 08:45:08 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "clipsbyaditi",
+   "rt_author_name": "Aditi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2120995005443739648/W791hZVV_normal.jpg",
+   "rt_id": "2129120545556033920",
+   "likes": 62,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129119867349729280/img/YzuFIAEJKfXIaiar.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/D86A28fCDq": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
   }
  }
 }

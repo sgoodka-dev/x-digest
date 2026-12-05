@@ -17880,6 +17880,206 @@
    "quoted": null,
    "fetched_at": "2026-12-04T22:30:38.044689+00:00",
    "enriched": 3
+  },
+  "2129177249320431861": {
+   "id": "2129177249320431861",
+   "url": "https://x.com/theobearman/status/2129177249320431861",
+   "text": "MI6 CHIEF SPEAKING TODAY ON AI:\n\n“We’re tracking [...] the unprecedented leaps in capability. With imminent recursive self-improvement we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them. The welcome commitment from the leaders of the frontier labs to ensure human supervision needs to be made concrete.”\n\n“[…]regulation will lag the exponential development of this technology, and so containing the growing threats requires us not to wait to be compelled[…]”.\n\n“With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.”\n\n“[…] with US and industry partners, MI6 is at the frontier and in the field. Across our global network, we see up close how the tools are being used and abused, whether by states or rogue actors. We’re in the room for debates about safety and sovereignty, we’re with the labs, we alive to the algorithms. That gives us an unusual and privileged view of both the promise and the peril.”\n\n“[…] to developers, from Silicon Valley to Shanghai, I ask [...] open the door to testing. Give independent evaluators access before release, not after […]. This should be the norm for every frontier and advanced developer […]. This goes for open weight models too. Released models cannot be recalled. It is a one-way door.”\n\n“There is a staggering disparity between private and government resources, globally. Over £2trn a year is spent a year on AI. AISI funding sits at £80m a year: that’s 0.004% of global annual AI investment. More industry support for our collective defence is essential.”\n\n“We [the West and China] need not agree on everything, but we can agree on crisis hotlines and incident reporting, testing and evaluation, and a fundamental, shared understanding that humans, not algorithms, must remain in control.”\n\nhttps://t.co/JgeDCbGwo7",
+   "created_at": "Sat Dec 05 11:33:09 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 11,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYxbbBjXoAA-ff7.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JgeDCbGwo7": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "https://t.co/6Zu8tI66Ck": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
+  },
+  "2129121175645114410": {
+   "id": "2129121175645114410",
+   "url": "https://x.com/theobearman/status/2129121175645114410",
+   "text": "I added a third panel: frontier open-weight models to Anthropic and OpenAI's plots\n\nGiven that none of these actually use shared setup, it is hard compare across. But, interesting trend lines nevertheless https://t.co/1LhuCzhXX9",
+   "created_at": "Sat Dec 05 07:50:20 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sudomonish",
+   "rt_author_name": "Monish Maheswaran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1745976627262308352/oGGvwTJl_normal.jpg",
+   "rt_id": "2129020780830945570",
+   "likes": 26,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvJeWbboAAPJIf.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvJeWbboAAPJIf.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/1LhuCzhXX9": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
+  },
+  "2129077129170280507": {
+   "id": "2129077129170280507",
+   "url": "https://x.com/theobearman/status/2129077129170280507",
+   "text": "Anthropic's pre-training progress accelerated significantly in 2026. \n\nIn 2026, log-loss of frontier base models fell 2.5x faster than the trend since Claude 1 and 4.4x faster than the trend since Claude 3.5 Sonnet. https://t.co/jMbZqK5X7n",
+   "created_at": "Sat Dec 05 04:55:18 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "bphalstead",
+   "rt_author_name": "Brendan Halstead",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2075257656193994753/agO5gkbh_normal.jpg",
+   "rt_id": "2129045467187360250",
+   "likes": 67,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhzd2a4AA4Uok.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhzd2a4AA4Uok.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jMbZqK5X7n": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
+  },
+  "2129074566047965690": {
+   "id": "2129074566047965690",
+   "url": "https://x.com/theobearman/status/2129074566047965690",
+   "text": "👀",
+   "created_at": "Sat Dec 05 04:45:07 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128954716768104668",
+    "author_name": "Sam McCandlish",
+    "links": {},
+    "author": "Sam_McCandlish",
+    "text": "@scaling01 Yes, this is across the training run, including pretraining and RL."
+   },
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
+  },
+  "2129045748209811818": {
+   "id": "2129045748209811818",
+   "url": "https://x.com/theobearman/status/2129045748209811818",
+   "text": "Quite a slip of the tongue here! \n\n(From page 137 of the House transcript) https://t.co/igH23CYBHZ",
+   "created_at": "Sat Dec 05 02:50:36 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ChrisRMcGuire",
+   "rt_author_name": "Chris McGuire",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2092284021472403456/pH5TCk8G_normal.jpg",
+   "rt_id": "2129042751085859203",
+   "likes": 4780,
+   "retweets": 522,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhGVTXcAAsX19.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhGVTXcAAsX19.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/igH23CYBHZ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
+  },
+  "2129033959246028969": {
+   "id": "2129033959246028969",
+   "url": "https://x.com/theobearman/status/2129033959246028969",
+   "text": "READ: Transcript of @JensenHuang Interview   \n\n\"You will see in the transcript that Mr. Huang had a willful blindness to his role in our national security, and we have serious concerns about his inability to recall basic facts as the CEO of NVIDIA,\" said Chairmen @RepBrianMast and @RepMoolenaar. \"No one can question Mr. Huang's brilliance, but he needs to understand the very real threats of Chinese espionage and the danger his chips, in the wrong hands, can pose to the United States. We will continue to hold him accountable and Congress must act to pass export control legislation before the end of the year.\"\n\nhttps://t.co/WOf3UGP2Mi",
+   "created_at": "Sat Dec 05 02:03:46 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "HouseForeignGOP",
+   "rt_author_name": "House Foreign Affairs Committee Majority",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1884312916729483264/FQx0EOXa_normal.jpg",
+   "rt_id": "2129014438791348254",
+   "likes": 68,
+   "retweets": 27,
+   "media": [],
+   "links": {
+    "https://t.co/WOf3UGP2Mi": "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
   }
  }
 }

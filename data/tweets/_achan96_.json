@@ -5338,6 +5338,161 @@
    "quoted": null,
    "fetched_at": "2026-12-04T19:43:21.330148+00:00",
    "enriched": 3
+  },
+  "2129133306616906093": {
+   "id": "2129133306616906093",
+   "url": "https://x.com/_achan96_/status/2129133306616906093",
+   "text": "@ramez https://t.co/dEPEZ19GYk",
+   "created_at": "Sat Dec 05 08:38:32 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2129132990261608615",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/dEPEZ19GYk": "https://epoch.ai/data/ai-chip-users?utm_source=chatgpt.com&view=graph&tab=main"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "parent": {
+    "id": "2129132990261608615",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "@ramez IIRC a lot more compute also came online for both labs in 2026",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/_achan96_/status/2129132990261608615",
+    "created_at": "Sat Dec 05 08:37:16 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129132990261608615": {
+   "id": "2129132990261608615",
+   "url": "https://x.com/_achan96_/status/2129132990261608615",
+   "text": "@ramez IIRC a lot more compute also came online for both labs in 2026",
+   "created_at": "Sat Dec 05 08:37:16 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2129132115455598786",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "parent": {
+    "id": "2129132115455598786",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "@ramez Although I wonder how much distillation accounts for the open-weights trend",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/_achan96_/status/2129132115455598786",
+    "created_at": "Sat Dec 05 08:33:48 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129132115455598786": {
+   "id": "2129132115455598786",
+   "url": "https://x.com/_achan96_/status/2129132115455598786",
+   "text": "@ramez Although I wonder how much distillation accounts for the open-weights trend",
+   "created_at": "Sat Dec 05 08:33:48 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "ramez",
+   "reply_to_id": "2129043883241968069",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "parent": {
+    "id": "2129043883241968069",
+    "author_handle": "ramez",
+    "author_name": "Ramez Naam",
+    "text": "Huh. The downward bend in pre-training log perplexity appears to be an industry-wide phenomenon. It's happening at OpenAI, at Anthropic, _and_ in the frontier of open weight models. Fascinating. https://t.co/0eK4YBRigb",
+    "links": {
+     "https://t.co/0eK4YBRigb": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYvh3WJbcAAqUEX.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYvh3WJbcAAqUEX.jpg"
+     }
+    ],
+    "url": "https://x.com/ramez/status/2129043883241968069",
+    "created_at": "Sat Dec 05 02:43:12 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2128985289259360509": {
+   "id": "2128985289259360509",
+   "url": "https://x.com/_achan96_/status/2128985289259360509",
+   "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh",
+   "created_at": "Fri Dec 04 22:50:22 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AnthropicAI",
+   "rt_author_name": "Anthropic",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+   "rt_id": "2128932614069444731",
+   "likes": 14367,
+   "retweets": 1393,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/u7jSSrQkbB": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://t.co/YSPor3KMnh": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T15:46:12.718971+00:00",
+   "enriched": 3
   }
  }
 }
