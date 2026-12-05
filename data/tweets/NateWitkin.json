@@ -8461,6 +8461,43 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129249008090546279": {
+   "id": "2129249008090546279",
+   "url": "https://x.com/NateWitkin/status/2129249008090546279",
+   "text": "🥲 My paper \"When GenAI increases inequality: Evidence from a University Debating Competition\" is finally out in Management Science. \n\nI couldn't be happier. Its been a lot of work and more than three years since I run the experiment. A long time for AI research. \n\nHowever the core findings still hold.  \n\nIn a randomized study of competitive university debating, I examined how access to GenAI affects a knowledge-intensive spoken activity. The results show that its effects differ across people and tasks.\n\nHigher-ability participants gained more in judgment-intensive parts of debating. Lower-ability participants improved mainly in less expert components, where GenAI could serve as a substitute.\n\nContrary to most previous research, in my setting, GenAI widened performance differences. \n\nIf the same pattern holds in other spoken, more realistic, work environments — where people must understand and explain complex ideas, not simply produce text — it could have important implications inequality.\n\nhttps://t.co/xqGfRVJrQR",
+   "created_at": "Sat Dec 05 16:18:17 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "toniroldanm",
+   "rt_author_name": "Toni Roldán Monés",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1765391492229586944/VAewQ3ii_normal.jpg",
+   "rt_id": "2129129759640547444",
+   "likes": 56,
+   "retweets": 20,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYwwOzdWoAAm2vq.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYwwOzkXsAAqLPR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/xqGfRVJrQR": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.01063",
+    "https://t.co/LNWAdCSgKy": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
   }
  }
 }

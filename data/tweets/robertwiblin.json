@@ -17615,6 +17615,148 @@
    "quoted": null,
    "fetched_at": "2026-12-04T22:30:38.044689+00:00",
    "enriched": 3
+  },
+  "2129251903544717332": {
+   "id": "2129251903544717332",
+   "url": "https://x.com/robertwiblin/status/2129251903544717332",
+   "text": "From here: https://t.co/6BsS0niyG9",
+   "created_at": "Sat Dec 05 16:29:48 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2129251781737914534",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/6BsS0niyG9": "https://www.youtube.com/watch?v=fjZ90V_JREk"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "parent": {
+    "id": "2129251781737914534",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "Ezra Klein's intuition was precisely right:\n\n\"The labs are a bit queasy on just not doing RSI.\n\nSam Altman told Fortune: 'I think it’s very hard to say what a ban on RSI means.'\n\nI've heard this from others at these labs, and I want to say: I find this absurd.\n\nA couple of years ago, none of these labs had turned substantial coding over to the A.I.s.\n\nIt was just human beings typing code at human speeds with our clumsy human fingers. Now most of the code is written by A.I.\n\nSo as a first step, as we figured things out, we could just go back to where none of the code is written by AI. I’m sure that’s on the right side of the not doing RSI.\nline. \n\nThe default on this, it needs to flip. The labs need to prove to us that what they are doing is safe.\n\nIf they want to work with Congress to carve out narrow exceptions, fine. If they want to figure out where it is really, really, really, really safe to do it, OK.\n\nBut forcing development back to human speed, perhaps even erring on the side of going a little bit more slowly at the frontier — that’s the point. That’s not the regulations going wrong.\n\nAnd I believe in us. Our society, we’re good at nothing if not making it hard to build new things.\n\nWhere these labs are located, you cannot build an eight-story apartment building without an agonizing public review process. And probably not even then.\n\nAnd yet, somehow it is possible for these labs to unleash a swarm of 40,000 A.I. agents to build a society-altering superintelligence without so much as a hearing.\n\nOpenAI would need permits to cover their parking lot in solar panels, but they can accelerate into recursive self-improvement, as best I can tell, whenever they so choose.\n\nThere is nothing inevitable about any of that.\"",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/robertwiblin/status/2129251781737914534",
+    "created_at": "Sat Dec 05 16:29:19 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129251781737914534": {
+   "id": "2129251781737914534",
+   "url": "https://x.com/robertwiblin/status/2129251781737914534",
+   "text": "Ezra Klein's intuition was precisely right:\n\n\"The labs are a bit queasy on just not doing RSI.\n\nSam Altman told Fortune: 'I think it’s very hard to say what a ban on RSI means.'\n\nI've heard this from others at these labs, and I want to say: I find this absurd.\n\nA couple of years ago, none of these labs had turned substantial coding over to the A.I.s.\n\nIt was just human beings typing code at human speeds with our clumsy human fingers. Now most of the code is written by A.I.\n\nSo as a first step, as we figured things out, we could just go back to where none of the code is written by AI. I’m sure that’s on the right side of the not doing RSI.\nline. \n\nThe default on this, it needs to flip. The labs need to prove to us that what they are doing is safe.\n\nIf they want to work with Congress to carve out narrow exceptions, fine. If they want to figure out where it is really, really, really, really safe to do it, OK.\n\nBut forcing development back to human speed, perhaps even erring on the side of going a little bit more slowly at the frontier — that’s the point. That’s not the regulations going wrong.\n\nAnd I believe in us. Our society, we’re good at nothing if not making it hard to build new things.\n\nWhere these labs are located, you cannot build an eight-story apartment building without an agonizing public review process. And probably not even then.\n\nAnd yet, somehow it is possible for these labs to unleash a swarm of 40,000 A.I. agents to build a society-altering superintelligence without so much as a hearing.\n\nOpenAI would need permits to cover their parking lot in solar panels, but they can accelerate into recursive self-improvement, as best I can tell, whenever they so choose.\n\nThere is nothing inevitable about any of that.\"",
+   "created_at": "Sat Dec 05 16:29:19 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 131,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2129248961072435240",
+    "author_name": "Rob Wiblin",
+    "links": {
+     "https://t.co/BvbbgVHtS0": ""
+    },
+    "author": "robertwiblin",
+    "text": "Back in April last year I was like... surely almost any implementation of \"ban AI autonomously building AI\" would be a massive improvement on the status quo.\n\nBut until someone came up with 'internal deployment delays' as the mechanism the industry insisted it was a stupid impossible idea.\n\nSo a million thanks to whoever came up with that operationalisation which has allowed it to go from something only a rube would propose to the obvious solution.\n\nThe lesson: when people tell you an otherwise promising policy approach is a hopeless dead end – at least put in a few hours really trying to figure out how it might work before you give up. (Esp if the person who says it's hopeless actually opposes the goal and won't be looking for a way to make it work.)"
+   },
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "thread": [
+    {
+     "id": "2129251903544717332",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "From here: https://t.co/6BsS0niyG9",
+     "links": {
+      "https://t.co/6BsS0niyG9": "https://www.youtube.com/watch?v=fjZ90V_JREk"
+     },
+     "media": [],
+     "url": "https://x.com/robertwiblin/status/2129251903544717332",
+     "created_at": "Sat Dec 05 16:29:48 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2129248961072435240": {
+   "id": "2129248961072435240",
+   "url": "https://x.com/robertwiblin/status/2129248961072435240",
+   "text": "Back in April last year I was like... surely almost any implementation of \"ban AI autonomously building AI\" would be a massive improvement on the status quo.\n\nBut until someone came up with 'internal deployment delays' as the mechanism the industry insisted it was a stupid impossible idea.\n\nSo a million thanks to whoever came up with that operationalisation which has allowed it to go from something only a rube would propose to the obvious solution.\n\nThe lesson: when people tell you an otherwise promising policy approach is a hopeless dead end – at least put in a few hours really trying to figure out how it might work before you give up. (Esp if the person who says it's hopeless actually opposes the goal and won't be looking for a way to make it work.)",
+   "created_at": "Sat Dec 05 16:18:06 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 66,
+   "retweets": 10,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYyauBNWIAAGkfV.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/BvbbgVHtS0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
+  },
+  "2129244444180566363": {
+   "id": "2129244444180566363",
+   "url": "https://x.com/robertwiblin/status/2129244444180566363",
+   "text": "BREAKING: The head of MI6 has called for crisis hotlines to be established between the West and China to address “unprecedented” and “potentially catastrophic” threats posed by AI.\n\n“The peril is real,” Blaise Metreweli said in a speech in Doha, Qatar just now, calling on governments, individuals and businesses to “buckle up for extraordinary changes ahead.”\n\n“I see a world of unpeace that is complex, contested and on an escalatory path,” she said, referring to the convergence of wars in Russia and Ukraine and Iran with rapid developments in AI.\n\n“Add increasingly available and autonomous tools, trained in this time of tension, and we may face unprecedented danger,” she warned. \n\n“MI6 is tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on critical national infrastructure and the cryptography which underpins our economy,” she said. \n\n“It’s time to act,” said Metreweli, who was MI6’s technology boss, Q, before becoming chief last year. “We should expect a period of broad, complex cyber disruption ahead.” She said recursive self-improvement of AI models is “imminent.” \n\nMetreweli called for communication with China on how to manage the risks. “The Chinese government has a valuable voice,” she said. “We can and we must talk to each other about how to navigate this. We need not agree on everything, but we can agree on crisis hotlines and incident reporting, testing and evaluation, and a fundamental, shared understanding that humans, not algorithms, must remain in control.”\n\nShe issued three requests of global AI developers from the US to China: open the door to independent testing of models; prioritise support for defenses against AI; and “keep a human at the decision point.”\n\n“We could be in for some difficult times ahead,” she said, urging individuals and companies to increase their resilience and warning “it is essential to stock up on the basics.”",
+   "created_at": "Sat Dec 05 16:00:09 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexwickham",
+   "rt_author_name": "Alex Wickham",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1986130078292492288/6_LhYMLJ_normal.jpg",
+   "rt_id": "2129134960346841599",
+   "likes": 1546,
+   "retweets": 540,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
   }
  }
 }

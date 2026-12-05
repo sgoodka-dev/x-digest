@@ -18080,6 +18080,102 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129282084518646229": {
+   "id": "2129282084518646229",
+   "url": "https://x.com/theobearman/status/2129282084518646229",
+   "text": "Cyber threat actors are weaponizing super intelligence (SI) and automated attack platforms to accelerate operations from reconnaissance to data exfiltration. Since at least October 2026, malicious cyber actors have conducted SI-enabled campaigns targeting organizations globally across multiple sectors, including government and law enforcement.\n\nRead the FBI’s PSA for indicators, tactics, and mitigation measures to help detect and disrupt this activity: https://t.co/dLqlHziPfH\n\nThis PSA reinforces a core message of the FBI's Countershift campaign: Defend at Machine Speed. As attackers automate and accelerate intrusions, organizations must be prepared to respond just as quickly.",
+   "created_at": "Sat Dec 05 18:29:43 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "FBICyberBranch",
+   "rt_author_name": "FBI Cyber Branch",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2039414588005920768/m2GtWI2h_normal.jpg",
+   "rt_id": "2129219978394054868",
+   "likes": 751,
+   "retweets": 270,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYyCSVSX0AAi_of.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/dLqlHziPfH": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "https://t.co/fWGpj7Du2X": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
+  },
+  "2129281706238804297": {
+   "id": "2129281706238804297",
+   "url": "https://x.com/theobearman/status/2129281706238804297",
+   "text": "The progress of AI development is rapid and its vital that politicians keep pace with its development and that measures they propose on AI safety are effective.\n\nSo I was delighted to host @DKokotajlo of @AI_Futures_ in Parliament this week who laid out AI 2040: Plan A https://t.co/ulVrTfy6iD",
+   "created_at": "Sat Dec 05 18:28:13 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexsobel",
+   "rt_author_name": "Alex Sobel MP for Leeds Central and Headingley",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1834994965497176064/MzuVlHf0_normal.jpg",
+   "rt_id": "2129187237665341632",
+   "likes": 67,
+   "retweets": 11,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYxkgdKX0AA-9FP.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYxkgdKX0AA-9FP.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ulVrTfy6iD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
+  },
+  "2129276910299685084": {
+   "id": "2129276910299685084",
+   "url": "https://x.com/theobearman/status/2129276910299685084",
+   "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/yq9pJFAEkc",
+   "created_at": "Sat Dec 05 18:09:10 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "OpenAI",
+   "rt_author_name": "OpenAI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
+   "rt_id": "2129265016436334731",
+   "likes": 6756,
+   "retweets": 1093,
+   "media": [],
+   "links": {
+    "https://t.co/yq9pJFAEkc": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-05T19:15:03.450722+00:00",
+   "enriched": 3
   }
  }
 }
