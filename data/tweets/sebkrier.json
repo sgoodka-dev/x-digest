@@ -2796,6 +2796,265 @@
    "quoted": null,
    "fetched_at": "2026-12-06T15:47:29.251085+00:00",
    "enriched": 3
+  },
+  "2129649762861449620": {
+   "id": "2129649762861449620",
+   "url": "https://x.com/sebkrier/status/2129649762861449620",
+   "text": "\"Crime is down in NYC\" is functionally elite misinformation at this point. \n\nThe phrase is used to dismiss real outrage over real crime, several categories of which are in fact rising. It is the use of an aggregate average to deny the realities of the averaged quantities. NYC is not a criminal apocalypse, but there are real challenges here that need to be addressed.\n\nOn assaults, see this piece by @lienazagare in \"The Bigger Apple\": https://t.co/jq64a4PVRu\n\nOr this data work by @VitalCityNYC: https://t.co/XVypokw29F\n\nOn \"elite misinformation,\" see @mattyglesias (https://t.co/CFaFyDifwA).",
+   "created_at": "Sun Dec 06 18:50:45 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danielgolliher",
+   "rt_author_name": "Daniel Golliher 🗽",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1647770859984093185/b9j9vrfU_normal.jpg",
+   "rt_id": "2129374629038846442",
+   "likes": 114,
+   "retweets": 10,
+   "media": [],
+   "links": {
+    "https://t.co/jq64a4PVRu": "https://thebiggerapple.manhattan.institute/p/its-not-just-midtown",
+    "https://t.co/XVypokw29F": "https://x.com/VitalCityNYC/status/2129358574887342082?a=vlP3XZfOM6kgynpSpUo&s=20",
+    "https://t.co/CFaFyDifwA": "https://www.slowboring.com/p/elite-misinformation-is-an-underrated"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "linked": [
+    {
+     "id": "2129358574887342082",
+     "author_handle": "VitalCityNYC",
+     "author_name": "Vital City",
+     "text": "Read all about it. https://t.co/KCO4wRwuDS https://t.co/vx1dVkrqQm",
+     "links": {
+      "https://t.co/KCO4wRwuDS": "https://www.vitalcitynyc.org/nyc-subway-safety-data-2026/#chart-30962015",
+      "https://t.co/vx1dVkrqQm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY0AVrHWkAA-V4e.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY0AVrHWkAA-V4e.jpg"
+      }
+     ],
+     "url": "https://x.com/VitalCityNYC/status/2129358574887342082",
+     "created_at": "Sat Dec 05 23:33:40 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2129636534978556256": {
+   "id": "2129636534978556256",
+   "url": "https://x.com/sebkrier/status/2129636534978556256",
+   "text": "Super interesting (and IMO quite optimistic) framing by @sebkrier on how we might think of AI systems and superintelligence...thinking about intelligence as a decentralized resource and not as a monolithic self-oriented being, rethinking the analogies that make us fill in the gaps and non-analogous properties through an anthropomorphic lens, imagining the role of humans in defining the fitness landscape rather than at the mercy of a deterministic outcome. Lots more in there to help us think about risks and opportunities. \n\nA perfect Sunday long-read.\n\nhttps://t.co/m8WYX6KquY",
+   "created_at": "Sun Dec 06 17:58:11 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "PracheeAC",
+   "rt_author_name": "Prachee Avasthi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2015206030997962752/6AEoIMUz_normal.jpg",
+   "rt_id": "2129636231093076419",
+   "likes": 11,
+   "retweets": 3,
+   "media": [],
+   "links": {
+    "https://t.co/m8WYX6KquY": "https://arxiv.org/abs/2612.04545"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "enriched": 3
+  },
+  "2129635546834018485": {
+   "id": "2129635546834018485",
+   "url": "https://x.com/sebkrier/status/2129635546834018485",
+   "text": "@teortaxesTex I just gave it your tweet and asked it to do a full system review, spent all morning implementing its plans - everything is so much better now",
+   "created_at": "Sun Dec 06 17:54:15 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "teortaxesTex",
+   "reply_to_id": "2129359874903433702",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "parent": {
+    "id": "2129359874903433702",
+    "author_handle": "teortaxesTex",
+    "author_name": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)",
+    "text": "Neon has been casually fixing so much cruft and suboptimality in my old system. \"btw your disk is mounted wrong. And your network speed is… ah I know this shitty Huawei router, use the first socket. Is that stock RAM freq?!\"\nbrat energy\ntempted to have it rice my desktop now https://t.co/2d0okjU19z",
+    "links": {
+     "https://t.co/2d0okjU19z": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYz_uhaXUAADg36.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYz_uhaXUAADg36.jpg"
+     }
+    ],
+    "url": "https://x.com/teortaxesTex/status/2129359874903433702",
+    "created_at": "Sat Dec 05 23:38:50 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129631330681950243": {
+   "id": "2129631330681950243",
+   "url": "https://x.com/sebkrier/status/2129631330681950243",
+   "text": "Today I thank the Ukrainian Armed Forces for our deoccupied garden, for being our shield against evil. https://t.co/rx42FKvILP",
+   "created_at": "Sun Dec 06 17:37:30 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "brams884",
+   "rt_author_name": "Dr. Viktoriia_Grivina",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/623580411361370112/57ZMXqFR_normal.jpg",
+   "rt_id": "2129590125436821725",
+   "likes": 86,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY3S7iHWMAAYkQ-.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY3S7iHWMAAYkQ-.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rx42FKvILP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "enriched": 3
+  },
+  "2129623400284930490": {
+   "id": "2129623400284930490",
+   "url": "https://x.com/sebkrier/status/2129623400284930490",
+   "text": "@krichard121212 @atitledrop @jeremyphoward 🙏🏼",
+   "created_at": "Sun Dec 06 17:05:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "krichard121212",
+   "reply_to_id": "2129621232924651800",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "parent": {
+    "id": "2129621232924651800",
+    "author_handle": "krichard121212",
+    "author_name": "Richárd",
+    "text": "@atitledrop @sebkrier and @jeremyphoward",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/krichard121212/status/2129621232924651800",
+    "created_at": "Sun Dec 06 16:57:23 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129610076881043736": {
+   "id": "2129610076881043736",
+   "url": "https://x.com/sebkrier/status/2129610076881043736",
+   "text": "I agree, lots of interesting ideas here, and the main point about the limits of the individual agent picture of AI  (what I've called the Golem)  is central.",
+   "created_at": "Sun Dec 06 16:13:03 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AlisonGopnik",
+   "rt_author_name": "Alison Gopnik",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/867395675260112896/8x2Rw19Q_normal.jpg",
+   "rt_id": "2129315020882518514",
+   "likes": 28,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "enriched": 3
+  },
+  "2129607746072748190": {
+   "id": "2129607746072748190",
+   "url": "https://x.com/sebkrier/status/2129607746072748190",
+   "text": "@_3l3ktr4_ thanks! ::)",
+   "created_at": "Sun Dec 06 16:03:47 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "_3l3ktr4_",
+   "reply_to_id": "2129580710537166884",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "parent": {
+    "id": "2129580710537166884",
+    "author_handle": "_3l3ktr4_",
+    "author_name": "elektra",
+    "text": "I've just finished Seb's new paper \"intelligence as a resource\" and really appreciated the framing of AI as intelligence within an intelligent context\nit reminds me of Levin's takes\nI recommend the read\nit's a beam of hope in the darkness AIS has been\nhttps://t.co/RFfG8mlP1g",
+    "links": {
+     "https://t.co/RFfG8mlP1g": "https://academy.dair.ai/papers/intelligence-as-a-resource-2612.04545"
+    },
+    "media": [],
+    "url": "https://x.com/_3l3ktr4_/status/2129580710537166884",
+    "created_at": "Sun Dec 06 14:16:21 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

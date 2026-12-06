@@ -12793,6 +12793,64 @@
     "created_at": "Sat Dec 05 23:45:32 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129636158879780881": {
+   "id": "2129636158879780881",
+   "url": "https://x.com/sethlazar/status/2129636158879780881",
+   "text": "Antigravity on ios when?",
+   "created_at": "Sun Dec 06 17:56:41 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "enriched": 3
+  },
+  "2129621836606341352": {
+   "id": "2129621836606341352",
+   "url": "https://x.com/sethlazar/status/2129621836606341352",
+   "text": "One of the best things about moving to the US has been Amos (our 15yo, back right) getting to join the Young Marines Potomac unit. Incredibly dedicated group of adults (mostly veterans themselves) and young people—eg up at 4.30am on Veterans’ day weekend to wash the Korean War memorial! Then up early again the next day to march in the parade with a stonking great US flag. They also frequently attend to veterans visiting the capital to view the memorials. Such impressive discipline and dedication to public service. \n\nThey’re fundraising for a trip to Pearl Harbor, raffling off some seats for Dallas Cowboys v Washington Commanders in Jan. Pls have a look and support this excellent group! https://t.co/8Y00jwpvKI",
+   "created_at": "Sun Dec 06 16:59:46 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY3vxYQXIAAchmP.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/8Y00jwpvKI": "https://go.rallyup.com/349f8b",
+    "https://t.co/XPjwcAa8fV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "enriched": 3
   }
  }
 }

@@ -3099,6 +3099,96 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129650680529145985": {
+   "id": "2129650680529145985",
+   "url": "https://x.com/ohlennart/status/2129650680529145985",
+   "text": "They confirmed it's across the whole training run, including pretraining and RL.\nStill unclear what role distillation plays in all of this.\nhttps://t.co/QXkUPRfl1J",
+   "created_at": "Sun Dec 06 18:54:23 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": true,
+   "reply_to": "ohlennart",
+   "reply_to_id": "2129650597196644707",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/QXkUPRfl1J": "https://x.com/Sam_McCandlish/status/2128954716768104668"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128954716768104668",
+    "author_name": "Sam McCandlish",
+    "links": {},
+    "author": "Sam_McCandlish",
+    "text": "@scaling01 Yes, this is across the training run, including pretraining and RL."
+   },
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "parent": {
+    "id": "2129650597196644707",
+    "author_handle": "ohlennart",
+    "author_name": "Lennart Heim",
+    "text": "PSA: A 1e26 FLOP training run costs around $130M at typical rental prices. That's ≈8,000 B200s for 3 months.\n\n\"China\" has enough compute for 900 of those per year.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ohlennart/status/2129650597196644707",
+    "created_at": "Sun Dec 06 18:54:04 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129650597196644707": {
+   "id": "2129650597196644707",
+   "url": "https://x.com/ohlennart/status/2129650597196644707",
+   "text": "PSA: A 1e26 FLOP training run costs around $130M at typical rental prices. That's ≈8,000 B200s for 3 months.\n\n\"China\" has enough compute for 900 of those per year.",
+   "created_at": "Sun Dec 06 18:54:04 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128885908955160845",
+    "author_name": "Sam McCandlish",
+    "links": {},
+    "author": "Sam_McCandlish",
+    "text": "People tend to overestimate how much compute goes into training Anthropic’s models.\n\nMost of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.\n\nRe: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.\n\nCompute obviously still matters enormously for AI R&D. But any pacing regime has to track what models can *do* and how fast AI is speeding up research, not just how big training runs are.\n\nRe: regulation, rules that only start at 1e26 can miss really powerful models. This doesn’t look unique to us: California’s recent review says relying on that line alone kept incidents like Hugging Face out of scope. This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we’ve proposed covering large developers’ models from 1e25.\n\nThis lower line would likely hit us *harder* than most. We can’t see other developers’ numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models. We think that’s the right call.\n\nLabs usually keep these numbers private for competitive reasons, and sharing ours is costly. We think this matters too much to keep to ourselves."
+   },
+   "fetched_at": "2026-12-06T19:16:12.932627+00:00",
+   "thread": [
+    {
+     "id": "2129650680529145985",
+     "author_handle": "ohlennart",
+     "author_name": "Lennart Heim",
+     "text": "They confirmed it's across the whole training run, including pretraining and RL.\nStill unclear what role distillation plays in all of this.\nhttps://t.co/QXkUPRfl1J",
+     "links": {
+      "https://t.co/QXkUPRfl1J": "https://x.com/Sam_McCandlish/status/2128954716768104668"
+     },
+     "media": [],
+     "url": "https://x.com/ohlennart/status/2129650680529145985",
+     "created_at": "Sun Dec 06 18:54:23 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
