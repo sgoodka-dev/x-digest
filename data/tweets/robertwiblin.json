@@ -18131,6 +18131,41 @@
    "quoted": null,
    "fetched_at": "2026-12-06T19:16:12.932627+00:00",
    "enriched": 3
+  },
+  "2129668706192257423": {
+   "id": "2129668706192257423",
+   "url": "https://x.com/robertwiblin/status/2129668706192257423",
+   "text": "@jays_tweetery The remainder doesn't have to be for customer inference, it just can't be used for AI R&amp;D or training.",
+   "created_at": "Sun Dec 06 20:06:01 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "jays_tweetery",
+   "reply_to_id": "2129504569243938959",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T22:22:55.977958+00:00",
+   "parent": {
+    "id": "2129504569243938959",
+    "author_handle": "jays_tweetery",
+    "author_name": "Jay",
+    "text": "@robertwiblin 4. Sounds pretty weird. Setting a minimum \"fraction\" of compute aside for inference would mean whoever manages to do the most inference can also do the most R&amp;D.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jays_tweetery/status/2129504569243938959",
+    "created_at": "Sun Dec 06 09:13:48 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

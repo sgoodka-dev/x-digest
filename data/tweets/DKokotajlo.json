@@ -12914,6 +12914,112 @@
    "quoted": null,
    "fetched_at": "2026-12-06T19:16:12.932627+00:00",
    "enriched": 3
+  },
+  "2129665098465554459": {
+   "id": "2129665098465554459",
+   "url": "https://x.com/DKokotajlo/status/2129665098465554459",
+   "text": "Five people were injured, including two children: a two-year-old girl and an infant, as a result of a Russian drone strike earlier today on a family taking a picture in front of the Christmas Tree at Maidan of Artists, the central public square in Zaporizhzhia, Ukraine. https://t.co/DYuox9KBOg",
+   "created_at": "Sun Dec 06 19:51:41 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sentdefender",
+   "rt_author_name": "OSINTdefender",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1505052393750384642/XNFUztL2_normal.jpg",
+   "rt_id": "2129203633384284165",
+   "likes": 1846,
+   "retweets": 352,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129203547992469504/img/lgO0jHXCYhMpeElq.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129203547992469504/img/lgO0jHXCYhMpeElq.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/DYuox9KBOg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T22:22:55.977958+00:00",
+   "enriched": 3
+  },
+  "2129663970487513167": {
+   "id": "2129663970487513167",
+   "url": "https://x.com/DKokotajlo/status/2129663970487513167",
+   "text": "@_AashishReddy @JohnCGreer @RokoMijic @PunmasterStp Prior to 2020 of course I was worse, I was thinking AGI was decades away then.",
+   "created_at": "Sun Dec 06 19:47:12 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "DKokotajlo",
+   "reply_to_id": "2129663837662060990",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 10,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T22:22:55.977958+00:00",
+   "parent": {
+    "id": "2129663837662060990",
+    "author_handle": "DKokotajlo",
+    "author_name": "Daniel Kokotajlo",
+    "text": "@_AashishReddy @JohnCGreer @RokoMijic @PunmasterStp Carl didn't make nearly as many public predictions as me, and the ones he did were very similar to mine (not a coincidence, I learned a lot from him!). So it's hard to compare. I think he had somewhat longer timelines than me over the past years, and has since updated in my direction. So maybe since 2020 I have a slight edge?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DKokotajlo/status/2129663837662060990",
+    "created_at": "Sun Dec 06 19:46:40 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129663837662060990": {
+   "id": "2129663837662060990",
+   "url": "https://x.com/DKokotajlo/status/2129663837662060990",
+   "text": "@_AashishReddy @JohnCGreer @RokoMijic @PunmasterStp Carl didn't make nearly as many public predictions as me, and the ones he did were very similar to mine (not a coincidence, I learned a lot from him!). So it's hard to compare. I think he had somewhat longer timelines than me over the past years, and has since updated in my direction. So maybe since 2020 I have a slight edge?",
+   "created_at": "Sun Dec 06 19:46:40 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "_AashishReddy",
+   "reply_to_id": "2129659160942002679",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T22:22:55.977958+00:00",
+   "parent": {
+    "id": "2129659160942002679",
+    "author_handle": "_AashishReddy",
+    "author_name": "Aashish Reddy",
+    "text": "@DKokotajlo @JohnCGreer @RokoMijic @PunmasterStp Would be curious to hear how you size up the you–Carl contest here (eg are you just going off public output etc)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/_AashishReddy/status/2129659160942002679",
+    "created_at": "Sun Dec 06 19:28:05 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

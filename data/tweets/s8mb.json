@@ -21246,6 +21246,41 @@
    "quoted": null,
    "fetched_at": "2026-12-06T15:47:29.251085+00:00",
    "enriched": 3
+  },
+  "2129686348957393195": {
+   "id": "2129686348957393195",
+   "url": "https://x.com/s8mb/status/2129686348957393195",
+   "text": "@leodreieck @WorksInProgMag We can handle this! Drop us an email at wip-print@stripe.com and we’ll sort it for you.",
+   "created_at": "Sun Dec 06 21:16:07 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "leodreieck",
+   "reply_to_id": "2129639620245918114",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T22:22:55.977958+00:00",
+   "parent": {
+    "id": "2129639620245918114",
+    "author_handle": "leodreieck",
+    "author_name": "Leo",
+    "text": "@s8mb @WorksInProgMag Love your work at @WorksInProgMag !\n\nThe person I want to buy the subscription for will move to the UK in January. Is there any way to handle this edge case? Or do you have any hints for me where I could buy a single issue in Germany?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/leodreieck/status/2129639620245918114",
+    "created_at": "Sun Dec 06 18:10:26 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
