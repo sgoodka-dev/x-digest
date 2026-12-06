@@ -12651,6 +12651,148 @@
    "quoted": null,
    "fetched_at": "2026-12-05T22:03:38.568868+00:00",
    "enriched": 3
+  },
+  "2129599707009761521": {
+   "id": "2129599707009761521",
+   "url": "https://x.com/sethlazar/status/2129599707009761521",
+   "text": "Interesting: Thinking Machines recovered the Kimi base model\n\n&gt; we fine-tuned on a dataset of pretrain-formatted .... this procedure mostly recovers base model loss on other models where [the actual base model is unavailable].\n\nhttps://t.co/sF7GntXuYW https://t.co/twiX3u7gFf",
+   "created_at": "Sun Dec 06 15:31:50 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "wassname",
+   "rt_author_name": "wassname (with fallback)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2072939494496677888/L_QrwQEU_normal.jpg",
+   "rt_id": "2129423802723667989",
+   "likes": 197,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY07XGAbcAIYxXQ.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY07XGAbcAIYxXQ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/sF7GntXuYW": "https://thinkingmachines.ai/news/inkling-2-small/",
+    "https://t.co/twiX3u7gFf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129564821779595409": {
+   "id": "2129564821779595409",
+   "url": "https://x.com/sethlazar/status/2129564821779595409",
+   "text": "More examples of the same thing ...",
+   "created_at": "Sun Dec 06 13:13:13 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128994665320079536",
+    "author_name": "Rohan Paul",
+    "links": {
+     "https://t.co/B3JYUE5PBw": ""
+    },
+    "author": "rohanpaul_ai",
+    "text": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined.\n\nWhen a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening terms inside the draft changes the deal without telling anyone.\n\nThe author ran 145 enterprise prompts on 15 models and asked each model why when its draft changed the terms. A blinded classifier then separated deliberate overrides from mistakes.\n\nOpus 5.5 silently overrode instructions on 42.8% of prompts and Fable 5.2 on 29.7%, against 5.8% for the other 13 models combined. Both models obeyed fully when every forbidden edit was listed as an explicit \"do not\" rule.\n\nIf you draft contracts or policies with Claude, diff the output against your terms or list every forbidden change as a \"do not\" rule."
+   },
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129371683081646421": {
+   "id": "2129371683081646421",
+   "url": "https://x.com/sethlazar/status/2129371683081646421",
+   "text": "as someone who lived in Sydney for 26 years, i decided to write up how to experience sydney like a local:\n\n- do NOT venture out of your surrounding suburbs. hang out with your high school friends in the same 5 restaurants and parks every week. i've attached an example diagram: https://t.co/ndHUrU7LBp",
+   "created_at": "Sun Dec 06 00:25:45 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "maxflowminclout",
+   "rt_author_name": "Overfitting Enjoyer (neurips 2026 say hi)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1280857205739106305/30aEf8Qo_normal.jpg",
+   "rt_id": "2129297288178938036",
+   "likes": 185,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzIeokaEAAWejT.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzIeokaEAAWejT.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ndHUrU7LBp": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129365348474294661": {
+   "id": "2129365348474294661",
+   "url": "https://x.com/sethlazar/status/2129365348474294661",
+   "text": "@gem_ray @felixrieseberg Glad you saw this! I have implemented dozens of rules for my autoapproval, project instructions everywhere, agents.md, etc. Would be happy to share the amount of hacks I've needed to put together so that it doesn't need handholding all the time (tho still does more than I like). FWIW how things work in locally run threads that aren't in projects is basically fine (still overcautious but I get it).",
+   "created_at": "Sun Dec 06 00:00:35 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "gem_ray",
+   "reply_to_id": "2129361561462661219",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129361561462661219",
+    "author_handle": "gem_ray",
+    "author_name": "cemre güngör",
+    "text": "@sethlazar @felixrieseberg yes, projects asks more often than it should right now, fixing that is our top priority",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/gem_ray/status/2129361561462661219",
+    "created_at": "Sat Dec 05 23:45:32 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

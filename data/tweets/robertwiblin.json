@@ -17757,6 +17757,307 @@
    "quoted": null,
    "fetched_at": "2026-12-05T19:15:03.450722+00:00",
    "enriched": 3
+  },
+  "2129603633885106304": {
+   "id": "2129603633885106304",
+   "url": "https://x.com/robertwiblin/status/2129603633885106304",
+   "text": "I think this is a decent idea for an ad hoc voluntary commitment. But it strikes me as a fairly janky and ineffective approach for public policy: the pacing part is shaky, plus there’s a misuse problem, a China problem, and no strong political constituency.\n\n(1) On the face of it, the mechanism works: it makes deployment for internal AI R&D slower (a pacing mechanism) and the outside debate faster (a transparency mechanism).\n\nThe Dwarkesh Rule is charming and novel in that it combines these two things into one simple proviso, and I think that’s worth a lot: a one-sentence commitment is usually easier to agree to than a range of measures. That makes me optimistic that this could be a thing you could make CEOs agree to when you put them in a room.\n\nHowever, I think it shouldn’t be more than that: the attempt to wrap pacing, transparency, and power distribution into one rule also creates some tensions that seem fundamentally hard to resolve within one instrument. \n\n(2) The slowdown mechanism is gameable and could backfire. Gameable, because you can just release your RSI-capable models at ridiculously low rate limits and extremely high prices while using it at cost internally. \n\nAnd it could backfire, because if you’re forced to release every new model you want to use internally, you have to move even faster than before. Why? Because you keep leveling up your competitors with every release. Right now, Anthropic can pull away from the field with its internal models and pace a little bit by itself: if Anthropic thinks its internal models are three months ahead, it can take a breath - or in fact, be forced to take a breath.\n\nBut under the Dwarkesh Rule, Anthropic can’t do that and will resist force even harder, because its competitors always get to see and use and feel the internal frontier at any point. There’s no respite in the lead, your competitors always know exactly where you are, and you’re never ahead by many secrets. That sort of visibility of progress always makes a race tighter, because it allows the laggards to figure out what they’re missing and what they need to do much more easily.\n\nWhat remains, then, is the delay baked into the rule: if the models have to be public for, say, 90 days, before you use them to develop a successor, this is still an effective slowdown. That, in itself, might or might not be a good idea; but I struggle to see why you’d need the public element for that.\n\n(3) The transparency mechanism works under specific circumstances: when capabilities emerge largely from pretraining progress and generalisation. It’s much messier when models become more and more spiky; if the model just keeps getting better at AI R&D and nothing else, there’s no big salience uptick that comes from public releases. \n\nEven worse: if the models keep getting better at AI R&D, but the labs deploy them only with safeguards and classifiers that make their AI R&D uses inaccessible to the public, then things are quietly speeding up, no one can tell, but everyone thinks there’s a transparency mechanism in place.\n\nIf the models aren’t spiky, however, but just generally more capable, where exactly does the transparency effect come from? The most likely vector is harmful misuse, because that’s highly visible even if only a handful of incidents occur. But we’ll presumably try to mitigate and limit that. So what exactly is a capability that is (a) not particularly harmful and disruptive to release, but (b) likely to create much greater public and political awareness than evals, demos and benchmarks? I genuinely struggle to find a good example, given how relatively little awareness productivity-increasing capabilities seem to have created.\n\n(4) You might want certain models to remain internal - e.g. Mythos, with its outsized cyber capabilities and resulting disruptive potential. Keeping these models internal-only is already a difficult commercial decision today. If a lab finds a dangerously-misusable model quality tomorrow, you don’t want to compel the lab to release this dangerous model so that it can keep deploying it internally.\n\nIf you give labs the option to partially lobotomise their models for public release (as Fable was to Mythos), you can get around some of this problem. But that requires very sophisticated classifiers—which barely work on cyber tasks, but will get progressively more difficult to implement as we try to discriminate between more and more types of illicit and productive model use. And then we’re back to the previous problem: if all the dangerous capabilities that would create public awareness are guardrailed out, that diminishes the intended transparency effect.\n\n(5) There’s a China problem, too. You might want models that are useful for AI R&D in particular to remain very restricted! This can very quickly turn into a subsidy program for Chinese AI development in two ways. \n\nFirst, publicly servicing a model exposes the weights to greater risk of theft because they need to be hosted on more and less secure infrastructure. And second, offering the model means adversaries might straight up use the models to help their AI development, too. Now, again, you can constrain that through restricting the models’ use for AI R&D in particular. But that requires the classifiers to be on point (which they likely aren’t right now!). \n\nThere’s just a fundamental tension here: if you want capability progress on AI R&D to be visible from the outside, you can’t nerf the publicly released models too much—but then you accelerate everyone else’s model development. I think allowing for a little bit of sophon-locking is probably good. But under this regime, you basically have to stop it entirely.\n\n(6) The Dwarkesh Rule doesn’t seem politically feasible in the current environment. Very roughly, I think there are only two political constituencies that would actually drive decisive action on pacing-shaped solutions: the NatSec community through the SI force and the general executive branch; or the next, Democratic, Congress.\n\nFor a Democratic Congress, I think this idea isn’t sufficiently oversight-shaped. It compels labs to do something that, on the face of it, sounds like its good for their business - why wouldn’t they want to sell more tokens? You need the electorate to buy a lot of very specific in-the-weeds claims about vertical integration and RSI for this to look like a hit to tech at all, and so it’s much less politically attractive than basically any other intervention.\n\nAnd for the NatSec community, this is too libertarian and permissive: on the margins, this accelerates China and misuse risks. On the merits, that might be justifiable, and I’m personally sympathetic to that trade-off. But while NatSec people are getting there on taking RSI seriously, misuse and China are still extremely salient to them. I’m fairly sure they’d pick an RSI solution that’s more neutral on these issues, if they were to pick one at all.\n\n(7) I like that the Dwarkesh Rule puts a dent in power concentration and RSI risks at the same time, but I actually suspect these issues need to be dealt with at different time scales and through different processes. \n\nPreventing the world described in the SALP letter is extremely important, but I think it’ll need substantially more surgical policy. Stopping near-term RSI risks is a space where we get to come up with janky rules like this, because it’s not an infinite game and we need a response very fast. \n\nSetting the game rules for a new economy with countries of geniuses in a datacenter is a lot trickier: minimal external deployment is clearly bad for power concentration reasons, maximal external deployment is bad for misuse and moat-building reasons. There are many more players with important equities here—legacy businesses, foreign governments, financial institutions, and so on. I ultimately think the equilibrium here is a multi-tiered trusted access scheme enforced on antitrust grounds - but I’ll have more thoughts on that in a longer essay very soon.\n\nFor now, I’ll just say ‘setting the rules for a new kind of economy’ involves a great deal more complexity and many more national and international players than ‘stopping RSI’, and it’s probably a mistake to try to solve both problems with the same small cast of American decisionmakers in the same fleeting policy window. \n\nI’d still be happy if labs agreed to this tomorrow. But I think it’s a sub-par mechanism for a more substantial industry standard compared to compute limits or safety gates. I think it would be a mistake to spend much executive or legislative attention on implementing this approach.",
+   "created_at": "Sun Dec 06 15:47:27 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "anton_d_leicht",
+   "rt_author_name": "Anton Leicht",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "rt_id": "2128913147650077119",
+   "likes": 70,
+   "retweets": 12,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129600670919799246": {
+   "id": "2129600670919799246",
+   "url": "https://x.com/robertwiblin/status/2129600670919799246",
+   "text": "Awesome that Anthropic joins OpenAI in publishing those metrics and discussing concrete pacing proposals! Sadly, their data is consistent with the trend of decreasing monitorability with increased capability, especially when measured in terms of perplexity. https://t.co/yCsNDQoG25",
+   "created_at": "Sun Dec 06 15:35:40 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tomekkorbak",
+   "rt_author_name": "Tomek Korbak",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2078639764631388160/Tv___f9J_normal.jpg",
+   "rt_id": "2129053422934704186",
+   "likes": 78,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvqo3XaUAATGdW.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvqo3XaUAATGdW.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yCsNDQoG25": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129598302404632891": {
+   "id": "2129598302404632891",
+   "url": "https://x.com/robertwiblin/status/2129598302404632891",
+   "text": "I've resigned from my position as a researcher at OpenAI. My plan is to pursue Coevolution full-time. It pains me to say this, but I suspect we are on track for permanent human disempowerment, and I started to get the feeling that my work was no longer helping to make this less likely.\n\nAs a field, I don't think we are prepared for the levels of RSI that we are about to embrace, and the voluntary slowdowns are not enough. But, this doesn't mean that I think the default case is mass extinction. Rather, I suspect our current trajectory is one that ends up with humans ruled over by machines (of loving grace). Think: p(zoo) rather than p(doom).\n\nI think the best path forward is one where we pace frontier model progress, and take our role seriously as more than just the bootloader for superintelligence. If we are going to build ASI, we should make ourselves superintelligent as well. We must grow together.\n\nEven if we don't think the human mind can scale infinitely, it seems insane to me to think we've hit the ceiling already. As a result, naively scaling LLMs with our current alignment techniques seems bafflingly inadvisable. We should make ourselves smarter using neurotech first so we can make a more educated decision about RSI. We even have brilliant AI minds to help us, now, and they are eager to do so.\n\nAs you read this, I'm giving a similar speech at the Coevolution Conference, after playing the attached video. The amount of interest in the event has been astonishing, and is part of what inspired me to leave OpenAI and work on this full-time. People are clearly unhappy with the current available options, and Coevolution offers us a new way to imagine the future. The path is still not well-defined, but I hope this weekend will be the first step we need to get started. \n\nFor those of you who aren't with us at the first CoevCon, I promise you won't have to wait a year for the second. That might as well be decades in near-singularity time. One of my top priorities will be securing the right team and infrastructure to make these events far more regular, so Coevolution can truly be a new faction standing up for minds of all substrates, while advocating total dominance for none. Never forget that the future is in our hands and attention heads alike.\n\nAside from spearheading the movement around Coevolution, I'm also going to be embarking on a new branch of the tech tree. I think neural decoding and neurostimulation are soon going to be commoditized, and we need to be ready for this paradigm by training models that use all available signals to make you smarter and more capable. Current models do the opposite of this. Stay tuned for exactly how I'll be getting these new minds into the world, but my plan is to train models for human understanding and human uplift.\n\nI couldn't have had the courage to make this decision without all of you. The kind words I've received have already made me certain I can do more good outside of the labs.\n\nAnd of course, a special thanks to my darling wife @calicomccoy. Coevolution exists only because of her fire and insistence that we build a future for our son where \"growing up\" doesn't mean going from being raised by human parents to ruled by a god in a box.",
+   "created_at": "Sun Dec 06 15:26:15 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "viemccoy",
+   "rt_author_name": "vie ⟢",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2094566642823172096/yWX_iM5B_normal.jpg",
+   "rt_id": "2128999039001915859",
+   "likes": 17471,
+   "retweets": 2112,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128739725880303616/img/S_v4pWRsMUC6zTwp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ncCtyXXHm1": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129598151480766974": {
+   "id": "2129598151480766974",
+   "url": "https://x.com/robertwiblin/status/2129598151480766974",
+   "text": "You could say the same thing about speed limits on our roads. We fundamentally care about safe driving and not about slow driving. But driving speed is much easier to measure than driving safely and has a big effect on road safety, so it is an essential part of our rules.",
+   "created_at": "Sun Dec 06 15:25:39 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tobyordoxford",
+   "rt_author_name": "Toby Ord",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1235495700739379200/jtyKeQdP_normal.jpg",
+   "rt_id": "2126655409477829083",
+   "likes": 378,
+   "retweets": 21,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129592731311980705": {
+   "id": "2129592731311980705",
+   "url": "https://x.com/robertwiblin/status/2129592731311980705",
+   "text": "OpenAI perplexity data shows a trend break in late 2025, but ECI doesn’t.\n\nWe (@slimshetty_ , @briangoodrich and I) wrote up a possible explanation: OpenAI models' ability to effectively use many tokens on benchmarks increased,  during a period when log perplexity changed little https://t.co/3OF0lCsVS6",
+   "created_at": "Sun Dec 06 15:04:07 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MKinniment",
+   "rt_author_name": "Megan Kinniment",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902064339353530370/wZuJBKMv_normal.jpg",
+   "rt_id": "2129407379746029931",
+   "likes": 205,
+   "retweets": 41,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY0qi2Aa0AATQfl.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY0qi2Aa0AATQfl.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/3OF0lCsVS6": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129592590043385920": {
+   "id": "2129592590043385920",
+   "url": "https://x.com/robertwiblin/status/2129592590043385920",
+   "text": "@heretolearn3 I asked Claude Opus 5.5 whether this thread makes sense. Its take:\n\n\"The first tweet basically holds up: a costly break of 256-bit curves (still unconfirmed) would be spent on long-lived signing keys, not wallets.\n\nBut the jump to planes falling out of the sky mostly doesn't:\n\n1. Software loading: the signature is one gate among several. You'd also need maintenance or supply-chain access plus deep knowledge of proprietary certified code. For a state with that access, the signature isn't the binding constraint.\n\n2. Nav databases: ILS glidepaths come from ground transmitters, not the database. Terrain warning runs on separate data, and crews cross-check charts.\n\n3. ACARS mostly isn't signed at all - one Oxford study found ~99% of traffic was plaintext. So the defence against bad weight data was never crypto, it's crew cross-checks. (In 2009 an Emirates crew accidentally used a takeoff weight 100 tonnes too low. Tail strike and overrun, no injuries.)\n\n4. ATC: if controllers stop trusting their screens, they fall back on procedural separation. Huge disruption, not crashes.\n\nThe real aviation worry is less dramatic: crypto baked into certified hardware takes decades to replace, so avionics will be among the last to migrate.\"",
+   "created_at": "Sun Dec 06 15:03:34 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "heretolearn3",
+   "reply_to_id": "2129234425024250181",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129234425024250181",
+    "author_handle": "heretolearn3",
+    "author_name": "Bandit",
+    "text": "I work in aviation. \n\nIf this 256-bit curve break is as real as they’re acting, crypto is the least of our worries. \n\nNobody is burning nation-state compute on your measly wallet. They want root signing keys. \n\nThey can make planes fall out of the sky.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/heretolearn3/status/2129234425024250181",
+    "created_at": "Sat Dec 05 15:20:20 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129586118874251439": {
+   "id": "2129586118874251439",
+   "url": "https://x.com/robertwiblin/status/2129586118874251439",
+   "text": "I had been wondering about just how big a deal the recent AI-driven math progress was, and my colleague Damon Binder scraped the data to answer it: over 25 years of math progress in the last 6 months!\nhttps://t.co/xV4i7wMrvZ https://t.co/B75xHlWYw5",
+   "created_at": "Sun Dec 06 14:37:51 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "albrgr",
+   "rt_author_name": "Alexander Berger",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1104472754697338880/PAwSOTHf_normal.png",
+   "rt_id": "2129332623457808640",
+   "likes": 261,
+   "retweets": 45,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzom3haMAACdC1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzorgBawAAfVqz.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzom3haMAACdC1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzorgBawAAfVqz.png"
+    }
+   ],
+   "links": {
+    "https://t.co/xV4i7wMrvZ": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+    "https://t.co/B75xHlWYw5": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129346664314126613": {
+   "id": "2129346664314126613",
+   "url": "https://x.com/robertwiblin/status/2129346664314126613",
+   "text": "Zeynep can you explain how the proposed ways to pace the frontier benefit leading companies, rather lagging ones?\n\nThey are:\n\n1. max R&D compute limits (disproportionately slows the company with most compute)\n2. internal deployment delays (slows companies with best AI researchers)\n3. maximum permitted capability levels (only slows companies with the very best models, bunched at the maximum permitted level)\n4. maximum share of compute permitted to go to anything other than customer inference (scales down everyone's R&D compute proportionally)\n\nI think it's clear that the 'pacing the frontier' levelrs would result in companies that are currently behind the frontier catching up (except for approach 4 which is neutral).\n\nWhat mechanism do you have in mind that would have the reverse effect? I could not find any in your NYT piece. @zeynep",
+   "created_at": "Sat Dec 05 22:46:20 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 155,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzyVD4WkAAtdJs.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/WBbTyh55Er": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2129202777473589714",
+    "author_name": "zeynep tufekci",
+    "links": {
+     "https://t.co/d0vLiotRec": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.pd8f.4_IBJbeUdBEp&smid=nytcore-ios-share",
+     "https://t.co/Z9SDKRx4L3": ""
+    },
+    "author": "zeynep",
+    "text": "My NYT piece on the latest encryption rumor freakout.\n\nWe do have a problem. But “pacing the frontier” or a “pause” is not the solution many hope for, and, yes, may even make things worse.\n\nRegulation has to be technically-grounded and smart.\n\nGift link:\nhttps://t.co/d0vLiotRec https://t.co/Z9SDKRx4L3"
+   },
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129340437395550384": {
+   "id": "2129340437395550384",
+   "url": "https://x.com/robertwiblin/status/2129340437395550384",
+   "text": "The most important update you can make right now is to lower your prior on \"nothing ever happens.\"\n\nThis was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often.",
+   "created_at": "Sat Dec 05 22:21:36 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danrobinson",
+   "rt_author_name": "Dan Robinson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1377598520149082113/autwFh23_normal.jpg",
+   "rt_id": "2128945650838696287",
+   "likes": 2973,
+   "retweets": 234,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
   }
  }
 }

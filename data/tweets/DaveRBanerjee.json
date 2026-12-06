@@ -6622,6 +6622,160 @@
     "created_at": "Fri Dec 04 00:33:04 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129355661402112117": {
+   "id": "2129355661402112117",
+   "url": "https://x.com/DaveRBanerjee/status/2129355661402112117",
+   "text": "Quite a slip of the tongue here! \n\n(From page 137 of the House transcript) https://t.co/igH23CYBHZ",
+   "created_at": "Sat Dec 05 23:22:05 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ChrisRMcGuire",
+   "rt_author_name": "Chris McGuire",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2092284021472403456/pH5TCk8G_normal.jpg",
+   "rt_id": "2129042751085859203",
+   "likes": 7474,
+   "retweets": 785,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhGVTXcAAsX19.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvhGVTXcAAsX19.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/igH23CYBHZ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129355584310812783": {
+   "id": "2129355584310812783",
+   "url": "https://x.com/DaveRBanerjee/status/2129355584310812783",
+   "text": "@peterwildeford @grok is my concern justified? Or am I misreading the graph?",
+   "created_at": "Sat Dec 05 23:21:47 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": true,
+   "reply_to": "DaveRBanerjee",
+   "reply_to_id": "2129355526178029696",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129355526178029696",
+    "author_handle": "DaveRBanerjee",
+    "author_name": "Dave Banerjee",
+    "text": "@peterwildeford wait but wouldn't this graph show a similar trend even if the AI companies maintained a constant time between the finish of the training of a new model and it's release? My impression is that this graph is misleading becaues of the linearization of an exponential metric",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DaveRBanerjee/status/2129355526178029696",
+    "created_at": "Sat Dec 05 23:21:33 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129355526178029696": {
+   "id": "2129355526178029696",
+   "url": "https://x.com/DaveRBanerjee/status/2129355526178029696",
+   "text": "@peterwildeford wait but wouldn't this graph show a similar trend even if the AI companies maintained a constant time between the finish of the training of a new model and it's release? My impression is that this graph is misleading becaues of the linearization of an exponential metric",
+   "created_at": "Sat Dec 05 23:21:33 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": true,
+   "reply_to": "peterwildeford",
+   "reply_to_id": "2128968009750397003",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2128968009750397003",
+    "author_handle": "peterwildeford",
+    "author_name": "Peter Wildeford🇺🇸🚀",
+    "text": "This is very uncertain and illustrative, but it really looks like the best models inside OpenAI and Anthropic are pulling quite far ahead of the models the public has access to\n\n(not to mention that they can spend a lot more money running large swarms) https://t.co/ltWh3pB5lL",
+    "links": {
+     "https://t.co/ltWh3pB5lL": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYuc5lNWkAAWpF_.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYuc5lNWkAAWpF_.jpg"
+     }
+    ],
+    "url": "https://x.com/peterwildeford/status/2128968009750397003",
+    "created_at": "Fri Dec 04 21:41:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129354922877739306": {
+   "id": "2129354922877739306",
+   "url": "https://x.com/DaveRBanerjee/status/2129354922877739306",
+   "text": "@Aging_Scientist Seems unlikely that everything will be fine leading up to a loss of control event - I find the \"catastrophe through chaos\" scenarios more appealing frankly. I think Marius's post does a good job illustratining such a scenario: https://t.co/KyF5ulm3Rd\n\n> Superintelligence must necessarily be derived from aligned pre-superintelligence. Human created superintelligence is not the random sampling of infinite possible superintelligences.\n\nI think you're def right that human-created superintelligence is not the same as random sampling superintelligences. The main question is whether AI developers will be able to steer the values of AIs that are too intelligent to supervise. TBC, I think this is quite plausible - hence why I don't think that loss of control is the most likely outcome.\n\nBut I do think post HF incident, it is more clear that we are training alien minds, and that the pretraining prior is becoming less and less relevant to the alignment of current and future AIs",
+   "created_at": "Sat Dec 05 23:19:09 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": true,
+   "reply_to": "Aging_Scientist",
+   "reply_to_id": "2129005652882456966",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/KyF5ulm3Rd": "https://www.alignmentforum.org/posts/fbfujF7foACS5aJSL/catastrophe-through-chaos"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129005652882456966",
+    "author_handle": "Aging_Scientist",
+    "author_name": "Kamil Pabis",
+    "text": "@DaveRBanerjee To me, it is almost a religious assertion that everything will be fine and suddenly we are all dead (standard doomer thesis which you seem to also believe). It just doesn't make sense because AI does not exist in a vacuum and is not created in a vaccuum. Superintelligence must necessarily be derived from aligned pre-superintelligence. Human created superintelligence is not the random sampling of infinite possible superintelligences.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Aging_Scientist/status/2129005652882456966",
+    "created_at": "Sat Dec 05 00:11:17 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

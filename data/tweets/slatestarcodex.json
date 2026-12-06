@@ -4397,6 +4397,79 @@
     "created_at": "Sat Dec 05 15:50:09 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129369808802369864": {
+   "id": "2129369808802369864",
+   "url": "https://x.com/slatestarcodex/status/2129369808802369864",
+   "text": "@leet_codes @realLPBeria Doesn't seem true to me - see the early examples in https://t.co/U0sbb8jMzI and https://t.co/XTwebtio7I",
+   "created_at": "Sun Dec 06 00:18:18 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "leet_codes",
+   "reply_to_id": "2129022643080990836",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/U0sbb8jMzI": "https://www.astralcodexten.com/p/against-against-handover",
+    "https://t.co/XTwebtio7I": "https://micheljusten.substack.com/p/hand-over-what-exactly"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129022643080990836",
+    "author_handle": "leet_codes",
+    "author_name": "leet codes",
+    "text": "@slatestarcodex @realLPBeria All three of those statements are clearly true. \n\nNonetheless, \"power should be consensually transferred from humanity to AI caretakers for our own good\" is authoritarian adjacent. \n\nHow can something that's consensualbe authoritarian? I have this Tocquevillian instinct that democracy and freedom requires the exercise of agency as opposed to telling Claude to \"continue doing utopia\" over and over again, but its not well thought out. \n\nI much prefer Coevolution, \"growing up\" ? etc, - that's the democratic solution.\n\n(How do we align the uplifted humans? Can the galaxy take 8 billion godlings running around unchecked? Not sure.)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/leet_codes/status/2129022643080990836",
+    "created_at": "Sat Dec 05 01:18:48 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129356353265426709": {
+   "id": "2129356353265426709",
+   "url": "https://x.com/slatestarcodex/status/2129356353265426709",
+   "text": "@jessi_cata @shubadubadub I don't think there are a lot of pro-cancellation groups in this space yet; most of the people I know are much more interested in shifting the Overton Window to include a pause at all than in litigating the exact situations in which we need to pause unilaterally vs. multilaterally. The group I've had the most positive interactions with is Stop The AI Race, but this is just a function of me living near their protests, and I'm sure there are many other good and trustworthy ones I don't know about.    \n\nPart of the challenge of being a funder/grantmaker is knowing that there are many organizations which disagree with you on some subquestion of strategy, and figuring out which ones are worth supporting despite the disagreements, and which ones are actual bad actors whose flaws will outweigh their contributions.",
+   "created_at": "Sat Dec 05 23:24:50 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "jessi_cata",
+   "reply_to_id": "2129350329410224293",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 18,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "parent": {
+    "id": "2129350329410224293",
+    "author_handle": "jessi_cata",
+    "author_name": "jessicat",
+    "text": "@slatestarcodex @shubadubadub Ok, but how would funders go about funding the good kind of activism instead of like, canceling you for \"handoverism\", and doing the things you complain about in \"Against SURA\"",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jessi_cata/status/2129350329410224293",
+    "created_at": "Sat Dec 05 23:00:54 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

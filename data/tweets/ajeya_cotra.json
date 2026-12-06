@@ -2976,6 +2976,87 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129512390261907909": {
+   "id": "2129512390261907909",
+   "url": "https://x.com/ajeya_cotra/status/2129512390261907909",
+   "text": "I had been wondering about just how big a deal the recent AI-driven math progress was, and my colleague Damon Binder scraped the data to answer it: over 25 years of math progress in the last 6 months!\nhttps://t.co/xV4i7wMrvZ https://t.co/B75xHlWYw5",
+   "created_at": "Sun Dec 06 09:44:52 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "albrgr",
+   "rt_author_name": "Alexander Berger",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1104472754697338880/PAwSOTHf_normal.png",
+   "rt_id": "2129332623457808640",
+   "likes": 261,
+   "retweets": 45,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzom3haMAACdC1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzorgBawAAfVqz.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzom3haMAACdC1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzorgBawAAfVqz.png"
+    }
+   ],
+   "links": {
+    "https://t.co/xV4i7wMrvZ": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+    "https://t.co/B75xHlWYw5": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
+  },
+  "2129479440845652252": {
+   "id": "2129479440845652252",
+   "url": "https://x.com/ajeya_cotra/status/2129479440845652252",
+   "text": "Fields Medalist Jacob Tsimerman: \n\nRiemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https://t.co/yGOGMsnXiK",
+   "created_at": "Sun Dec 06 07:33:57 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ATabarrok",
+   "rt_author_name": "Alex Tabarrok",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1378470845396488193/tLox9ppc_normal.jpg",
+   "rt_id": "2129230006236946691",
+   "likes": 330,
+   "retweets": 44,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128861002741809152/img/_i5Ci4ZdfghZ2xBt.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2128861002741809152/img/_i5Ci4ZdfghZ2xBt.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yGOGMsnXiK": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-06T15:47:29.251085+00:00",
+   "enriched": 3
   }
  }
 }
