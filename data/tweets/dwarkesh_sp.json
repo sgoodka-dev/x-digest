@@ -8048,6 +8048,52 @@
    "quoted": null,
    "fetched_at": "2026-12-05T19:15:03.450722+00:00",
    "enriched": 3
+  },
+  "2130025940319355059": {
+   "id": "2130025940319355059",
+   "url": "https://x.com/dwarkesh_sp/status/2130025940319355059",
+   "text": "@EgeErdil2 What should they do?",
+   "created_at": "Mon Dec 07 19:45:32 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "EgeErdil2",
+   "reply_to_id": "2129722988136423887",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129722988136423887",
+    "author_handle": "EgeErdil2",
+    "author_name": "Ege Erdil",
+    "text": "manifold markets gives 10% chance that P = NP is proven by EOY 2027.\n\nmoving to post-quantum crypto doesn't do much at all to address this risk. USG is still haphazardly reacting to AI developments with no coherent plan instead of being proactive\n\nplease wake up everyone! https://t.co/UuNSBWCAv1",
+    "links": {
+     "https://t.co/UuNSBWCAv1": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5Ljx5agAA7BkG.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5Ljx5agAA7BkG.jpg"
+     }
+    ],
+    "url": "https://x.com/EgeErdil2/status/2129722988136423887",
+    "created_at": "Sun Dec 06 23:41:43 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

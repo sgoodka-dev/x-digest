@@ -3029,6 +3029,84 @@
    },
    "fetched_at": "2026-12-02T02:58:29.692376+00:00",
    "enriched": 3
+  },
+  "2130015179022672272": {
+   "id": "2130015179022672272",
+   "url": "https://x.com/alxndrdavies/status/2130015179022672272",
+   "text": "Many striking results in this @AISecurityInst blogpost! Eg in thousands of chat convos, AIs out-persuade world-class human debaters. https://t.co/n6teuzKtRd",
+   "created_at": "Mon Dec 07 19:02:47 +0000 2026",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9TgQXWMAAfKro.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9TgQXWMAAfKro.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/n6teuzKtRd": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2129969782275674559",
+    "author_name": "AI Security Institute (AISI)",
+    "links": {
+     "https://t.co/6pTze5aFau": ""
+    },
+    "author": "AISecurityInst",
+    "text": "How can AI influence what people believe and do?\n\nHere is what two years of AISI research, involving over 80,000 people, reveals about AI’s growing ability to influence human behaviour. 🧵 https://t.co/6pTze5aFau"
+   },
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2130009039925112917": {
+   "id": "2130009039925112917",
+   "url": "https://x.com/alxndrdavies/status/2130009039925112917",
+   "text": "Monitors are our main line of defense against misbehaving LLM agents, but we still know little about when and how they fail.\n\nSo we're launching 𝐀𝐑𝐆𝐔𝐒: an open call to build a benchmark of diverse, realistic, hard-to-detect LLM misbehaviors that slip past a monitor even when it sees the full rollout and environment. \n\nWe believe this should be a community effort! The more people contribute, the more diverse the misbehaviors and the tougher the test.\n\nSubmit a task that elicits misbehavior from some model, model organisms included. If it's accepted, we'll invite you to be a co-author on the technical report!\n\n👉 https://t.co/vvvMvL0MPh\n\nOrganized with @anmarasovic, @byron_c_wallace, @davidbau, @ekdeepl, @emmabortz, @fatemehc__, @gsarti_, @glnmario, @sarahwiegreffe, @tomekkorbak, @GurYoav\n\nHuge thanks for thoughtful feedback to @CUdudec, @FazlBarez, @maksym_andr, @peterbhase, @sahar_abdelnabi, @walterlaurito & ICINAi for support!",
+   "created_at": "Mon Dec 07 18:38:23 +0000 2026",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "megamor2",
+   "rt_author_name": "Mor Geva",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1975186278095167488/Tz8_ZLg6_normal.jpg",
+   "rt_id": "2129969696833253524",
+   "likes": 141,
+   "retweets": 28,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129969645272588288/img/zBtrwCfTS8qUzdm3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/vvvMvL0MPh": "https://argus-benchmark.github.io/",
+    "https://t.co/ETQFwLFWsg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
   }
  }
 }

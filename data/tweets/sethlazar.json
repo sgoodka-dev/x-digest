@@ -12921,6 +12921,109 @@
     "created_at": "Sun Dec 06 20:33:54 +0000 2026"
    },
    "enriched": 3
+  },
+  "2129958604480659535": {
+   "id": "2129958604480659535",
+   "url": "https://x.com/sethlazar/status/2129958604480659535",
+   "text": "New episode of the Conspicuous Cognition Podcast with @sethlazar @dioscuri on whether the AI revolution is undemocratic, why many academics deny AI capabilities, when to pause AI, the alignment problem, and the future of human-produced philosophy. \nFull conversation, links, and transcript: https://t.co/9gxDI61Cma",
+   "created_at": "Mon Dec 07 15:17:58 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danwilliamsphil",
+   "rt_author_name": "Dan Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122086703057793024/Fzgv0Hss_normal.jpg",
+   "rt_id": "2129903586913951834",
+   "likes": 13,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129903440897683456/img/XpByPNuoeHqKoaco.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/9gxDI61Cma": "https://www.conspicuouscognition.com/p/is-the-ai-revolution-undemocratic",
+    "https://t.co/E8yXSA47ZD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129713954859475213": {
+   "id": "2129713954859475213",
+   "url": "https://x.com/sethlazar/status/2129713954859475213",
+   "text": "@joshalbrecht @RuxandraTeslo @esrtweet Lots of these alternatives require a lot of work. But note that a very simple one would be for people to just always declare when they have written something w AI. Eg my newsletter is AI written, and it has a provenance statement at the top of each one. For every alternative that ≠ “just declare it” and = slop-detection, you have to think about the costs of that alternative, and whether the people bearing the costs are the ones who are benefiting from AI writing. I have not heard a proposal that is more effective than AI detection AND that puts the burdens of the proposal on those who benefit from writing w AI.",
+   "created_at": "Sun Dec 06 23:05:49 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "joshalbrecht",
+   "reply_to_id": "2129704127651545228",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129704127651545228",
+    "author_handle": "joshalbrecht",
+    "author_name": "Josh Albrecht",
+    "text": "@RuxandraTeslo @sethlazar @esrtweet I strongly agree that we want norms against outsourcing your thoughts to AI!\n\nIn fact, that's part of what bothers me about Pangram--it seems like we need better norms, not more technology\n\nI think trying to pass off lazily written AI outputs as your own without marking them as such is worth discouraging and penalizing, but it's not very clear how to make that determination (just using a Pangram score is insufficient)\n\nPerhaps we could instead move to a world with positive proof that you actually created something?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/joshalbrecht/status/2129704127651545228",
+    "created_at": "Sun Dec 06 22:26:46 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129713326145892634": {
+   "id": "2129713326145892634",
+   "url": "https://x.com/sethlazar/status/2129713326145892634",
+   "text": "@joshalbrecht @esrtweet I am not so sure about 2100. Deskilling and cognitive autonomy will I think make it enduringly important to develop these skills oneself, and I think people will always be interested in hearing what other people think. It does depend a bit on the path we take. If we keep going towards singleton superintelligence or similar then this is my view. If we have genuinely individual superintelligence then it could be different.\n\nThen as to how easy detectors are to beat. This is where it matters, again, what kind of detection were doing. For allocation of attention online, as long as they raise the costs of posting slop, and make it easier to identify slop than is otherwise true, then they are doing their job. For things like publication: the principle I have defended a few times is that, like with WADA, what matters is not that you beat this version of the detector, but that you beat every detector over the next N years.",
+   "created_at": "Sun Dec 06 23:03:19 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "joshalbrecht",
+   "reply_to_id": "2129693697797468165",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129693697797468165",
+    "author_handle": "joshalbrecht",
+    "author_name": "Josh Albrecht",
+    "text": "@sethlazar @esrtweet I still disagree--AI detection has no place in our (long run) future civilizational infrastructure.\n\nI think you agree with this: in the year 2100, will AI detection matter? I think we both agree that no, that will be silly to talk about then?\n\nSo sometime in between 2027 and 2100 we transition away from relying on AI detection.\n\nI'm just saying that we shouldn't *ever* bother including AI detection in our civilizational infrastructure (it's not there today, so just leave it out). Transitioning to it, then away, seems silly and pointless--let's build real, durable solutions instead.\n\nI believe this mostly hangs on our disagreement about B.\n\nI'm fairly confident that I can already bypass Pangram, and I haven't even begun to try.\n\nIf I were right about this, would it change your mind?\n\nIf AI detectors are too noisy or too easy to circumvent, I don't think they're worth using.\n\nImages point to a better way: you can make cryptographic guarantees about image provenance. The tech exists, and we ought to encourage the deployment.\n\nBut trying to say--from nothing--whether text is AI generated or not is a nonsensical task, and I think it's so easily broken that it's not worth investing in\n\nLmk if you'd like a demo of breaking it--I'm not going to bother unless it would change your mind though :)\n\n(I'll outline a quick sketch of the approach in DM, no need to give other lazy people ideas)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/joshalbrecht/status/2129693697797468165",
+    "created_at": "Sun Dec 06 21:45:20 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -5493,6 +5493,63 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129978761303241207": {
+   "id": "2129978761303241207",
+   "url": "https://x.com/_achan96_/status/2129978761303241207",
+   "text": "Konstantin's work paired with Anthropic's post saying most Claude models in 2026 were trained with < 1e26 FLOP makes me think algorithms are possibly the most important thing to protect.\n\nBOTEC:\n- 1 B300 equivalent gives 5e15 FLOP/s. \n- DeepSeek has 35k B300s EOY 2026\n- assume MFU 20-40%\nThen we get 4-7e19 FLOP/s.\nA 3-month training run would deliver around 4e26 FLOP.\n\nSo, DeepSeek already has enough compute to train a model on that scale if it had the algorithms. \n\nFor China as a whole, it gives about 2e28 FLOP.\n\nSo overall, frontier AI companies have to defend against cyber risks and secure the algorithms, because compute may not be the binding constraint guarding against a catch-up. \n\n(One complication is that, even with the algorithms, the labs still need data/RL env.)",
+   "created_at": "Mon Dec 07 16:38:04 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cherylwoooo",
+   "rt_author_name": "Cheryl Wu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1728532460131274752/raUIZ4N0_normal.jpg",
+   "rt_id": "2129749719924842536",
+   "likes": 63,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129942117279469845": {
+   "id": "2129942117279469845",
+   "url": "https://x.com/_achan96_/status/2129942117279469845",
+   "text": "[1/6] In the pacing discourse, almost everyone agrees that the US–China AI gap is essential in determining how much the US should pace, when, and how. How to widen the gap is very intuitive, but which gaps people are talking about, when the lead is large enough, and what the actual status quo is seem far less clear.\n\nAlthough the US clearly leads China in frontier AI, people still fear China’s AI progress, because the “but China” discourse is not only about the few months of lag shown by the Epoch Capabilities Index. \n\nI unpack six claims in the “but China” bundle—and why China’s AI progress is less a modeling question than a psychological question.",
+   "created_at": "Mon Dec 07 14:12:27 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ZilanQian",
+   "rt_author_name": "Zilan Qian",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2042169253973897216/347E_UU6_normal.jpg",
+   "rt_id": "2129911983776448861",
+   "likes": 22,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY73mlPXgAAEHYI.png"
+    }
+   ],
+   "links": {
+    "https://t.co/vjvrJImSRm": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
   }
  }
 }

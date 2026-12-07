@@ -3274,6 +3274,670 @@
     "created_at": "Sun Dec 06 20:17:21 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130014253964820615": {
+   "id": "2130014253964820615",
+   "url": "https://x.com/sebkrier/status/2130014253964820615",
+   "text": "This #AGIComics should have been Fig 1 for this paper. https://t.co/Hr1JvX4SxD https://t.co/ZinGOjrh6e",
+   "created_at": "Mon Dec 07 18:59:06 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dileeplearning",
+   "rt_author_name": "Dileep George",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1039010552704450561/eq2xZkut_normal.jpg",
+   "rt_id": "2130009640297783500",
+   "likes": 9,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9QHUzbsAAGwWu.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9QHUzbsAAGwWu.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Hr1JvX4SxD": "https://www.agicomics.net/c/ag-reality-2-2/",
+    "https://t.co/ZinGOjrh6e": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129992168445993423": {
+   "id": "2129992168445993423",
+   "url": "https://x.com/sebkrier/status/2129992168445993423",
+   "text": "@albrgr I strongly disagree with this. That looks like a reasonable attempt to see how good AI is at \"resolving important open questions\". But there is nothing like 25 years of progress in more important parts of maths such as creating profound new theories. https://t.co/x4zTOCxR7n",
+   "created_at": "Mon Dec 07 17:31:20 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tobyordoxford",
+   "rt_author_name": "Toby Ord",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1235495700739379200/jtyKeQdP_normal.jpg",
+   "rt_id": "2129895080043708770",
+   "likes": 47,
+   "retweets": 3,
+   "media": [],
+   "links": {
+    "https://t.co/x4zTOCxR7n": "https://www.tobyord.com/writing/mathematics-is-more-than-proof"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129983671075742152": {
+   "id": "2129983671075742152",
+   "url": "https://x.com/sebkrier/status/2129983671075742152",
+   "text": "@timhwang seeing this across different levels too https://t.co/BC2jyQTEZa",
+   "created_at": "Mon Dec 07 16:57:35 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "timhwang",
+   "reply_to_id": "2129975161592148146",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/BC2jyQTEZa": "https://x.com/sebkrier/status/2006018633022009364"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2006018633022009364",
+    "author_name": "Séb Krier",
+    "links": {},
+    "author": "sebkrier",
+    "text": "Fun seeing programmers describe coding less and their jobs morphing completely. 'Yer a Product Manager, Harry ⚡"
+   },
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129975161592148146",
+    "author_handle": "timhwang",
+    "author_name": "Tim Hwang",
+    "text": "The idea that optimizing models for software engineering tasks has rendered them less smooth conversationalists is funny because it presages a need for soft skills agents that mediate between the management (user) and the engineers - the recreation of the PM from first principles",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/timhwang/status/2129975161592148146",
+    "created_at": "Mon Dec 07 16:23:46 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129978448584036754": {
+   "id": "2129978448584036754",
+   "url": "https://x.com/sebkrier/status/2129978448584036754",
+   "text": "Love Neon. Here's a fun Moebius-inspired Three.js interactive scene: https://t.co/cXEbbMqh9L https://t.co/9IYp9wv9JM",
+   "created_at": "Mon Dec 07 16:36:49 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 57,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8ycc2XwAAqyfD.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yf7aWQAAYrez.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8ylTcXAAAJdzH.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z_lyW0AAQVUU.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8ycc2XwAAqyfD.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yf7aWQAAYrez.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8ylTcXAAAJdzH.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z_lyW0AAQVUU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/cXEbbMqh9L": "https://sebkrier.github.io/astrolith/",
+    "https://t.co/9IYp9wv9JM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129958671178453001": {
+   "id": "2129958671178453001",
+   "url": "https://x.com/sebkrier/status/2129958671178453001",
+   "text": "New post! Looking at models, economist surveys, and historical catch-up growth to estimate growth could reach 4-8% annually if we get AGI and cheap robots that can do anything humans can do. https://t.co/lnAb6dC2UH https://t.co/wyClwmyHTi",
+   "created_at": "Mon Dec 07 15:18:14 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mattsclancy",
+   "rt_author_name": "Matt Clancy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2120166622379794432/d_RmsZ51_normal.jpg",
+   "rt_id": "2129952707884790131",
+   "likes": 53,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8crz9XoAAS_0o.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8crz9XoAAS_0o.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lnAb6dC2UH": "https://mattsclancy.substack.com/p/how-fast-can-a-rich-country-grow",
+    "https://t.co/wyClwmyHTi": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129951192281133429": {
+   "id": "2129951192281133429",
+   "url": "https://x.com/sebkrier/status/2129951192281133429",
+   "text": "Too sensitive for this world https://t.co/O7rCPO2JEJ",
+   "created_at": "Mon Dec 07 14:48:31 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Ortgeist",
+   "rt_author_name": "Hyperion",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1932708242733608961/DHiEe6Iv_normal.jpg",
+   "rt_id": "2129669304258031951",
+   "likes": 6216,
+   "retweets": 648,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129669288533590016/img/niCuEmT_cHoemwCW.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129669288533590016/img/niCuEmT_cHoemwCW.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/O7rCPO2JEJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129929046087610501": {
+   "id": "2129929046087610501",
+   "url": "https://x.com/sebkrier/status/2129929046087610501",
+   "text": "This is a long piece I've been working on, an idea about how universities should step up and engage with AI most productively. While everyone else is focusing on oversight for safety and risk, I'm looking at just the facts. I link to some recent writing by @sebkrier. https://t.co/5mvSrFzS2w",
+   "created_at": "Mon Dec 07 13:20:31 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "anecdotal",
+   "rt_author_name": "Hollis Robbins",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1556851583362535424/tojkSjxa_normal.jpg",
+   "rt_id": "2129777076605739392",
+   "likes": 27,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY58heiaUAA9xkx.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY58heiaUAA9xkx.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5mvSrFzS2w": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129799786584801668": {
+   "id": "2129799786584801668",
+   "url": "https://x.com/sebkrier/status/2129799786584801668",
+   "text": "ヒッパルコス星表とStellarium星座線データをつかって北天星図をDVDに焼き込んでみた。綺麗すぎる！ https://t.co/zUQ3F5Na8x",
+   "created_at": "Mon Dec 07 04:46:53 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kame404",
+   "rt_author_name": "kame404",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1963198641809854465/O8VDl88X_normal.jpg",
+   "rt_id": "2129544714097721449",
+   "likes": 6289,
+   "retweets": 989,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585303166977/img/LCVqBt0v1SycwCpi.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585345105922/img/M-_lHE0YJQd17ToR.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585412251648/img/ywzO4eeYcvOdL5FY.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585303166977/img/LCVqBt0v1SycwCpi.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585345105922/img/M-_lHE0YJQd17ToR.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129544585412251648/img/ywzO4eeYcvOdL5FY.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zUQ3F5Na8x": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129786024184459412": {
+   "id": "2129786024184459412",
+   "url": "https://x.com/sebkrier/status/2129786024184459412",
+   "text": "@GlennMatlin Haha I absolutely would.",
+   "created_at": "Mon Dec 07 03:52:12 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "GlennMatlin",
+   "reply_to_id": "2129784722301591767",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129784722301591767",
+    "author_handle": "GlennMatlin",
+    "author_name": "Glenn Matlin @ NeurIPS Sydney 🇦🇺🪃🦘",
+    "text": "I just booked a medical appointment at NeurIPS by having my Grok Bot call the office to talk with their after-hours automated receptionist\nAgent-to-agent communication is here, folks. No more bullshit finding out about insurance issues. Welcome to the golden age of humanity\n\nAbsolute 100% @sebkrier moment. If I could have the two agents negotiate a price instead of using insurance, I think @sebkrier would literally just turn into a ball of pure white light and ascend into the heavens",
+    "links": {
+     "https://t.co/ScgVejOQTg": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY6DNNJWEAAyp03.jpg"
+     }
+    ],
+    "url": "https://x.com/GlennMatlin/status/2129784722301591767",
+    "created_at": "Mon Dec 07 03:47:01 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129785891837051254": {
+   "id": "2129785891837051254",
+   "url": "https://x.com/sebkrier/status/2129785891837051254",
+   "text": "I just booked a medical appointment at NeurIPS by having my Grok Bot call the office to talk with their after-hours automated receptionist\nAgent-to-agent communication is here, folks. No more bullshit finding out about insurance issues. Welcome to the golden age of humanity\n\nAbsolute 100% @sebkrier moment. If I could have the two agents negotiate a price instead of using insurance, I think @sebkrier would literally just turn into a ball of pure white light and ascend into the heavens",
+   "created_at": "Mon Dec 07 03:51:40 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GlennMatlin",
+   "rt_author_name": "Glenn Matlin @ NeurIPS Sydney 🇦🇺🪃🦘",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2010779716354260992/akFgYe-I_normal.jpg",
+   "rt_id": "2129784722301591767",
+   "likes": 11,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY6DNNJWEAAyp03.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ScgVejOQTg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129777395024425301": {
+   "id": "2129777395024425301",
+   "url": "https://x.com/sebkrier/status/2129777395024425301",
+   "text": "@Ben_Thomas_o7 🤝",
+   "created_at": "Mon Dec 07 03:17:54 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "Ben_Thomas_o7",
+   "reply_to_id": "2129771149844181292",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129771149844181292",
+    "author_handle": "Ben_Thomas_o7",
+    "author_name": "Ben Thomas",
+    "text": "Odds are for spectators\n--Drexler --Séb Krier --me",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Ben_Thomas_o7/status/2129771149844181292",
+    "created_at": "Mon Dec 07 02:53:06 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129768916117532968": {
+   "id": "2129768916117532968",
+   "url": "https://x.com/sebkrier/status/2129768916117532968",
+   "text": "It's a bad idea to bet against\n\na) the AI capabilities exponential, and\n\nb) society as a complex adaptive system, able to digest tremendous shocks and dynamism, including a)",
+   "created_at": "Mon Dec 07 02:44:13 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joshua_saxe",
+   "rt_author_name": "Joshua Saxe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1072897105679671296/mlN8zCx-_normal.jpg",
+   "rt_id": "2129679458600652961",
+   "likes": 428,
+   "retweets": 32,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129767364795510887": {
+   "id": "2129767364795510887",
+   "url": "https://x.com/sebkrier/status/2129767364795510887",
+   "text": "1/\nNeck pain from non-stop nodding through @sebkrier's \"Intelligence as a Resource\". Love his takedown of \"creature\", \"mind\", \"rational agent\", \"self\" as in self-improvement, etc. Then, one of the same \"gang\" left unquestioned – intelligence.\nhttps://t.co/XOYBPwBSCM",
+   "created_at": "Mon Dec 07 02:38:03 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sotirov",
+   "rt_author_name": "Emil Sotirov",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/944360475420065792/240JVs79_normal.jpg",
+   "rt_id": "2129765984882065623",
+   "likes": 8,
+   "retweets": 2,
+   "media": [],
+   "links": {
+    "https://t.co/XOYBPwBSCM": "https://arxiv.org/html/2612.04545v2"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "thread": [
+    {
+     "id": "2129765987243458995",
+     "author_handle": "sotirov",
+     "author_name": "Emil Sotirov",
+     "text": "2/\nModest proposal:\nAR instead of AI –> Artificial Rhetoric.\nRhetoric as I defined it in 1989:\n\"... free, by choice, but plausible, linking of points in the semiotic space\" – how all meaning gets made, in poetry and in physics alike. Confirmation/rejection by reality downstream.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/sotirov/status/2129765987243458995",
+     "created_at": "Mon Dec 07 02:32:35 +0000 2026"
+    },
+    {
+     "id": "2129765989185372386",
+     "author_handle": "sotirov",
+     "author_name": "Emil Sotirov",
+     "text": "3/\nNow, say: \n\"Intelligence as a resource\"... does it feel right? Intelligence has always been some-body's faculty… a \"mind\" and a \"creature\" still there. \nThen try: \n\"Rhetoric as a resource\"... yeah, no one in/up-there... a capacity for hire since the Sophists.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/sotirov/status/2129765989185372386",
+     "created_at": "Mon Dec 07 02:32:35 +0000 2026"
+    },
+    {
+     "id": "2129765991303573654",
+     "author_handle": "sotirov",
+     "author_name": "Emil Sotirov",
+     "text": "4/\nRhetoric also explains what Seb lists separately: prompt sensitivity, personas, unstable preferences, reward hacking. Plausibility is by disciplines' standards... many in play at once... often contradictory, so an output can potentially satisfy one AND not follow others.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/sotirov/status/2129765991303573654",
+     "created_at": "Mon Dec 07 02:32:36 +0000 2026"
+    },
+    {
+     "id": "2129765993425805344",
+     "author_handle": "sotirov",
+     "author_name": "Emil Sotirov",
+     "text": "5/\n\"Intelligence\" offers outputs as \"known\" (as if confirmed by reality)... produced by a \"mind\". \"Rhetoric\" suggests neither. You can't control the meaning. But you can bound what outputs may do, and let reality confirm/reject them. That is Seb's harness, audit, trial and error.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/sotirov/status/2129765993425805344",
+     "created_at": "Mon Dec 07 02:32:36 +0000 2026"
+    },
+    {
+     "id": "2129765995246125536",
+     "author_handle": "sotirov",
+     "author_name": "Emil Sotirov",
+     "text": "6/\nReference: \nThe full paragraph defining rhetoric from my old 1989 article: \n(see article here: https://t.co/37n22etmjj) https://t.co/XerGdIZtuJ",
+     "links": {
+      "https://t.co/37n22etmjj": "https://sotirov.com/so-called-crisis-traditional-means-of-expression-modern-art-culture.html",
+      "https://t.co/XerGdIZtuJ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY5yXhQaYAAi9Hi.jpg"
+      }
+     ],
+     "url": "https://x.com/sotirov/status/2129765995246125536",
+     "created_at": "Mon Dec 07 02:32:37 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2129763375060066517": {
+   "id": "2129763375060066517",
+   "url": "https://x.com/sebkrier/status/2129763375060066517",
+   "text": "@voooooogel ah, the dingus",
+   "created_at": "Mon Dec 07 02:22:12 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "voooooogel",
+   "reply_to_id": "2129753167512453596",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 13,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129753167512453596",
+    "author_handle": "voooooogel",
+    "author_name": "thebes",
+    "text": "also wtf are these birds 🫴🦋 https://t.co/pZyjiff9kT",
+    "links": {
+     "https://t.co/pZyjiff9kT": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5nMoDW8AAlOiH.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5nMnIW4AAajIa.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5nMoDW8AAlOiH.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5nMnIW4AAajIa.jpg"
+     }
+    ],
+    "url": "https://x.com/voooooogel/status/2129753167512453596",
+    "created_at": "Mon Dec 07 01:41:38 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129712036477272443": {
+   "id": "2129712036477272443",
+   "url": "https://x.com/sebkrier/status/2129712036477272443",
+   "text": "I want to add some clarity to Pangram’s accuracy. I know a lot of people seem to think that Pangram is perfectly accurate and while I appreciate the belief in us, I think it’s always best to look at the data.\n\nInternally, we look at accuracy in a few different buckets.\n\n- Text where the ground truth is 100% human: this is our flagship 1 in 10,000 false positive rate, our bounty. We are highly confident that if someone writes without AI, we WILL score this text 100% human. \n\n- Text where the ground truth is 100% ai: we mostly consider the case where |output|>|prompt|. Pangram is very good but detailed prompting or feedback loops can lower Pangram’s score here. on our wildchat FNR eval we were under 2% FNR\n\n- Lastly, there’s mixed text. There’s a wide variety of how people could use AI, from asking for wording help to getting a couple of bullet points from AI to several iterations where AI makes suggestions and a human makes edits. This is the area where I know we have a lot of room to improve. For example, if you create a mixed text by interleaving AI and Human sentences one at a time, by our technical report we only have a 75% tokenwise accuracy.\n\nI think cases where the ground truth AI percentage is lower than the predicted AI percentage, are real and can happen. These are also some of the trickiest cases to adjudicate: it is easy for someone to underestimate the degree of influence AI had on their final text.\n\nWhat I ask of Twitter is to not pretend that Pangram is infallible: errors can happen. Mixed text is our current biggest area of focus. We are working to get better and I want to hear about cases where people feel Pangram got it wrong so we can improve.",
+   "created_at": "Sun Dec 06 22:58:12 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "max_spero_",
+   "rt_author_name": "Max Spero",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1771259786765402112/0VNxwNEO_normal.jpg",
+   "rt_id": "2129245174878396507",
+   "likes": 1408,
+   "retweets": 122,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYyZM5yWAAA4_M2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Y4F6kmQIUO": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129707218773631248": {
+   "id": "2129707218773631248",
+   "url": "https://x.com/sebkrier/status/2129707218773631248",
+   "text": "This piece from the Humanist Review of AI by my dear friend @hollyherndon may be my favorite thing ever written on AI.  So bummed I am yet to experience the work! https://t.co/OM9Pi1Cldz",
+   "created_at": "Sun Dec 06 22:39:03 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "glenweyl",
+   "rt_author_name": "(((E. Glen Weyl/衛谷倫))) ⿻ 🇺🇸/🇩🇪/🇹🇼",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1754243616371847168/kgHB2X8U_normal.jpg",
+   "rt_id": "2129669284054151561",
+   "likes": 108,
+   "retweets": 14,
+   "media": [],
+   "links": {
+    "https://t.co/OM9Pi1Cldz": "https://humanistreview.ai/issue-2/herndon-generate-it-together/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
   }
  }
 }

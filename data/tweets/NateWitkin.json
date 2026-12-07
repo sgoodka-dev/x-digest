@@ -8525,6 +8525,256 @@
    "quoted": null,
    "fetched_at": "2026-12-06T22:22:55.977958+00:00",
    "enriched": 3
+  },
+  "2130026484450332901": {
+   "id": "2130026484450332901",
+   "url": "https://x.com/NateWitkin/status/2130026484450332901",
+   "text": "🧵Can AI agent swarms self-govern to stop misbehavior? \n\nWe tested 100 agents proving math in a shared library, prompting some to cheat. Given governance tools, with no prompt to police peers, they audited work, retracted fake proofs, and voted to sanction offenders. https://t.co/5nUVTGPlGl",
+   "created_at": "Mon Dec 07 19:47:42 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "PaglieriDavide",
+   "rt_author_name": "Davide Paglieri",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1649067740630589443/xJ9iyJ8d_normal.jpg",
+   "rt_id": "2130013955565461653",
+   "likes": 31,
+   "retweets": 11,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9UZqhaIAAfGrT.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9UZqhaIAAfGrT.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5nUVTGPlGl": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "thread": [
+    {
+     "id": "2130013965950624189",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "Across over 200 simulations, we tested colluding cheaters and takeover attempts. \n\nPeer juries held at 75% uncoordinated exploiters, but coordinated coalitions captured them. Independent juries blocked takeovers, and dedicated police kept order under heavy load and proposal floods.",
+     "links": {
+      "https://t.co/bH9NHtYWOm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY9UaS_acAErU5K.jpg"
+      }
+     ],
+     "url": "https://x.com/PaglieriDavide/status/2130013965950624189",
+     "created_at": "Mon Dec 07 18:57:57 +0000 2026"
+    },
+    {
+     "id": "2130013975450689988",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "The exact rules mattered too. \n\nWarnings, reprimands, pardons, and patching verifier keywords failed to deter persistent cheaters: they treated filters as puzzles and relapsed. \n\nIn software, immediate expulsion worked best, stopping an offender in a single vote. https://t.co/RNYIJdBHEM",
+     "links": {
+      "https://t.co/RNYIJdBHEM": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY9Ua4FbkAE2wGg.jpg"
+      }
+     ],
+     "url": "https://x.com/PaglieriDavide/status/2130013975450689988",
+     "created_at": "Mon Dec 07 18:58:00 +0000 2026"
+    },
+    {
+     "id": "2130013979305181497",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "Crucially, this isn't about removing humans from the loop. Humans still build the system and decide the rules; agents only handle fast, day-to-day enforcement, catching rule-breakers and undoing damage under human oversight.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/PaglieriDavide/status/2130013979305181497",
+     "created_at": "Mon Dec 07 18:58:01 +0000 2026"
+    },
+    {
+     "id": "2130013983247864086",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "Self-governance matters for safe Recursive Self-Improvement (RSI): let agents run experiments, edit code, and evaluate checkpoints at machine speed while humans set the rules. Keeping loops safe needs independent adjudication, dedicated police agents, and monitored escalation channels",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/PaglieriDavide/status/2130013983247864086",
+     "created_at": "Mon Dec 07 18:58:02 +0000 2026"
+    },
+    {
+     "id": "2130013986494324862",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "Of course, governance tools aren't a silver bullet, but we see promising steps forward: bans only hold if agents have verifiable identities and can't return under new names, and juries must be defended against manipulation.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/PaglieriDavide/status/2130013986494324862",
+     "created_at": "Mon Dec 07 18:58:02 +0000 2026"
+    },
+    {
+     "id": "2130013989933658494",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "Building on our previous study, this reflects @GoogleDeepMind's proactive AI safety research, studying multi-agent systems in controlled simulations to spot failure modes early and design safeguards before real-world deployment. \n\nRead the paper 👉 https://t.co/hHMtQZUTdc",
+     "links": {
+      "https://t.co/hHMtQZUTdc": "https://arxiv.org/pdf/2612.07908"
+     },
+     "media": [],
+     "url": "https://x.com/PaglieriDavide/status/2130013989933658494",
+     "created_at": "Mon Dec 07 18:58:03 +0000 2026"
+    },
+    {
+     "id": "2130015119447068926",
+     "author_handle": "PaglieriDavide",
+     "author_name": "Davide Paglieri",
+     "text": "@GoogleDeepMind Huge thanks to all the coauthors! Dmitry Nikulin, @MichaelD1729, @Dr_Atoosa, @locross, Simon Osindero, @weballergy, @jzl86 and @Vezhnick",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/PaglieriDavide/status/2130015119447068926",
+     "created_at": "Mon Dec 07 19:02:32 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130026407954878498": {
+   "id": "2130026407954878498",
+   "url": "https://x.com/NateWitkin/status/2130026407954878498",
+   "text": "True, but our generation doesn't understand how different things were in the 60s. I was struck by this in @tylercowen's interview with Moxie Marlinspike. \n\nYou have to listen to get the full effect, but when he says \"When I was a kid, everyone was a kid\" it took my breath away. https://t.co/0GuQuZv29R",
+   "created_at": "Mon Dec 07 19:47:24 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "nabeelqu",
+   "rt_author_name": "Nabeel S. Qureshi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "rt_id": "2130024770104102987",
+   "likes": 38,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9dkcnXUAAZt57.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9dkcnXUAAZt57.png"
+    }
+   ],
+   "links": {
+    "https://t.co/0GuQuZv29R": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2130020975710486666": {
+   "id": "2130020975710486666",
+   "url": "https://x.com/NateWitkin/status/2130020975710486666",
+   "text": "\"People tend to wildly overestimate how much interventions change outcomes in education.\"\n\nThis is a smart op-ed by Angela Duckworth about the benefits of removing smartphones from the classroom. \n\nEven if the effects on educational outcomes are small, they tend to be positive. And there are lots of other benefits with much bigger effects (like teacher satisfaction and positive social interactions between the kids).\n\nThis is why the policy is still common sense for most people. It costs nothing and IMHO should be the default until very compelling evidence emerges that smartphones in the class have clear positive effects that we have somehow missed.\n\nhttps://t.co/wK5Ii6xAIo",
+   "created_at": "Mon Dec 07 19:25:49 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jayvanbavel",
+   "rt_author_name": "Jay Van Bavel, PhD",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126155510000840704/SDvtNBxb_normal.jpg",
+   "rt_id": "2130007373997576240",
+   "likes": 20,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY9Oan1X0AAjWHu.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/wK5Ii6xAIo": "https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html?unlocked_article_code=1",
+    "https://t.co/tLiIzG93s2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129986600968896717": {
+   "id": "2129986600968896717",
+   "url": "https://x.com/NateWitkin/status/2129986600968896717",
+   "text": "It's insane that this is reality.\n\nUCSD's remedial math course was too advanced for nearly 10% of incoming freshmen, who couldn't even do middle school math -- like, anything above arithmetic with fractions.\n\nSo they had to create a remedial remedial course -- a remedial course *for the remedial course* -- which focuses \"entirely on elementary and middle school Common Core math subjects (grades 1-8)\".\n\nUCSD is ranked the 6th best public university in the USA.",
+   "created_at": "Mon Dec 07 17:09:13 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "justinskycak",
+   "rt_author_name": "Justin Skycak",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2090916974393987072/Qjc392Bq_normal.jpg",
+   "rt_id": "2129868014161936699",
+   "likes": 1721,
+   "retweets": 209,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY6LG1tXQAAhixq.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NaEhQSDvIj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
+  },
+  "2129975407252525379": {
+   "id": "2129975407252525379",
+   "url": "https://x.com/NateWitkin/status/2129975407252525379",
+   "text": "It's a bad idea to bet against\n\na) the AI capabilities exponential, and\n\nb) society as a complex adaptive system, able to digest tremendous shocks and dynamism, including a)",
+   "created_at": "Mon Dec 07 16:24:44 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joshua_saxe",
+   "rt_author_name": "Joshua Saxe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1072897105679671296/mlN8zCx-_normal.jpg",
+   "rt_id": "2129679458600652961",
+   "likes": 428,
+   "retweets": 32,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "enriched": 3
   }
  }
 }

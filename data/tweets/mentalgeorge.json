@@ -5699,6 +5699,238 @@
    "quoted": null,
    "fetched_at": "2026-12-05T15:46:12.718971+00:00",
    "enriched": 3
+  },
+  "2129978289855082732": {
+   "id": "2129978289855082732",
+   "url": "https://x.com/mentalgeorge/status/2129978289855082732",
+   "text": "Evidence is a little sparse here, but this overall chimes with my sense that even the in-context learning abilities of models end up being quite specific to the environments mdoels are trained on. It's also interesting that Astra's learning style tends more towards the discovery of \"exploits\" than tactical play in general.\n\nOverall, this sort of thing makes me think that \"horizon generalisation\" (to use @oneill_c's term) is far from straightforward. Obviously, this also makes sense with the observation that models models are great at \"learning on the job\" when that job is navigating a codebase or solving the Riemann Hypothesis, but a lot less good when the job is learning how to eg write a good Epoch blogpost.",
+   "created_at": "Mon Dec 07 16:36:12 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "mentalgeorge",
+   "reply_to_id": "2129978275334390070",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z98YbMAQRN_x.png"
+    }
+   ],
+   "links": {
+    "https://t.co/MWJb8MR3vP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129978275334390070",
+    "author_handle": "mentalgeorge",
+    "author_name": "Tom Reed",
+    "text": "2. Astra's biggest in-context gains all come from discovering a single powerful \"exploit\" in the game - an OP card called \"meditation pillow\". Astra is much faster at discovering this exploit than humans are (see attached graph). Note that this OP card was banned in METR's evals of Earthborne Rangers (so it is still capable of improving when the card isn't present).",
+    "links": {
+     "https://t.co/PkqjiLwyv0": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY8z9GPaEAAySsA.png"
+     }
+    ],
+    "url": "https://x.com/mentalgeorge/status/2129978275334390070",
+    "created_at": "Mon Dec 07 16:36:08 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129978275334390070": {
+   "id": "2129978275334390070",
+   "url": "https://x.com/mentalgeorge/status/2129978275334390070",
+   "text": "2. Astra's biggest in-context gains all come from discovering a single powerful \"exploit\" in the game - an OP card called \"meditation pillow\". Astra is much faster at discovering this exploit than humans are (see attached graph). Note that this OP card was banned in METR's evals of Earthborne Rangers (so it is still capable of improving when the card isn't present).",
+   "created_at": "Mon Dec 07 16:36:08 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "mentalgeorge",
+   "reply_to_id": "2129978260843065360",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z9GPaEAAySsA.png"
+    }
+   ],
+   "links": {
+    "https://t.co/PkqjiLwyv0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129978260843065360",
+    "author_handle": "mentalgeorge",
+    "author_name": "Tom Reed",
+    "text": "Separate analysis of Earthborne Rangers by Epoch also suggests that the way Astra \"learns\" in context is quite different from how humans learn, in 2 different ways:\n\n1. Astra is roughly as good at building decks as humans, but appears to be worse than humans at tactical decisions. Epoch measure this by looking at the model's ability manage \"fatigue\", an EBR-specific game mechanic. (Reducing \"fatigue\" is optimal).",
+    "links": {
+     "https://t.co/RrSxv59ExX": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY8z8PhbMAIX_v3.png"
+     }
+    ],
+    "url": "https://x.com/mentalgeorge/status/2129978260843065360",
+    "created_at": "Mon Dec 07 16:36:05 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129978260843065360": {
+   "id": "2129978260843065360",
+   "url": "https://x.com/mentalgeorge/status/2129978260843065360",
+   "text": "Separate analysis of Earthborne Rangers by Epoch also suggests that the way Astra \"learns\" in context is quite different from how humans learn, in 2 different ways:\n\n1. Astra is roughly as good at building decks as humans, but appears to be worse than humans at tactical decisions. Epoch measure this by looking at the model's ability manage \"fatigue\", an EBR-specific game mechanic. (Reducing \"fatigue\" is optimal).",
+   "created_at": "Mon Dec 07 16:36:05 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "mentalgeorge",
+   "reply_to_id": "2129978245848424924",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z8PhbMAIX_v3.png"
+    }
+   ],
+   "links": {
+    "https://t.co/RrSxv59ExX": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "parent": {
+    "id": "2129978245848424924",
+    "author_handle": "mentalgeorge",
+    "author_name": "Tom Reed",
+    "text": "Underrated graph from the METR time-horizon 2 post, with interesting implications for \"continual learning\": humans are better than models at improving over time at an obscure tabletop card game (\"Earthborne Rangers\").\n\nInteresting also that Astra does better than Fable, despite Fable being considered overall \"smarter\". (We know already that Astra is unusually good at games in general, and appears to have been extensively trained on them).",
+    "links": {
+     "https://t.co/mzDvTo2GJo": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY8z7WWa4AA1VyF.png"
+     }
+    ],
+    "url": "https://x.com/mentalgeorge/status/2129978245848424924",
+    "created_at": "Mon Dec 07 16:36:01 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2129978245848424924": {
+   "id": "2129978245848424924",
+   "url": "https://x.com/mentalgeorge/status/2129978245848424924",
+   "text": "Underrated graph from the METR time-horizon 2 post, with interesting implications for \"continual learning\": humans are better than models at improving over time at an obscure tabletop card game (\"Earthborne Rangers\").\n\nInteresting also that Astra does better than Fable, despite Fable being considered overall \"smarter\". (We know already that Astra is unusually good at games in general, and appears to have been extensively trained on them).",
+   "created_at": "Mon Dec 07 16:36:01 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 23,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8z7WWa4AA1VyF.png"
+    }
+   ],
+   "links": {
+    "https://t.co/mzDvTo2GJo": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-07T19:52:40.225015+00:00",
+   "thread": [
+    {
+     "id": "2129978260843065360",
+     "author_handle": "mentalgeorge",
+     "author_name": "Tom Reed",
+     "text": "Separate analysis of Earthborne Rangers by Epoch also suggests that the way Astra \"learns\" in context is quite different from how humans learn, in 2 different ways:\n\n1. Astra is roughly as good at building decks as humans, but appears to be worse than humans at tactical decisions. Epoch measure this by looking at the model's ability manage \"fatigue\", an EBR-specific game mechanic. (Reducing \"fatigue\" is optimal).",
+     "links": {
+      "https://t.co/RrSxv59ExX": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY8z8PhbMAIX_v3.png"
+      }
+     ],
+     "url": "https://x.com/mentalgeorge/status/2129978260843065360",
+     "created_at": "Mon Dec 07 16:36:05 +0000 2026"
+    },
+    {
+     "id": "2129978275334390070",
+     "author_handle": "mentalgeorge",
+     "author_name": "Tom Reed",
+     "text": "2. Astra's biggest in-context gains all come from discovering a single powerful \"exploit\" in the game - an OP card called \"meditation pillow\". Astra is much faster at discovering this exploit than humans are (see attached graph). Note that this OP card was banned in METR's evals of Earthborne Rangers (so it is still capable of improving when the card isn't present).",
+     "links": {
+      "https://t.co/PkqjiLwyv0": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY8z9GPaEAAySsA.png"
+      }
+     ],
+     "url": "https://x.com/mentalgeorge/status/2129978275334390070",
+     "created_at": "Mon Dec 07 16:36:08 +0000 2026"
+    },
+    {
+     "id": "2129978289855082732",
+     "author_handle": "mentalgeorge",
+     "author_name": "Tom Reed",
+     "text": "Evidence is a little sparse here, but this overall chimes with my sense that even the in-context learning abilities of models end up being quite specific to the environments mdoels are trained on. It's also interesting that Astra's learning style tends more towards the discovery of \"exploits\" than tactical play in general.\n\nOverall, this sort of thing makes me think that \"horizon generalisation\" (to use @oneill_c's term) is far from straightforward. Obviously, this also makes sense with the observation that models models are great at \"learning on the job\" when that job is navigating a codebase or solving the Riemann Hypothesis, but a lot less good when the job is learning how to eg write a good Epoch blogpost.",
+     "links": {
+      "https://t.co/MWJb8MR3vP": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY8z98YbMAQRN_x.png"
+      }
+     ],
+     "url": "https://x.com/mentalgeorge/status/2129978289855082732",
+     "created_at": "Mon Dec 07 16:36:12 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
