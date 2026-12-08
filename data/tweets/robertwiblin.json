@@ -18725,6 +18725,423 @@
    "quoted": null,
    "fetched_at": "2026-12-08T00:31:30.515025+00:00",
    "enriched": 3
+  },
+  "2130351175778337220": {
+   "id": "2130351175778337220",
+   "url": "https://x.com/robertwiblin/status/2130351175778337220",
+   "text": "https://t.co/Ma8J7BR16t",
+   "created_at": "Tue Dec 08 17:17:54 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mustafasuleyman",
+   "rt_author_name": "Mustafa Suleyman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_normal.jpg",
+   "rt_id": "2130302120595181945",
+   "likes": 437,
+   "retweets": 78,
+   "media": [],
+   "links": {
+    "https://t.co/Ma8J7BR16t": "https://x.com/i/article/2130293578072993792"
+   },
+   "article": {
+    "title": "Governments must now define the safe frontier of AI development",
+    "preview_text": "In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological",
+    "cover": ""
+   },
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "article_full": {
+    "title": "Governments must now define the safe frontier of AI development",
+    "cover": "",
+    "preview_text": "In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological acceleration to outrun human control and the democratic process. Industry standards are a good first step, but they aren’t enough on their own."
+     },
+     {
+      "type": "unstyled",
+      "text": "As Brad Smith said today, we risk being “outrun by an intelligence no one fully understands. The time has come to wake up and recognize the obvious: we urgently need a bolder approach.”"
+     },
+     {
+      "type": "unstyled",
+      "text": "Last week we announced our support for OpenAI’s proposal to share perplexity metrics (roughly a pretrained model’s current intelligence, or its power to compress and predict knowledge accurately). This is a key tool to enable governments to define and impose a perplexity cap, which we support as a practical way to start pacing the frontier."
+     },
+     {
+      "type": "unstyled",
+      "text": "Today we’re publishing a detailed report with many concrete governance proposals to spark discussion."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "Governments must define a “safe frontier” with explicit industry-wide technical definitions for the rate  of progress of frontier models, (for example using mechanisms like perplexity caps in pretraining, or FLOPs measures for post training), sothey can be audited and used to pace frontier development."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "Autonomous AI development needs strong authorization, monitoring, security, and oversight across the training stack. There must be a pause to higher-risk autonomous development (e.g. autonomous Recursive Self Improvement) when safeguards or monitoring are insufficient."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "Monitoring and human oversight must remain understandable to people, with independently verifiable evidence rather than reliance on a model’s own account of its behavior. This includes active involvement from approved independent assessors and auditors. That's why our Humanist AI Code of Conduct – our training manual for MAI models – sets a clear expectation: if humans can't understand it, humans can't oversee it."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "Risk-based KYC should apply at durable control points to identify who controls frontier-scale compute, with verification of access to high-risk AI capabilities."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "Safety brakes are needed for high-impact systems so that authorized actors can pause, constrain, isolate, revoke credentials, or terminate unauthorized activity independently of the AI system."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "AI incident response needs defined thresholds for critical incident reporting to exchange vulnerabilities, near misses, emerging misalignment capabilities, misuse signals, and control failures with coordinated government intake and public-private response mechanisms."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "International coordination is needed to create standards for evaluation, assessor qualifications, dangerous capabilities, high-risk access, incident classification, information sharing, and cross-border response."
+     },
+     {
+      "type": "unstyled",
+      "text": "Ultimately, the true test of this technology is in its ability to deliver real, tangible benefits for billions of people. Our social license to operate comes from people feeling that it’s really improving their livelihoods and having trust that we and governments around the world are continuing to protect that."
+     },
+     {
+      "type": "unstyled",
+      "text": "We are calling for strong governance to prevent AI risks being externalized, to preserve meaningful human control, enable responsible acceleration and diffuse innovation, and to give society confidence that powerful AI can advance science and economic progress while remaining accountable to democratic institutions, and in service of humanity."
+     },
+     {
+      "type": "unstyled",
+      "text": "Read more here\nhttps://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2130336996040319455": {
+   "id": "2130336996040319455",
+   "url": "https://x.com/robertwiblin/status/2130336996040319455",
+   "text": "LOL I don't know how X managed to screw up the bolding here, it's all offset by some number of characters.",
+   "created_at": "Tue Dec 08 16:21:34 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2130334586580160748",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "parent": {
+    "id": "2130334586580160748",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "California is cracking down on AI building AI without human control.\n\nSB27 would:\n\n1. limit compute going to AI R&D\n2. require delays before new models can self-improve\n3. let both speed dials to be turned up + down\n\nSupport is v broad including the state AG (unusual).\n\nLFG. To help:\n\n1. If you work in or around an AI company and want to brief lawmakers on the threat and how it can be best addressed, reach out to Gavin Weinberg (ex-Anthropic, newly at Encode) or Jake Mendel:\n\nhttps://t.co/jQpWLbKtM6\n\nhttps://t.co/gkAuttIdlF\n\n2. If you're a Californian please reach out to your elected representatives by phone or in person, try to speak with them as directly as possible, impressing on them how essential these rules are and advocating for them to, if anything, be strengthened.\n\n3. Otherwise, please do what you can to inform Californians, company staff, and people who can provide high-quality coverage, such as journalists.\n\n———\n\nWhat exactly does the bill do?\n\nFor the few biggest labs it would:\n\n1. require monthly public reports on how they use their compute and how much AI is speeding up their own R&D.\n2. cap the share of their compute that goes to R&D.\n3. make them wait before using a newly trained model to help build the next one.\n4. give the Office of Emergency Services (OES) power to tighten all of this every three months.\n\nFull text is here if you want to ask your AI about it: https://t.co/ICPuQUygrs\n\n———\n\nNote there's another nice complementary bill, the ASSURE Act (AB1) which focuses on everything other than pacing the frontier. I'll discuss that in another post. AB1 bill text is here: https://t.co/r0AItmEwIQ\n\n———\n\nFYI @EncodeAction @AGRobBonta @Thomas_Woodside @_NathanCalvin @SnehaRevanur @CASpeakerRivas @XavierBecerra @SenJoshBecker",
+    "links": {
+     "https://t.co/jQpWLbKtM6": "https://x.com/gavinlweinberg/status/2130096762077782163",
+     "https://t.co/gkAuttIdlF": "https://x.com/JakeMendel99/status/2130025439028772906",
+     "https://t.co/ICPuQUygrs": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
+     "https://t.co/r0AItmEwIQ": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+     "https://t.co/quGkYcA0DI": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2130334586580160748",
+    "created_at": "Tue Dec 08 16:11:59 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130334586580160748": {
+   "id": "2130334586580160748",
+   "url": "https://x.com/robertwiblin/status/2130334586580160748",
+   "text": "California is cracking down on AI building AI without human control.\n\nSB27 would:\n\n1. limit compute going to AI R&D\n2. require delays before new models can self-improve\n3. let both speed dials to be turned up + down\n\nSupport is v broad including the state AG (unusual).\n\nLFG. To help:\n\n1. If you work in or around an AI company and want to brief lawmakers on the threat and how it can be best addressed, reach out to Gavin Weinberg (ex-Anthropic, newly at Encode) or Jake Mendel:\n\nhttps://t.co/jQpWLbKtM6\n\nhttps://t.co/gkAuttIdlF\n\n2. If you're a Californian please reach out to your elected representatives by phone or in person, try to speak with them as directly as possible, impressing on them how essential these rules are and advocating for them to, if anything, be strengthened.\n\n3. Otherwise, please do what you can to inform Californians, company staff, and people who can provide high-quality coverage, such as journalists.\n\n———\n\nWhat exactly does the bill do?\n\nFor the few biggest labs it would:\n\n1. require monthly public reports on how they use their compute and how much AI is speeding up their own R&D.\n2. cap the share of their compute that goes to R&D.\n3. make them wait before using a newly trained model to help build the next one.\n4. give the Office of Emergency Services (OES) power to tighten all of this every three months.\n\nFull text is here if you want to ask your AI about it: https://t.co/ICPuQUygrs\n\n———\n\nNote there's another nice complementary bill, the ASSURE Act (AB1) which focuses on everything other than pacing the frontier. I'll discuss that in another post. AB1 bill text is here: https://t.co/r0AItmEwIQ\n\n———\n\nFYI @EncodeAction @AGRobBonta @Thomas_Woodside @_NathanCalvin @SnehaRevanur @CASpeakerRivas @XavierBecerra @SenJoshBecker",
+   "created_at": "Tue Dec 08 16:11:59 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 90,
+   "retweets": 43,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jQpWLbKtM6": "https://x.com/gavinlweinberg/status/2130096762077782163",
+    "https://t.co/gkAuttIdlF": "https://x.com/JakeMendel99/status/2130025439028772906",
+    "https://t.co/ICPuQUygrs": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27",
+    "https://t.co/r0AItmEwIQ": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+    "https://t.co/quGkYcA0DI": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130017808431853857",
+    "author_name": "Thomas Woodside 🫜",
+    "links": {
+     "https://t.co/f87g9UTS0N": "http://leginfo.legislature.ca.gov/"
+    },
+    "author": "Thomas_Woodside",
+    "text": "Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy for at least the next few months (a lifetime in AI policy!). Secure AI Project is supporting both, and you should too.\n\nThe first bill is the ASSURE Act by Assemblymember Rebecca Bauer-Kahan. Under existing law, AI companies must be transparent about their safety policies, but there is no remedy if they write them to be weak, and there is no mechanism to assess whether their policies actually protect the public. Assemblymember Bauer-Kahan’s bill would be a large leap forward. It ensures that AI companies are held to baseline minimum requirements to protect the public from catastrophic risks, that they provide access to independent experts to alert authorities if dangers appear, and require substantially more transparency. And it empowers the government to take action in emergencies. The bill is co-authored by @CASpeakerRivas.\n\nThe second bill is the Keeping Human Control of AI Act by Senator Josh Becker. This bill is aimed at “pacing the frontier” and preventing runaway recursive self-improvement, where AI is used to build more advanced AI systems in a manner that could outrun human control. It does so in two ways: by limiting the fraction of compute that the largest AI companies (spending $1B on AI R&D per year) can use for AI R&D rather than serving their customers, and by imposing a waiting period before AI companies can use new models for internal AI R&D. The exact cap and number are currently left unspecified in the bill for feedback, but they will be filled in before the bill is passed.\n\nBoth bills implement the recommendations of the @GavinNewsom Administration’s recent report. They would be passed under the new @XavierBecerra administration. Although there is great uncertainty, it is possible that full recursive self-improvement could begin in 2027. That means we do not have much time to get these bills right. If you care about catastrophic AI risks, I think it is worth your time to take a look at these bills constructively, if needed suggest ways they can be improved, and ultimately support them.\n\nBoth bills are co-sponsored by us (Secure AI Project), @EncodeAction, and @AGRobBonta.\n\nBecause of California legislative quirks, the actual text of the bills won’t become public until 9pm. At that point, you can look them up here (will also update this thread): https://t.co/f87g9UTS0N.\n\nI’m so grateful to Assemblymember Bauer-Kahan and Senator Becker for authoring these highly consequential bills. They are both working incredibly hard on getting them right and passing them. Let’s get this done!"
+   },
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "linked": [
+    {
+     "id": "2130096762077782163",
+     "author_handle": "gavinlweinberg",
+     "author_name": "Gavin Weinberg",
+     "text": "Thank you to @SenJoshBecker and Assemblymember Rebecca Bauer-Kahan for introducing substantive and essential legislation today to keep the AI industry in check. Alongside my new team at Encode, I’m thrilled to work with these two champions in the California legislature in supporting the Keep Human Control of AI Act and the ASSURE Act. I see passing these bills as our best chance at policy strong enough to meet the moment.\n\n- Asm. Bauer-Kahan's ASSURE Act requires labs to meet minimum safety and control standards, embeds auditors to check compliance, and empowers California's Office of Emergency Services to set and update those standards over time.\n- Sen. Becker’s bill buys us the time we need to get that system in place, requiring the largest frontier labs to publish monthly reports on their internal model capabilities and share of work done by AI, capping the compute they can put toward RSI, and delaying when they can use a new model to build its next generation.\n\nTo Governor-elect @XavierBecerra  and the California legislature: please fast-track this urgent legislation; we’re counting on you.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/gavinlweinberg/status/2130096762077782163",
+     "created_at": "Tue Dec 08 00:26:58 +0000 2026"
+    },
+    {
+     "id": "2130025439028772906",
+     "author_handle": "JakeMendel99",
+     "author_name": "Jake Mendel",
+     "text": "Most of the time, when politicians try and learn about what's going on inside the AI industry, they talk to people on the global affairs teams. GA people are much less close to AI progress than the researchers, and they don't have as radical views about AI's trajectory or as serious concerns about its risks as the AI researchers in their company. It's no surprise that politicians don't come away from those conversations without a good understanding of the danger and urgency of our situation.\n\nIf you're a researcher at an AI company who thinks AI is on track to completely transform the world and maybe cause an existential catastrophe and who wants the government to step in to help navigate the situation, then you have an incredible opportunity make that more likely by just getting in front of politicians and explaining your views to them. They want to talk to you, they want to understand! One elected official recently told me after speaking to AI researchers directly for the first time that the difference between talking to the researchers directly and the global affairs team was 'like night and day'.\n\nIf you're worried about your company letting you talk to politicians, fear not: I'm aware of rank-and-file researchers at all major AI companies that have spoken directly to politicians, and (at least in CA) it would be illegal under the Labor Code for a company to attempt to control employees' political activity. Speak in your personal capacity, and don't share confidential information. \n\nIf you'd like help setting up and preparing for conversations with politicians, message me or Gavin on signal (jakemendel.99 and gavinw.63)",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/JakeMendel99/status/2130025439028772906",
+     "created_at": "Mon Dec 07 19:43:33 +0000 2026"
+    }
+   ],
+   "thread": [
+    {
+     "id": "2130336996040319455",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "LOL I don't know how X managed to screw up the bolding here, it's all offset by some number of characters.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/robertwiblin/status/2130336996040319455",
+     "created_at": "Tue Dec 08 16:21:34 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130323651543105559": {
+   "id": "2130323651543105559",
+   "url": "https://x.com/robertwiblin/status/2130323651543105559",
+   "text": "Obama recalls his 2015 meeting with Elon Musk on A.I. \n\nFull episode out tomorrow wherever you get your podcasts... https://t.co/PQmDH6vFNC",
+   "created_at": "Tue Dec 08 15:28:32 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ezraklein",
+   "rt_author_name": "Ezra Klein",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1874158397991378945/VzNck7yb_normal.jpg",
+   "rt_id": "2130317957096149020",
+   "likes": 6604,
+   "retweets": 814,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/PQmDH6vFNC": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130321928883740871": {
+   "id": "2130321928883740871",
+   "url": "https://x.com/robertwiblin/status/2130321928883740871",
+   "text": "Ben Horowitz (the z in a16z) is off the e/acc train.\n\nFew have spent more money fighting AI regulation than a16z.\n\nBut reality sweeps all before it. Can't exaggerate the vibe shift:\n\n\"We are natural accelerationists... But. This time thing is different. ... History is no longer a guide. ...\n\nWe're gonna compress 1,000 years of invention into a year.\n\n... What is the process of adoption so that we don't blow ourselves to bits?...\n\nPushing intelligence way, way further before we've solved the current set of things with the current intelligence does increasingly seems a little worrisome to me.\n\nSam: Earlier this week, we put out something saying that um, a, a, a perplexity cap, gated y- you know, relative to safety concerns...\n\nI am reasonably optimistic that we can get, get to agreement.\n\nBen: Yeah, I think that would be good. ...\n\nSam: I think if we could get that one thing done, people should feel a lot, I would feel a lot better.\n\nBen: Yeah. No, I, I think so.\"",
+   "created_at": "Tue Dec 08 15:21:41 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 88,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130321812244361216/img/sYv_ANFU4eK3xcr3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/uwFELdyf0i": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2129811306547130516",
+    "author_name": "Jason Wolfe",
+    "links": {
+     "https://t.co/0C9KZgQ8dJ": "https://www.youtube.com/watch?v=oXqDllZfe5g"
+    },
+    "author": "w01fe",
+    "text": "I was pretty shocked (in a good way) by the things Ben Horowitz said about RSI, pacing and why he's no longer a pure accelerationist in his conversation with Sam Altman today on the a16z podcast (https://t.co/0C9KZgQ8dJ):\n\n\"We are also natural accelerationists. But this time thing is different. Every technology starting with fire had an upside and a downside. But because we had time on our side, we could mitigate the downside… And now we don't.\"\n\n\"When we were relying on human intelligence we could at least expect a pace… We're going to compress a thousand years of invention into a year… What is the process of adoption so that we don't blow ourselves to bits?\"\n\n\"History is no longer a guide.\"\n\n\"I am a little worried about how fast they're moving… The encryption thing is a little bit of a canary in the coal mine… If we first wreck the current system and don't have time to put the new system in place, that seems bad. And I just wonder if there are many such cases.\"\n\n\"Pushing intelligence way way further before we've solved the current set of things with the current intelligence does increasingly seem a little worrisome to me… But the challenge is you can't just stop. It would have to be you and Anthropic and all the labs all around the world.\"\n\nOn Demis: \"He was saying we kind of invented [RSI] and then we backed off of it because there was so much good stuff you could get without going down that path.\""
+   },
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130232351674569168": {
+   "id": "2130232351674569168",
+   "url": "https://x.com/robertwiblin/status/2130232351674569168",
+   "text": "CIA Director John Ratcliffe calls frontier AI models “digital nuclear weapons.\" https://t.co/9MUDUnxwdB",
+   "created_at": "Tue Dec 08 09:25:45 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ONagel33303",
+   "rt_author_name": "Ori Nagel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1942934295363903488/fpfcb6Ug_normal.jpg",
+   "rt_id": "2130036016081973559",
+   "likes": 559,
+   "retweets": 128,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130035983651643392/img/YB6n4Aiy8tGF4d3W.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130035983651643392/img/YB6n4Aiy8tGF4d3W.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/9MUDUnxwdB": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130227015316042045": {
+   "id": "2130227015316042045",
+   "url": "https://x.com/robertwiblin/status/2130227015316042045",
+   "text": "@tszzl How about setting maximum absolute compute use levels then?\n\n(Given performance grows with log compute, wouldn't you expect caps on R&amp;D compute fractions to be roughly neutral between companies and keep gaps between them about the same, all else equal?)",
+   "created_at": "Tue Dec 08 09:04:32 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "tszzl",
+   "reply_to_id": "2130164055281484169",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "parent": {
+    "id": "2130164055281484169",
+    "author_handle": "tszzl",
+    "author_name": "roon",
+    "text": "I feel substantially more tepid about SB27. very skeptical of caps on R&amp;D compute fractions or % assigned to safety and things like that. it’s the wrong metric. it actually favors openai, which has to spend a lot of inference compute on global consumers, therefore can do more R&amp;D",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/tszzl/status/2130164055281484169",
+    "created_at": "Tue Dec 08 04:54:21 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130226437126795605": {
+   "id": "2130226437126795605",
+   "url": "https://x.com/robertwiblin/status/2130226437126795605",
+   "text": "And it came to pass on Chanukah 5787 that the people of Northern California feared that only one year remained until the arrival of superhuman AI.\n\nBut as He had done before, the Lord performed a miracle.\n\nThrough a divine tapestry of non-binding covenants, domestic statutes, and cooperation among the nations, He Paced the Frontier, and the one year lasted eight.",
+   "created_at": "Tue Dec 08 09:02:14 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GeorgeRosenfeld",
+   "rt_author_name": "George Rosenfeld",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2118844225186140161/veL8rdfG_normal.jpg",
+   "rt_id": "2129991145988231649",
+   "likes": 197,
+   "retweets": 15,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130223561562587274": {
+   "id": "2130223561562587274",
+   "url": "https://x.com/robertwiblin/status/2130223561562587274",
+   "text": "My colleagues on Anthropic policy team said they are happy for employees to talk to politicians, and emphasized it’s crucial to the mission.\n\nThey can facilitate this through the policy team directly, or you can do so in your personal capacity (and they'd appreciate a heads-up).",
+   "created_at": "Tue Dec 08 08:50:49 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "catherineols",
+   "rt_author_name": "Catherine Olsson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1557826463281295360/7NIHBVko_normal.jpg",
+   "rt_id": "2130083356922769765",
+   "likes": 149,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
   }
  }
 }

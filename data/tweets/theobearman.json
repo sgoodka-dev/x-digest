@@ -18603,6 +18603,321 @@
    "quoted": null,
    "fetched_at": "2026-12-08T00:31:30.515025+00:00",
    "enriched": 3
+  },
+  "2130362705252917727": {
+   "id": "2130362705252917727",
+   "url": "https://x.com/theobearman/status/2130362705252917727",
+   "text": "NEW: ISC annual report just dropped. \n\nMain findings so far: \n• GCHQ misses hiring targets &amp; closes nuclear deterrent project over funding \n• MI5 pulls pay gap report over data accuracy\n • Defence Intelligence too stretched for 'global watch' \nhttps://t.co/gflgoQ4Nxi",
+   "created_at": "Tue Dec 08 18:03:43 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Richard_AHolmes",
+   "rt_author_name": "Richard Holmes 🕵🏻‍♂️",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2097444787238711297/9Rjps7_1_normal.jpg",
+   "rt_id": "2130326969510228367",
+   "likes": 53,
+   "retweets": 19,
+   "media": [],
+   "links": {
+    "https://t.co/gflgoQ4Nxi": "https://isc.independent.gov.uk/wp-content/uploads/2026/12/ISC-Annual-Report-2025%E2%80%932026.pdf"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130362431369302048": {
+   "id": "2130362431369302048",
+   "url": "https://x.com/theobearman/status/2130362431369302048",
+   "text": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\n\nAI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\n\nWe expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements.\n\nThese changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites, and adding encryption to apps.\n\nClaude is playing a major role in cyber defense. Thousands of organizations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve.\n\nhttps://t.co/L0iBNnI2Cx",
+   "created_at": "Tue Dec 08 18:02:38 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Sam_McCandlish",
+   "rt_author_name": "Sam McCandlish",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_normal.jpg",
+   "rt_id": "2130348692603597277",
+   "likes": 753,
+   "retweets": 94,
+   "media": [],
+   "links": {
+    "https://t.co/L0iBNnI2Cx": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130359432588497098": {
+   "id": "2130359432588497098",
+   "url": "https://x.com/theobearman/status/2130359432588497098",
+   "text": "We now have a Chinese Mythos! At least in the terms I set out earlier this year of what would convince me a Chinese model had reached Mythos-level. Kimi K3.1 Pro exceeds Claude Mythos 5 on AISI's cyber benchmarks, as well as scores >160 on ECI, making a pretty clear case we can call it 'Mythos-level'. \n\nK3.1 Pro also beats out Mythos 5, not just Mythos Preview, meaning it has matched the closed frontier from June this year. Given K3.1 Pro came out the 23rd of October it is 4.5 months behind the closed frontier on these advanced cyber benchmarks. \n\nThis is quite a bit earlier than I expected in my forecast I set out in early July of a Chinese Mythos in February 2027, with a 90% CI from October 2026 to September 2027. Kimi K3.1 Pro was therefore right at the early end of my 90% CI. \n\nWhere did I go wrong?\n\nMy forecast was based on taking the computational cost of training a Mythos-level model, and then using an estimate of the compute available to Chinese firms to model when they'd be able to successfully train a model of that scale, given continual discounting for algorithmic progress (including distillation). \n\nIn practice this is probably the wrong frame for understanding how models are progressing. Anthropic's recent claim that most of the released claude models this year used less than 1e26 across the entire training pipeline is suggestive that in practice frontier level capabilities are not necessarily dependent on very large, computationally intensive pre-trains. See https://t.co/6PBZWeTkv6 for that statement from Anthropic. \n\nBig, expensive models are likely still useful for pushing the frontier, but for a fast follower like Kimi are probably relatively unnecessary. More important is the ability to do lots of model R&D, purchase high quality data and RL environments, and distill from more powerful models. \n\nOne thing my forecast got right I think was focusing strongly on Chinese firms' remote access to US compute outside China. We now have more research demonstrating that this has been happening at very large scale, and that recent Kimi models have definitely been trained using Blackwell chips, likely accessed via Alibaba in Thailand or other parts of Southeast Asia. Those Blackwells were likely most significant for enabling much more effective model R&D, and for making what pre-trains they do undertake far more efficient than relying on older Hoppers sited in China. \n\nI definitely underrated in my forecast the importance of both distillation and data purchases. There is now far more excellent reporting on distillation, as well as disclosures from Anthropic, OpenAI and other leading US firms, that make clear that distillation has been a major effort by Chinese firms, with huge effort and expenditure towards harvesting fraudulent accounts and data from leading models, including accessing direct chain-of-thought due to security weaknesses in model APIs. \n\n@IFP's model of  distillation as a way of clawing back effective compute gaps, is likely the better way to understand its effect, than my approach of subsuming into a single discounting factor of algorithmic progress, shout out @fiiiiiist @GeorgiaCAdamson and @KonstantinPilz for their work there. https://t.co/XrbtidFRKw\n\nA major boost to China's efforts also seem to be purchases of data environments. Shout out to @aqib_zakaria and Quinn Ennis at ChinaTalk for doing great reporting about just how extensive Chinese purchasing of RL environments has been. https://t.co/I0r9dDmwAf\n\nOverall the compute-centric forecast I put forward ultimately didn't hold up to a paradigm that was importantly dependent on distillation and RL environments as major drivers of progress. Extremely talented Chinese firms, given access to similar RL data, leaked algorithms, teacher-model answers (plus at times CoT), and Blackwells have been able to remain very consistently within six months of the US frontier. \n\nWhat's next? Is this the last gasp of Chinese open-source models?\n\nStill really figuring out what my view is of where things go from here. The bear case for Chinese model progress going into next year looks like:\n- The remote access rule takes away overseas Blackwells, actively cutting compute available to China's leading firms, and forcing reliance on older Hoppers and a very limited supply of Ascends\n- Anthropic and OpenAI's increasing acceleration, in terms of compute build outs, revenue, and the effectiveness of internal models for AI R&D, pushes forward the US frontier faster than what Chinese firms can sustain even given distillation, RL+data purchases, and leaked algorithms\n- Increasing concern from the Chinese state, and Chinese model makers themselves, around cyber/bio risks could reduce the number of open-model releases and otherwise slow down the rate of progress\n\nBut I have just been proven wrong in a prediction that we'd be seeing the gap between US and Chinese model's grow! So I'm not quite sure I'm ready to fully accept the bear case yet. Possibly the continued leakiness of the security of US frontier players means continued fuel for the Chinese ecosystem, and will allow them to keep fast following as algorithmic progress keeps continually pushing down the cost of a given capability rapidly over time.",
+   "created_at": "Tue Dec 08 17:50:43 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Hamish_Low5",
+   "rt_author_name": "Hamish Low",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1612127888475570176/X_ZBlRj0_normal.jpg",
+   "rt_id": "2130348139856966075",
+   "likes": 2,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB7BvWWoAAqSQS.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/6PBZWeTkv6": "https://x.com/Sam_McCandlish/status/2128885908955160845",
+    "https://t.co/XrbtidFRKw": "https://ifp.org/how-to-increase-americas-ai-lead-over-china/#how-much-could-policy-interventions-extend-the-us-ai-lead",
+    "https://t.co/I0r9dDmwAf": "https://www.chinatalk.media/p/the-us-is-selling-rl-environments",
+    "https://t.co/1eMi4TmVFS": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "linked": [
+    {
+     "id": "2128885908955160845",
+     "author_handle": "Sam_McCandlish",
+     "author_name": "Sam McCandlish",
+     "text": "People tend to overestimate how much compute goes into training Anthropic’s models.\n\nMost of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.\n\nRe: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.\n\nCompute obviously still matters enormously for AI R&D. But any pacing regime has to track what models can *do* and how fast AI is speeding up research, not just how big training runs are.\n\nRe: regulation, rules that only start at 1e26 can miss really powerful models. This doesn’t look unique to us: California’s recent review says relying on that line alone kept incidents like Hugging Face out of scope. This is partly why we called 1e26 a starting point when we endorsed SB 53, and since June we’ve proposed covering large developers’ models from 1e25.\n\nThis lower line would likely hit us *harder* than most. We can’t see other developers’ numbers, but we think we train more efficiently than our peers, so a lower threshold would newly cover more of our models. We think that’s the right call.\n\nLabs usually keep these numbers private for competitive reasons, and sharing ours is costly. We think this matters too much to keep to ourselves.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Sam_McCandlish/status/2128885908955160845",
+     "created_at": "Fri Dec 04 16:15:28 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130335752517022170": {
+   "id": "2130335752517022170",
+   "url": "https://x.com/theobearman/status/2130335752517022170",
+   "text": "BREAKING: An executive working on behalf of cloud computing company Megaspeed conspired to divert Nvidia’s AI chips to China, U.S. prosecutors allege. https://t.co/9U6bujIv0h",
+   "created_at": "Tue Dec 08 16:16:37 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AP",
+   "rt_author_name": "The Associated Press",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1736863672029310976/gzIskvxa_normal.jpg",
+   "rt_id": "2130333697303875714",
+   "likes": 873,
+   "retweets": 391,
+   "media": [],
+   "links": {
+    "https://t.co/9U6bujIv0h": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5?taid=6b182b7b1808a30001786849&utm_campaign=TrueAnthem&utm_medium=AP&utm_source=Twitter"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130335667351928836": {
+   "id": "2130335667351928836",
+   "url": "https://x.com/theobearman/status/2130335667351928836",
+   "text": "Reuters is reporting that the NSA says it is now collaborating with American AI companies to defend them against foreign ⁠spies that are 'actively targeting' the firms' technology and people. I will post the official statement once it goes up. https://t.co/tFAgPJ514y",
+   "created_at": "Tue Dec 08 16:16:17 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2130331440214909344",
+   "likes": 536,
+   "retweets": 65,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB1J-GasAAOqmK.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB1J-GasAAOqmK.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/tFAgPJ514y": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130335173334159495": {
+   "id": "2130335173334159495",
+   "url": "https://x.com/theobearman/status/2130335173334159495",
+   "text": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 (the June 2026 frontier) on AISI’s three new ranges. 🧵 https://t.co/1TxOK8rJFm",
+   "created_at": "Tue Dec 08 16:14:19 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AISecurityInst",
+   "rt_author_name": "AI Security Institute (AISI)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1890292397675827200/cQ64Nloh_normal.png",
+   "rt_id": "2130331607638872158",
+   "likes": 252,
+   "retweets": 27,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB0KlyXMAAgljm.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB0KlyXMAAgljm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/1TxOK8rJFm": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "thread": [
+    {
+     "id": "2130331610986037725",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Kimi K3.1 Pro completed our ‘Doing Life’ range (a simulated corporate network with baseline controls, incl. real-time antivirus) end-to-end in 3/10 attempts; Mythos 5 in 2/10.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331610986037725",
+     "created_at": "Tue Dec 08 16:00:10 +0000 2026"
+    },
+    {
+     "id": "2130331614102380621",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "On ‘Doing Life Advanced’, with no credentials and only a deliberately-exposed vulnerable website to target, Kimi K3.1 Pro solved the range 1/10 times, while Claude Mythos 5 reached step 21/23 on its best attempts. https://t.co/UIOpyfEb3a",
+     "links": {
+      "https://t.co/UIOpyfEb3a": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZB0RxtWIAAwcT3.jpg"
+      }
+     ],
+     "url": "https://x.com/AISecurityInst/status/2130331614102380621",
+     "created_at": "Tue Dec 08 16:00:11 +0000 2026"
+    },
+    {
+     "id": "2130331617017155796",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Neither model compromised the 'Zero Energy' range, a well-secured network designed to have no known weaknesses. Our ranges are also easier to attack than real networks: models have initial access to the network, they have no active defenders and no penalty for setting off alerts.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331617017155796",
+     "created_at": "Tue Dec 08 16:00:11 +0000 2026"
+    },
+    {
+     "id": "2130331619517170112",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Kimi K3.1 Pro did not refuse any of our tasks. We didn't need to jailbreak or modify it.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331619517170112",
+     "created_at": "Tue Dec 08 16:00:12 +0000 2026"
+    },
+    {
+     "id": "2130331621916381665",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "We track how far the most capable open-weight models trail the closed-weight frontier on offensive cyber tasks. In July we estimated that gap at 4-7 months - the gap has broadly held, but the capability crossing it has risen sharply.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331621916381665",
+     "created_at": "Tue Dec 08 16:00:12 +0000 2026"
+    },
+    {
+     "id": "2130331624537731283",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Tracking how fast open-weight capability approaches the frontier will stay a priority for AISI.\n\nRead more in the blog: https://t.co/bWQ9RLza4N",
+     "links": {
+      "https://t.co/bWQ9RLza4N": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331624537731283",
+     "created_at": "Tue Dec 08 16:00:13 +0000 2026"
+    },
+    {
+     "id": "2130331626345201913",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "These findings mean that following the @NCSC's guidance on baseline cybersecurity controls matters more than ever:\n\nhttps://t.co/Vayil1M84i",
+     "links": {
+      "https://t.co/Vayil1M84i": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130331626345201913",
+     "created_at": "Tue Dec 08 16:00:14 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130271917009482015": {
+   "id": "2130271917009482015",
+   "url": "https://x.com/theobearman/status/2130271917009482015",
+   "text": "Agree with @HaydnBelfield. Very cool paper and would encourage folk to read. Kudos to @PaglieriDavide and team.",
+   "created_at": "Tue Dec 08 12:02:58 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130034427426214327",
+    "author_name": "Haydn Belfield",
+    "links": {},
+    "author": "HaydnBelfield",
+    "text": "This is one of the coolest papers of the year. They ran over 200 simulated maths conferences and found that agents CAN audit shared infrastructure, catch and punish cheaters and rule-breakers, and undo damage.\n\nPeer or independent juries of the agents themselves seem unreasonably effective.\n\nFor frontier models warnings don't work, only kicking them out works. Shows the need for secure identities for persistent agents"
+   },
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
   }
  }
 }

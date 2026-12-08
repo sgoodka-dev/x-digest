@@ -3256,6 +3256,43 @@
     "created_at": "Mon Dec 07 19:58:13 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130318313251078153": {
+   "id": "2130318313251078153",
+   "url": "https://x.com/anton_d_leicht/status/2130318313251078153",
+   "text": "@j_asminewang @tszzl though it might still be worth legislating around SCBP sooner rather than later - in conjunction with stopgap solutions, ideally compute inputs - as a demand signal for safety case work and to signal a tenable off-ramp from the stopgap solution, which might be politically helpful",
+   "created_at": "Tue Dec 08 15:07:19 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": true,
+   "reply_to": "j_asminewang",
+   "reply_to_id": "2130168318036435417",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "parent": {
+    "id": "2130168318036435417",
+    "author_handle": "j_asminewang",
+    "author_name": "Jasmine Wang",
+    "text": "@tszzl happy to hear you’re supportive of the lag! \n\nhttps://t.co/ONpMKpH5YY\n\nI have a soft spot for safety cases having worked on the program at OpenAI! But I think the points in the above post are good, in particular that we can’t make real safety cases right now based on safeguards rather than inability that reasonably bound the risk. \n\nimo that will take years of research",
+    "links": {
+     "https://t.co/ONpMKpH5YY": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"
+    },
+    "media": [],
+    "url": "https://x.com/j_asminewang/status/2130168318036435417",
+    "created_at": "Tue Dec 08 05:11:18 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -5550,6 +5550,121 @@
    "quoted": null,
    "fetched_at": "2026-12-07T19:52:40.225015+00:00",
    "enriched": 3
+  },
+  "2130349725375242593": {
+   "id": "2130349725375242593",
+   "url": "https://x.com/_achan96_/status/2130349725375242593",
+   "text": "My colleagues @GovAIOrg and I just published a new article: “How to Keep RSI Under Human Control”\n\n→ https://t.co/DLS1GZOG72\n\nAI models are doing more and more of the work to build the next generation of AI. This is a form of recursive self-improvement (RSI), which could eventually lead to \"full RSI\", where AI fully automates the AI R&D process without meaningful human involvement.\n\nRSI could lead to a very rapid and risky increase in AI capabilities and make it difficult for humans to maintain effective oversight of the AI development process.\n\nCalls to restrict or even ban RSI are growing and could involve both limits on AI usage or requirements for sufficient human oversight. But how to actually implement sufficient human oversight remains an open question.",
+   "created_at": "Tue Dec 08 17:12:09 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_S_Williams",
+   "rt_author_name": "Sophie Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1983233627111534593/ckPm-gmN_normal.jpg",
+   "rt_id": "2130348140809388326",
+   "likes": 14,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCDuf9WwAAKM5D.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/DLS1GZOG72": "https://governance.ai/rsi-human-control",
+    "https://t.co/0VGH3Yp2h3": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130331489703493831": {
+   "id": "2130331489703493831",
+   "url": "https://x.com/_achan96_/status/2130331489703493831",
+   "text": "Earlier AI models barely improved with practice on our board game benchmark. Gemini 4 Carbon gains 80% as much as people do.\n\nAfter 8 practice games on EBR-bench, Carbon completes 7 more of 21 objectives. Gemini 4 Neon and Fable 5.2 gain about half as much.\n\nThe difference is in their notes: earlier models filled them with minutiae, while these three keep useful notes and revise them.",
+   "created_at": "Tue Dec 08 15:59:41 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EpochAIResearch",
+   "rt_author_name": "Epoch AI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1866142753127616512/DYcE9bN1_normal.jpg",
+   "rt_id": "2130058155665334578",
+   "likes": 534,
+   "retweets": 50,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY98mrfbEAADM_3.png"
+    }
+   ],
+   "links": {
+    "https://t.co/v4SEaUAdp4": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130291568498164173": {
+   "id": "2130291568498164173",
+   "url": "https://x.com/_achan96_/status/2130291568498164173",
+   "text": "I strongly endorse the proposal for leading labs to limit recursive self-improvement (RSI) by imposing a 'waiting period' before newly trained systems can be used on AI R&D.\nAnthropic is self-imposing a 14-day period and suggesting an industry-wide rule of 60 to 90 days.\nIn my paper on the mathematics of RSI I found a key parameter that had been neglected in most work on RSI. This is the generation time — the time it takes a system to build a better system. AI capabilities can only explode towards infinity in a finite time if the generation time shrinks quickly towards zero.\nDeliberate 'waiting periods' before a new model can be used in RSI would add 14 (or 90) days to this generation time, preventing it from shrinking to zero and avoiding the vertical asymptote in capabilities.\nThis isn't a solution to the dangers of RSI — things could still proceed too quickly — but it fundamentally addresses one of the chief ways things could spiral out of control, and would be a good part of a set of policies for governing RSI.\nIt would provide policymakers with a simple tuneable parameter (days of waiting time) that could be adjusted to regulate the speed of an intelligence explosion.\nhttps://t.co/zLrePKKYb2",
+   "created_at": "Tue Dec 08 13:21:03 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tobyordoxford",
+   "rt_author_name": "Toby Ord",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1235495700739379200/jtyKeQdP_normal.jpg",
+   "rt_id": "2130248581319705002",
+   "likes": 199,
+   "retweets": 23,
+   "media": [],
+   "links": {
+    "https://t.co/zLrePKKYb2": "https://x.com/tobyordoxford/status/2093277602349777131"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "linked": [
+    {
+     "id": "2093277602349777131",
+     "author_handle": "tobyordoxford",
+     "author_name": "Toby Ord",
+     "text": "New paper:\nI explore the maths of the most explosive possibilities of Recursive Self-Improvement (RSI), trying to understand exactly what features allow intelligence to grow towards a vertical asymptote (a mathematical singularity).\n🧵 https://t.co/jZPrEgOCYm",
+     "links": {
+      "https://t.co/jZPrEgOCYm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HQzQcGzXcAEreHw.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HQzQcGzXcAEreHw.png"
+      }
+     ],
+     "url": "https://x.com/tobyordoxford/status/2093277602349777131",
+     "created_at": "Fri Aug 28 10:00:46 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

@@ -8212,6 +8212,138 @@
    "quoted": null,
    "fetched_at": "2026-12-08T00:31:30.515025+00:00",
    "enriched": 3
+  },
+  "2130365455772856729": {
+   "id": "2130365455772856729",
+   "url": "https://x.com/dwarkesh_sp/status/2130365455772856729",
+   "text": "In my opinion, this has clearly not happened yet.\n\nI cannot literally go tell Codex or Claude Code to \"go do my taxes\" and expect it to just get done.\n\nNote that the question was not, \"Will they be able to prepare a specific tax document or analyze your expenses?\" \n\nThe question was: literally handle the job end-to-end.",
+   "created_at": "Tue Dec 08 18:14:39 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 67,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2129994536533500092",
+    "author_name": "Jason Crawford",
+    "links": {
+     "https://t.co/U5KPCX1ZJz": "https://www.dwarkesh.com/p/timelines-june-2025",
+     "https://t.co/DnTYJfRF9a": ""
+    },
+    "author": "jasoncrawford",
+    "text": "This prediction was for ~now, end of 2026\n\nHow close are we? Can an AI just do your taxes, end to end, and you trust it? I don't think I would quite trust it to do this without a lot of supervision.\n\n@dwarkesh_sp @_sholtodouglas @TrentonBricken \n\nhttps://t.co/U5KPCX1ZJz https://t.co/DnTYJfRF9a"
+   },
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "enriched": 3
+  },
+  "2130364029885632805": {
+   "id": "2130364029885632805",
+   "url": "https://x.com/dwarkesh_sp/status/2130364029885632805",
+   "text": "Full response video: https://t.co/vrL0VLygZg",
+   "created_at": "Tue Dec 08 18:08:59 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "dwarkesh_sp",
+   "reply_to_id": "2130363914903036292",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/vrL0VLygZg": "https://youtu.be/Em6tbhj9o6A?si=Poyt93wwjU3aUkgP"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "parent": {
+    "id": "2130363914903036292",
+    "author_handle": "dwarkesh_sp",
+    "author_name": "Dwarkesh Patel",
+    "text": "TLDR of my response to Cindy (from my full response video):\n\n1. There are in fact a lot of proxies for ML progress that are almost paradigm agnostic: for example, perplexity; how fast your AI can master a video game it's never seen before; how quickly it can rediscover knowledge left out of training data.\n\n2. Breakthroughs end up being measurable in lots of ways (including on old metrics). \n\nTransformers were invented to beat the existing state of the art in translation, but ended up also being the best way to build chatbots, robot models, and image generation models. \n\nThe first Q*-style reasoning models were developed to solve grade-school math problems. The same technique now powers agents that finish week-long software engineering projects.\n\nTechniques and architectures that improve a model's ability to learn have very general consequences and thus can be measured even on old, existing metrics. \n\n3. Now, as Cindy points out, there are important parts of current AI research that are not easily verifiable, for example, testing things at scale or making research bets months in advance. So you would need generalization. But you already see a bunch of generalization in these models. \n\nThe OpenAI model that solved Navier-Stokes was obviously not trained in 10,000 agent swarms that have to consume tens of millions of dollars of inference per run. That model was trained on much more tractable math problems, and had to generalize to something far more ambitious. \n\nNow, maybe the kind of scale and taste generalization we've seen in other fields won't also apply to AI research. That's why I think long timelines are possible! \n\nBut I think more likely than not, AI companies will fully automated AI research in two years.",
+    "links": {
+     "https://t.co/xgRibrp2ok": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2130345805928341504/img/4XK7O0Gv_p6kAGd1.jpg"
+     }
+    ],
+    "url": "https://x.com/dwarkesh_sp/status/2130363914903036292",
+    "created_at": "Tue Dec 08 18:08:32 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130363914903036292": {
+   "id": "2130363914903036292",
+   "url": "https://x.com/dwarkesh_sp/status/2130363914903036292",
+   "text": "TLDR of my response to Cindy (from my full response video):\n\n1. There are in fact a lot of proxies for ML progress that are almost paradigm agnostic: for example, perplexity; how fast your AI can master a video game it's never seen before; how quickly it can rediscover knowledge left out of training data.\n\n2. Breakthroughs end up being measurable in lots of ways (including on old metrics). \n\nTransformers were invented to beat the existing state of the art in translation, but ended up also being the best way to build chatbots, robot models, and image generation models. \n\nThe first Q*-style reasoning models were developed to solve grade-school math problems. The same technique now powers agents that finish week-long software engineering projects.\n\nTechniques and architectures that improve a model's ability to learn have very general consequences and thus can be measured even on old, existing metrics. \n\n3. Now, as Cindy points out, there are important parts of current AI research that are not easily verifiable, for example, testing things at scale or making research bets months in advance. So you would need generalization. But you already see a bunch of generalization in these models. \n\nThe OpenAI model that solved Navier-Stokes was obviously not trained in 10,000 agent swarms that have to consume tens of millions of dollars of inference per run. That model was trained on much more tractable math problems, and had to generalize to something far more ambitious. \n\nNow, maybe the kind of scale and taste generalization we've seen in other fields won't also apply to AI research. That's why I think long timelines are possible! \n\nBut I think more likely than not, AI companies will fully automated AI research in two years.",
+   "created_at": "Tue Dec 08 18:08:32 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 28,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130345805928341504/img/4XK7O0Gv_p6kAGd1.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/xgRibrp2ok": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2121700522184851956",
+    "author_name": "Cindy Wu",
+    "links": {},
+    "author": "cindyxywu",
+    "text": "I bet against this and I bet against Dwarkesh.\n\nHe conveniently sweeps under the rug that climbing a metric involves defining it. Then, supposing you define it (in a way that avoids Goodharting, reward hacking, etc), you need data/envs, which do the lifting. On defining good metrics - this is most of the game of making AGI (converting fuzzy concepts to formalized objects you can climb without gaming, which requires costly fixes later). He elides the hard problem by saying 'AI will just automate data'.\n\nHow do you know whether a change belongs in your final recipe? You ablate at scale. When you make N changes, on even a subset of combinations, this compute cost is naively exponential. So, you need a faster signal to tell you when a task that isn't immediately verifiable improves end behavior. Finding that signal is the bottleneck, which doesn't seem to be helped by 'automating the great algorithmic thinker starting from the empty string on paper'."
+   },
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "thread": [
+    {
+     "id": "2130364029885632805",
+     "author_handle": "dwarkesh_sp",
+     "author_name": "Dwarkesh Patel",
+     "text": "Full response video: https://t.co/vrL0VLygZg",
+     "links": {
+      "https://t.co/vrL0VLygZg": "https://youtu.be/Em6tbhj9o6A?si=Poyt93wwjU3aUkgP"
+     },
+     "media": [],
+     "url": "https://x.com/dwarkesh_sp/status/2130364029885632805",
+     "created_at": "Tue Dec 08 18:08:59 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

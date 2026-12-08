@@ -4577,6 +4577,41 @@
     "created_at": "Sun Dec 06 21:11:14 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130220465495093443": {
+   "id": "2130220465495093443",
+   "url": "https://x.com/slatestarcodex/status/2130220465495093443",
+   "text": "@DarioAmodei Thank you for your response. I acknowledge you've said this in the past, and I appreciate you reiterating it. My worry, which your explanation reinforces, is that although you support a mutual pause, you think of it as so unlikely that it ends up as an afterthought in your communication and planning. \n\nI agree that a pause is unlikely, and that the measures you mention could plausibly buy an extra 1-2 years on their own. But I worry that if we start from  maximum ignorance and assign a log-uniform prior to alignment difficulty, then there are a lot of worlds where an extra 1-2 years isn't enough, and we need amounts of time that only a robust international pause could give us. This makes me think that the higher chance of getting the extra 1-2 years and the lower chance of getting the long pause are about equally valuable in expectation, and that both prongs need to be pursued simultaneously. I'm very grateful for all the work you're putting in to provide the extra 1-2 years, but urge you to speak up loudly for the pause too; I think more vocal support from Anthropic could increase the chance of an agreement by a few percentage points.",
+   "created_at": "Tue Dec 08 08:38:31 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "DarioAmodei",
+   "reply_to_id": "2129780817027379486",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 47,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T18:44:33.081585+00:00",
+   "parent": {
+    "id": "2129780817027379486",
+    "author_handle": "DarioAmodei",
+    "author_name": "Dario Amodei",
+    "text": "@slatestarcodex To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happening are very low, particularly the chances of keeping it in place for an extended period of time, but we should try.\n\nI think what is more realistic is that through a combination of efforts, there is a global slowdown. We pace the frontier in democracies with strong regulation. Export controls on chips, crackdowns on distillation, and rapid increases in lab security slow down China enough that we can afford the pacing in democracies. China slows itself down a bit because AI is a mundane political threat to the CCP (similar to how their tech industry was). There is some amount of negotiated restraint, around things like incident hotlines and banning the most horrific military uses of AI (like biological weapons), but mostly it's each side slowing itself down plus the US blocking theft and the shipment of materials to China. I think there's a strong chance that can give us at least an extra year or two in which to make progress on safety and alignment, and an outside chance it can give us more.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+    "created_at": "Mon Dec 07 03:31:30 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
