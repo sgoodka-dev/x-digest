@@ -4196,6 +4196,63 @@
     }
    ],
    "enriched": 3
+  },
+  "2130124685983785409": {
+   "id": "2130124685983785409",
+   "url": "https://x.com/sebkrier/status/2130124685983785409",
+   "text": "This is a fundamental misunderstanding. Doing math is different from doing science. Finding a sample efficient learning algorithm (plus architecture) is not pure path.\n\nProving a math theorem works like this: You set up the axioms. Then run. You don't need any input from the world once the axioms are set up. \n\nFinding a sample efficient 'learning algorithm' doesn't work like that -- it requires inputs from the world to iterate on. It's not even a 'learning algorithm' that you need to find. Transformer is not a learning algorithm it's an architecture. Whatever is new will be a combination of a new architecture and algorithms. And whether that combination of architecture+algorithm works is an empirical problem, not theoretical. It is not just math. \n\nYes, you could accumulate a dataset proxy of the world and then try to develop your arch+algos off-policy for a while. But then you need to periodically check in with the world to make sure what you are doing is open ended and also matches the world.",
+   "created_at": "Tue Dec 08 02:17:55 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dileeplearning",
+   "rt_author_name": "Dileep George",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1039010552704450561/eq2xZkut_normal.jpg",
+   "rt_id": "2130123219923603562",
+   "likes": 51,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T04:24:07.713211+00:00",
+   "enriched": 3
+  },
+  "2130113328747847804": {
+   "id": "2130113328747847804",
+   "url": "https://x.com/sebkrier/status/2130113328747847804",
+   "text": "We formalised US federal law in Lean.\n\n302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.\n\nWe also demonstrated how a bill could be linted before Congress, to catch similar errors before they become law. Full writeup below.",
+   "created_at": "Tue Dec 08 01:32:47 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lexifinadotcom",
+   "rt_author_name": "Lexifina",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2111778912220950528/CxhwWcXI_normal.jpg",
+   "rt_id": "2129733723381706938",
+   "likes": 4577,
+   "retweets": 447,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129731954329145344/img/G6YGEDxVoabQgjxD.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/KyEPlZK8yD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T04:24:07.713211+00:00",
+   "enriched": 3
   }
  }
 }
