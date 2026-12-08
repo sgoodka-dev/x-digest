@@ -13598,6 +13598,111 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130418157873426761": {
+   "id": "2130418157873426761",
+   "url": "https://x.com/DKokotajlo/status/2130418157873426761",
+   "text": "Obama recalls his 2015 meeting with Elon Musk on A.I. \n\nFull episode out tomorrow wherever you get your podcasts... https://t.co/PQmDH6vFNC",
+   "created_at": "Tue Dec 08 21:44:04 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ezraklein",
+   "rt_author_name": "Ezra Klein",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1874158397991378945/VzNck7yb_normal.jpg",
+   "rt_id": "2130317957096149020",
+   "likes": 10966,
+   "retweets": 1385,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/PQmDH6vFNC": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
+  },
+  "2130414996840443913": {
+   "id": "2130414996840443913",
+   "url": "https://x.com/DKokotajlo/status/2130414996840443913",
+   "text": "@KatalinSequence Not all EAs are utilitarians fwiw. In fact arguably only a minority are.",
+   "created_at": "Tue Dec 08 21:31:31 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "KatalinSequence",
+   "reply_to_id": "2130091677574742440",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "parent": {
+    "id": "2130091677574742440",
+    "author_handle": "KatalinSequence",
+    "author_name": "Katalin Berlow",
+    "text": "It contradicts utilitarianism when EA vegans skip the meat at group dinners. Like, once the food is ordered the animal is equally dead no matter who eats it. Feels like deontology",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/KatalinSequence/status/2130091677574742440",
+    "created_at": "Tue Dec 08 00:06:45 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130413881667555551": {
+   "id": "2130413881667555551",
+   "url": "https://x.com/DKokotajlo/status/2130413881667555551",
+   "text": "That third one - wow.",
+   "created_at": "Tue Dec 08 21:27:05 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 126,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130399992393458108",
+    "author_name": "Marcus Williams",
+    "links": {
+     "https://t.co/xrRvLrEoOt": ""
+    },
+    "author": "Marcus_J_W",
+    "text": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before."
+   },
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
   }
  }
 }

@@ -8843,6 +8843,63 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130428588281512128": {
+   "id": "2130428588281512128",
+   "url": "https://x.com/NateWitkin/status/2130428588281512128",
+   "text": "One worrying trend in the current discourse is for people to assume that what they predict will happen is already happening. This is most clearly seen with youth unemployment, where I've heard many people who should know better confidently make statements that a huge number of young people can't find jobs and that this is because of AI driven substitution. \n\nThis discourse is harmful even if the predictions eventually materialize. First, it undermines credibility, just like any form of crying wolf does. Second, it risks a misdiagnosis and bad policy as a result. Let's say that youth job-finding rates decrease modestly. If this is due to the signal-jamming mechanism documented by @arjun_ramani3 and @whitneywzhang, then the policy solutions are completely different than if the increase is caused by automation. The same applies for changes due to interest rates and other macroeconomic factors. We should be preparing for a variety of scenarios, but we should have loose priors about what is already happening.",
+   "created_at": "Tue Dec 08 22:25:31 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndreyFradkin",
+   "rt_author_name": "Andrey Fradkin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1513579860996030465/UIco7gvI_normal.jpg",
+   "rt_id": "2130355248955040059",
+   "likes": 40,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCGGxhbgAA9jPA.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/m9L8xKelaA": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
+  },
+  "2130426873163243862": {
+   "id": "2130426873163243862",
+   "url": "https://x.com/NateWitkin/status/2130426873163243862",
+   "text": "In my opinion, this has clearly not happened yet.\n\nI cannot literally go tell Codex or Claude Code to \"go do my taxes\" and expect it to just get done.\n\nNote that the question was not, \"Will they be able to prepare a specific tax document or analyze your expenses?\" \n\nThe question was: literally handle the job end-to-end.",
+   "created_at": "Tue Dec 08 22:18:42 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dwarkesh_sp",
+   "rt_author_name": "Dwarkesh Patel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "rt_id": "2130365455772856729",
+   "likes": 1117,
+   "retweets": 41,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
   }
  }
 }

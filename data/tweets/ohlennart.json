@@ -3399,6 +3399,67 @@
    },
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130417622273712381": {
+   "id": "2130417622273712381",
+   "url": "https://x.com/ohlennart/status/2130417622273712381",
+   "text": "The real continual learning was the notes we took along the way.",
+   "created_at": "Tue Dec 08 21:41:57 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "YafahEdelman",
+   "rt_author_name": "Yafah Edelman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1946309309740036096/AEgoea8x_normal.jpg",
+   "rt_id": "2130095712105042304",
+   "likes": 100,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
+  },
+  "2130379964587577602": {
+   "id": "2130379964587577602",
+   "url": "https://x.com/ohlennart/status/2130379964587577602",
+   "text": "Europe finds role in the AI supply chain https://t.co/3mw3YsrOZQ",
+   "created_at": "Tue Dec 08 19:12:18 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EleanorOlcott",
+   "rt_author_name": "Eleanor Olcott",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2129829903172542464/sb4_ldYf_normal.jpg",
+   "rt_id": "2130168125744435692",
+   "likes": 46,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY_f9-1XgAA488F.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY_f9-1XgAA488F.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/3mw3YsrOZQ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
   }
  }
 }

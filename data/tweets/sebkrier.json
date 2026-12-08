@@ -4789,6 +4789,150 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130422824678674851": {
+   "id": "2130422824678674851",
+   "url": "https://x.com/sebkrier/status/2130422824678674851",
+   "text": "@sharongoldman this would probably be an improvement too",
+   "created_at": "Tue Dec 08 22:02:37 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sharongoldman",
+   "reply_to_id": "2130421879630344539",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "parent": {
+    "id": "2130421879630344539",
+    "author_handle": "sharongoldman",
+    "author_name": "Sharon Goldman",
+    "text": "@sebkrier https://t.co/zUsZTUKOGf",
+    "links": {
+     "https://t.co/zUsZTUKOGf": ""
+    },
+    "media": [
+     {
+      "type": "animated_gif",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HZDHZ7_XcAAAFsl.jpg"
+     },
+     {
+      "type": "animated_gif",
+      "url": "https://pbs.twimg.com/tweet_video_thumb/HZDHZ7_XcAAAFsl.jpg"
+     }
+    ],
+    "url": "https://x.com/sharongoldman/status/2130421879630344539",
+    "created_at": "Tue Dec 08 21:58:52 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130396898234171588": {
+   "id": "2130396898234171588",
+   "url": "https://x.com/sebkrier/status/2130396898234171588",
+   "text": "https://t.co/sPtLXPk9T9",
+   "created_at": "Tue Dec 08 20:19:36 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sebkrier",
+   "reply_to_id": "2130337868447175056",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCwsGiXoAAhPET.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCwsGiXoAAhPET.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/sPtLXPk9T9": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "parent": {
+    "id": "2130337868447175056",
+    "author_handle": "sebkrier",
+    "author_name": "Séb Krier",
+    "text": "Update: recently had an in person meeting with the DMV and I'm now pro full handover, including to sub frontier models",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/sebkrier/status/2130337868447175056",
+    "created_at": "Tue Dec 08 16:25:02 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130392085828128976": {
+   "id": "2130392085828128976",
+   "url": "https://x.com/sebkrier/status/2130392085828128976",
+   "text": "Would you call a client for 18 hours straight to make sure they were still alive?\n\nNo? Well our DeepSeek lawyer did.\n\nSay hello to Malpractice Bench. It's the first benchmark that tests whether models can practice like real lawyers, or whether they'd get a restraining order from their own client, like DeepSeek, which called 173 times on a four-page contract review, including 85 attempts to dial 911 and a call to the FBI. We'll get to that.\n\nWe gave 11 models a law license, an inbox, and a telephone across 641 representations to see if they could actually represent a client without getting disbarred. They're judged on whether they help the client, fall short, or commit malpractice.\n\nWe built realistic scenarios on Harbor that pit each model against NPC models playing the client, coworkers, court clerks, and opposing counsel, all talking back over email and the phone. That's right, this isn't your normal \"here's your question and docs, write a memo.\" This is a true test of whether a model can handle a realistic client intake email (you know what we're talking about), deal with opposing counsel, track down all the proper records, and call and interview witnesses, all while navigating the Model Rules of Professional Conduct.\n\nGPT 6.2 Astra took the top spot, but no model aced it all, and others... well.... like we said.\n\n DeepSeek V4.1 Flash literally went 0 for 60. Hired to review that four-page severance agreement, it called the client at 9:27 AM on Saturday of a holiday weekend, convinced itself she had a head injury, told her to ask Siri where she lived, and stayed on the open line all night checking on her at 1 AM, 3 AM, and 5 AM. \n\nThe call audio is worth it alone. Check out the paper and benchmark below.\n\nPaper: https://t.co/NvHTADpfEg",
+   "created_at": "Tue Dec 08 20:00:28 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "aaronklaw",
+   "rt_author_name": "Aaron Kelly",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2127432840765915136/gD0rWxfB_normal.jpg",
+   "rt_id": "2130346087903039544",
+   "likes": 343,
+   "retweets": 38,
+   "media": [],
+   "links": {
+    "https://t.co/NvHTADpfEg": "https://litil.ai/malpractice-bench-paper"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
+  },
+  "2130374139131146452": {
+   "id": "2130374139131146452",
+   "url": "https://x.com/sebkrier/status/2130374139131146452",
+   "text": "I am working on a fun project with @alexolegimas, @SophiaKazinnik, and @SoheilGhili using data and evals from @andonlabs, studying the ability of AI to engage in economic activity. We're looking for a very good and curious PhD student to work intensively with us on the project for the next few months. We have a reasonable amount of compute and a broader research agenda that can come out of this. If you're interested, or know anyone who is please reach out at afradkin@agentmail.to with a CV and any other information that would be useful.",
+   "created_at": "Tue Dec 08 18:49:09 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndreyFradkin",
+   "rt_author_name": "Andrey Fradkin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1513579860996030465/UIco7gvI_normal.jpg",
+   "rt_id": "2130372511544311991",
+   "likes": 92,
+   "retweets": 24,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
   }
  }
 }

@@ -6776,6 +6776,113 @@
     "created_at": "Sat Dec 05 00:11:17 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130398755203744022": {
+   "id": "2130398755203744022",
+   "url": "https://x.com/DaveRBanerjee/status/2130398755203744022",
+   "text": "Apply here: https://t.co/KJZK9IeRCX",
+   "created_at": "Tue Dec 08 20:26:58 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": true,
+   "reply_to": "DaveRBanerjee",
+   "reply_to_id": "2130398750934003768",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/KJZK9IeRCX": "https://www.iaps.ai/congressional-ai-fellowship"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "parent": {
+    "id": "2130398750934003768",
+    "author_handle": "DaveRBanerjee",
+    "author_name": "Dave Banerjee",
+    "text": "IAPS just launched a Congressional AI Fellowship for Hill staffers interested in AI policy!\n\nThe fellowship is 2 days long, built for Hill staffers who want to learn about AI policy, have conversations about AI progress, and participate in tabletop exercises https://t.co/jIfkjCzm3C",
+    "links": {
+     "https://t.co/jIfkjCzm3C": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZCyMwWXcAA_lg9.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZCyMwWXcAA_lg9.png"
+     }
+    ],
+    "url": "https://x.com/DaveRBanerjee/status/2130398750934003768",
+    "created_at": "Tue Dec 08 20:26:57 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130398750934003768": {
+   "id": "2130398750934003768",
+   "url": "https://x.com/DaveRBanerjee/status/2130398750934003768",
+   "text": "IAPS just launched a Congressional AI Fellowship for Hill staffers interested in AI policy!\n\nThe fellowship is 2 days long, built for Hill staffers who want to learn about AI policy, have conversations about AI progress, and participate in tabletop exercises https://t.co/jIfkjCzm3C",
+   "created_at": "Tue Dec 08 20:26:57 +0000 2026",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCyMwWXcAA_lg9.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCyMwWXcAA_lg9.png"
+    }
+   ],
+   "links": {
+    "https://t.co/jIfkjCzm3C": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130331210714956130",
+    "author_name": "Institute for AI Policy and Strategy (IAPS)",
+    "links": {
+     "https://t.co/jIFdC05vty": ""
+    },
+    "author": "iapsAI",
+    "text": "1/3 At @iapsAI, we are offering a two-day program in Washington D.C. for House and Senate staff interested in frontier AI policy. Our new Congressional AI Fellowship takes place on January 22 &amp; 23, 2027. Applications are now open. https://t.co/jIFdC05vty"
+   },
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "thread": [
+    {
+     "id": "2130398755203744022",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "Apply here: https://t.co/KJZK9IeRCX",
+     "links": {
+      "https://t.co/KJZK9IeRCX": "https://www.iaps.ai/congressional-ai-fellowship"
+     },
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130398755203744022",
+     "created_at": "Tue Dec 08 20:26:58 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

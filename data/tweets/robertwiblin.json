@@ -19142,6 +19142,67 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130394551676256523": {
+   "id": "2130394551676256523",
+   "url": "https://x.com/robertwiblin/status/2130394551676256523",
+   "text": "Jacob's version seems better to me.",
+   "created_at": "Tue Dec 08 20:10:16 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DKokotajlo",
+   "rt_author_name": "Daniel Kokotajlo",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "rt_id": "2130065981410279899",
+   "likes": 341,
+   "retweets": 16,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
+  },
+  "2130394439264743445": {
+   "id": "2130394439264743445",
+   "url": "https://x.com/robertwiblin/status/2130394439264743445",
+   "text": "These quotes from OpenAI's chief scientist are the most direct language I can recall from a frontier lab executive on near term dangers of RSI spiraling into loss of control https://t.co/lC31XlUSw7",
+   "created_at": "Tue Dec 08 20:09:49 +0000 2026",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2129979201973584274",
+   "likes": 431,
+   "retweets": 103,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY80bnrXQAQCpMd.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY80bnrXQAQCpMd.png"
+    }
+   ],
+   "links": {
+    "https://t.co/lC31XlUSw7": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "enriched": 3
   }
  }
 }

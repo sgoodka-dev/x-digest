@@ -4612,6 +4612,41 @@
     "created_at": "Mon Dec 07 03:31:30 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130426291455508485": {
+   "id": "2130426291455508485",
+   "url": "https://x.com/slatestarcodex/status/2130426291455508485",
+   "text": "@jonatanpallesen @DarioAmodei I don't know if you're asking me or Dario. If you're asking me, my answer is that the simplest version of \"alignment\" just means an AI that will follow its user's requests in the spirit that the user intended, in the same way that a good assistant or subordinate would. \n\nIf we solve that technical problem, we can start addressing the more complicated problems of \"what is truly good for us?\" and \"who controls the most AIs and gets to command them?\" through the same liberalism, philosophy, and politics that we usually use.",
+   "created_at": "Tue Dec 08 22:16:23 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "jonatanpallesen",
+   "reply_to_id": "2130424919641252054",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T22:24:45.233669+00:00",
+   "parent": {
+    "id": "2130424919641252054",
+    "author_handle": "jonatanpallesen",
+    "author_name": "Jonatan Pallesen",
+    "text": "@slatestarcodex @DarioAmodei Have you described what “alignment” is? Is it a hypothetical superintelligent AI being who we are confident will want the same things as us or want what is good for us?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jonatanpallesen/status/2130424919641252054",
+    "created_at": "Tue Dec 08 22:10:56 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
