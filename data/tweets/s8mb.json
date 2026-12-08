@@ -21650,6 +21650,41 @@
    "quoted": null,
    "fetched_at": "2026-12-07T19:52:40.225015+00:00",
    "enriched": 3
+  },
+  "2130066960486711537": {
+   "id": "2130066960486711537",
+   "url": "https://x.com/s8mb/status/2130066960486711537",
+   "text": "@hillaryvipond I think @bbclaurak should have you on next!",
+   "created_at": "Mon Dec 07 22:28:32 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "hillaryvipond",
+   "reply_to_id": "2130063629114282034",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-08T00:31:30.515025+00:00",
+   "parent": {
+    "id": "2130063629114282034",
+    "author_handle": "hillaryvipond",
+    "author_name": "hillaryvipond",
+    "text": "@s8mb Oh yes, she can say it, of course! And those of us who study it can and should correct her!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/hillaryvipond/status/2130063629114282034",
+    "created_at": "Mon Dec 07 22:15:18 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
