@@ -6062,6 +6062,41 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130451633247272969": {
+   "id": "2130451633247272969",
+   "url": "https://x.com/mentalgeorge/status/2130451633247272969",
+   "text": "@justjoshinyou13 Why?",
+   "created_at": "Tue Dec 08 23:57:05 +0000 2026",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "justjoshinyou13",
+   "reply_to_id": "2130432766697447510",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "parent": {
+    "id": "2130432766697447510",
+    "author_handle": "justjoshinyou13",
+    "author_name": "Josh You",
+    "text": "this updates me somewhat towards thinking Mythos 5 was probably under 3e26 FLOP and GPT-6 Astra probably under 5e26 FLOP.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/justjoshinyou13/status/2130432766697447510",
+    "created_at": "Tue Dec 08 22:42:07 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

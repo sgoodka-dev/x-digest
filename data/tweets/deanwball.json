@@ -18550,6 +18550,38 @@
     "created_at": "Tue Dec 08 04:50:58 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130449868737122484": {
+   "id": "2130449868737122484",
+   "url": "https://x.com/deanwball/status/2130449868737122484",
+   "text": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.",
+   "created_at": "Tue Dec 08 23:50:05 +0000 2026",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2130399992393458108",
+   "likes": 1745,
+   "retweets": 203,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/xrRvLrEoOt": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "enriched": 3
   }
  }
 }

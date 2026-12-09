@@ -19124,6 +19124,118 @@
    "quoted": null,
    "fetched_at": "2026-12-08T22:24:45.233669+00:00",
    "enriched": 3
+  },
+  "2130434726637060403": {
+   "id": "2130434726637060403",
+   "url": "https://x.com/theobearman/status/2130434726637060403",
+   "text": "@justjoshinyou13 From what I can see, Becker’s Keeping Humans in Control of AI Act also uses 10^25 without dealing with parent training compute for distilled models and it doesn’t have the dangerous capability fallback mechanism ASSURE does. McNerney’s bills just defer to whatever the existing definition for them is in state law (i.e. they don’t propose new definitions). Any other bills I’m missing that Dario could be taking about?",
+   "created_at": "Tue Dec 08 22:49:55 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "justjoshinyou13",
+   "reply_to_id": "2130431785091625470",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "parent": {
+    "id": "2130431785091625470",
+    "author_handle": "justjoshinyou13",
+    "author_name": "Josh You",
+    "text": "@theobearman I don't have much context but I think Dario's \"loopholes\" may have been in other bills that are not the ones Dario named. So his whole claim is a bit indeterminate though he does apparently think at least one bill with a 1e26 threshold would have exempted Opus 5.5",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/justjoshinyou13/status/2130431785091625470",
+    "created_at": "Tue Dec 08 22:38:13 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130432569145770396": {
+   "id": "2130432569145770396",
+   "url": "https://x.com/theobearman/status/2130432569145770396",
+   "text": "@Marcus_J_W @MicahCarroll As you stated in the write up, you can only detect the update-aware reasoning when it is vocalised in the CoT, so it’s possible that there is misaligned update aware reasoning your monitors have missed. This is not going to be helped by latent reasoning architectures we are starting to see (like loopers) and stronger CoT controllability capabilities that give models the opportunity to reason about keeping misaligned update aware reasoning outside of CoT in its latents. So, net net, I’d probably err on the assumption that the model is misaligned unless proven otherwise, regardless of what the update aware reasoning cases you’ve identified might suggest",
+   "created_at": "Tue Dec 08 22:41:20 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "Marcus_J_W",
+   "reply_to_id": "2130419897385828605",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "parent": {
+    "id": "2130419897385828605",
+    "author_handle": "Marcus_J_W",
+    "author_name": "Marcus Williams",
+    "text": "@MicahCarroll \"most consequential misalignments\" \n\"All instances of update-aware reasoning we've found seem aligned\" 🤔",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Marcus_J_W/status/2130419897385828605",
+    "created_at": "Tue Dec 08 21:50:59 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130430416695759325": {
+   "id": "2130430416695759325",
+   "url": "https://x.com/theobearman/status/2130430416695759325",
+   "text": "@justjoshinyou13 Looking at the ASSURE Act text, it doesn’t look like it deals with that specifically but if the model possesses, or is reasonably likely to possess, one or more dangerous capabilities enumerated in the sceeenshot, it would be defined as a frontier model for the purposes of the Act, irrespective of the amount of training compute used",
+   "created_at": "Tue Dec 08 22:32:47 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "justjoshinyou13",
+   "reply_to_id": "2130428914204098793",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZDPLBuW8AAFb49.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rVQ82aRs5b": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "parent": {
+    "id": "2130428914204098793",
+    "author_handle": "justjoshinyou13",
+    "author_name": "Josh You",
+    "text": "@theobearman Do the relevant bills include parent training compute for distilled models?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/justjoshinyou13/status/2130428914204098793",
+    "created_at": "Tue Dec 08 22:26:49 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -4376,6 +4376,87 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130432406599389258": {
+   "id": "2130432406599389258",
+   "url": "https://x.com/nabeelqu/status/2130432406599389258",
+   "text": "“The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.”\n\nContrast with doom stories about models myopically obsessed with reward",
+   "created_at": "Tue Dec 08 22:40:41 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "nabeelqu",
+   "reply_to_id": "2130430567388737559",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "parent": {
+    "id": "2130430567388737559",
+    "author_handle": "nabeelqu",
+    "author_name": "Nabeel S. Qureshi",
+    "text": "Alignment whitepill. The models are Kantians.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/nabeelqu/status/2130430567388737559",
+    "created_at": "Tue Dec 08 22:33:23 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130430567388737559": {
+   "id": "2130430567388737559",
+   "url": "https://x.com/nabeelqu/status/2130430567388737559",
+   "text": "Alignment whitepill. The models are Kantians.",
+   "created_at": "Tue Dec 08 22:33:23 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 144,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130399992393458108",
+    "author_name": "Marcus Williams",
+    "links": {
+     "https://t.co/xrRvLrEoOt": ""
+    },
+    "author": "Marcus_J_W",
+    "text": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before."
+   },
+   "fetched_at": "2026-12-09T01:18:39.835774+00:00",
+   "thread": [
+    {
+     "id": "2130432406599389258",
+     "author_handle": "nabeelqu",
+     "author_name": "Nabeel S. Qureshi",
+     "text": "“The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.”\n\nContrast with doom stories about models myopically obsessed with reward",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/nabeelqu/status/2130432406599389258",
+     "created_at": "Tue Dec 08 22:40:41 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
