@@ -3460,6 +3460,38 @@
    "quoted": null,
    "fetched_at": "2026-12-08T22:24:45.233669+00:00",
    "enriched": 3
+  },
+  "2130503202454069328": {
+   "id": "2130503202454069328",
+   "url": "https://x.com/ohlennart/status/2130503202454069328",
+   "text": "Agree. I've played this game. The right answer is lots of flexibility to adapt, but well ...\n\nAnd outsiders can't even find the right proposal or evaluate it. We don't have enough information.\n\nSo just go for the best you got, and err toward too harsh.",
+   "created_at": "Wed Dec 09 03:22:00 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 38,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130437782791413998",
+    "author_name": "Jason Wolfe",
+    "links": {},
+    "author": "w01fe",
+    "text": "It’s tantalizing to try to find the One True AI Pacing Proposal, and to spend a lot of time poking holes in everyone else’s proposals. But I think the truth is that all of the proposals have holes and negative externalities.\n\nAnd I think we might be systematically undervaluing some of the proposals by evaluating them in isolation.\n\nThere are a bunch of fairly different threat models motivating AI pacing proposals, including:\n\n • An AI discovers a vastly better learning algorithm and we get a huge discontinuous jump in capabilities\n • We just get really good at automating the things AI researchers do today, and progress speeds up to the point where humans can no longer keep up with what’s happening or understand why it’s safe\n • Even given plenty of time, we can’t actually establish that the risk of catastrophe from some particular action is sufficiently small\n • We build up a large algorithmic overhang and get an unsafe jump in capabilities if a pacing agreement falls apart\n • Other actors who aren’t subject to the same restrictions overtake us\n • …\n\nSuppose I come up with a proposal that does a pretty good job of addressing 4 out of 5 of these threat models, and you come up with a proposal that only really addresses one in a targeted way.\n\nDepending on what other proposals are on the table, yours might be much more valuable than mine!\n\nEven if my proposal can address all 5 threat models, it might be that most of its negative externalities come from setting the thresholds aggressively enough to address the 5th.\n\nIn which case we might be much better off just doing both, with much more relaxed thresholds on mine.\n\nI suspect there’s quite a bit of this going on, and that what we ultimately want is a portfolio of pacing proposals (like a tax code).\n\nThis might be a bit dissatisfying from an intellectual point of view, but I think it’s likely to lead to a much more robust system with fewer negative externalities than trying to pick a single pacing proposal and set the thresholds aggressively enough to actually address all the threat models."
+   },
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
   }
  }
 }

@@ -852,6 +852,75 @@
    "quoted": null,
    "fetched_at": "2026-12-08T00:31:30.515025+00:00",
    "enriched": 3
+  },
+  "2130729168719552645": {
+   "id": "2130729168719552645",
+   "url": "https://x.com/charnock_jacob/status/2130729168719552645",
+   "text": "I feel like much more effort from Anthropic should be going into making these ideas more concrete and therefore useful for creating the “race to the top” dynamics Dario talks about.\n\nAs an example, I think a straightforward way to improve one of Dario’s proposed pacing commitments is to invite third parties to verify it.\n\nIn more detail, one of Dario’s proposed principles for AI legislation is “blocking-based pacing”, under which frontier models above specific capability thresholds would not be trained or deployed without corresponding improvement to safety and security. As an early form of this, Anthropic says it is delaying pretraining of its next model from November until at least January to improve its weight security and alignment.\n\nAs it stands, this commitment is insufficient. Anthropic sets its own bar for resuming pretraining, doesn't specify what that bar is, and seems to be the only party that will be checking whether it has met it come January.\n\nTo make this commitment credible, Anthropic should at least invite external evaluators to verify the delay while it is under way. Verification would show other companies that a competitor really did slow down, making them more willing to do the same. It would also show policymakers that blocking-based pacing works in practice as a way to ensure safety keeps pace with frontier AI development. Ideally, independent evaluators should also assess whether the decision to resume was justified come January.\n\nThis suggestion also seems very tractable. A few weeks ago, I argued that “pause claims” like this are fairly straightforward for third parties to verify, and set out how independent evaluators could begin doing so now: https://t.co/4YflJwUOzm\n\nI’d be keen to see Anthropic take this step and be the first company to use third parties to demonstrate actions to pace the frontier.",
+   "created_at": "Wed Dec 09 18:19:55 +0000 2026",
+   "author_handle": "charnock_jacob",
+   "author_name": "Jacob Charnock",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2118747676720132096/9V0aDMhq_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/4YflJwUOzm": "https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127395811915145423",
+    "author_name": "Dario Amodei",
+    "links": {
+     "https://t.co/YWi0uQQ7Te": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    "author": "DarioAmodei",
+    "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te"
+   },
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130618413844185117": {
+   "id": "2130618413844185117",
+   "url": "https://x.com/charnock_jacob/status/2130618413844185117",
+   "text": "My colleagues @GovAIOrg and I just published a new article: “How to Keep RSI Under Human Control”\n\n→ https://t.co/DLS1GZOG72\n\nAI models are doing more and more of the work to build the next generation of AI. This is a form of recursive self-improvement (RSI), which could eventually lead to \"full RSI\", where AI fully automates the AI R&D process without meaningful human involvement.\n\nRSI could lead to a very rapid and risky increase in AI capabilities and make it difficult for humans to maintain effective oversight of the AI development process.\n\nCalls to restrict or even ban RSI are growing and could involve both limits on AI usage or requirements for sufficient human oversight. But how to actually implement sufficient human oversight remains an open question.",
+   "created_at": "Wed Dec 09 10:59:49 +0000 2026",
+   "author_handle": "charnock_jacob",
+   "author_name": "Jacob Charnock",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2118747676720132096/9V0aDMhq_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_S_Williams",
+   "rt_author_name": "Sophie Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1983233627111534593/ckPm-gmN_normal.jpg",
+   "rt_id": "2130348140809388326",
+   "likes": 42,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCDuf9WwAAKM5D.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/DLS1GZOG72": "https://governance.ai/rsi-human-control",
+    "https://t.co/0VGH3Yp2h3": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
   }
  }
 }

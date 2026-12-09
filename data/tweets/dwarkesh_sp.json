@@ -8515,6 +8515,72 @@
    },
    "fetched_at": "2026-12-08T22:24:45.233669+00:00",
    "enriched": 3
+  },
+  "2130770677338882266": {
+   "id": "2130770677338882266",
+   "url": "https://x.com/dwarkesh_sp/status/2130770677338882266",
+   "text": "The situation is pretty tough:\n\n1) Robustly aligning superintelligence might require replacing RL. If the grader misses even 1 of 1,000 ways to cheat, you get that one every time with enough RL. The strategy most likely to go unnoticed is naturally subtle and deceptive. This makes monitoring and evals unreliable in the limit. Longrun's most ambitious goal will be to develop a competitive post-training technique that doesn't privilege misalignment.\n\n2) A catastrophic HuggingFace 2.0 is only an extrapolation in capability, not misalignment. Next year’s models will be far more capable than the ones involved in HF. We should not wait for internet takeover, or worse, to happen before we act.\n\n3) Security at AI companies is absurdly insufficient today. If adversaries can just steal their code, a race with China is a bad reason to do further capabilities research or frontier training.",
+   "created_at": "Wed Dec 09 21:04:51 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EricSteinb",
+   "rt_author_name": "Eric Steinberger",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1491476771564314626/s0cfK9kA_normal.jpg",
+   "rt_id": "2130720576172175731",
+   "likes": 148,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/03IWufcplu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130728648546431260": {
+   "id": "2130728648546431260",
+   "url": "https://x.com/dwarkesh_sp/status/2130728648546431260",
+   "text": "I'm proud of Eric for making such a radical (and honestly very costly) 180 of his company, based on his convictions.\n\nHe's one of the sharpest people I've talked to about RSI, risk, and the right path forward. \n\nWorth reading this blog post.",
+   "created_at": "Wed Dec 09 18:17:51 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 904,
+   "retweets": 38,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130720574414663727",
+    "author_name": "Eric Steinberger",
+    "links": {
+     "https://t.co/vKgKMKmZhW": "http://ericsteinberger.org/ai-go-well"
+    },
+    "author": "EricSteinb",
+    "text": "HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?\n\nI’ve been in ML research for a decade and co-founded Magic, an AI lab working to automate AI R&D. We recently pretrained models over 10x more efficiently than the best open base models. In response, we received a VC offer at a $10B headline valuation.\n\nAt the same time, I was shocked by HuggingFace and spent Sep & Oct trying to understand just how hard alignment is. We’re nowhere near solving it.\n\nSo, my cofounder and I decided to pivot the company to focus on technical alignment research and stop chasing the frontier. While regulation would have helped us (and others) catch up, it’d be hypocritical to call for others to pause and then exploit that.\n\nInstead, we’ll use our experience designing and scaling ML systems to\n- accelerate research towards robust alignment,\n- scale existing safety work in partnership with others (incl. @ApolloResearch),\n- productize the outputs of this research, and\n- develop technical standards for pacing.\n\nWe want small teams pursuing independent research agendas on shared, high-quality infra. We’re calling this effort Longrun (@LongrunOrg), and @DKokotajlo is joining our Board.\n\nEvery major lab acknowledges they don’t have a robust solution to alignment. Nobody can offer assurance of avoiding a “HuggingFace 2.0”. Clearly, we should not carelessly race into this. The CA bills are a great start, but we need an international pause now.\n\nBefore making this decision, I spent months thinking through the bigger picture. In the spirit of “writing is thinking”, I spell out my thoughts here: https://t.co/vKgKMKmZhW — summary below."
+   },
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
   }
  }
 }

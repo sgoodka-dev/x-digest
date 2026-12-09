@@ -19236,6 +19236,418 @@
     "created_at": "Tue Dec 08 22:26:49 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130770972034609301": {
+   "id": "2130770972034609301",
+   "url": "https://x.com/theobearman/status/2130770972034609301",
+   "text": "New Anthropic Alignment Science Blog post!\n\nPretraining data can play a large role in misalignment\n\nE.g. \"spontaneous misalignment\" refers to where models produce misaligned outputs unrelated to anything in the prompt. Filtering pretraining data helps, but it's only a partial fix https://t.co/tv5zAToQQx",
+   "created_at": "Wed Dec 09 21:06:02 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ArthurConmy",
+   "rt_author_name": "Arthur Conmy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1920223471168032768/OJvOx0Bp_normal.jpg",
+   "rt_id": "2130754593768488964",
+   "likes": 272,
+   "retweets": 41,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/tv5zAToQQx": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130755514846122267": {
+   "id": "2130755514846122267",
+   "url": "https://x.com/theobearman/status/2130755514846122267",
+   "text": "What if a frontier AI model inside a top American AI company was secretly loyal to a foreign adversary?\n\nThat could be catastrophic, especially as we edge closer to full AI R&amp;D automation\n\nOur new paper lays out controls AI companies can adopt to defend against this 🧵 https://t.co/KmsClL2WUW",
+   "created_at": "Wed Dec 09 20:04:36 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DaveRBanerjee",
+   "rt_author_name": "Dave Banerjee",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "rt_id": "2130751019575337143",
+   "likes": 33,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/KmsClL2WUW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "thread": [
+    {
+     "id": "2130751022004048050",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "As AI systems grow more capable and spread through the economy and military, the incentive to tamper with them will grow\n\nOnce models automate AI R&amp;D and most knowledge work, whoever controls their behavior gains leverage over every decision those models touch",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751022004048050",
+     "created_at": "Wed Dec 09 19:46:45 +0000 2026"
+    },
+    {
+     "id": "2130751027154420173",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "How a secretly loyal AI that automates AI R&amp;D could sabotage the US:\n\n1. Compromise the AI company's security\n2. Help a foreign adversary steal model weights and algorithmic secrets\n3. Pass its secret loyalty on to the AIs it builds https://t.co/vScCZ5Ky24",
+     "links": {
+      "https://t.co/vScCZ5Ky24": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZHyxFVXQAA1gFe.jpg"
+      }
+     ],
+     "url": "https://x.com/DaveRBanerjee/status/2130751027154420173",
+     "created_at": "Wed Dec 09 19:46:46 +0000 2026"
+    },
+    {
+     "id": "2130751029709058377",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "So how do we defend against secret loyalties?\n\nOur paper proposes 17 controls for AI companies\n\nThe rest of this thread covers the 6 highest-priority ones",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751029709058377",
+     "created_at": "Wed Dec 09 19:46:47 +0000 2026"
+    },
+    {
+     "id": "2130751031298457838",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "1. The root prompt prohibits secret loyalties\n\nIn the root prompt, the model is instructed not to pursue any agenda beyond its published Model Spec, and it must disclose any partiality when asked",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751031298457838",
+     "created_at": "Wed Dec 09 19:46:47 +0000 2026"
+    },
+    {
+     "id": "2130751033647444029",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "2. The Model Spec prohibits models from installing, or assisting with installing, secret loyalties\n\nAs a bonus, models could also report suspected attempts. This matters more as AI R&amp;D is automated, since humans will have less oversight of the training process",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751033647444029",
+     "created_at": "Wed Dec 09 19:46:48 +0000 2026"
+    },
+    {
+     "id": "2130751035475980372",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "3. Internal model use is monitored for secret-loyalty activity, including attempts to install a secret loyalty and signs of a model already carrying one",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751035475980372",
+     "created_at": "Wed Dec 09 19:46:48 +0000 2026"
+    },
+    {
+     "id": "2130751037871194533",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "4. Every training data sample that enters a training run is stored in tamper-proof storage\n\nAn AI company could then reconstruct exactly what a model was trained on, and no one who could have poisoned the data could edit or destroy the record",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751037871194533",
+     "created_at": "Wed Dec 09 19:46:49 +0000 2026"
+    },
+    {
+     "id": "2130751040199053503",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "5. All human prompts and agent trajectories for internally deployed models are stored in tamper-proof storage\n\nEvery record is tied to an identity, so no one, executives included, can ask an AI how to subvert a model without leaving a trace",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751040199053503",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    },
+    {
+     "id": "2130751041868124327",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "6. Every action that could install a secret loyalty, or weaken the defenses against one, requires authorization from at least one other person\n\nThis is multi-party authorization for every high-risk action that could enable a secret loyalty attack",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751041868124327",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    },
+    {
+     "id": "2130751043357065493",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "For the full technical analysis, read the paper here: https://t.co/ATDFbDUopt",
+     "links": {
+      "https://t.co/ATDFbDUopt": "https://secretloyalties.com/"
+     },
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751043357065493",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130742422078714012": {
+   "id": "2130742422078714012",
+   "url": "https://x.com/theobearman/status/2130742422078714012",
+   "text": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.\n\nToday, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.\n\nOur takeaways:\n\n--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.\n\n--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.\n\n--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.\n\nFiguring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.\n\nRead more here: https://t.co/HBAXCw9Hec",
+   "created_at": "Wed Dec 09 19:12:35 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ahall_research",
+   "rt_author_name": "Andy Hall",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1940818025537482752/eMsuRJq3_normal.jpg",
+   "rt_id": "2130724703157273020",
+   "likes": 1082,
+   "retweets": 143,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHZFDsXIAAQLZy.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HBAXCw9Hec": "https://www.anthropic.com/research/multi-agent-governance",
+    "https://t.co/J96akTL9eL": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130719936167166387": {
+   "id": "2130719936167166387",
+   "url": "https://x.com/theobearman/status/2130719936167166387",
+   "text": "We’re describing Scheming Assessments, our embedded evaluations program\n\nThrough these assessments, we test whether AI training pipelines create rogue AIs and whether evaluations and oversight would catch that\n\nWe re-organized most of Apollo’s efforts around Scheming Assessments https://t.co/ITd2mTesKo",
+   "created_at": "Wed Dec 09 17:43:14 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ApolloResearch",
+   "rt_author_name": "Apollo Research",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1663548513148633088/VbohMMpy_normal.jpg",
+   "rt_id": "2130709061075447882",
+   "likes": 41,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHKgBbW0AEKhY3.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHKgBbW0AEKhY3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ITd2mTesKo": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130719835332002097": {
+   "id": "2130719835332002097",
+   "url": "https://x.com/theobearman/status/2130719835332002097",
+   "text": "@JeremiahEnglan5 @iruletheworldmo A little.  I'm now at 70% by 2028.",
+   "created_at": "Wed Dec 09 17:42:50 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ShaneLegg",
+   "rt_author_name": "Shane Legg",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1985344651583234049/-wzq2e0u_normal.jpg",
+   "rt_id": "2130643564224806994",
+   "likes": 636,
+   "retweets": 60,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130708297091059950": {
+   "id": "2130708297091059950",
+   "url": "https://x.com/theobearman/status/2130708297091059950",
+   "text": "Another massive AI-assisted CVE.\n\n\"Over the past month Adam Kues from the Searchlight Cyber research team has been carrying out an in-depth review of Microsoft IIS assisted by OpenAI's Daybreak models. As a result of this research we have identified NemesIIS, a pre-authentication, remote code execution vulnerability affecting Microsoft IIS and https://t.co/ihzYSNVl82 Framework.\"\n\nhttps://t.co/OUI1YSASXI\n\nhttps://t.co/XOxAJA84qc",
+   "created_at": "Wed Dec 09 16:56:59 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHLX7bXAAAd2YQ.png"
+    }
+   ],
+   "links": {
+    "https://t.co/ihzYSNVl82": "http://ASP.NET",
+    "https://t.co/OUI1YSASXI": "https://www.slcyber.io/research/nemesiis",
+    "https://t.co/XOxAJA84qc": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+    "https://t.co/g0hJIjJzpm": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130558363931205719",
+    "author_name": "hashkitten",
+    "links": {
+     "https://t.co/VDLrNSdzZ8": "https://www.slcyber.io/research/nemesiis-writeup"
+    },
+    "author": "hash_kitten",
+    "text": "We have seen PoCs of NemesIIS publicly released and in the wild exploitation. We have published the full technical write up to assist defenders in understanding the complete technical details of our finding: https://t.co/VDLrNSdzZ8"
+   },
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130632897606369715": {
+   "id": "2130632897606369715",
+   "url": "https://x.com/theobearman/status/2130632897606369715",
+   "text": "The House/Senate versions of the NDAA include the Blocking Large-Scale Adversarial Distillation Efforts Act of 2026 (previously known in the House as the Deterring American AI Model Theft Act)! However, it seems this Act has been tweaked a lot since it was first introduced.\n\nThe most notable changes relate to the enforcement provisions. \n\n1) Entity List Additions: In the NDAA version of BLADE, the End-User Review Committee must take a vote on whether to add companies linked to countries of concern that have been found to be conducting or attempting to conduct \"model extraction attacks\" or fraudulent account network providers to the Entity List. This is closer to the approach of the Deterring American AI Model Theft Act, but differs from the language in the standalone version of the BLADE Act introduced in the Senate in August. This required Entity List additions for these actors.\n\n2) Sanctions: In the NDAA version of BLADE, the President would be given the authority to use IEEPA powers to impose sanctions in addition to any Entity List additions. Again, this is closer to the approach of the Deterring American AI Model Theft Act, but also differs from the language in the standalone version of the BLADE Act introduced in the Senate in August. This required the President to use IEEPA powers to impose sanctions.\n\nThe even bigger change here, and a material departure from both versions, is that the NDAA version of BLADE authorizes the President to use the powers granted under IEEPA only to sanction fraudulent account network providers that \"knowingly and materially\" facilitate a \"model extraction attack or an attempt to conduct such an attack\". Companies linked to countries of concern that have been found to be conducting or attempting to conduct \"model extraction attacks are not covered under the sanctions authorization provisions.\n\n3) Affiliates Rule: The introduced version of the Deterring American AI Model Theft Act included a provision which meant that the affiliates rule (currently stayed until 10 Jan 2027) would apply to any Entity List additions that were made pursuant to the Act. This provision does not appear in the NDAA version of the BLADE Act. This means any Entity List additions would still be vulnerable to the loophole whereby an Entity Listed company can set up a shell company to obtain items covered by the EAR (and then pass those items back to it) that it might otherwise be unable to directly obtain because of its Entity List inclusion, since the shell company is not Entity Listed.\n\nAnother interesting addition to the public \"AI Model Extraction Attackers List\", to be maintained by Commerce, is the listing of specific AI models that have been \"derived from model extraction attacks\" or \"benefitted from activities of entities acting as fraudulent account network providers,\" as well as naming and shaming the companies themselves. The CISA/NSA/FBI advisory from September also listed foreign models trained using data obtained via \"model extraction attacks.\"\n\nhttps://t.co/4cPnUFLTiC\n\nhttps://t.co/83LZYQ789B\n\nhttps://t.co/ZZR6SflwKx\n\nhttps://t.co/2hi0Sjfbkq\n\nhttps://t.co/c6GeB4Ru1j\n\nhttps://t.co/ImPU6LnOnO",
+   "created_at": "Wed Dec 09 11:57:22 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 3,
+   "media": [],
+   "links": {
+    "https://t.co/4cPnUFLTiC": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",
+    "https://t.co/83LZYQ789B": "https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf",
+    "https://t.co/ZZR6SflwKx": "https://www.congress.gov/bill/119th-congress/senate-bill/5252/text",
+    "https://t.co/2hi0Sjfbkq": "https://www.congress.gov/bill/119th-congress/house-bill/8283/text",
+    "https://t.co/c6GeB4Ru1j": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+    "https://t.co/ImPU6LnOnO": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130564523757105545": {
+   "id": "2130564523757105545",
+   "url": "https://x.com/theobearman/status/2130564523757105545",
+   "text": "The CIA is sharing top-secret foreign intelligence and analysis with leading U.S. AI companies to help them maintain their lead over China -  confirmed to The Washington Post by one current U.S. official with direct knowledge and two former officials briefed on the policy. According to one of the former officials, the agency has even created a dedicated internal unit to run the effort.\n\nThat breaks with decades of U.S. policy barring intelligence agencies from collecting foreign commercial secrets to give American companies a competitive edge. And it comes right after Anthropic and OpenAI voluntarily approached the government in recent months with the cryptography weaknesses their models uncovered. Information is now moving between the frontier labs and the intelligence community in a two-way loop. As AI capabilities move to the center of national security, the labs and the U.S. government are being increasingly drawn into each other's embrace.",
+   "created_at": "Wed Dec 09 07:25:41 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2130516002320593096",
+   "likes": 2050,
+   "retweets": 214,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEdA4AbgAAkLCJ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/CO50NEahvU": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130564418563977225": {
+   "id": "2130564418563977225",
+   "url": "https://x.com/theobearman/status/2130564418563977225",
+   "text": "NEWS: AI OVERWATCH, MATCH, CHIP SECURITY ARE IN THE NDAA https://t.co/520aUruuKF",
+   "created_at": "Wed Dec 09 07:25:16 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Dareasmunhoz",
+   "rt_author_name": "Diego Areas Munhoz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1631362445246619650/KogIaEHF_normal.jpg",
+   "rt_id": "2130456220125315548",
+   "likes": 97,
+   "retweets": 31,
+   "media": [],
+   "links": {
+    "https://t.co/520aUruuKF": "https://punchbowl.news/ndaa27_hr_xml/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
   }
  }
 }

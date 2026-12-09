@@ -8900,6 +8900,315 @@
    "quoted": null,
    "fetched_at": "2026-12-08T22:24:45.233669+00:00",
    "enriched": 3
+  },
+  "2130765674188530044": {
+   "id": "2130765674188530044",
+   "url": "https://x.com/NateWitkin/status/2130765674188530044",
+   "text": "Very interesting research. A lot of 'misalignment' incidents (including 'spontaneous misalignment', backdoors, and goal preservation) appear to have been caused in part by the training data, especially (a) prompt injections and data poisoning attempts scraped from the web; and (b) published AI safety papers, like the transcripts from the Sleeper Agents paper (Hubinger et al, 2024), which deliberately trained research models to exhibit these behaviours; and more tentatively, Alignment Faking (Greenblatt et al, 2024), Peer-Preservation in Frontier Models (Potter et al, 2026), and their associated transcripts.",
+   "created_at": "Wed Dec 09 20:44:59 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2130762346695922113",
+   "likes": 45,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130765273871405491": {
+   "id": "2130765273871405491",
+   "url": "https://x.com/NateWitkin/status/2130765273871405491",
+   "text": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.\n\nToday, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.\n\nOur takeaways:\n\n--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.\n\n--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.\n\n--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.\n\nFiguring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.\n\nRead more here: https://t.co/HBAXCw9Hec",
+   "created_at": "Wed Dec 09 20:43:23 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ahall_research",
+   "rt_author_name": "Andy Hall",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1940818025537482752/eMsuRJq3_normal.jpg",
+   "rt_id": "2130724703157273020",
+   "likes": 1085,
+   "retweets": 143,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHZFDsXIAAQLZy.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HBAXCw9Hec": "https://www.anthropic.com/research/multi-agent-governance",
+    "https://t.co/J96akTL9eL": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130759574097412239": {
+   "id": "2130759574097412239",
+   "url": "https://x.com/NateWitkin/status/2130759574097412239",
+   "text": "Today is \"negative affect news\": (median income for college educated workers is currently at an all time high, but their place in the income distribution has fallen slightly due to...recent improvements in the relative wages of non-college workers! Not bad news on either side!) https://t.co/OJ4n44DElq",
+   "created_at": "Wed Dec 09 20:20:44 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Afinetheorem",
+   "rt_author_name": "Kevin A. Bryan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1841916217335873536/zAz8sSM5_normal.jpg",
+   "rt_id": "2130511418260668866",
+   "likes": 164,
+   "retweets": 26,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEX6ASWgAApyfB.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEYxIqW8AAdF97.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEX6ASWgAApyfB.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEYxIqW8AAdF97.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/OJ4n44DElq": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130751513199009981": {
+   "id": "2130751513199009981",
+   "url": "https://x.com/NateWitkin/status/2130751513199009981",
+   "text": "Paper I missed: legalizing sports betting causes large and durable increase in property crimes.\n\nThat's consistent with sports gambling's known negative effect on household finances, which in turn are consistent with increases in property crime in the broader literature.\n\nYet another way sports gambling legalization makes everyone worse off.\n\nhttps://t.co/ABlArsRQVK",
+   "created_at": "Wed Dec 09 19:48:42 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "CharlesFLehman",
+   "rt_author_name": "Charles Fain Lehman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1793439235371909120/jWcCeiYR_normal.jpg",
+   "rt_id": "2130713444089205102",
+   "likes": 77,
+   "retweets": 18,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHQknEXoAMrFbo.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ABlArsRQVK": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7131558",
+    "https://t.co/cAAAHPFaFW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130711092007460971": {
+   "id": "2130711092007460971",
+   "url": "https://x.com/NateWitkin/status/2130711092007460971",
+   "text": "Well this is the most depressing chart you'll see today https://t.co/nUQMcRuQI5",
+   "created_at": "Wed Dec 09 17:08:05 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JoePompliano",
+   "rt_author_name": "Joe Pompliano",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1744840724380549120/Ix0EvDVT_normal.jpg",
+   "rt_id": "2130692923385659854",
+   "likes": 2909,
+   "retweets": 329,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZG91fDXsAAlJDQ.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZG91fDXsAAlJDQ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/nUQMcRuQI5": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130710912398934243": {
+   "id": "2130710912398934243",
+   "url": "https://x.com/NateWitkin/status/2130710912398934243",
+   "text": "@TomRachman I'm thinking about those in the industry itself, but also their investors, those in the non-profit world, and the wider AI commentariat who expect particularly radical forms of social or economic transformation due to AI.\n\nMy sense is that there's now some degree of consensus that 2027 is the year when the *really big changes* will finally arrive, and I think that the more maximalist crowd is liable to be disappointed, not necessarily because big changes aren't coming, but because expectations are so inflated that the whole spectrum of minimally realistic scenarios is likely to be seen as disappointing.",
+   "created_at": "Wed Dec 09 17:07:22 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "TomRachman",
+   "reply_to_id": "2130704093232632222",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "parent": {
+    "id": "2130704093232632222",
+    "author_handle": "TomRachman",
+    "author_name": "Tom Rachman",
+    "text": "@NateWitkin hmm--interesting, Nate. Whose disillusionment....?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TomRachman/status/2130704093232632222",
+    "created_at": "Wed Dec 09 16:40:17 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130703303088689596": {
+   "id": "2130703303088689596",
+   "url": "https://x.com/NateWitkin/status/2130703303088689596",
+   "text": "@TomRachman Disillusionment",
+   "created_at": "Wed Dec 09 16:37:08 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "TomRachman",
+   "reply_to_id": "2130666565112627271",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "parent": {
+    "id": "2130666565112627271",
+    "author_handle": "TomRachman",
+    "author_name": "Tom Rachman",
+    "text": "For AI, 2027 will be the year of...?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TomRachman/status/2130666565112627271",
+    "created_at": "Wed Dec 09 14:11:09 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130701992804655180": {
+   "id": "2130701992804655180",
+   "url": "https://x.com/NateWitkin/status/2130701992804655180",
+   "text": "This 69 page paper by @AnthropicAI hit close to home lol. I’m doing more with AI… and definitely starting more 😂 \n\nIn a randomised Claude code trial, social scientists given access started 14% more research projects than the control group.\n\n6 months in, there was no clear increase in papers submitted or shared publicly. \n\nAsked how it changed their work, 55% mentioned working faster or coding more easily… but only 6% mentioned having more time to think or write.\n\nJevons paradox comes to mind. \n\nThe time saved goes straight back into trying more things or checking what the AI produced… not into the bottlenecks that actually get the work finished.",
+   "created_at": "Wed Dec 09 16:31:56 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AgentNaeem",
+   "rt_author_name": "Agent Naeem",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2084488921962967040/2F8En1sR_normal.jpg",
+   "rt_id": "2130295205240668393",
+   "likes": 182,
+   "retweets": 28,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBUMYOWcAATFp2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lajDWe2eT2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
+  },
+  "2130695843166491123": {
+   "id": "2130695843166491123",
+   "url": "https://x.com/NateWitkin/status/2130695843166491123",
+   "text": "Correct. https://t.co/fgJlUnGp9A",
+   "created_at": "Wed Dec 09 16:07:30 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tracewoodgrains",
+   "rt_author_name": "Jack",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2081984049284067328/BKde_Eah_normal.jpg",
+   "rt_id": "2130677123404951737",
+   "likes": 207,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZGvjXIbgAAEOuF.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZGvjXIbgAAEOuF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/fgJlUnGp9A": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-09T21:19:00.388761+00:00",
+   "enriched": 3
   }
  }
 }
