@@ -2825,6 +2825,74 @@
     "created_at": "Tue Dec 01 18:00:00 +0000 2026"
    },
    "enriched": 3
+  },
+  "2130874123543093261": {
+   "id": "2130874123543093261",
+   "url": "https://x.com/curl_justin/status/2130874123543093261",
+   "text": "My favorite research post to come out recently",
+   "created_at": "Thu Dec 10 03:55:55 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130724703157273020",
+    "author_name": "Andy Hall",
+    "links": {
+     "https://t.co/HBAXCw9Hec": "https://www.anthropic.com/research/multi-agent-governance",
+     "https://t.co/J96akTL9eL": ""
+    },
+    "author": "ahall_research",
+    "text": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.\n\nToday, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.\n\nOur takeaways:\n\n--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.\n\n--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.\n\n--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.\n\nFiguring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.\n\nRead more here: https://t.co/HBAXCw9Hec"
+   },
+   "fetched_at": "2026-12-10T05:42:43.707023+00:00",
+   "enriched": 3
+  },
+  "2130874005037162740": {
+   "id": "2130874005037162740",
+   "url": "https://x.com/curl_justin/status/2130874005037162740",
+   "text": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.\n\nToday, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.\n\nOur takeaways:\n\n--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.\n\n--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.\n\n--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.\n\nFiguring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.\n\nRead more here: https://t.co/HBAXCw9Hec",
+   "created_at": "Thu Dec 10 03:55:27 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ahall_research",
+   "rt_author_name": "Andy Hall",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1940818025537482752/eMsuRJq3_normal.jpg",
+   "rt_id": "2130724703157273020",
+   "likes": 3094,
+   "retweets": 428,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHZFDsXIAAQLZy.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HBAXCw9Hec": "https://www.anthropic.com/research/multi-agent-governance",
+    "https://t.co/J96akTL9eL": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T05:42:43.707023+00:00",
+   "enriched": 3
   }
  }
 }
