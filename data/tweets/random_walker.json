@@ -5421,6 +5421,67 @@
     }
    ],
    "enriched": 3
+  },
+  "2131158902477910359": {
+   "id": "2131158902477910359",
+   "url": "https://x.com/random_walker/status/2131158902477910359",
+   "text": "The Algorithmic City is out today! \n\nWorth a moment’s reflection on how much has changed since I sent the first versions of the lectures to my commentators almost exactly four years ago. And on some of the challenges of doing detailed, quite slow philosophical work on such a fast moving topic.\n\nSome things have definitely held up, even been vindicated—I argued on the premise that AI would become a universal intermediary to all digital surfaces, and we’re now at the point where that’s feasible. I focused, too, on how AI allocates attention, and what standards algorithmic amplification should meet. Above all I argued that algorithmic systems constitute novel and extremely potent modalities of governance, that must meet standards of legitimacy, authority, and substantive justification that they are falling acutely short of.\n\nBut I won’t pretend that I anticipated how fast things would move, and how much advanced ai would reshape the digital economy, and decentre the incumbent platforms! (Though underlying economic realities have not I think changed so much—the platforms have adapted). And the kinds of societal scale risks these systems now pose were beyond my ken then. I have most definitely been surprised! \n\nTwo essays by me; introduction by @ElencticAI, astute commentaries by Renée Jorgensen, Marion Fourcade, @jcohen570 and @random_walker, and my reply. Print version here\n\nhttps://t.co/hSrQLsDL3R\n\nOpen access here: \nhttps://t.co/ZNjJKIf9wq",
+   "created_at": "Thu Dec 10 22:47:32 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sethlazar",
+   "rt_author_name": "Seth Lazar",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "rt_id": "2131113443021484454",
+   "likes": 95,
+   "retweets": 19,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZM8YTJbUAAJAfl.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/hSrQLsDL3R": "https://global.oup.com/academic/product/the-algorithmic-city-9780197787946",
+    "https://t.co/ZNjJKIf9wq": "https://academic.oup.com/book/63611",
+    "https://t.co/ucQ65LnSk2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131011522948399527": {
+   "id": "2131011522948399527",
+   "url": "https://x.com/random_walker/status/2131011522948399527",
+   "text": "This just-published New York Times article confirms several things many of us suspected over the past week, both on the math and on how the entire situation was handled by both NSA and the frontier labs.\n\nOn the elliptic curve cryptography attack, the article confirms that it is classical compute attack rather than something waiting on quantum computers.  This is not surprising.\n\nA relatively more revealing data point is that Anthropic estimated the cost at hundreds of millions to billions of dollars. That is out of reach for ordinary attackers today, within reach of nation-states, and the article claims that researchers stopped immediately while believing the attack could still be refined (n cryptanalysis, attacks only get better). This is in line with my repeated prediction that the attack does not practically break anything today, but likely will within a year or two (and in line with Alfred Menezes's 2^85 complexity estimate).\n\nThe article claims that an unreleased Anthropic model found the method in October \"without much prodding\", and OpenAI produced similar results soon after.\n\nIf both frontier labs hit it that readily, rival labs and foreign intelligence agencies will find it too. This in turn makes the NSA's actions, which effectively restrict research and handicap preparedness in the West while giving China free rein, even more foolish.\n\nBeyond the technical details, it appears that the NSA explicitly indicated that it had no objection to publishing the findings related to lattice cryptography (from last Monday) while asking for the ECC finding to remain under wraps.\n\nEven the December 2nd briefing for major tech firms stayed mostly vague, while banks and critical infrastructure appear to now be getting classified agency briefings.\n\nNeither Anthropic nor OpenAI has resumed full cryptology research since the NSA asked them to confine work to small teams coordinating with the agency.\n\nAs Senator Ron Wyden notes in the article, adversaries are only months behind. Slowing down lab and independent research will not keep them from discovering the same math. It only leaves defenders (i.e. us!) in the dark.\n\nhttps://t.co/YO7Edg7pXX",
+   "created_at": "Thu Dec 10 13:01:54 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kaepora",
+   "rt_author_name": "Nadim Kobeissi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2129172140905603072/csMqLi0U_normal.jpg",
+   "rt_id": "2130771134735888739",
+   "likes": 1124,
+   "retweets": 210,
+   "media": [],
+   "links": {
+    "https://t.co/YO7Edg7pXX": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
   }
  }
 }

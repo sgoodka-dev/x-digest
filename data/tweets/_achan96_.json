@@ -5701,6 +5701,157 @@
    "quoted": null,
    "fetched_at": "2026-12-10T01:30:33.474694+00:00",
    "enriched": 3
+  },
+  "2131144532657877453": {
+   "id": "2131144532657877453",
+   "url": "https://x.com/_achan96_/status/2131144532657877453",
+   "text": "@ben_j_todd Why immediate pause?",
+   "created_at": "Thu Dec 10 21:50:25 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "ben_j_todd",
+   "reply_to_id": "2131139496431473074",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131139496431473074",
+    "author_handle": "ben_j_todd",
+    "author_name": "Benjamin Todd",
+    "text": "We seem on track for Hugging Face x1000 in ~12 months. Given this, here's the best plan for AI risk I've heard recently:\n\n1. The US immediately pauses all frontier AI R&D \n2. It asks China to join the pause (in the meantime, investing massively in lab security etc.)\n3. If China refuses, the US resumes R&D at the minimum rate needed to maintain a small lead (& would still have a 9:1 compute advantage). This might be quite slow.\n4. If China agrees, then AI R&D is paused until we have a good enough understanding of alignment that we can be confident in the next model's goals, and sufficient control and resilience that a scheming model could be contained.\n\nThis plan also greatly helps to decentralise power (preventing a single company from racing through RSI and dominating the economy), and gives society far more time to wake up and adapt to all the other risks.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ben_j_todd/status/2131139496431473074",
+    "created_at": "Thu Dec 10 21:30:25 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131008838447112698": {
+   "id": "2131008838447112698",
+   "url": "https://x.com/_achan96_/status/2131008838447112698",
+   "text": "Today we're publishing the first versions of three voluntary technical best practices for frontier AI development.\n\nThey set out practical steps developers can take to help keep humans in control of the most capable AI systems. 🧵 https://t.co/wGma7V0qh2",
+   "created_at": "Thu Dec 10 12:51:13 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AISecurityInst",
+   "rt_author_name": "AI Security Institute (AISI)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1890292397675827200/cQ64Nloh_normal.png",
+   "rt_id": "2130996240745926703",
+   "likes": 153,
+   "retweets": 44,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQ5KdXEAA7Pd4.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQ5KdXEAA7Pd4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/wGma7V0qh2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "thread": [
+    {
+     "id": "2130996243937861722",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "They are built around three core ideas. Developers should:\n\n- make clear safety claims that can be tested \n- back up with evidence independent experts can check \n- share with governments and the public",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996243937861722",
+     "created_at": "Thu Dec 10 12:01:11 +0000 2026"
+    },
+    {
+     "id": "2130996246303347067",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "We've started with three areas where established practice is least developed and our technical expertise can add most.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996246303347067",
+     "created_at": "Thu Dec 10 12:01:11 +0000 2026"
+    },
+    {
+     "id": "2130996247930486832",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Monitoring: if an AI system starts acting against its developer's intentions, can they tell, and step in in time?\n\nThis matters most during training and internal use, before other safeguards are in place. https://t.co/jbkcDmqT31",
+     "links": {
+      "https://t.co/jbkcDmqT31": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996247930486832",
+     "created_at": "Thu Dec 10 12:01:12 +0000 2026"
+    },
+    {
+     "id": "2130996249637593210",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Transparency on AI R&amp;D automation: how fast is AI progressing, and how much of AI research is now done by AI?\n\nThe best practice sets out consistent measures developers could share securely with governments. https://t.co/wDsj9XOwn3",
+     "links": {
+      "https://t.co/wDsj9XOwn3": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996249637593210",
+     "created_at": "Thu Dec 10 12:01:12 +0000 2026"
+    },
+    {
+     "id": "2130996252125040693",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "Risk documentation: are the risks of high-stakes activities, like large training runs or new internal deployments, written down and independently reviewed before they start? https://t.co/9x2zu1mr2u",
+     "links": {
+      "https://t.co/9x2zu1mr2u": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996252125040693",
+     "created_at": "Thu Dec 10 12:01:13 +0000 2026"
+    },
+    {
+     "id": "2130996254742286688",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "These are first versions, published for discussion. They're designed to support existing commitments, including the White House Accord on Super Intelligence.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996254742286688",
+     "created_at": "Thu Dec 10 12:01:13 +0000 2026"
+    },
+    {
+     "id": "2130996257325719823",
+     "author_handle": "AISecurityInst",
+     "author_name": "AI Security Institute (AISI)",
+     "text": "We're grateful to @Anthropic, @GoogleDeepMind, @Meta, @OpenAI, @METR_Evals and @GuidelightAI for their input on earlier drafts.\n\nWe'll iterate on these best practices in partnership these with developers, partners and experts over the coming months. \n\nRead more: https://t.co/21GaLCHxfH",
+     "links": {
+      "https://t.co/21GaLCHxfH": "http://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+     },
+     "media": [],
+     "url": "https://x.com/AISecurityInst/status/2130996257325719823",
+     "created_at": "Thu Dec 10 12:01:14 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

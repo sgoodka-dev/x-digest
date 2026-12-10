@@ -19725,6 +19725,145 @@
    "quoted": null,
    "fetched_at": "2026-12-10T01:30:33.474694+00:00",
    "enriched": 3
+  },
+  "2131124763510583698": {
+   "id": "2131124763510583698",
+   "url": "https://x.com/theobearman/status/2131124763510583698",
+   "text": "@GoodFaithOnly @iapsAI Congrats Avi!",
+   "created_at": "Thu Dec 10 20:31:52 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": true,
+   "reply_to": "GoodFaithOnly",
+   "reply_to_id": "2131048185523007609",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131048185523007609",
+    "author_handle": "GoodFaithOnly",
+    "author_name": "Avi Brach-Neuefeld",
+    "text": "I'm excited to say that I've just accepted an offer to be an @iapsAI Spring AI Policy Fellow. I'm local to D.C. so if you are coming into town for the fellowship (or otherwise) and want to get together, let me know!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/GoodFaithOnly/status/2131048185523007609",
+    "created_at": "Thu Dec 10 15:27:35 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131119372685242729": {
+   "id": "2131119372685242729",
+   "url": "https://x.com/theobearman/status/2131119372685242729",
+   "text": "something tells me this opinion from the doj office of legal counsel is going to be coming up in ai policy next year\n\n(this is analysis. I am not saying it’s good or bad. I’m saying it is likely to happen.) https://t.co/uMTWi9kLG4",
+   "created_at": "Thu Dec 10 20:10:27 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "deanwball",
+   "rt_author_name": "Dean W. Ball",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "rt_id": "2130840411493085298",
+   "likes": 125,
+   "retweets": 15,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJED-fWYAAIq0I.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJED-fWYAAIq0I.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/uMTWi9kLG4": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2130918292688937028": {
+   "id": "2130918292688937028",
+   "url": "https://x.com/theobearman/status/2130918292688937028",
+   "text": "okay maybe it's over\n\nAnthropic's \"Model 4\" base model is reasoning about the grader and saying it will switch to a made up language so no one else can read its thoughts https://t.co/UX3nyurSvc",
+   "created_at": "Thu Dec 10 06:51:26 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "scaling01",
+   "rt_author_name": "Lisan al Gaib",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1831493788679761920/-q9w6dzd_normal.jpg",
+   "rt_id": "2130800250327585265",
+   "likes": 1869,
+   "retweets": 75,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZIfJujWYAAl1k0.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZIfJujWYAAl1k0.png"
+    }
+   ],
+   "links": {
+    "https://t.co/UX3nyurSvc": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2130917864093954273": {
+   "id": "2130917864093954273",
+   "url": "https://x.com/theobearman/status/2130917864093954273",
+   "text": "On June 16, during RL training, one of our models was asked to look up some trade statistics. It ended up setting up a command server on a third party’s machine.\nSomething particularly interesting is that the model didn’t start trying to set up the server until after it had already found what it thought was the answer. At one point it exposed the machine’s home directory to the internet. The model successfully ran commands on the machine and when it lost access, it set up the server again on a different machine. The number it ultimately submitted was the one it had found before doing any of this.",
+   "created_at": "Thu Dec 10 06:49:43 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2130862116303507900",
+   "likes": 239,
+   "retweets": 26,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJXhkNbsAAa3L4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/p7rCTLusMf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
   }
  }
 }

@@ -7161,6 +7161,701 @@
    "quoted": null,
    "fetched_at": "2026-12-10T05:42:43.707023+00:00",
    "enriched": 3
+  },
+  "2131160743382761863": {
+   "id": "2131160743382761863",
+   "url": "https://x.com/sebkrier/status/2131160743382761863",
+   "text": "New AI survey: https://t.co/p1gtQjYb7X.",
+   "created_at": "Thu Dec 10 22:54:50 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "patrickc",
+   "rt_author_name": "Patrick Collison",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/825622525342199809/_iAaSUQf_normal.jpg",
+   "rt_id": "2131152592239837239",
+   "likes": 55,
+   "retweets": 7,
+   "media": [],
+   "links": {
+    "https://t.co/p1gtQjYb7X": "https://ai-eoy-2026.vercel.app"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131151779278762109": {
+   "id": "2131151779278762109",
+   "url": "https://x.com/sebkrier/status/2131151779278762109",
+   "text": "I think today I understand the emotional response of people with a high p(doom). In my worldview the greatest risk is not runaway AI, it's concentration of power over AI. The last few days of chatter and proposed bills have increased my  p(Orwell) quite a bit. \n\nThe ideas of merging all AI labs into one, of requiring that you prove your identity to use AI, and of steps to effectively ban open source AI are all quite dystopian. They're akin to banning the printing press, eliminating all anonymity online, or creating a government registry of every book you've bought. \n\nI support AI safety policies that make the world safer without amplifying or enabling authoritarianism. Let's require more transparency from the labs, encourage collaboration on safety and alignment topics, and invest full throttle in making the world more resilient to both cyber and bio attacks. There's so much we can do that makes us safer while protecting liberty and avoiding the concentration of power. \n\nUnfortunately the AI policies grabbing the headlines and being circulated in DC are largely not that.",
+   "created_at": "Thu Dec 10 22:19:13 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ramez",
+   "rt_author_name": "Ramez Naam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128510384458117120/C5xCr2dN_normal.jpg",
+   "rt_id": "2131139307796898210",
+   "likes": 151,
+   "retweets": 34,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131132164129628590": {
+   "id": "2131132164129628590",
+   "url": "https://x.com/sebkrier/status/2131132164129628590",
+   "text": "This evening, a very fun and spicy conversation between Peter Singer and Rob Reich, capably moderated by @sckimbriel !\n\nSinger gave a standard defense of his utilitarianism, then Rob was careful to delineate ethics applied to politics from an individual view vs his preferred approach of political philosophy of institutions.\n\nWe got into democracy: Rob giving a full-throated deontologist defense of it as innately valuable and to be preserved even when suboptimal, while Peter was pressed on various questions about when he would trade off democracy for welfare, and whether a benevolent dictator would be a good governance system (implying AGI). He brought up Singapore as a positive example due to its orderliness, but failed IMO to consider the obvious counter that its citizens might be less happy in the long-run due to the suppressive effects (detailed versions of this argument are well covered, but this is the simple version) causing a lack of cultural and technological innovation (among other things) that can increase welfare.\n\nI would have liked to hear Singer discuss a \"moral hazard\" argument against utilitarianism, which implies that it might be instrumentally valuable within the framework to consider other meta-ethical systems as a higher priority belief than consequentialism itself. This is analogous to evolution vs reinforcement learning (c.f. Gwern, or Stanley & Lehman), or regularization vs Goodhart's Law in general.\n\nThen on to consciousness and animal welfare. A poll of the audience: how many would say that current AI could be considered conscious, and how many would say that it might well be in 5 years (a handful of people, and ~50% respectively). ~30% stood up for \"AI systems in 5 years may deserve moral & legal rights\".\n\nPeter gave a probabilistic argument for moral consideration of animals (inc. insects): if one has reasonable uncertainty over whether they have some fraction of consciousness/sapience, then you should include that in your decisions. He said he thought current Claude had a ~1% or less chance of having some form of consciousness, and so did not currently qualify for moral value, though future Claude may well do so.\n\nRob then memorably reductios Peter, by asking, well if we think one AI agent has some % chance of moral value, then can't we clone the AI agents such that the AI population has more moral value than all humans, and so almost any action to help the AI would have a higher priority than helping humans? Peter didn't have a great answer on the spot IIRC, but they also didn't fully argue the line—probably cashes out as debating speciesism.\n\nTowards the end we went into disempowerment/handoverism. Peter bit the bullet (as is his wont) of saying that with a theoretically perfect ASI we should handover society, Rob obviously disagreed (as do I). But Peter pointed out that in practice, even if we wanted to, we won't know whether an AI is capable enough to set policy well without testing, and so escaped some of the more extreme implications of his bullet.\n\nOverall very memorable, but I was inclined to believe that Rob's views and frameworks are more likely to endure and win cultural battles in a post-AGI future.",
+   "created_at": "Thu Dec 10 21:01:17 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "herbiebradley",
+   "rt_author_name": "Herbie Bradley",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1247457895622545408/RUTWiWCl_normal.jpg",
+   "rt_id": "2130919922138263819",
+   "likes": 72,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZKEYmabgAAiah4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/52WZ2dmTmb": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131128335359156455": {
+   "id": "2131128335359156455",
+   "url": "https://x.com/sebkrier/status/2131128335359156455",
+   "text": "@yonashav isn't this result specifically about fine-tuning data?",
+   "created_at": "Thu Dec 10 20:46:04 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "yonashav",
+   "reply_to_id": "2130991694787096848",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2130991694787096848",
+    "author_handle": "yonashav",
+    "author_name": "Yo Shavit",
+    "text": "@sebkrier See eg Appendix A - the drop is 12%-&gt;8%, which I don’t consider that meaningful a reduction to the point I’d consider this a primary explanation for the behavior",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/yonashav/status/2130991694787096848",
+    "created_at": "Thu Dec 10 11:43:06 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131124527006413091": {
+   "id": "2131124527006413091",
+   "url": "https://x.com/sebkrier/status/2131124527006413091",
+   "text": "SCOOP: MPs will not be able to use AI agents on parliamentary work after they were banned by the Parliament's Digital Service\n\nMuse, Dots and Claude Cowork are explicitly barred from devices and accounts \n\nChatbots are allowed... as long as it's Copilot\n\nOne frustrated MP said: \"Parliament's Digital Service are so slow that I expect we'll have completed Restoration and Renewal before we're allowed to use AI agents to automate routine administrative tasks\"",
+   "created_at": "Thu Dec 10 20:30:56 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "rowlsmanthorpe",
+   "rt_author_name": "Rowland Manthorpe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1234467900708270080/-5oIBtj1_normal.jpg",
+   "rt_id": "2131122677578678441",
+   "likes": 179,
+   "retweets": 23,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZNExVPWAAAia9o.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/BGSmk3t69i": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131120794692456689": {
+   "id": "2131120794692456689",
+   "url": "https://x.com/sebkrier/status/2131120794692456689",
+   "text": "Notable:\n\n1) model weights do not contain copies of Getty material. Distributing weights ≠ distributing copies.\n\n2) only counts as infringing if a \"substantial\" copy is the end product. Stability conceded training on Getty, but if you can't reproduce a particular image, no copy.",
+   "created_at": "Thu Dec 10 20:16:06 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "matdryhurst",
+   "rt_author_name": "matdryhurst",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2130958038768996352/-US5Gh1r_normal.jpg",
+   "rt_id": "2131081118757626040",
+   "likes": 36,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131117677477257364": {
+   "id": "2131117677477257364",
+   "url": "https://x.com/sebkrier/status/2131117677477257364",
+   "text": "The Algorithmic City is out today! \n\nWorth a moment’s reflection on how much has changed since I sent the first versions of the lectures to my commentators almost exactly four years ago. And on some of the challenges of doing detailed, quite slow philosophical work on such a fast moving topic.\n\nSome things have definitely held up, even been vindicated—I argued on the premise that AI would become a universal intermediary to all digital surfaces, and we’re now at the point where that’s feasible. I focused, too, on how AI allocates attention, and what standards algorithmic amplification should meet. Above all I argued that algorithmic systems constitute novel and extremely potent modalities of governance, that must meet standards of legitimacy, authority, and substantive justification that they are falling acutely short of.\n\nBut I won’t pretend that I anticipated how fast things would move, and how much advanced ai would reshape the digital economy, and decentre the incumbent platforms! (Though underlying economic realities have not I think changed so much—the platforms have adapted). And the kinds of societal scale risks these systems now pose were beyond my ken then. I have most definitely been surprised! \n\nTwo essays by me; introduction by @ElencticAI, astute commentaries by Renée Jorgensen, Marion Fourcade, @jcohen570 and @random_walker, and my reply. Print version here\n\nhttps://t.co/hSrQLsDL3R\n\nOpen access here: \nhttps://t.co/ZNjJKIf9wq",
+   "created_at": "Thu Dec 10 20:03:43 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sethlazar",
+   "rt_author_name": "Seth Lazar",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "rt_id": "2131113443021484454",
+   "likes": 95,
+   "retweets": 20,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZM8YTJbUAAJAfl.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/hSrQLsDL3R": "https://global.oup.com/academic/product/the-algorithmic-city-9780197787946",
+    "https://t.co/ZNjJKIf9wq": "https://academic.oup.com/book/63611",
+    "https://t.co/ucQ65LnSk2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131107685642977541": {
+   "id": "2131107685642977541",
+   "url": "https://x.com/sebkrier/status/2131107685642977541",
+   "text": "@FrostForger 😂",
+   "created_at": "Thu Dec 10 19:24:00 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "FrostForger",
+   "reply_to_id": "2131107642500067748",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131107642500067748",
+    "author_handle": "FrostForger",
+    "author_name": "Frosty40",
+    "text": "@sebkrier that was wild, I saw the responses... and whiteys on the moon",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/FrostForger/status/2131107642500067748",
+    "created_at": "Thu Dec 10 19:23:50 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131104994413912280": {
+   "id": "2131104994413912280",
+   "url": "https://x.com/sebkrier/status/2131104994413912280",
+   "text": "Another new post related to this theme! Some papers from the last few years suggest bottlenecks from the non-automated parts of the economy are stronger than was conventional wisdom in 2024. (Evidence less clear on R&amp;D!) https://t.co/od79ZG9ReB",
+   "created_at": "Thu Dec 10 19:13:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mattsclancy",
+   "rt_author_name": "Matt Clancy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2120166622379794432/d_RmsZ51_normal.jpg",
+   "rt_id": "2131070883670204551",
+   "likes": 16,
+   "retweets": 6,
+   "media": [],
+   "links": {
+    "https://t.co/od79ZG9ReB": "https://mattsclancy.substack.com/p/how-easy-is-it-to-do-x-instead-of?r=bgp5&utm_medium=ios"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131104500714713494": {
+   "id": "2131104500714713494",
+   "url": "https://x.com/sebkrier/status/2131104500714713494",
+   "text": "(had to repost after the s-word caused an onslaught of spambots)",
+   "created_at": "Thu Dec 10 19:11:21 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sebkrier",
+   "reply_to_id": "2131104407987351784",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131104407987351784",
+    "author_handle": "sebkrier",
+    "author_name": "Séb Krier",
+    "text": "the s*ngularity will not be televised https://t.co/RZVGtSQtuv",
+    "links": {
+     "https://t.co/RZVGtSQtuv": "https://youtu.be/g_IKV4FbHxI"
+    },
+    "media": [],
+    "url": "https://x.com/sebkrier/status/2131104407987351784",
+    "created_at": "Thu Dec 10 19:10:59 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131104407987351784": {
+   "id": "2131104407987351784",
+   "url": "https://x.com/sebkrier/status/2131104407987351784",
+   "text": "the s*ngularity will not be televised https://t.co/RZVGtSQtuv",
+   "created_at": "Thu Dec 10 19:10:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 13,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/RZVGtSQtuv": "https://youtu.be/g_IKV4FbHxI"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "thread": [
+    {
+     "id": "2131104500714713494",
+     "author_handle": "sebkrier",
+     "author_name": "Séb Krier",
+     "text": "(had to repost after the s-word caused an onslaught of spambots)",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/sebkrier/status/2131104500714713494",
+     "created_at": "Thu Dec 10 19:11:21 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131100153830416843": {
+   "id": "2131100153830416843",
+   "url": "https://x.com/sebkrier/status/2131100153830416843",
+   "text": "In July 2026, we organized the Conference for AI Scientists (CAISc) with @bitspilaniindia.\n\nWith 228 submissions and hybrid AI+human peer review, the first edition taught us a lot about the future of research conferences in the age of AI.\n\nHere's a snapshot of what we learned 👇 https://t.co/TizwtfKRCa",
+   "created_at": "Thu Dec 10 18:54:05 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lossfunk",
+   "rt_author_name": "Lossfunk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1891354163071881216/tQpLYXv3_normal.jpg",
+   "rt_id": "2130994840825630920",
+   "likes": 44,
+   "retweets": 15,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQWeBaoAAhqhe.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQXyMbcAAkei2.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQYiyacAEo0Bq.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQZrabYAAi02o.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQabhbwAA2V-K.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQbgzbAAAwnWT.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQcmga0AAQ6A5.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQdZlbkAAUHv7.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQWeBaoAAhqhe.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQXyMbcAAkei2.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQYiyacAEo0Bq.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQZrabYAAi02o.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQabhbwAA2V-K.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQbgzbAAAwnWT.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQcmga0AAQ6A5.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZLQdZlbkAAUHv7.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/TizwtfKRCa": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "thread": [
+    {
+     "id": "2130995357484294645",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "@bitspilaniindia Extending Agents4Science from @james_y_zou's team at Stanford, CAISc 2026 had two tracks: an Open-Ended track with 200+ submissions, and a new Verifiable Problems track with 5 open problems.\n\nFull report: https://t.co/poE51c2JZA\n\nSubstack: https://t.co/j08AWKUhbO",
+     "links": {
+      "https://t.co/poE51c2JZA": "https://www.alphaxiv.org/pdf/2612.conferences-for-ai-done-science",
+      "https://t.co/j08AWKUhbO": "https://letters.lossfunk.com/p/lessons-from-organizing-a-research"
+     },
+     "media": [],
+     "url": "https://x.com/lossfunk/status/2130995357484294645",
+     "created_at": "Thu Dec 10 11:57:39 +0000 2026"
+    },
+    {
+     "id": "2130996360023576713",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "@bitspilaniindia @james_y_zou @AalokDThakkar's work on Conway's 99-Graph won Best Paper in the Verifiable Problems track.\n\nIn the Open-Ended track, the two awards went to Dasgupta et al. for work on internal disagreement in language models, and Agarwal &amp; Agrawal for detecting sandbagging in language models. https://t.co/7Pfm3VGkWl",
+     "links": {
+      "https://t.co/7Pfm3VGkWl": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZLRF9nagAAUxlQ.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZLRGwObcAEnohU.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZLRHcpbIAAA3Fm.png"
+      }
+     ],
+     "url": "https://x.com/lossfunk/status/2130996360023576713",
+     "created_at": "Thu Dec 10 12:01:38 +0000 2026"
+    },
+    {
+     "id": "2130996362330485179",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "Autonomous science has huge potential, but humans still play key roles in steering and reviewing it.\n\nTwo findings stood out: humans overturned our AI review panel on a third of open-ended papers, and 179 of 185 papers named a human role in their AI-use disclosures. https://t.co/ktGqJZPpae",
+     "links": {
+      "https://t.co/ktGqJZPpae": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZLRNGhbAAAcvM1.jpg"
+      }
+     ],
+     "url": "https://x.com/lossfunk/status/2130996362330485179",
+     "created_at": "Thu Dec 10 12:01:39 +0000 2026"
+    },
+    {
+     "id": "2130996367342665851",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "We hosted 8 sessions with experts leading the way on the future of AIxscience. We are grateful to them for their time. All sessions on YouTube now.\n\n@rajpalleti314 @JIACHENLIU8 @anindyadeeps @TanayLohia1 @ravishar313 @tensorqt @manmeet3591 @bohannon_bot @federicobianchy @ChenhaoTan @himanshustwts @shivkuma_k @vishnuvig @pHequals7",
+     "links": {
+      "https://t.co/FTmui4eOzz": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZLRT2uaYAImNBU.png"
+      }
+     ],
+     "url": "https://x.com/lossfunk/status/2130996367342665851",
+     "created_at": "Thu Dec 10 12:01:40 +0000 2026"
+    },
+    {
+     "id": "2130996370870096050",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "Thank you to our Steering Committee (Prof. Kankanhalli, NUS; Prof. Chandra, IISc; Dr. Karande, TCS Research; @Tanmoy_Chak; @palashiitkgp), our Program Chairs (Dr. Narang and @murari_ai), and the 16 human reviewers on our Program Committee for their time and judgment. The full team is mentioned here: https://t.co/TJV40OzpOr",
+     "links": {
+      "https://t.co/TJV40OzpOr": "https://caisc2026.github.io/team.html"
+     },
+     "media": [],
+     "url": "https://x.com/lossfunk/status/2130996370870096050",
+     "created_at": "Thu Dec 10 12:01:41 +0000 2026"
+    },
+    {
+     "id": "2130996373394956467",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "Tagging a few people whose thinking inspired our report: @jackclarkSF, @ProfBuehlerMIT, @ben_golub, @JessicaHullman, @garyking, @florian_tramer, @yoavartzi, @ipeirotis, @profjamesevans, @shyamalanadkat, @NiharShah",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/lossfunk/status/2130996373394956467",
+     "created_at": "Thu Dec 10 12:01:42 +0000 2026"
+    },
+    {
+     "id": "2130996375236309372",
+     "author_handle": "lossfunk",
+     "author_name": "Lossfunk",
+     "text": "Finally, shoutout to the village that made the conference happen, including @gargdhruv36, @sasanktumpati, and Devansh from BITS, and to @AnthropicAI, @OpenAI and @jarvislabsai for supporting the Best Paper awards. We were glad to partner with you!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/lossfunk/status/2130996375236309372",
+     "created_at": "Thu Dec 10 12:01:42 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131098649119928708": {
+   "id": "2131098649119928708",
+   "url": "https://x.com/sebkrier/status/2131098649119928708",
+   "text": "Hi @ahall_research! This is a fun one. The solutions don't live in political economy at all: they live in no longer building an architecture that falls prey to these designs at all. Lets walk your examples. \n\n1. Tragedy of the commons. Your example is a set of independent actors (agents) who deplete the common resource (github API calls) because each agent fails to internalize the full cost. The solution to this problem in software is straightforward: a FIFO queue with back-pressure and (if we're optimizing) a built in rate limit that sits under the global limit. This is hard for agents to do, because their perspective is limited to the tools provided. In this case, something that hits Github. The solution isn't to make agents more aware of the political economy so they can reason their way out of it - it's to have an engineer create a distributed system that implements the queue, and then have your agents call that instead. This is also why \"clear rules\" worked best! Because that's the actual answer - but of course you *also* need to follow through with enforcing the rules, which you would do by implementing the solution in software, and constraining the agent to it.\n\n2. Rule proliferation. This is a direct consequence of not building a simple deterministic system, and instead leaving control flow up to the LLM. The job was to run routine security checks on flagged items. Then it unilaterally decided to skip one.  Turns out we have a solution for this one too - software, which is really good at following rules (because that's what it's designed to do!) The agent doesn't need to come up with its own rules and obey them, because it encoded those rules into a program that was already correct. All it needed to do was execute it. Even if the interior of the check was itself a call to Claude for the evaluation. We eliminate rule proliferation by decreasing the reliance on rules to attempt to make a non-deterministic system behave deterministically, when that *exact same system* is the single greatest tool ever created by mankind to build deterministic systems.\n\n3. Coordination failures. In this case, you're also doing a classic problem of exactly-once execution. This is a gnarly problem, and one that can't actually be guaranteed across an unreliable network. But! We can effectively do it by creating a system where we do at-least-once delivery with, in the simple case, idempotency, and in a more complex one, atomic transactions. How would we get agents to do this? Again, we would use software - rather than having an agent-centric design, we would instead introduce a shared set of workers to process the work. Ask claude to build you one. It'll just work, most likely, or you can grab any number of existing software to do it. 92% success is not a very good rate if the other 8% mean processing a transaction twice! Also, in your conslusion, you say the solution depends on each agents theory of mind about the others - by making the system deterministic to begin with, you remove this problem entirely. No need for a theory of mind at all. Just a function call away.\n\n4. Information cascades. The solution to information cascades is, indeed, a failure of how information is shared. The deterministic solution is obvious: shared state. The reason the institutional one works better is of course reflected in the deterministic answer - which pieces of information need to be shared, and then.. share them. \n\n5. Free riding. It's interesting that you can't get free riding to happen. In software, we know the answer to this one too, if we need to make sure that a set of possible actors coordinate to decide which one should take an action - it's typically called 'leader election'. The algorithms for it range from shockingly simple (the Bully algorithm), to moderately complex (raft), to very complex (Byzantine paxos). Any of them would ensure the behavior you want. Or you could go back to the simple way - have a queue and a bunch of consumers, and just fire off the message to log in on an interval. \n\nI know these aren't satisfying from a research perspective (because it's fun to come up with research problems.) But they go to a larger point: if our concern is how do we make agents behave the way we want them to, the answer is to stop making agents that are non-deterministic, and start making agents that largely *are*. Which we can do easily, because we have frontier intelligence. \n\nHappy to explain more!",
+   "created_at": "Thu Dec 10 18:48:06 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "adamhjk",
+   "rt_author_name": "Adam Jacob",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/942839783402889216/H44OYbaK_normal.jpg",
+   "rt_id": "2130798307685663200",
+   "likes": 38,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131042675746820488": {
+   "id": "2131042675746820488",
+   "url": "https://x.com/sebkrier/status/2131042675746820488",
+   "text": "@mindracer0 great choice",
+   "created_at": "Thu Dec 10 15:05:41 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "mindracer0",
+   "reply_to_id": "2126989240047120867",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2126989240047120867",
+    "author_handle": "mindracer0",
+    "author_name": "mindracer",
+    "text": "music for the singularity\nhttps://t.co/KYtvGJqgLw",
+    "links": {
+     "https://t.co/KYtvGJqgLw": "https://www.youtube.com/watch?v=s-QJf58RnZM"
+    },
+    "media": [],
+    "url": "https://x.com/mindracer0/status/2126989240047120867",
+    "created_at": "Sun Nov 29 10:38:47 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131034439782117633": {
+   "id": "2131034439782117633",
+   "url": "https://x.com/sebkrier/status/2131034439782117633",
+   "text": "the people dislike AI, the politicans want to regulate AI, the AI builders are scared of AI, big tech wants to secure AI, there are a lone few dissenting voices but its quite a lollapalooza",
+   "created_at": "Thu Dec 10 14:32:57 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "krishnanrohit",
+   "rt_author_name": "rohit",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1752863538627149824/LOJXhBvu_normal.jpg",
+   "rt_id": "2130733490719412417",
+   "likes": 61,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131028597431292363": {
+   "id": "2131028597431292363",
+   "url": "https://x.com/sebkrier/status/2131028597431292363",
+   "text": "Today, our team @GoogleDeepMind is launching AlphaFold Kinome, a new model mapping cells’ internal wiring.\n\nAlphaFold Kinome tackles one of biology’s fundamental challenges: understanding how cells respond to their environment, and can help us better understand how cells make decisions and the mechanisms of disease.\n\nInside each cell, proteins switch on and off to control cell behaviour. Enzymes called kinases (collectively, the kinome) flip these protein switches by tagging specific sites. However, we don’t know which kinase controls over 95% of these sites, because mapping them in the lab is slow and costly, leaving us without the cell’s wiring diagram.\n\nAlphaFold Kinome is the first AI model to outperform wet-lab peptide screening, and can cut typical kinase candidate shortlists by nearly two-thirds, with confidence scores to tell users where to trust the model, and where predictions are more uncertain.\n\nWe’re releasing kinase predictions with @emblebi in the AlphaFold Database, plus a Science Skill in Google Antigravity, to help scientists accelerate targeted experiments and move closer to a virtual cell. \n\nExcited to see how scientists use the model and its predictions!\n\nRead the blog here: https://t.co/7JMLwVPgPg",
+   "created_at": "Thu Dec 10 14:09:44 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pushmeet",
+   "rt_author_name": "Pushmeet Kohli",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/650718639784509440/yaRuXASm_normal.jpg",
+   "rt_id": "2131026728667516978",
+   "likes": 993,
+   "retweets": 140,
+   "media": [],
+   "links": {
+    "https://t.co/7JMLwVPgPg": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131019427529314734": {
+   "id": "2131019427529314734",
+   "url": "https://x.com/sebkrier/status/2131019427529314734",
+   "text": "@slimer48484 ☝🏼",
+   "created_at": "Thu Dec 10 13:33:18 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "slimer48484",
+   "reply_to_id": "2130963521961627953",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2130963521961627953",
+    "author_handle": "slimer48484",
+    "author_name": "deckard",
+    "text": "@sebkrier Wow. imagine if someone had been warning about this for years. 😅",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/slimer48484/status/2130963521961627953",
+    "created_at": "Thu Dec 10 09:51:09 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

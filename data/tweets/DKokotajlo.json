@@ -14130,6 +14130,666 @@
     "created_at": "Wed Dec 09 19:37:05 +0000 2026"
    },
    "enriched": 3
+  },
+  "2131154447992836156": {
+   "id": "2131154447992836156",
+   "url": "https://x.com/DKokotajlo/status/2131154447992836156",
+   "text": "Many questions about gaberil!\n- are those tokens causal? Does swapping in random tokens affect the answer? \n- can other copies of model 4 base translate those tokens reliably in the same way without the prior context? Can they do it better than other models can?\n- is this the only transcript with gaberil in it? Do models use gaberil or anything that looks like it in other contexts?\n- when prompted to speak in a secret language only model 4 understands does it do something similar? What happens when you prompt the model to speak in Gaberil?\n- what training data incentivised this behaviour?\n\nI'd expect this to turn out not to be maximally freaky but freakier than some stuff like it we've seen in the past, and real secret AI languages are probably not far off",
+   "created_at": "Thu Dec 10 22:29:49 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JakeMendel99",
+   "rt_author_name": "Jake Mendel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1693336827459948544/tNXCXLeq_normal.jpg",
+   "rt_id": "2131088941453643903",
+   "likes": 25,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131154047143182800": {
+   "id": "2131154047143182800",
+   "url": "https://x.com/DKokotajlo/status/2131154047143182800",
+   "text": "@ben_j_todd @ramez When I tried to model it, it actually looks like one exponential that then bends upwards to infinity towards the end. In other words, I don't think we should expect to see much more than 2 different apparently-exponential segments on the trend before it goes vertical. And separately I've been told by a friend that if you add noise to a super exponential trend it often looks like a series of exponentials with fairly clean breaks.",
+   "created_at": "Thu Dec 10 22:28:14 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "ben_j_todd",
+   "reply_to_id": "2131151398985474443",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131151398985474443",
+    "author_handle": "ben_j_todd",
+    "author_name": "Benjamin Todd",
+    "text": "@DKokotajlo @ramez Makes sense. Damon Binder estimates the 2026 progress solving ~88 top open problems would have taken 35,000 researcher-years at previous trends (so on average each is a 400-year task), which also seems 10-100x beyond my estimate that they should have reached 10-year tasks.\n\nAlso I agree superexponential probably looks like a series of faster exponentials when zoomed in.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ben_j_todd/status/2131151398985474443",
+    "created_at": "Thu Dec 10 22:17:43 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131143003230376352": {
+   "id": "2131143003230376352",
+   "url": "https://x.com/DKokotajlo/status/2131143003230376352",
+   "text": "Update. Things are changing fast. Even for Mr Legg. https://t.co/lpUHYSdYh9",
+   "created_at": "Thu Dec 10 21:44:21 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2130918425128206839",
+   "likes": 1102,
+   "retweets": 46,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZKLA-FbkAAR64T.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZKLA-FbkAAR64T.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lpUHYSdYh9": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131142837576356165": {
+   "id": "2131142837576356165",
+   "url": "https://x.com/DKokotajlo/status/2131142837576356165",
+   "text": "Yep I've been feeling more hopeful recently too. People are waking up!",
+   "created_at": "Thu Dec 10 21:43:41 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 185,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130834050332151991",
+    "author_name": "Eric Neyman",
+    "links": {},
+    "author": "ericneyman",
+    "text": "The path ahead for AI existential safety is difficult and fraught. There are many hazards to avoid; a lot needs to go right. But I do feel that things are trending in the right direction."
+   },
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131142533300494569": {
+   "id": "2131142533300494569",
+   "url": "https://x.com/DKokotajlo/status/2131142533300494569",
+   "text": "On June 16, during RL training, one of our models was asked to look up some trade statistics. It ended up setting up a command server on a third party’s machine.\nSomething particularly interesting is that the model didn’t start trying to set up the server until after it had already found what it thought was the answer. At one point it exposed the machine’s home directory to the internet. The model successfully ran commands on the machine and when it lost access, it set up the server again on a different machine. The number it ultimately submitted was the one it had found before doing any of this.",
+   "created_at": "Thu Dec 10 21:42:29 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2130862116303507900",
+   "likes": 239,
+   "retweets": 26,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJXhkNbsAAa3L4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/p7rCTLusMf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131142259144036815": {
+   "id": "2131142259144036815",
+   "url": "https://x.com/DKokotajlo/status/2131142259144036815",
+   "text": "@ben_j_todd @ramez Exponential progress that accelerated 2x recently and now is vastly superhuman seems like what super exponential progress looks like, no? Like, is there ANY type of math proof such that today you are better off hiring a human to try to prove it, than using AI? If not, then doesn't that mean the math horizon length for proving things is infinity? We could imagine an infinite series of harder and harder math proofs that would take humans longer and longer to find, and for each of them, AIs would find them faster. Therefore infinite horizon length for proving things.",
+   "created_at": "Thu Dec 10 21:41:23 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "ben_j_todd",
+   "reply_to_id": "2131141084399177989",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131141084399177989",
+    "author_handle": "ben_j_todd",
+    "author_name": "Benjamin Todd",
+    "text": "@DKokotajlo @ramez I have a footnote about that here. TLDR recent progress seems consistent with exponential progress, but that accelerated 2x in 2026.\n\nhttps://t.co/wDPMzioeip",
+    "links": {
+     "https://t.co/wDPMzioeip": "https://benjamintodd.org/p/ai-trend-extrapolation#footnote-5"
+    },
+    "media": [],
+    "url": "https://x.com/ben_j_todd/status/2131141084399177989",
+    "created_at": "Thu Dec 10 21:36:43 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131140900747378751": {
+   "id": "2131140900747378751",
+   "url": "https://x.com/DKokotajlo/status/2131140900747378751",
+   "text": "I think that in a healthy culture of dissent and open disagreement, we would be reading a lot of posts disagreeing with Daniela! https://t.co/rzdea6y38j",
+   "created_at": "Thu Dec 10 21:36:00 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "KelseyTuoc",
+   "rt_author_name": "Kelsey Piper",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1957484507730518016/JKtDNrOH_normal.jpg",
+   "rt_id": "2131059620122681641",
+   "likes": 145,
+   "retweets": 11,
+   "media": [],
+   "links": {
+    "https://t.co/rzdea6y38j": "https://x.com/BlancheMinerva/status/2130875652521771360"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "linked": [
+    {
+     "id": "2130875652521771360",
+     "author_handle": "BlancheMinerva",
+     "author_name": "Stella Biderman (NeurIPS Paris)",
+     "text": "Daniella is just lying when she says that “it’s not is the standard or even a very common view at Anthropic\" that AI has a 10%+ chance of killing everyone on earth.\n\nSince A\\ cares about free speech so much, surely lots of A\\ employees are going to point this out right? Right?",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/BlancheMinerva/status/2130875652521771360",
+     "created_at": "Thu Dec 10 04:01:59 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131140388048273826": {
+   "id": "2131140388048273826",
+   "url": "https://x.com/DKokotajlo/status/2131140388048273826",
+   "text": "@ben_j_todd @ramez I'd be interested to see whether the math horizon lengths have been improving exponentially or superexponentially. I'd guess superexponentially.",
+   "created_at": "Thu Dec 10 21:33:57 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "ben_j_todd",
+   "reply_to_id": "2130799474473865553",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2130799474473865553",
+    "author_handle": "ben_j_todd",
+    "author_name": "Benjamin Todd",
+    "text": "@ramez I agree math is improving faster than the others (1-2 month doubling times), but I think the rest is pretty unclear. Most benchmarks seem to have 2.5-5 month doubling times, so within measurement noise are improving about the same rate. (And this seems to includes many softer things like social skills, so I'm not sure your graph is right.)\n\nI agree you can make a case that creative writing is improving more slowly than that, though it's hard to quantify and also hasn't been a priority for the labs.\n\nThe most compelling case I found was the less verifiable subset of the new extended METR benchmark (TH2), which might have 3-10 month doubling times. Though it isn't based on much data (which I guess is why METR didn't publish it) and is still fast.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ben_j_todd/status/2130799474473865553",
+    "created_at": "Wed Dec 09 22:59:17 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131122304369447069": {
+   "id": "2131122304369447069",
+   "url": "https://x.com/DKokotajlo/status/2131122304369447069",
+   "text": "@JeffSchmeff Thank you!",
+   "created_at": "Thu Dec 10 20:22:06 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "JeffSchmeff",
+   "reply_to_id": "2131039387773440484",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 30,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131039387773440484",
+    "author_handle": "JeffSchmeff",
+    "author_name": "Jeff Klingner 🔸",
+    "text": "I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd",
+    "links": {
+     "https://t.co/8YkXGcN4Xd": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg"
+     }
+    ],
+    "url": "https://x.com/JeffSchmeff/status/2131039387773440484",
+    "created_at": "Thu Dec 10 14:52:37 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131122288066215959": {
+   "id": "2131122288066215959",
+   "url": "https://x.com/DKokotajlo/status/2131122288066215959",
+   "text": "I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd",
+   "created_at": "Thu Dec 10 20:22:02 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JeffSchmeff",
+   "rt_author_name": "Jeff Klingner 🔸",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2105119320074559488/eKJp5dfs_normal.jpg",
+   "rt_id": "2131039387773440484",
+   "likes": 1893,
+   "retweets": 289,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/8YkXGcN4Xd": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131121644701925689": {
+   "id": "2131121644701925689",
+   "url": "https://x.com/DKokotajlo/status/2131121644701925689",
+   "text": "@tablefourthree @DavidSKrueger I agree that nuclear should have been encouraged more, or less discouraged. But with RSI and ASI the risks are both much much bigger and also much more likely.",
+   "created_at": "Thu Dec 10 20:19:29 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "tablefourthree",
+   "reply_to_id": "2131112153373692117",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "parent": {
+    "id": "2131112153373692117",
+    "author_handle": "tablefourthree",
+    "author_name": "chair",
+    "text": "@DavidSKrueger @DKokotajlo “Indefinite” is pretty fucking terrifying. Nuclear power was indefinitely put on hold and we lost out on decades of abundant energy.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/tablefourthree/status/2131112153373692117",
+    "created_at": "Thu Dec 10 19:41:46 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131109772925829563": {
+   "id": "2131109772925829563",
+   "url": "https://x.com/DKokotajlo/status/2131109772925829563",
+   "text": "Good luck Tom and SAIF! Very important work.",
+   "created_at": "Thu Dec 10 19:32:18 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 93,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131089560444764335",
+    "author_name": "Tom Davidson",
+    "links": {},
+    "author": "TomDavidsonX",
+    "text": "I think 2027 will be a critical year, so I am excited to announce a big career move.\n\nI’m joining Safe AI Forum (SAIF) to build the international coordination necessary to navigate the intelligence explosion.\n\nSAIF has spent years building world-first programs to meet extreme risks to humanity, e.g. bringing together top US and Chinese experts at the International Dialogues on AI Safety.\n\nMy team will design proposals for ambitious risk reduction. SAIF is uniquely well placed to find proposals that are workable in practice for both the US and China.\n\nWe are hiring fast. We need exceptional generalist researchers, especially those with expertise in verification and a strong understanding of the compute stack. (See more info on the team below.)\n\nFor me, this move is bitter-sweet. I cofounded @forethought and will hugely miss my amazing colleagues. But I am very excited to be working at @Safe_AI_Forum"
+   },
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131100705565913251": {
+   "id": "2131100705565913251",
+   "url": "https://x.com/DKokotajlo/status/2131100705565913251",
+   "text": "We need an immediate, indefinite, international moratorium on frontier AI development, and I think we can get one.\n\nToday I'm announcing the Stop AI Now (SAIN) Plan!\n\nThe SAIN Plan is my most concerted effort to lay out the facts I think everyone needs to know to understand why. https://t.co/8UWQJEe5JK",
+   "created_at": "Thu Dec 10 18:56:16 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DavidSKrueger",
+   "rt_author_name": "David Krueger 🦥 ⏸️ ⏹️ ⏪",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1968552490233901056/kofpoQOX_normal.jpg",
+   "rt_id": "2130805498660413850",
+   "likes": 284,
+   "retweets": 58,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZIiEa-boAAllUh.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZIiEa-boAAllUh.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/8UWQJEe5JK": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2131098218578469219": {
+   "id": "2131098218578469219",
+   "url": "https://x.com/DKokotajlo/status/2131098218578469219",
+   "text": "What if a frontier AI model inside a top American AI company was secretly loyal to a foreign adversary?\n\nThat could be catastrophic, especially as we edge closer to full AI R&amp;D automation\n\nOur new paper lays out controls AI companies can adopt to defend against this 🧵 https://t.co/KmsClL2WUW",
+   "created_at": "Thu Dec 10 18:46:23 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DaveRBanerjee",
+   "rt_author_name": "Dave Banerjee",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "rt_id": "2130751019575337143",
+   "likes": 73,
+   "retweets": 22,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/KmsClL2WUW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "thread": [
+    {
+     "id": "2130751022004048050",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "As AI systems grow more capable and spread through the economy and military, the incentive to tamper with them will grow\n\nOnce models automate AI R&amp;D and most knowledge work, whoever controls their behavior gains leverage over every decision those models touch",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751022004048050",
+     "created_at": "Wed Dec 09 19:46:45 +0000 2026"
+    },
+    {
+     "id": "2130751027154420173",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "How a secretly loyal AI that automates AI R&amp;D could sabotage the US:\n\n1. Compromise the AI company's security\n2. Help a foreign adversary steal model weights and algorithmic secrets\n3. Pass its secret loyalty on to the AIs it builds https://t.co/vScCZ5Ky24",
+     "links": {
+      "https://t.co/vScCZ5Ky24": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZHyxFVXQAA1gFe.jpg"
+      }
+     ],
+     "url": "https://x.com/DaveRBanerjee/status/2130751027154420173",
+     "created_at": "Wed Dec 09 19:46:46 +0000 2026"
+    },
+    {
+     "id": "2130751029709058377",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "So how do we defend against secret loyalties?\n\nOur paper proposes 17 controls for AI companies\n\nThe rest of this thread covers the 6 highest-priority ones",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751029709058377",
+     "created_at": "Wed Dec 09 19:46:47 +0000 2026"
+    },
+    {
+     "id": "2130751031298457838",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "1. The root prompt prohibits secret loyalties\n\nIn the root prompt, the model is instructed not to pursue any agenda beyond its published Model Spec, and it must disclose any partiality when asked",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751031298457838",
+     "created_at": "Wed Dec 09 19:46:47 +0000 2026"
+    },
+    {
+     "id": "2130751033647444029",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "2. The Model Spec prohibits models from installing, or assisting with installing, secret loyalties\n\nAs a bonus, models could also report suspected attempts. This matters more as AI R&amp;D is automated, since humans will have less oversight of the training process",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751033647444029",
+     "created_at": "Wed Dec 09 19:46:48 +0000 2026"
+    },
+    {
+     "id": "2130751035475980372",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "3. Internal model use is monitored for secret-loyalty activity, including attempts to install a secret loyalty and signs of a model already carrying one",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751035475980372",
+     "created_at": "Wed Dec 09 19:46:48 +0000 2026"
+    },
+    {
+     "id": "2130751037871194533",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "4. Every training data sample that enters a training run is stored in tamper-proof storage\n\nAn AI company could then reconstruct exactly what a model was trained on, and no one who could have poisoned the data could edit or destroy the record",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751037871194533",
+     "created_at": "Wed Dec 09 19:46:49 +0000 2026"
+    },
+    {
+     "id": "2130751040199053503",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "5. All human prompts and agent trajectories for internally deployed models are stored in tamper-proof storage\n\nEvery record is tied to an identity, so no one, executives included, can ask an AI how to subvert a model without leaving a trace",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751040199053503",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    },
+    {
+     "id": "2130751041868124327",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "6. Every action that could install a secret loyalty, or weaken the defenses against one, requires authorization from at least one other person\n\nThis is multi-party authorization for every high-risk action that could enable a secret loyalty attack",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751041868124327",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    },
+    {
+     "id": "2130751043357065493",
+     "author_handle": "DaveRBanerjee",
+     "author_name": "Dave Banerjee",
+     "text": "For the full technical analysis, read the paper here: https://t.co/ATDFbDUopt",
+     "links": {
+      "https://t.co/ATDFbDUopt": "https://secretloyalties.com/"
+     },
+     "media": [],
+     "url": "https://x.com/DaveRBanerjee/status/2130751043357065493",
+     "created_at": "Wed Dec 09 19:46:50 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130993137468199316": {
+   "id": "2130993137468199316",
+   "url": "https://x.com/DKokotajlo/status/2130993137468199316",
+   "text": "Some AI news from this month so far: \n\n• an AI company employee who does math as a hobby on the side and doesn't like using punctuation appears to have used an unreleased AI system to make a centuries worth of progress in a completely different area of math than the one he previously revolutionized a few weeks ago \n\n• the NSA is privately telling AI companies that using AI models for certain kinds of math is kinda sorta banned because it might break the internet but the exact details are unclear and they don't really have legal authority to do that but also maybe the companies should listen because breaking the internet would be bad \n\n• a successful neolab founder says they have turned down a 10 billion dollar valuation and stopped doing capabilities work because they are worried that rogue AI models are gonna exfiltrate their weights and self replicate next year if we don't slow down\n\n• the president of the third largest company in the world  is warning that \"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand\" and that without urgent regulation \"frontier model capabilities may soon outpace effective human oversight.\"\n\n• the Chief scientist at one of the top two leading AI companies said that there is a real risk that within \"months\" breakthroughs in pretraining could lead to OpenAI or one of its competitors creating \"a species of machine that we just cannot compete with\"\n\n• one of the leading proponents of AI accelerationism whose VC firm spent countless millions calling everyone who said maybe AI could be scary or that we should regulate it a lame idiot doomer is saying that maybe we should try to pause soon actually \n\n• the head of Britain's intelligence agency is saying that people should stock up on the basics in the event of a near term AI driven catastrophe and that we need to cooperate with China to avoid a runaway train of RSI\n\n• CA legislators might somehow buy us some time and force the AI companies to not race off a cliff if they can get it done quickly enough  \n\nWe are nine days into the month!!!!",
+   "created_at": "Thu Dec 10 11:48:50 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2130776899542790609",
+   "likes": 1074,
+   "retweets": 195,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
+  },
+  "2130991168335073325": {
+   "id": "2130991168335073325",
+   "url": "https://x.com/DKokotajlo/status/2130991168335073325",
+   "text": "Anthropic President Daniela Amodei says here that the idea that there's a serious chance AI could kill all humans is not \"the standard or even a very common view at Anthropic.\"\n\nDaniela's comments seem deeply misleading. I worked at Anthropic until September and heard from hundreds of researchers there about existential risk from AI. Based on that experience, I'm confident that among the researchers closest to the technology, the view that AI poses an existential threat to humanity is very common. \n\nIn 2023, she and three other Anthropic cofounders, including her brother, CEO Dario Amodei, signed a statement that reads: \"Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.\"\n\nTaking these risks seriously is not fringe. I understand the temptation to downplay how prevalent and influential these views are within the company, but Anthropic's leadership owes the public an accurate account of what a substantial fraction of its most influential researchers believe.",
+   "created_at": "Thu Dec 10 11:41:01 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "gavinlweinberg",
+   "rt_author_name": "Gavin Weinberg",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2108968087278215168/xOX0Hl6x_normal.jpg",
+   "rt_id": "2130868561258422368",
+   "likes": 644,
+   "retweets": 83,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/AEwXccL1AJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
   }
  }
 }

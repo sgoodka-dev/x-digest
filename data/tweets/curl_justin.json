@@ -2893,6 +2893,40 @@
    "quoted": null,
    "fetched_at": "2026-12-10T05:42:43.707023+00:00",
    "enriched": 3
+  },
+  "2131054334268109275": {
+   "id": "2131054334268109275",
+   "url": "https://x.com/curl_justin/status/2131054334268109275",
+   "text": "An excellent short intro to a neglected question: How should AI respond to objectionable requests, however defined, from government users?\n\n“The Morality of Legality holds that it is a moral wrong… for those who work in the executive branch to act unlawfully\n\n(1) Do LLMs follow the Morality of Legality? \n\n(2) Should they? Should they be designed to do so? Should they be required to do so by law, at least within the executive branch?”",
+   "created_at": "Thu Dec 10 15:52:01 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 17,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131003687250305355",
+    "author_name": "Cass Sunstein",
+    "links": {
+     "https://t.co/XkCAvlRmXg": "https://casssunstein.substack.com/p/on-executive-branch-uses-of-ai"
+    },
+    "author": "CassSunstein",
+    "text": "On Executive Branch Uses of AI. @jacklgoldsmith \nhttps://t.co/XkCAvlRmXg"
+   },
+   "fetched_at": "2026-12-10T23:03:08.966539+00:00",
+   "enriched": 3
   }
  }
 }
