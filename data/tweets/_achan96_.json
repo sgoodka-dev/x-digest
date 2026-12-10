@@ -5665,6 +5665,42 @@
     }
    ],
    "enriched": 3
+  },
+  "2130780272174194895": {
+   "id": "2130780272174194895",
+   "url": "https://x.com/_achan96_/status/2130780272174194895",
+   "text": "New Anthropic Alignment Science Blog post!\n\nPretraining data can play a large role in misalignment\n\nE.g. \"spontaneous misalignment\" refers to where models produce misaligned outputs unrelated to anything in the prompt. Filtering pretraining data helps, but it's only a partial fix https://t.co/tv5zAToQQx",
+   "created_at": "Wed Dec 09 21:42:59 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ArthurConmy",
+   "rt_author_name": "Arthur Conmy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1920223471168032768/OJvOx0Bp_normal.jpg",
+   "rt_id": "2130754593768488964",
+   "likes": 713,
+   "retweets": 85,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/tv5zAToQQx": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "enriched": 3
   }
  }
 }

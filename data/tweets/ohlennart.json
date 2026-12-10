@@ -3492,6 +3492,267 @@
    },
    "fetched_at": "2026-12-09T21:19:00.388761+00:00",
    "enriched": 3
+  },
+  "2130808181031072056": {
+   "id": "2130808181031072056",
+   "url": "https://x.com/ohlennart/status/2130808181031072056",
+   "text": "1946: Plan to control nukes fails. No way to verify compliance.\n1988: Govs jointly test verification. Stockpiles fall 83%.\n\nAI won't wait 40 years. We raised $25M for two open clusters. One for industry to prototype verification, one for government experts from 10 countries to red-team it.🧵",
+   "created_at": "Wed Dec 09 23:33:53 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Kristian_Ronn",
+   "rt_author_name": "Kristian Rönn",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1615641070729150466/_YZChqBm_normal.jpg",
+   "rt_id": "2130784675056804208",
+   "likes": 169,
+   "retweets": 40,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZIRXmnXwAAQp2k.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/G5XMtZ3jCu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "thread": [
+    {
+     "id": "2130784682912747527",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "Every plan to control the bomb got stuck on one question. How would you know they weren't cheating?\n\nOne answer was tracking uranium and its use (5% enriched for power, 90% for a bomb). For AI, it's where chips are and how they're used (% of compute used for AI R&amp;D). https://t.co/33MxQN7XmH",
+     "links": {
+      "https://t.co/33MxQN7XmH": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZIRYAgXUAAVDMZ.jpg"
+      }
+     ],
+     "url": "https://x.com/Kristian_Ronn/status/2130784682912747527",
+     "created_at": "Wed Dec 09 22:00:31 +0000 2026"
+    },
+    {
+     "id": "2130784686041358606",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "Nukes took 40 years to verify but RSI may be just a year away. We need optionality to pace the frontier before then. In the longer run, we also need verification in case a global pause is required (as @darioamodei and others note).\n\nPolicymakers haven't grasped this. Many at AI labs think it will take a catastrophe to wake them up.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784686041358606",
+     "created_at": "Wed Dec 09 22:00:31 +0000 2026"
+    },
+    {
+     "id": "2130784688868585504",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "COVID showed governments act fast in a crisis by limiting freedom. \n\nWithout shelf-ready alternatives, AI action may mean access for few and surveillance for everyone else. \n\nIf the only options are a panopticon or racing until something blows up, we've already lost.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784688868585504",
+     "created_at": "Wed Dec 09 22:00:32 +0000 2026"
+    },
+    {
+     "id": "2130784691083170113",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "There's a third path. Cryptographically verify where chips are (not in the wrong hands), which model runs (pre-deployment tested), its use (no cyber, bio or automated AI R&D), and that nothing else runs (no hidden training). Done confidentially, it's privacy-enhancing, not just preserving.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784691083170113",
+     "created_at": "Wed Dec 09 22:00:33 +0000 2026"
+    },
+    {
+     "id": "2130784696871387281",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "There are many proposals for verifying AI compute that we are actively pursuing together with the verification community. But few have been tested, and even fewer have earned the trust of governments. https://t.co/4vfO7vT0sX",
+     "links": {
+      "https://t.co/4vfO7vT0sX": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZIRY3VWoAAiScb.jpg"
+      }
+     ],
+     "url": "https://x.com/Kristian_Ronn/status/2130784696871387281",
+     "created_at": "Wed Dec 09 22:00:34 +0000 2026"
+    },
+    {
+     "id": "2130784702713720977",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "Nuclear verification earned trust through national IAEA safeguards labs. AI needs the same. National testbeds where mechanisms are tested on real compute.\n\nSo we built the first two, in the US and in Sweden with RISE Research Institutes of Sweden, the state-owned research institute.",
+     "links": {
+      "https://t.co/Lv7Zt3VcIu": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZIRZP8XYAEMgZI.jpg"
+      }
+     ],
+     "url": "https://x.com/Kristian_Ronn/status/2130784702713720977",
+     "created_at": "Wed Dec 09 22:00:35 +0000 2026"
+    },
+    {
+     "id": "2130784704483750121",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "National governmental experts from 10 countries are taking part in the first joint red-teaming, coordinated by Lucid and RISE. There's no silver bullet, so we run several candidate verification stacks on our testbeds. What survives their attacks goes into the stack.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784704483750121",
+     "created_at": "Wed Dec 09 22:00:36 +0000 2026"
+    },
+    {
+     "id": "2130784706925134109",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "We've raised $25M in funding and research contracts from @gralston @ArthurB @HalcyonFutures JuniperVentures (@nick_s_fitz) @LionheartVC @freestylevc  @tektonventures @HustleFundVC and others to make AI verifiable in time.\n\nWe're hiring researchers, engineers and cryptographers.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784706925134109",
+     "created_at": "Wed Dec 09 22:00:36 +0000 2026"
+    },
+    {
+     "id": "2130784709512949806",
+     "author_handle": "Kristian_Ronn",
+     "author_name": "Kristian Rönn",
+     "text": "Nukes took 40 years to verify. AI may give us 1 year. It's the most important problem in the world.\nBuilt a verification mechanism? Submit it to be prototyped or attacked. \n\nGovernment, AI lab, chipmaker or hyperscaler? Join as a red-team partner. https://t.co/m3VNFQ8ZNo",
+     "links": {
+      "https://t.co/m3VNFQ8ZNo": "https://lucidcomputing.ai"
+     },
+     "media": [],
+     "url": "https://x.com/Kristian_Ronn/status/2130784709512949806",
+     "created_at": "Wed Dec 09 22:00:37 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130807570780807264": {
+   "id": "2130807570780807264",
+   "url": "https://x.com/ohlennart/status/2130807570780807264",
+   "text": "Also, whoever wrote that, I'd advise again to check again the rule and notice the difference between capacity and bandwidth.",
+   "created_at": "Wed Dec 09 23:31:28 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": true,
+   "reply_to": "ohlennart",
+   "reply_to_id": "2130806427916927253",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "parent": {
+    "id": "2130806427916927253",
+    "author_handle": "ohlennart",
+    "author_name": "Lennart Heim",
+    "text": "I'm delighted that they're fighting over who was more restrictive on chips.\n\nIt's right that the Biden admin didn't ban the H20 and Lutnick did. Maybe it's now time to codify that rule. Right now it's only an is-informed letter.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ohlennart/status/2130806427916927253",
+    "created_at": "Wed Dec 09 23:26:55 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2130806427916927253": {
+   "id": "2130806427916927253",
+   "url": "https://x.com/ohlennart/status/2130806427916927253",
+   "text": "I'm delighted that they're fighting over who was more restrictive on chips.\n\nIt's right that the Biden admin didn't ban the H20 and Lutnick did. Maybe it's now time to codify that rule. Right now it's only an is-informed letter.",
+   "created_at": "Wed Dec 09 23:26:55 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130793755452342585",
+    "author_name": "Howard Lutnick",
+    "links": {},
+    "author": "howardlutnick",
+    "text": "In December 2023, Gina Raimondo said NVIDIA “can, will and should sell AI chips to China.” One year later, a month before she left office, she told The Wall Street Journal: “Trying to hold China back is a fool's errand.”\n\nGina Raimondo wants to rewrite the record as if the Biden Administration didn't sell China chips. Her record says otherwise.\n\nHer chip rules had a massive gap. They measured and limited only one thing: speed. If the chips’ speed was below her line, no license was needed. But speed isn't the only thing that makes big SI models work. Memory counts just as much. And the Biden controls never set a memory limit. That gap let NVIDIA legally build a chip made for China, the H20. The H20 was slowed down just enough to pass her speed test, and loaded with 96 GB of memory, 20% MORE than the H100, which made it NVIDIA's second-best memory chip in the world. Under the Biden Administration, it went to China with NO license and NO limit on how many. In April 2025, under the Trump Administration, the Department of Commerce closed that loophole and required a license for the H20 and it cost NVIDIA ~$4.5 billion.\n\nIn her op-ed, she claims NVIDIA chips trained a Chinese satellite that Iran used to target American military bases. The truth is that the satellite company, Chang Guang, trained its SI on NVIDIA A800s. Those chips were sold to China under HER rules, from 2022 to 2023, with NO license needed. Iran bought that satellite in September 2024. On HER watch. And it was the Trump Administration that sanctioned Chang Guang in May 2026.\n\nUnder the Trump Administration, selling America's best chips to China is ILLEGAL, and those found guilty will be held accountable.\n\nNVIDIA’s chips today:\n—Rubin Ultra: 100 petaflops of speed, 1 TB of memory. Coming soon and controlled.\n—Vera Rubin: 50 petaflops, 288 GB. Controlled.\n—Blackwell Ultra: 15 petaflops, 288 GB. Controlled.\n—Blackwell: 10 petaflops, 192 GB. Controlled.\n\nOlder chips like the H200 went only to approved buyers, under license, with limits set by this administration - only ~127k were sold. And today, H200s are not shipping to China.\n\nGina Raimondo did not just leave a loophole for China. She left a bill for America.\n\nIn the CHIPS Act, Congress set aside $11 billion of American taxpayer money to keep America ahead in chip research. On January 16, 2025, four days before President Trump took office, Raimondo's Department of Commerce signed a 10-year agreement paying the newly spun-up entity Natcast up to $7.4 BILLION.\n\nThe Department of Justice determined that Natcast was set up illegally. We canceled the contract and brought the $7.4 BILLION back home.\n\nShe built a slush fund for her buddies.\n\nWe're building chips IN America FOR America."
+   },
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "thread": [
+    {
+     "id": "2130807570780807264",
+     "author_handle": "ohlennart",
+     "author_name": "Lennart Heim",
+     "text": "Also, whoever wrote that, I'd advise again to check again the rule and notice the difference between capacity and bandwidth.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ohlennart/status/2130807570780807264",
+     "created_at": "Wed Dec 09 23:31:28 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2130781423179329691": {
+   "id": "2130781423179329691",
+   "url": "https://x.com/ohlennart/status/2130781423179329691",
+   "text": "I think @labenz conversation with @BuchananBen and @tantumscollins was great, especially the bits around US-China and their experience in the White House. Mandatory listening for folks working on treaties/verification.",
+   "created_at": "Wed Dec 09 21:47:33 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2125597994833813626",
+    "author_name": "The Cognitive Revolution Podcast",
+    "links": {
+     "https://t.co/qy5vIHFVsL": "https://www.cognitiverevolution.ai/spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins-on-the-fate-of-the-world/",
+     "https://t.co/m5iAohoL3w": "https://www.youtube.com/watch?v=6bSzdXKkE2M"
+    },
+    "author": "CogRev_Podcast",
+    "text": "Full conversation with Ben Buchanan &amp; Tantum Collins, authors of The Bitter Struggle, covers chip controls, \"spend the lead on safety,\" chips-for-controls with China, pausing vs. pacing, AI as the 2028 issue, and more.\n\nhttps://t.co/qy5vIHFVsL\n\nYouTube: https://t.co/m5iAohoL3w"
+   },
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "enriched": 3
   }
  }
 }

@@ -5283,6 +5283,144 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2130807167548887509": {
+   "id": "2130807167548887509",
+   "url": "https://x.com/random_walker/status/2130807167548887509",
+   "text": "For over 50 years, researchers have studied what makes for good problem solving, and what they found directly contradicts how current AI models are trained and used.\n\nEssay based on my invited keynote for #NeurIPS2026 Education Track:  1/\nhttps://t.co/08UnSrIWmd",
+   "created_at": "Wed Dec 09 23:29:51 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "math_rachel",
+   "rt_author_name": "Rachel Thomas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1606468642375602177/OwMf0hll_normal.jpg",
+   "rt_id": "2130490415635988881",
+   "likes": 324,
+   "retweets": 48,
+   "media": [],
+   "links": {
+    "https://t.co/08UnSrIWmd": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-10T01:30:33.474694+00:00",
+   "thread": [
+    {
+     "id": "2130490417699549261",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "The hardest part of solving most problems is not solving the problem; it’s what comes before: finding the right problem to solve. However, current AI models are built to take a well-defined problem with clear constraints and output a solution. 2/ https://t.co/Kol0Nrbw20",
+     "links": {
+      "https://t.co/Kol0Nrbw20": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZEBAGZacAA3j3o.jpg"
+      }
+     ],
+     "url": "https://x.com/math_rachel/status/2130490417699549261",
+     "created_at": "Wed Dec 09 02:31:12 +0000 2026"
+    },
+    {
+     "id": "2130490419867996434",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "For many hard challenges, problem spaces and solution spaces actively co-evolve in tandem (Maher &amp; Poon, 1994), yet our our current approaches to AI are focused on well-defined problems that can be automated without ongoing human collaboration.  3/ https://t.co/250LhS4aSK",
+     "links": {
+      "https://t.co/250LhS4aSK": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZEBKN0acAA2VrZ.png"
+      }
+     ],
+     "url": "https://x.com/math_rachel/status/2130490419867996434",
+     "created_at": "Wed Dec 09 02:31:13 +0000 2026"
+    },
+    {
+     "id": "2130490422170661024",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "Why can't we just use today’s models for the co-evolution of problem &amp; solution spaces in tandem?  AI automation vs. AI collaboration are two contrasting patterns that differ in the required training, scaffolding, evaluation, &amp; more\n\n(table from @random_walker )  4/ https://t.co/CKrfsYZOOB",
+     "links": {
+      "https://t.co/CKrfsYZOOB": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZEC59ZbwAAL_Yw.jpg"
+      }
+     ],
+     "url": "https://x.com/math_rachel/status/2130490422170661024",
+     "created_at": "Wed Dec 09 02:31:13 +0000 2026"
+    },
+    {
+     "id": "2130490424813084962",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "There are well-defined tasks where it makes sense to use automation agents. The problem is that the entire AI industry is almost solely focused on automation, with very few people even thinking about what it means to collaborate effectively with humans. 5/ https://t.co/s8S2wFFQuu",
+     "links": {
+      "https://t.co/s8S2wFFQuu": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZEDTDbaUAAPbTQ.jpg"
+      }
+     ],
+     "url": "https://x.com/math_rachel/status/2130490424813084962",
+     "created_at": "Wed Dec 09 02:31:14 +0000 2026"
+    },
+    {
+     "id": "2130490428235649140",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "When it comes to AI, human cognitive requirements are treated as “governance add-ons that can be adapted into AI agent systems after they are developed”, not as first-class concerns.  https://t.co/lvRAErbp9P @mmitchell_ai  6/",
+     "links": {
+      "https://t.co/lvRAErbp9P": "https://arxiv.org/abs/2608.23642"
+     },
+     "media": [],
+     "url": "https://x.com/math_rachel/status/2130490428235649140",
+     "created_at": "Wed Dec 09 02:31:15 +0000 2026"
+    },
+    {
+     "id": "2130490430055989662",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "It often seems like there’s a single fixed path for AI, but it doesn’t have to be this way. Industry execs have made concrete decisions to prioritize automation over alternate goals of building AI to be more collaborative with humans. 7/ https://t.co/Lkr4LebH9Z",
+     "links": {
+      "https://t.co/Lkr4LebH9Z": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZEE2i1bAAAmX-F.jpg"
+      }
+     ],
+     "url": "https://x.com/math_rachel/status/2130490430055989662",
+     "created_at": "Wed Dec 09 02:31:15 +0000 2026"
+    },
+    {
+     "id": "2130490433486881022",
+     "author_handle": "math_rachel",
+     "author_name": "Rachel Thomas",
+     "text": "Current models are doing things misaligned with human objectives, but one still must ask, which humans? Whose objectives? The interests of AI leaders are rather different from those of USA workers &amp; people in the developing world. - @DAcemogluMIT https://t.co/n4mDE6de9v /8",
+     "links": {
+      "https://t.co/n4mDE6de9v": "https://archive.is/pqTzt"
+     },
+     "media": [],
+     "url": "https://x.com/math_rachel/status/2130490433486881022",
+     "created_at": "Wed Dec 09 02:31:16 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
