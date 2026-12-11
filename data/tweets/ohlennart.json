@@ -3997,6 +3997,68 @@
    },
    "fetched_at": "2026-12-10T23:03:08.966539+00:00",
    "enriched": 3
+  },
+  "2131196523577028784": {
+   "id": "2131196523577028784",
+   "url": "https://x.com/ohlennart/status/2131196523577028784",
+   "text": "@DavidSKrueger it certainly wins on the dimension of simplicity",
+   "created_at": "Fri Dec 11 01:17:01 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": true,
+   "reply_to": "DavidSKrueger",
+   "reply_to_id": "2131182305435963872",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T04:24:27.176884+00:00",
+   "parent": {
+    "id": "2131182305435963872",
+    "author_handle": "DavidSKrueger",
+    "author_name": "David Krueger 🦥 ⏸️ ⏹️ ⏪",
+    "text": "All good stuff.\n\nI think the MOST straightforward proposal is the SAIN Plan.\n\nhttps://t.co/uwL7LteOho",
+    "links": {
+     "https://t.co/uwL7LteOho": "https://sain-plan.ai/"
+    },
+    "media": [],
+    "url": "https://x.com/DavidSKrueger/status/2131182305435963872",
+    "created_at": "Fri Dec 11 00:20:31 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131168190160076804": {
+   "id": "2131168190160076804",
+   "url": "https://x.com/ohlennart/status/2131168190160076804",
+   "text": "RT @sjgadler: These Best Practice documents from the UK's AI Security Institute are really, really good. Tons of detailed guidance on monit…",
+   "created_at": "Thu Dec 10 23:24:26 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 15,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T04:24:27.176884+00:00",
+   "enriched": 3
   }
  }
 }

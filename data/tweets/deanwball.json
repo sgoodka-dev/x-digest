@@ -19236,6 +19236,40 @@
    "quoted": null,
    "fetched_at": "2026-12-10T23:03:08.966539+00:00",
    "enriched": 3
+  },
+  "2131203637699313886": {
+   "id": "2131203637699313886",
+   "url": "https://x.com/deanwball/status/2131203637699313886",
+   "text": "When I first used o3 it was part of an OpenAI beta tester program. I got access on a Friday in April, and though almost nobody knew it yet, I was starting my job at the White House working on ai action plan the following Monday. It was the perfect dose of agi pill to do that work, and the action plan would have been impossible in the form we shipped it in without the research assistance of o3 (whose search skills blew everything else out of the water at the time).",
+   "created_at": "Fri Dec 11 01:45:17 +0000 2026",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 71,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131157048553361644",
+    "author_name": "Adam.GPT",
+    "links": {
+     "https://t.co/gBbkovChFN": "https://openai.com/index/introducing-o3-and-o4-mini/"
+    },
+    "author": "TheRealAdamG",
+    "text": "https://t.co/gBbkovChFN\n\nRemember when you first got your hands on o3 (and then o3 Pro)?"
+   },
+   "fetched_at": "2026-12-11T04:24:27.176884+00:00",
+   "enriched": 3
   }
  }
 }

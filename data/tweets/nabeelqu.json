@@ -4552,6 +4552,85 @@
    "quoted": null,
    "fetched_at": "2026-12-10T23:03:08.966539+00:00",
    "enriched": 3
+  },
+  "2131215423215652903": {
+   "id": "2131215423215652903",
+   "url": "https://x.com/nabeelqu/status/2131215423215652903",
+   "text": "@JakeABoggs In general after ~Fable 5 the bigger models have been able to play full games of chess without hallucinating, and decently, which was a change from previous. Only at Astra and and now Neon are they starting to get seriously good. So your graph looks right to me!",
+   "created_at": "Fri Dec 11 02:32:07 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "nabeelqu",
+   "reply_to_id": "2131215237202264555",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T04:24:27.176884+00:00",
+   "parent": {
+    "id": "2131215237202264555",
+    "author_handle": "nabeelqu",
+    "author_name": "Nabeel S. Qureshi",
+    "text": "@JakeABoggs Neon is a step above the others. Astra was quite good, but Neon is extremely good. \n\nOne easy way to test it is to give it difficult chess puzzles; it's able to calculate and explain the reasoning very well and reliably, without the usual errors.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/nabeelqu/status/2131215237202264555",
+    "created_at": "Fri Dec 11 02:31:23 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131215237202264555": {
+   "id": "2131215237202264555",
+   "url": "https://x.com/nabeelqu/status/2131215237202264555",
+   "text": "@JakeABoggs Neon is a step above the others. Astra was quite good, but Neon is extremely good. \n\nOne easy way to test it is to give it difficult chess puzzles; it's able to calculate and explain the reasoning very well and reliably, without the usual errors.",
+   "created_at": "Fri Dec 11 02:31:23 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "JakeABoggs",
+   "reply_to_id": "2131164835052388554",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 11,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T04:24:27.176884+00:00",
+   "parent": {
+    "id": "2131164835052388554",
+    "author_handle": "JakeABoggs",
+    "author_name": "Jake Boggs",
+    "text": "LLMs appear to have reached human expert level at chess, jumping hundreds of Elo in the last month\n\nModels have added nearly 1000 Elo this year and if the trend continues, they will be competitive with Magnus Carlsen by the end of 2027\n\nThis seems to have happened fairly quietly and I haven't seen much discussion about it. Curious if anyone has experience playing against Neon or Astra / Sol 6.2?",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZNoPRIa4AArJcQ.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZNoPRIa4AArJcQ.png"
+     }
+    ],
+    "url": "https://x.com/JakeABoggs/status/2131164835052388554",
+    "created_at": "Thu Dec 10 23:11:06 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
