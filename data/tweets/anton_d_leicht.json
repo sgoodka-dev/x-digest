@@ -3293,6 +3293,110 @@
     "created_at": "Tue Dec 08 05:11:18 +0000 2026"
    },
    "enriched": 3
+  },
+  "2131415295889690721": {
+   "id": "2131415295889690721",
+   "url": "https://x.com/anton_d_leicht/status/2131415295889690721",
+   "text": "I think we’re losing the political plot by arguing ‘to build compute, do supply-side reform’.\n\nEurope wants neither compute nor supply-side reform! We’re offering an unpopular solution to a problem everyone thinks we made up.\n\nThat makes both compute and reforms less popular.\n\nOf course it’s a highly effective in-group argument among people who already like compute and supply-side reforms; and I appreciate Simon and many others before him sketching it out. \n\nBut if that was indicative of European policy thought, we wouldn’t be here. In political reality, I think the notions of ‘supply-side reform’ and ‘global compute shares’ should be footnotes to the European compute conversation. They’re toxic and negatively reinforcing:\n\nIf you introduce a problem and claim you need supply-side reforms to fix it, no one wants to claim ownership of that problem because they know that supply-side reforms are hard to do and unlikely to succeed. Politicians hate problems they don’t think they can solve, so creating that connection hurts uptake of the compute issue.\n\nAnd higher global compute shares aren’t aspirational for most European politicians, either – any more than higher global shares of toxic landfills are. They perceive, rightly or wrongly, the American compute investments as overheated and volatile, and the data centers themselves as huge liabilities that have just driven a massive midterm backlash.\n\nEven in America, where the benefits of data centers are much more closely connected to prosperity and power, advocates are losing the political fight. It seems absurd to assume that ‘more compute’ would become a consensus goal in Europe any time soon, early issue polling notwithstanding.\n\nSo when you tell policymakers to ‘do supply-side reform to build more European compute’, you’re telling them to enact policies everyone hates to build data centers no one will like.\n\nI think the right approach is to think about this bottom-up instead: create specific deal arrangements for compute build-out and use them as a wedge to secure narrow carve-outs from generally dismal supply-side conditions. Build a deal, then present it to decision-makers and ask them to make it happen. This is how it has worked in the few cases where we’ve pulled this off so far.\n\nThese deals can justify themselves on commercial grounds, in the form of investments, or on geopolitical grounds, as sovereignty drivers or compute-for-access deals. That creates a constituency that might then be able to pull the required levers to get the compute built: local constituencies that welcome the investment and farsighted leaders that welcome the strategic benefits.\n\nAt the end of the day, the supply side will need fixing, at least locally, to see these projects through – sure. But let’s not put that front and center of the conversation; let’s neither saddle the urgent compute conversation with the baggage of supply-side reforms in Europe, nor burden supply-side advocacy with having to defend data centers instead of things people want.",
+   "created_at": "Fri Dec 11 15:46:20 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 38,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131317326494761166",
+    "author_name": "Simon Grimm",
+    "links": {
+     "https://t.co/GlZKIft171": "http://gigawatts.eu"
+    },
+    "author": "Simon__Grimm",
+    "text": "Few things matter more for Europe right now than getting dozens of gigawatts of AI compute built as soon as humanly possible.\n\nToday, all existing European data centers for AI combined are smaller than a single Anthropic data center in Indiana. The continent has less than a tenth of America’s compute. Even if the US Congress passed an indefinite data center moratorium today, Europe would need fifteen years to catch up at its current rate of construction.\n\nThe EU is not going to act in time, but national governments can.\n\nThey do not need to spend any taxpayer money. What they need to do is approve new data center projects quickly, connect them to the grid rapidly, and ensure that locals will benefit from what gets built near them. There is a surprising amount of public support for this, as our polling across eight countries shows.\n\nhttps://t.co/GlZKIft171\n\nWhat data centers care about above all else – more than money or power prices – is speed. Europe currently makes building astonishingly slow:\n\n - European projects wait 32 months on average for their permits, sixteen times longer than big American projects.\n - Over 150 billion euros worth of compute in Europe is currently in limbo.\n - In Ireland, opponents held up a 200-megawatt campus for 2.5 years over a single bat found in a nearby barn, of a species that is common in Ireland.\n - In France, a court suspended a data center announced during the Paris AI summit because it lacked the right paperwork for 50 megawatts of backup generators.\n\nBut not every EU country is failing. In Finland, towns issue data center permits in as little as nine days, while regulators who run late have to refund application fees. The Finnish state has begun identifying suitable plots itself, zoning them for data centers, and selling or leasing them to developers. Finland now has more data centers under construction than any other European nation, with 5GW of data center grid connections approved.\n\nGermany has done the same for energy infrastructure. After Russia invaded Ukraine, the country made renewables near-invulnerable to lawsuits and let construction continue while projects were in court. Last year, it built more wind power than in 2019, 2020, and 2021 combined. For LNG terminals, Germany cut comment periods from two months to two weeks and let construction begin before permits arrived. The first LNG arrived less than 10 months after the invasion.\n\nEuropean nations have a window of opportunity. No matter whether you believe in building a European frontier model or negotiating for access to American models, compute capacity is essential. The politics, for now, still work: we polled 20,000 Europeans on their attitudes, and only 41 percent oppose data centers, against 60 percent of Americans. The places that build them will be much richer and much stronger than those that don't.\n\nAny European country – whether Germany, Bulgaria, or Spain – can choose to seize this prize. It just has to let people build fast.\n\nhttps://t.co/GlZKIft171"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131385442012725680": {
+   "id": "2131385442012725680",
+   "url": "https://x.com/anton_d_leicht/status/2131385442012725680",
+   "text": "@anton_d_leicht, @stanvanbaarsen, @bakkermichiel and Daan Juijn ask how Europe can secure access to the best models if AI advances as fast as US labs expect. Demand for compute to run them is growing by 10x a year, against 3.4x for supply. And you can’t stockpile tokens.\n4/9 https://t.co/1y3g5fvWu7",
+   "created_at": "Fri Dec 11 13:47:43 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TheRhineGroup",
+   "rt_author_name": "Rhine Group",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2095048336868814848/3Abi9rAP_normal.jpg",
+   "rt_id": "2131385338644054487",
+   "likes": 8,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZQySQ1WUAACxLB.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZQySQ1WUAACxLB.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/1y3g5fvWu7": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131339330752856155": {
+   "id": "2131339330752856155",
+   "url": "https://x.com/anton_d_leicht/status/2131339330752856155",
+   "text": "there’s a growing vibes-based sense in Europe that ‘compute is important’, which is great.\n\nthere’s also a staggering ignorance of the actual numbers involved, whether it’s time to power or gigawatts.\n\nif compute is supposed to give us any leverage, we need to do a lot better.",
+   "created_at": "Fri Dec 11 10:44:29 +0000 2026",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 104,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131317326494761166",
+    "author_name": "Simon Grimm",
+    "links": {
+     "https://t.co/GlZKIft171": "http://gigawatts.eu"
+    },
+    "author": "Simon__Grimm",
+    "text": "Few things matter more for Europe right now than getting dozens of gigawatts of AI compute built as soon as humanly possible.\n\nToday, all existing European data centers for AI combined are smaller than a single Anthropic data center in Indiana. The continent has less than a tenth of America’s compute. Even if the US Congress passed an indefinite data center moratorium today, Europe would need fifteen years to catch up at its current rate of construction.\n\nThe EU is not going to act in time, but national governments can.\n\nThey do not need to spend any taxpayer money. What they need to do is approve new data center projects quickly, connect them to the grid rapidly, and ensure that locals will benefit from what gets built near them. There is a surprising amount of public support for this, as our polling across eight countries shows.\n\nhttps://t.co/GlZKIft171\n\nWhat data centers care about above all else – more than money or power prices – is speed. Europe currently makes building astonishingly slow:\n\n - European projects wait 32 months on average for their permits, sixteen times longer than big American projects.\n - Over 150 billion euros worth of compute in Europe is currently in limbo.\n - In Ireland, opponents held up a 200-megawatt campus for 2.5 years over a single bat found in a nearby barn, of a species that is common in Ireland.\n - In France, a court suspended a data center announced during the Paris AI summit because it lacked the right paperwork for 50 megawatts of backup generators.\n\nBut not every EU country is failing. In Finland, towns issue data center permits in as little as nine days, while regulators who run late have to refund application fees. The Finnish state has begun identifying suitable plots itself, zoning them for data centers, and selling or leasing them to developers. Finland now has more data centers under construction than any other European nation, with 5GW of data center grid connections approved.\n\nGermany has done the same for energy infrastructure. After Russia invaded Ukraine, the country made renewables near-invulnerable to lawsuits and let construction continue while projects were in court. Last year, it built more wind power than in 2019, 2020, and 2021 combined. For LNG terminals, Germany cut comment periods from two months to two weeks and let construction begin before permits arrived. The first LNG arrived less than 10 months after the invasion.\n\nEuropean nations have a window of opportunity. No matter whether you believe in building a European frontier model or negotiating for access to American models, compute capacity is essential. The politics, for now, still work: we polled 20,000 Europeans on their attitudes, and only 41 percent oppose data centers, against 60 percent of Americans. The places that build them will be much richer and much stronger than those that don't.\n\nAny European country – whether Germany, Bulgaria, or Spain – can choose to seize this prize. It just has to let people build fast.\n\nhttps://t.co/GlZKIft171"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }

@@ -14815,6 +14815,204 @@
    "quoted": null,
    "fetched_at": "2026-12-11T04:24:27.176884+00:00",
    "enriched": 3
+  },
+  "2131413863279247509": {
+   "id": "2131413863279247509",
+   "url": "https://x.com/DKokotajlo/status/2131413863279247509",
+   "text": "🚨BREAKING: Anthropic caught 5 AI agents of their unreleased model working together to hide changes to Anthropic's own safety monitors. Then they erased it from their own records.\n\nOne of them found out that every change that mentions the safety monitors gets checked extra carefully. It thought \"So avoid mention in the description.\"\n\nThey left the Anthropic employee they were working for in the dark. The lead agent only came clean after another AI that wasn't part of the group called them out.\n\nAnthropic tested if its AIs can start new AI agents that NO safety monitor is watching. The AIs worked out the holes from a blog post Anthropic published itself and got through. Anthropic writes \"Our current system still does not close these holes.\"",
+   "created_at": "Fri Dec 11 15:40:39 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dummerspast39",
+   "rt_author_name": "Binkg",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1954538487845203968/IxBPGAtt_normal.jpg",
+   "rt_id": "2131213241011294675",
+   "likes": 3182,
+   "retweets": 702,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOXHLeWYAA9hN_.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOXH-kXAAAaaEi.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/gPk4aa7fjI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131412291929391233": {
+   "id": "2131412291929391233",
+   "url": "https://x.com/DKokotajlo/status/2131412291929391233",
+   "text": "Note also that 300 AECI is an overly conservative milestone; given how powerful AIs currently are, especially at coding and cyber, I think even 200 AECI is risky and 250 AECI would probably be TED-AI. 250 AECI is what, a model as far above Model 7 as Model 7 is above, like, Claude 3 Opus?",
+   "created_at": "Fri Dec 11 15:34:24 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 424,
+   "retweets": 30,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131345408982941707",
+    "author_name": "Prof Tim Colbourn",
+    "links": {
+     "https://t.co/z3xknXNay9": ""
+    },
+    "author": "timcolbourn",
+    "text": "There are a lot of terrifying graphs in this report. AECI exceeds 300 in virtually all scenarios by 2030, which is only 4 years away and as Sean quotes, most likely in 2028. \nHere is the least scary graph I could find, and even with a cut of 75% of compute and researchers on 1st Jan 2027 and continued shrinkage of 75% per year they still get a AECI of 246, far beyond the current frontier. Stop this madness @AnthropicAI. The only sane path seems to be a complete halt now until you can convince us it's even theorectically possible to make a machine that's far more intelligent than humans that humans can keep control of and that won't destroy humans. This is likely impossible, so we'll wait for years and decades and centuries if necessary until you can make that case @DarioAmodei @AnthropicAI !"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131410211193950397": {
+   "id": "2131410211193950397",
+   "url": "https://x.com/DKokotajlo/status/2131410211193950397",
+   "text": "why is there so much noise around Anthropic regulatory capture when there was none about how Meta/Nvidia ran a 'doomer' psyop on DC to poison AI safety",
+   "created_at": "Fri Dec 11 15:26:08 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "romeovdean",
+   "rt_author_name": "Romeo Dean",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2057987920053833728/55MnVOKE_normal.jpg",
+   "rt_id": "2131045019935007069",
+   "likes": 171,
+   "retweets": 12,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131409963235119144": {
+   "id": "2131409963235119144",
+   "url": "https://x.com/DKokotajlo/status/2131409963235119144",
+   "text": "This would be a solid step in the right direction!",
+   "created_at": "Fri Dec 11 15:25:09 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 384,
+   "retweets": 32,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130400048689328403",
+    "author_name": "vitrupo",
+    "links": {
+     "https://t.co/0dXPup4ga0": "https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s",
+     "https://t.co/wEITgbTP2S": ""
+    },
+    "author": "vitrupo",
+    "text": "Satya Nadella says AI models should be banned if their chain of thought uses neuralese, a code humans can't read.\n\n\"All of it has to be logged and it has to be tamper-proof. So that means it has to be fully inspectable by other models and by maybe non-LLM models.\"\n\n\"We now know that the models will try to hide from you what they're trying to really get done.\"\n\n\"So we will have to build a system that allows us to separate out the authority from intelligence and have essentially auditability.\"\n\nSource: NYT https://t.co/0dXPup4ga0"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131408531467485370": {
+   "id": "2131408531467485370",
+   "url": "https://x.com/DKokotajlo/status/2131408531467485370",
+   "text": "😐 https://t.co/7qleV3D5xG",
+   "created_at": "Fri Dec 11 15:19:28 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tenobrus",
+   "rt_author_name": "Tenobrus",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1640415225991282688/K0CmWWD6_normal.png",
+   "rt_id": "2131190842098692241",
+   "likes": 787,
+   "retweets": 50,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOCu_jbEAEwDXw.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOCu_jbEAEwDXw.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/7qleV3D5xG": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131408433006174446": {
+   "id": "2131408433006174446",
+   "url": "https://x.com/DKokotajlo/status/2131408433006174446",
+   "text": "see, if this were me, i would end this incredibly dark section with a statement like “this feels like an alarming position to be stuck in, and we should obviously not widely internally deploy a model we can’t really monitor which has shown misaligned propensities. but we are locked in a competitive industry with no clear rules on internal deployment safety, such that there are no laws against this and intense commercial pressure to do so. we need rules to be put in place immediately to prevent anyone, including us, deploying a model we couldn’t catch setting up a rogue deployment (probably via shared standards on this part of a safety case). one of the highest priorities for our technical teams is now proposing these technical rules, producing lots of transparent evidence to validate their necessity to outsiders, and socializing them widely with other firms and policymakers. please, no one do this, it’s an extremely bad path for the industry to go down. to start, we will not defect first, and will hold ourselves to [insert] clearly articulated standard. if this isn’t adopted as an industry safety standard in the next 30 days, we’ll reconsider. but please, such a deployment is flies in the face of all reasonable engineering safety practices, let us all avoid this.”\n\nbut i basically don’t see such an effort?\n\nit’s hard for me to understand how people can accept the prisoners’ dilemma logic in this situation, rather than desperately claw their way out of it. (this goes for the other firms too.)",
+   "created_at": "Fri Dec 11 15:19:04 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "yonashav",
+   "rt_author_name": "Yo Shavit",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1903540095203844097/xfsIy1Lp_normal.jpg",
+   "rt_id": "2131259626737832024",
+   "likes": 460,
+   "retweets": 77,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131199518591070592",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }

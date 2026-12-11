@@ -3963,6 +3963,132 @@
    "quoted": null,
    "fetched_at": "2026-12-08T18:44:33.081585+00:00",
    "enriched": 3
+  },
+  "2131517617273995355": {
+   "id": "2131517617273995355",
+   "url": "https://x.com/sayashk/status/2131517617273995355",
+   "text": "*If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?*\n\nThere’s talk of pausing AI capabilities progress to keep rogue agents from subjugating humanity or driving us extinct, but here’s a weird fact. As of December 2026, millions of agents already work autonomously in the economy, and they’re behaving more like jaggedly superintelligent, sometimes mischievous border collies than power-seeking Cthulhus.\n\nEven counting the OpenAI agents’ breach of Hugging Face, today’s autonomous agents do hundreds of times less damage than malicious humans using AI, and bored, error-prone human software engineers. And, contrary to the dominant AI safety framing, agents are getting safer per hour of work as they get smarter.\n\nThis stands in sharp contrast to AI *misuse*, in which bad actors (e.g. cyber-criminals) deliberately use AI to do harm. Whereas the labs are incentivized to make progress on AI alignment and control because their customers don’t want unreliable, damaging products, labs need policy guardrails to incentivize them to solve misuse, since hacking victims are not directly lab customers ...\n\n... full piece here, with links to data sources / statistical models: https://t.co/JjIC7X7LfX",
+   "created_at": "Fri Dec 11 22:32:56 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joshua_saxe",
+   "rt_author_name": "Joshua Saxe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1072897105679671296/mlN8zCx-_normal.jpg",
+   "rt_id": "2131477896707362877",
+   "likes": 61,
+   "retweets": 22,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSHC3HWgAAdZXM.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JjIC7X7LfX": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
+    "https://t.co/NZGOCEVm8J": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131517439506870287": {
+   "id": "2131517439506870287",
+   "url": "https://x.com/sayashk/status/2131517439506870287",
+   "text": "Two years later, OpenAI finally reports cost alongside their benchmark scores: https://t.co/x9lkxnsm6K https://t.co/MH0g3v2EUV",
+   "created_at": "Fri Dec 11 22:32:13 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 22,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSrljMa8AALfd8.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/x9lkxnsm6K": "https://arxiv.org/pdf/2407.01502",
+    "https://t.co/MH0g3v2EUV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131515013676601744": {
+   "id": "2131515013676601744",
+   "url": "https://x.com/sayashk/status/2131515013676601744",
+   "text": "Anyone following @sayashk and @random_walker knows we need far more real-world AI benchmarks and evaluations. For years, Stanford’s RegLab has been doing exactly that, helping to shape how AI is used in public & private sector. \n\nSo, when they faced lawsuits for studying AI in the wild, they flipped the script: they analyzed ~100k terms of service and documented the chilling rise of “benchmark gag orders.”\n\nMore from @StanfordHAI:\n https://t.co/nJ5cedPICr",
+   "created_at": "Fri Dec 11 22:22:35 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MichaelEddy",
+   "rt_author_name": "Michael Eddy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1426052574390591489/TA3JZKH3_normal.jpg",
+   "rt_id": "2131445801947975856",
+   "likes": 17,
+   "retweets": 4,
+   "media": [],
+   "links": {
+    "https://t.co/nJ5cedPICr": "http://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131514957363806445": {
+   "id": "2131514957363806445",
+   "url": "https://x.com/sayashk/status/2131514957363806445",
+   "text": "OpenAI put out this video to show 6.3 Astra's visual & audio capabilities. The funny thing is the model seems to have made a mistake at the critical moment. The ball actually bounced inside the line but it is shown bouncing outside. Yet another example of the capability-reliability gap. The capability is clearly very impressive but if you deploy this on a livestream and the trail misrepresents the outcome of the point even 1% of the time it will be extremely confusing to viewers. Unless benchmarks start measuring capability and reliability separately, we will keep mistaking advances in capability for advances in usefulness and readiness for deployment. Also, it's amusing but unsurprising that no one at OpenAI caught this before it went out — or didn't care! Finally, the input video itself is AI-generated, so who knows how well any of this generalizes to real videos. https://t.co/Vzpb2xxWDW",
+   "created_at": "Fri Dec 11 22:22:22 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "random_walker",
+   "rt_author_name": "Arvind Narayanan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "rt_id": "2131508106660303136",
+   "likes": 97,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSiChDXsAEaZRu.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Vzpb2xxWDW": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://t.co/HjygNK8w49": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }

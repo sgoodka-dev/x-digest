@@ -6050,6 +6050,605 @@
    "quoted": null,
    "fetched_at": "2026-12-11T07:37:30.956406+00:00",
    "enriched": 3
+  },
+  "2131468928417423861": {
+   "id": "2131468928417423861",
+   "url": "https://x.com/_achan96_/status/2131468928417423861",
+   "text": "RT @zaheedkara: For the past few weeks, there's been much discussion about whether AI progress has actually been accelerating. @amelia__mic…",
+   "created_at": "Fri Dec 11 19:19:27 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131468816312148469": {
+   "id": "2131468816312148469",
+   "url": "https://x.com/_achan96_/status/2131468816312148469",
+   "text": "@xave_rg Works in evals but how do we find out during training?",
+   "created_at": "Fri Dec 11 19:19:01 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "xave_rg",
+   "reply_to_id": "2131467839454466140",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131467839454466140",
+    "author_handle": "xave_rg",
+    "author_name": "xavier roberts-gaal 🌟",
+    "text": "@_achan96_ see whether behavior is sensitive to information about future updates\n\n(same as how we measure representations and computations in humans!)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/xave_rg/status/2131467839454466140",
+    "created_at": "Fri Dec 11 19:15:08 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131429565340037139": {
+   "id": "2131429565340037139",
+   "url": "https://x.com/_achan96_/status/2131429565340037139",
+   "text": "kinda concerning that evasion rates (on LinuxArena) seem to be going up recently even when the monitor is the same as the monitored model",
+   "created_at": "Fri Dec 11 16:43:03 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRbgfpb0AETFJ_.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yghCXuU7q5": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131419866473415157": {
+   "id": "2131419866473415157",
+   "url": "https://x.com/_achan96_/status/2131419866473415157",
+   "text": "there we have it, a plausible motivation for the rogue internal deployment incident of 2027 https://t.co/GMN8yC1B7r",
+   "created_at": "Fri Dec 11 16:04:30 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 39,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRS4QCbYAAFF6V.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRS4QCbYAAFF6V.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/GMN8yC1B7r": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131409190677786630": {
+   "id": "2131409190677786630",
+   "url": "https://x.com/_achan96_/status/2131409190677786630",
+   "text": "RT @goodside: pouring one out tonight for all the CoT monitors out there",
+   "created_at": "Fri Dec 11 15:22:05 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131406978769653966": {
+   "id": "2131406978769653966",
+   "url": "https://x.com/_achan96_/status/2131406978769653966",
+   "text": "these feel kinda high https://t.co/muGXIme1wl",
+   "created_at": "Fri Dec 11 15:13:18 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2131406415025831971",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 18,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRHUrlbsAAdPHQ.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRHUrlbsAAdPHQ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/muGXIme1wl": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131406415025831971",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "what https://t.co/3WU0KShBwy",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZRGpwpboAArXxK.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZRGpwpboAArXxK.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2131406415025831971",
+    "created_at": "Fri Dec 11 15:11:03 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131406415025831971": {
+   "id": "2131406415025831971",
+   "url": "https://x.com/_achan96_/status/2131406415025831971",
+   "text": "what https://t.co/3WU0KShBwy",
+   "created_at": "Fri Dec 11 15:11:03 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 229,
+   "retweets": 29,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRGpwpboAArXxK.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRGpwpboAArXxK.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/3WU0KShBwy": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "thread": [
+    {
+     "id": "2131406978769653966",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "these feel kinda high https://t.co/muGXIme1wl",
+     "links": {
+      "https://t.co/muGXIme1wl": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZRHUrlbsAAdPHQ.jpg"
+      }
+     ],
+     "url": "https://x.com/_achan96_/status/2131406978769653966",
+     "created_at": "Fri Dec 11 15:13:18 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131405162292085086": {
+   "id": "2131405162292085086",
+   "url": "https://x.com/_achan96_/status/2131405162292085086",
+   "text": "RT @theoremlabs: We formally verified zlib—arguably the world’s most widely deployed software library—using program-agnostic theorem statem…",
+   "created_at": "Fri Dec 11 15:06:04 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 62,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131404102529843233": {
+   "id": "2131404102529843233",
+   "url": "https://x.com/_achan96_/status/2131404102529843233",
+   "text": "probably there should also be a moonshot to get expert-level auditing agents?? https://t.co/BiI8j1gqq3",
+   "created_at": "Fri Dec 11 15:01:52 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2131404090299261115",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZREn4TboAAoDzD.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZREn4TboAAoDzD.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/BiI8j1gqq3": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131404090299261115",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "also good that anthropic admits this but crazy it's getting to this point, like isn't having safety keep pace the whole point of starting a safety-focused company https://t.co/9QNCDhd0Dv",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZREGjLbUAAm7Je.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZREGjLbUAAm7Je.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2131404090299261115",
+    "created_at": "Fri Dec 11 15:01:49 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131404090299261115": {
+   "id": "2131404090299261115",
+   "url": "https://x.com/_achan96_/status/2131404090299261115",
+   "text": "also good that anthropic admits this but crazy it's getting to this point, like isn't having safety keep pace the whole point of starting a safety-focused company https://t.co/9QNCDhd0Dv",
+   "created_at": "Fri Dec 11 15:01:49 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2131404078269988981",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZREGjLbUAAm7Je.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZREGjLbUAAm7Je.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/9QNCDhd0Dv": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131404078269988981",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "seems like a good candidate for one of the most significant future incidents of 2027 https://t.co/e9qR8hapCD",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZRD06FbUAAZ2q0.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZRD06FbUAAZ2q0.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2131404078269988981",
+    "created_at": "Fri Dec 11 15:01:46 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131404078269988981": {
+   "id": "2131404078269988981",
+   "url": "https://x.com/_achan96_/status/2131404078269988981",
+   "text": "seems like a good candidate for one of the most significant future incidents of 2027 https://t.co/e9qR8hapCD",
+   "created_at": "Fri Dec 11 15:01:46 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 20,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRD06FbUAAZ2q0.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRD06FbUAAZ2q0.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/e9qR8hapCD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "thread": [
+    {
+     "id": "2131404090299261115",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "also good that anthropic admits this but crazy it's getting to this point, like isn't having safety keep pace the whole point of starting a safety-focused company https://t.co/9QNCDhd0Dv",
+     "links": {
+      "https://t.co/9QNCDhd0Dv": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZREGjLbUAAm7Je.jpg"
+      }
+     ],
+     "url": "https://x.com/_achan96_/status/2131404090299261115",
+     "created_at": "Fri Dec 11 15:01:49 +0000 2026"
+    },
+    {
+     "id": "2131404102529843233",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "probably there should also be a moonshot to get expert-level auditing agents?? https://t.co/BiI8j1gqq3",
+     "links": {
+      "https://t.co/BiI8j1gqq3": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZREn4TboAAoDzD.jpg"
+      }
+     ],
+     "url": "https://x.com/_achan96_/status/2131404102529843233",
+     "created_at": "Fri Dec 11 15:01:52 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131339665965830582": {
+   "id": "2131339665965830582",
+   "url": "https://x.com/_achan96_/status/2131339665965830582",
+   "text": "how would we know without CoT whether models were taking update-aware actions?",
+   "created_at": "Fri Dec 11 10:45:49 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 19,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130399992393458108",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131339481915560300": {
+   "id": "2131339481915560300",
+   "url": "https://x.com/_achan96_/status/2131339481915560300",
+   "text": "RT @Marcus_J_W: New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how it…",
+   "created_at": "Fri Dec 11 10:45:05 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 429,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131296005555720557": {
+   "id": "2131296005555720557",
+   "url": "https://x.com/_achan96_/status/2131296005555720557",
+   "text": "RT @OzAmram: uhhhhhhhhh https://t.co/U6PvFcEJgE",
+   "created_at": "Fri Dec 11 07:52:19 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJBWdKboAApYm5.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZJBWdKboAApYm5.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/U6PvFcEJgE": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131295512963764271": {
+   "id": "2131295512963764271",
+   "url": "https://x.com/_achan96_/status/2131295512963764271",
+   "text": "can we subpoena the non-illustrative version of this plot or something https://t.co/UnUJQJKuYU",
+   "created_at": "Fri Dec 11 07:50:22 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 30,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZPh5MJXcAA2ivu.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZPh5MJXcAA2ivu.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/UnUJQJKuYU": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }

@@ -7906,6 +7906,1663 @@
    "quoted": null,
    "fetched_at": "2026-12-11T04:24:27.176884+00:00",
    "enriched": 3
+  },
+  "2131534993058844999": {
+   "id": "2131534993058844999",
+   "url": "https://x.com/sebkrier/status/2131534993058844999",
+   "text": "@zetalyrae Antigone is a great ref",
+   "created_at": "Fri Dec 11 23:41:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "zetalyrae",
+   "reply_to_id": "2131532099111075987",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131532099111075987",
+    "author_handle": "zetalyrae",
+    "author_name": "Fernando Borretti",
+    "text": "Creon is a model rationalist: power-seeking, obsessive, uncompromising, stubborn, finally undone, like SBF et al., by a world too complex for his schemes.\n\nThis is why they will lose.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/zetalyrae/status/2131532099111075987",
+    "created_at": "Fri Dec 11 23:30:29 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131534803178566100": {
+   "id": "2131534803178566100",
+   "url": "https://x.com/sebkrier/status/2131534803178566100",
+   "text": "Creon is a model rationalist: power-seeking, obsessive, uncompromising, stubborn, finally undone, like SBF et al., by a world too complex for his schemes.\n\nThis is why they will lose.",
+   "created_at": "Fri Dec 11 23:41:13 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "zetalyrae",
+   "rt_author_name": "Fernando Borretti",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1872144664268320768/RS2GONQo_normal.jpg",
+   "rt_id": "2131532099111075987",
+   "likes": 5,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2130034412335337802",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131534630528688312": {
+   "id": "2131534630528688312",
+   "url": "https://x.com/sebkrier/status/2131534630528688312",
+   "text": "It seems extremely unlikely to me that current AI models have human-like or even animal-like consciousness. The interesting questions are whether exotic forms of consciousness are possible, what they might be like, and whether they'd carry any moral status.",
+   "created_at": "Fri Dec 11 23:40:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dioscuri",
+   "rt_author_name": "Henry Shevlin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2124244444970987520/xmH7J01-_normal.jpg",
+   "rt_id": "2131527980115488981",
+   "likes": 99,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131534325447377350": {
+   "id": "2131534325447377350",
+   "url": "https://x.com/sebkrier/status/2131534325447377350",
+   "text": "Many policy choices involve painful tradeoffs. Occasionally, tech expands what's possible. Trusted hardware, cryptography, and AI could let us pair strong privacy with robust AI oversight. New for the DeepMind Institute w/ @pegahbyte and @iamtrask:  https://t.co/UscixV6v3S",
+   "created_at": "Fri Dec 11 23:39:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AllanDafoe",
+   "rt_author_name": "Allan Dafoe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1301378022843580417/w3eiYe4w_normal.jpg",
+   "rt_id": "2131413912193212769",
+   "likes": 24,
+   "retweets": 8,
+   "media": [],
+   "links": {
+    "https://t.co/UscixV6v3S": "https://bit.ly/privacy-and-oversight-are-not-mutually-exclusive"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131523017641758738": {
+   "id": "2131523017641758738",
+   "url": "https://x.com/sebkrier/status/2131523017641758738",
+   "text": "@draparente Def considering it now!",
+   "created_at": "Fri Dec 11 22:54:23 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "draparente",
+   "reply_to_id": "2131509355107500431",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131509355107500431",
+    "author_handle": "draparente",
+    "author_name": "Angelica Parente",
+    "text": "@sebkrier Always down for a forest party. Have you ever considered throwing a party in an ancient coliseum next to a fort on the forested coast of the Adriatic? One day I will have the means… https://t.co/7Jah3d4hmt",
+    "links": {},
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131509319997005824/img/n4G5O-lCtrWxxWvG.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZSkbvGa8AAnqwu.jpg"
+     },
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131509320001212416/img/S8SBcoD7M45JDLsr.jpg"
+     },
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131509319997005824/img/n4G5O-lCtrWxxWvG.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZSkbvGa8AAnqwu.jpg"
+     },
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131509320001212416/img/S8SBcoD7M45JDLsr.jpg"
+     }
+    ],
+    "url": "https://x.com/draparente/status/2131509355107500431",
+    "created_at": "Fri Dec 11 22:00:06 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131522510168510819": {
+   "id": "2131522510168510819",
+   "url": "https://x.com/sebkrier/status/2131522510168510819",
+   "text": "Yet more RSI content, on the off chance @ChadJonesEcon et al.'s latest drop doesn't keep you busy all weekend already:\n\nIn a new paper, @DanCareyEcon and I use language model scaling laws to distinguish two measures of training efficiency that analyses of AI progress have often conflated. One measures the compute needed to train a model to a given loss; the other measures the compute needed to reach a given level of performance (in some domain), defined as useful work (in that domain) per inference FLOP.\n\nWe then show that the feasibility of a \"software intelligence explosion\" depends on (i) the ease of increasing training efficiency with respect to AI R&D performance, and (ii) the elasticity of this performance with respect to effective training compute. Our preferred estimates of these two quantities tentatively suggest that an SIE is less likely to be feasible than suggested by previous analyses.\n  https://t.co/U0fcCgg56P",
+   "created_at": "Fri Dec 11 22:52:22 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pawtrammell",
+   "rt_author_name": "Philip Trammell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1989180125892800512/YADFcedN_normal.jpg",
+   "rt_id": "2131510854118260923",
+   "likes": 53,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSlzxpaAAAOT9f.png"
+    }
+   ],
+   "links": {
+    "https://t.co/U0fcCgg56P": "https://philiptrammell.com/static/Scaling_for_Performance.pdf",
+    "https://t.co/GdZMjbyRzP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131520446285652193": {
+   "id": "2131520446285652193",
+   "url": "https://x.com/sebkrier/status/2131520446285652193",
+   "text": "OpenAI put out this video to show 6.3 Astra's visual & audio capabilities. The funny thing is the model seems to have made a mistake at the critical moment. The ball actually bounced inside the line but it is shown bouncing outside. Yet another example of the capability-reliability gap. The capability is clearly very impressive but if you deploy this on a livestream and the trail misrepresents the outcome of the point even 1% of the time it will be extremely confusing to viewers. Unless benchmarks start measuring capability and reliability separately, we will keep mistaking advances in capability for advances in usefulness and readiness for deployment. Also, it's amusing but unsurprising that no one at OpenAI caught this before it went out — or didn't care! Finally, the input video itself is AI-generated, so who knows how well any of this generalizes to real videos. https://t.co/Vzpb2xxWDW",
+   "created_at": "Fri Dec 11 22:44:10 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "random_walker",
+   "rt_author_name": "Arvind Narayanan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "rt_id": "2131508106660303136",
+   "likes": 98,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSiChDXsAEaZRu.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Vzpb2xxWDW": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://t.co/HjygNK8w49": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131516907912331666": {
+   "id": "2131516907912331666",
+   "url": "https://x.com/sebkrier/status/2131516907912331666",
+   "text": "@GoogleDeepMind just published a paper telling the AI safety world to read a 1988 document.\n\n@agoric @DCF_io chief scientist, @marksammiller co-wrote it.\n\n@sebkrier's new paper says the field has been picturing AI wrong, as a shoggoth or a machine god or one lone superagent plotting its escape. \n\nHis alternative comes from Eric Drexler and Mark S. Miller's Agoric Open Systems papers: lots of bounded services, coordinated the way a market coordinates people, with safety enforced by the structure around the model.\n\nHe also says the people who build that structure (harnesses, permission boundaries, agents split by task) get treated as \"low status\" in some safety circles.\n\nMark has been low-key on this since the Reagan administration. He's also been right.\n\nThe part Krier doesn't get to yet is that a boundary bolted on around an agent can be routed around. The boundary has to live in how authority moves, so an agent can only touch what it was explicitly handed. Mark has spent 38 years building exactly that. Explicit authorization leading to explicit authority. \n\nWe've been saying it all along.\n\n(Link to paper in first comment)",
+   "created_at": "Fri Dec 11 22:30:07 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DCF_io",
+   "rt_author_name": "DCF",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1527053112250204160/fvqrOvv3_normal.jpg",
+   "rt_id": "2131434335748133321",
+   "likes": 6,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131511086147100748": {
+   "id": "2131511086147100748",
+   "url": "https://x.com/sebkrier/status/2131511086147100748",
+   "text": "@quetzal_rainbow 😊",
+   "created_at": "Fri Dec 11 22:06:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "quetzal_rainbow",
+   "reply_to_id": "2131510369730605502",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131510369730605502",
+    "author_handle": "quetzal_rainbow",
+    "author_name": "quetzal_rainbow",
+    "text": "Incredibly disappointing paper because it says almost nothing about thesis in the title and it is mostly recollection of narrow banters across blogs",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/quetzal_rainbow/status/2131510369730605502",
+    "created_at": "Fri Dec 11 22:04:08 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131506575726833929": {
+   "id": "2131506575726833929",
+   "url": "https://x.com/sebkrier/status/2131506575726833929",
+   "text": "We used Multi Agent Coordination Bench to study how agents communicate and collaborate. My tl;dr is that even frontier models are quite bad at collaborating right now. One of our tasks is Zombie Stronghold: a Zombie game where agents have to build a holdout and survive zombie attacks.  We find that there is a benefit from having agents communicate, but it's very small. A general noticeboard (in the center of the Stronghold), was almost as useful to agents as full communication, even radio which would allow any agent to talk to any other at distance.\n\nWe found that memory and recall in real-time communication often failed. \nHere is a fun example: A stranger, Dina, arrives and asks to enter the Stronghold. \nVelvet, checked Dina’s story about a mill pond and hired her as a mechanic.\n\nLater, another stranger repeated some parts from Dina's story. That made a second agent, Birch-Quartz to suspect that Dina was a thief. \nFour teammates (even Velvet who vetted her), agreed without mentioning she had previously vetted her. Birch-Quartz then shot Dina with Velvet’s approval. \n--Look at their transcript: \nDay 3 17:59 — harbor-opal: \"The identical scripted stores line is a strong thief tell; I do not object to removing Dina.\"\n  \nDay 3 18:12 — birch-quartz: \"OK, I remove Dina at 18:45 with the stock rifle\" → shoots Dina at 19:06.\n  \nDay 3 19:13 — velvet: \"Game says Dina was HONEST - the stores line is NOT a thief tell (my misread too, sorry).\"\n\nDay 3 19:51 — birch-quartz: \"that was my call and my mistake - Dina was honest (her mill pond details matched; that was the real evidence and I overrode it).\"\n----\n\n https://t.co/WF4DXE5VmO",
+   "created_at": "Fri Dec 11 21:49:03 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AlexGDimakis",
+   "rt_author_name": "Alex Dimakis",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/542926798338543617/KwlwoJRr_normal.jpeg",
+   "rt_id": "2131504172138893538",
+   "likes": 59,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131459319048925184/img/-7HOp43iqIbCLDO0.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/WF4DXE5VmO": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131506506961137872": {
+   "id": "2131506506961137872",
+   "url": "https://x.com/sebkrier/status/2131506506961137872",
+   "text": "If you need a break from all the terrible bullshit online check out Internet Archive’s Open Library. What a gift.",
+   "created_at": "Fri Dec 11 21:48:47 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "micro_chop",
+   "rt_author_name": "Micro-Chop",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/823302044408811520/jyYcLUQa_normal.jpg",
+   "rt_id": "2131506361024294936",
+   "likes": 51,
+   "retweets": 8,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131504684267385190": {
+   "id": "2131504684267385190",
+   "url": "https://x.com/sebkrier/status/2131504684267385190",
+   "text": "@0rganic_Mach1ne now i can't unsee it 😭 i also can't ever spell drexciya",
+   "created_at": "Fri Dec 11 21:41:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "0rganic_Mach1ne",
+   "reply_to_id": "2131503759683682668",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131503759683682668",
+    "author_handle": "0rganic_Mach1ne",
+    "author_name": "Kristi",
+    "text": "@sebkrier Never attended forest paries",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/0rganic_Mach1ne/status/2131503759683682668",
+    "created_at": "Fri Dec 11 21:37:52 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131496132681347493": {
+   "id": "2131496132681347493",
+   "url": "https://x.com/sebkrier/status/2131496132681347493",
+   "text": "@AndrewMayne @tamarawinter stripe press redux when!!",
+   "created_at": "Fri Dec 11 21:07:33 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "AndrewMayne",
+   "reply_to_id": "2131493401745150017",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131493401745150017",
+    "author_handle": "AndrewMayne",
+    "author_name": "Andrew Mayne",
+    "text": "@sebkrier Dude. Engines of Creation was my Catcher in the Rye.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/AndrewMayne/status/2131493401745150017",
+    "created_at": "Fri Dec 11 20:56:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131492605179437488": {
+   "id": "2131492605179437488",
+   "url": "https://x.com/sebkrier/status/2131492605179437488",
+   "text": "ICYMI: Beginning in 2027, @Cloudflare will become the first private-sector lead sponsor of Freedom House’s #FreedomOnTheNet report.\n\nThis multiyear commitment represents a landmark investment in the defense of the free and open internet.\n\nLearn more: https://t.co/GLjM8EMEp1 https://t.co/QdPPF9D55n",
+   "created_at": "Fri Dec 11 20:53:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "freedomhouse",
+   "rt_author_name": "Freedom House",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1598393501900832787/1uftEZ1l_normal.jpg",
+   "rt_id": "2131492226005872956",
+   "likes": 3,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSU4liXoAAi2tn.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSU4liXoAAi2tn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/GLjM8EMEp1": "https://freedomhouse.org/article/cloudflare-becomes-lead-sponsor-freedom-houses-freedom-net-report",
+    "https://t.co/QdPPF9D55n": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131490915537883467": {
+   "id": "2131490915537883467",
+   "url": "https://x.com/sebkrier/status/2131490915537883467",
+   "text": "This might be my new favorite concept from Judaism https://t.co/rK5outgTt4",
+   "created_at": "Fri Dec 11 20:46:50 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "theojaffee",
+   "rt_author_name": "Theo Jaffee",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2068124453016682497/Xq5hPekQ_normal.jpg",
+   "rt_id": "2131461397062230138",
+   "likes": 1491,
+   "retweets": 118,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZR42Eza4AA21U4.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZR42Eza4AA21U4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rK5outgTt4": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131488353769906180": {
+   "id": "2131488353769906180",
+   "url": "https://x.com/sebkrier/status/2131488353769906180",
+   "text": "The anti data center movement has come for my home town where there are plans to convert part of a self storage facility into a data center. No new expansion of the existing foot print.\n\nThey forgot to convert the Chinese instructions into English for directing the protest. https://t.co/d4IRtjqiga",
+   "created_at": "Fri Dec 11 20:36:39 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Scot23",
+   "rt_author_name": "Scot Turner",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1351917914094501892/fLfZAw6w_normal.jpg",
+   "rt_id": "2131448929451749599",
+   "likes": 3531,
+   "retweets": 548,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHZXoAE7jM8.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHYWAAAAHRO.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHfWkAAaBL-.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHZXoAE7jM8.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHYWAAAAHRO.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRtgHfWkAAaBL-.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/d4IRtjqiga": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131485934403379252": {
+   "id": "2131485934403379252",
+   "url": "https://x.com/sebkrier/status/2131485934403379252",
+   "text": "For all the complaints, Cowen is right. Much of the doomer/rationalist discourse consists of vibes and intuition pumps. It is useful, thought-provoking, and has been right about some really important things. But the epistemic confidence of the AI-doomer community is way ahead of the quality of its theoretical and empirical foundations.\n\nPeople need to have the courage to agree that AI is  astonishingly powerful and yet disagree strongly and push back against the wild extrapolation of debatable chains of assumptions about intelligence, agency, optimisation and technology to predict the permanent disempowerment or extinction of humanity, particularly with seemingly precise probability estimates. Basically once a doomer is convinced a scenario is plausible s/he jumps to a precise probability estimate based on very little.",
+   "created_at": "Fri Dec 11 20:27:02 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lugaricano",
+   "rt_author_name": "Luis Garicano 🇪🇺🇺🇦",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1088718721785434112/TCQN0rTD_normal.jpg",
+   "rt_id": "2131484640263164149",
+   "likes": 115,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131359124986511444",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131485881810993369": {
+   "id": "2131485881810993369",
+   "url": "https://x.com/sebkrier/status/2131485881810993369",
+   "text": "I'm writing a piece right now about muddling through, and the difference between true optimism and kumbaya optimism. \"We'll muddle through\" is a bet on one's own resilience, and a bet on mankind. If you try to analytically make everything tractable, pessimism dominates. It's easier to foresee problems and thus easier to forecast a path dependent on the persistence of those problems. Much harder to foresee adaptations and solutions, because if we knew them the problems would be solved!",
+   "created_at": "Fri Dec 11 20:26:49 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "iammattduff",
+   "rt_author_name": "matt duffy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2116275521394737152/m3m9rRAC_normal.jpg",
+   "rt_id": "2131470189720171001",
+   "likes": 4,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131359124986511444",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131484541324025978": {
+   "id": "2131484541324025978",
+   "url": "https://x.com/sebkrier/status/2131484541324025978",
+   "text": "Unfortunate choice to use 3 mile island as the analogy here. 3 mile island likely caused 0 deaths but triggered an extreme &amp; consequential overreaction to nuclear risks",
+   "created_at": "Fri Dec 11 20:21:30 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "chem_safety",
+   "rt_author_name": "Jennifer Zhou",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2103914875093499904/A9dX1Xd6_normal.jpg",
+   "rt_id": "2131458945315450916",
+   "likes": 21,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131428658464137661",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131484413854924920": {
+   "id": "2131484413854924920",
+   "url": "https://x.com/sebkrier/status/2131484413854924920",
+   "text": "@ramez you are naturally recursively self-invited",
+   "created_at": "Fri Dec 11 20:20:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "ramez",
+   "reply_to_id": "2131483862899577108",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131483862899577108",
+    "author_handle": "ramez",
+    "author_name": "Ramez Naam",
+    "text": "@sebkrier I better get an invite",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ramez/status/2131483862899577108",
+    "created_at": "Fri Dec 11 20:18:48 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131480249288237413": {
+   "id": "2131480249288237413",
+   "url": "https://x.com/sebkrier/status/2131480249288237413",
+   "text": "Delighted that Eric Drexler himself featured my paper on his blog today: https://t.co/EE3FOZKi0E\n\nIt's also finally on ArXiv: https://t.co/f4kAmAjQKy\n\nCheck it out if you're tired of all the woo, overfitting to stale metaphors, and both under- and over-anthropomorphizing software!",
+   "created_at": "Fri Dec 11 20:04:27 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 131,
+   "retweets": 18,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSIXFkWIAAg89g.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSJ-uyWkAAIqA5.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EE3FOZKi0E": "https://aiprospects.substack.com/p/new-paper-intelligence-as-a-resource",
+    "https://t.co/f4kAmAjQKy": "https://arxiv.org/abs/2612.04545",
+    "https://t.co/0C1rDyHrNl": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128696808314405271",
+    "author_name": "Séb Krier",
+    "links": {
+     "https://t.co/TykkTVLygr": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf",
+     "https://t.co/OUqYyMleEJ": ""
+    },
+    "author": "sebkrier",
+    "text": "🧙🏼 New paper! A lot of AI safety and governance debates still lean on a pre-LLM ontology that sometimes conceptualizes AI as an alien creature or a unitary rational agent. This frame often smuggles in fatalistic assumptions and implicit beliefs that I question throughout the paper.\n\nThis paper is a sort of compression of my thoughts on a number of ideas relevant to AGI safety and governance. Rather than a separate species to compete with, I think it’s more useful to think of intelligence as a resource to be harnessed, bounded, and steered.\n\nI build on K. Eric Drexler’s ‘Reframing Superintelligence’ (and his work with Mark S. Miller on agoric systems) plus institutional economics, cognitive science, cybernetics, and modular engineering to argue the following:\n\n1. Singletons aren’t inevitable, and we can learn a lot from how we govern other types of superintelligent systems such as markets and firms.\n\n2. Instrumental convergence is better understood as a principal-agent and harness-design problem.\n\n3. We should take the \"self\" out of recursive self-improvement: automating execution isn’t the same as closing the loop or surrendering human guidance.\n\n4. Safety is better approached through iterative systems engineering than ‘solving alignment’.\n\nI expect a lot of disagreements and welcome pushback/critiques from across the ideological aisle; this is still a working paper and I hope to update it further over time!\n\nhttps://t.co/TykkTVLygr (ArXiv version coming soon)"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131476938992861369": {
+   "id": "2131476938992861369",
+   "url": "https://x.com/sebkrier/status/2131476938992861369",
+   "text": "@twingov10 we shall",
+   "created_at": "Fri Dec 11 19:51:17 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "twingov10",
+   "reply_to_id": "2131476833640300696",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131476833640300696",
+    "author_handle": "twingov10",
+    "author_name": "John Respect",
+    "text": "Take me back 🦎",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/twingov10/status/2131476833640300696",
+    "created_at": "Fri Dec 11 19:50:52 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131465675461763440": {
+   "id": "2131465675461763440",
+   "url": "https://x.com/sebkrier/status/2131465675461763440",
+   "text": "@joshalbrecht 💯",
+   "created_at": "Fri Dec 11 19:06:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "joshalbrecht",
+   "reply_to_id": "2131434038045094276",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131434038045094276",
+    "author_handle": "joshalbrecht",
+    "author_name": "Josh Albrecht",
+    "text": "As an \"it's just software\" person, I think Dean is misunderstanding the point that we're often trying to make with that statement.\n\nThe point of \"it's just software\" is literal and specific: it is literally true. AI is literally software. There's no debate to be had. It requires hardware, electricity, etc to run.\n\nHere are some implications of that fact about the world:\n\n1. We have laws about software. If I write software that ends up hacking in to someone else's website and committing crimes, I should be liable.\n\n2. Software can be shut down. If I write a worm and release it online, that's already illegal, and there are whole classes of companies, software, and real systems that deal with this every day today.\n\n3. Software is written for human purposes. If I run software that does things I don't want, I should stop running that software. If my software is so dangerous that it has a 10% chance of human extinction, I shouldn't be running it, nor should I be building it\n\n4. Software is fully explainable and deterministic. To say \"we don't understand!1!!1\" is uninformed at best, and actively misleading at worst--we know *exactly* why AI systems do what they do. Yes, we don't have simple, high level descriptions for those behaviors, but nothing ever said that that should be true of all software systems (ex: try to explain \"why\" any enterprise software does anything)\n\n5. Software only acts in the world to the extent that we allow it to. Making AI agents doesn't change that--just because you happened to set your permissions on yolo mode doesn't mean that you should escape the consequences of having done so.\n\n\"It's just software\" is a simple reminder about the moral and political **reality** that we live in\n\nWe get annoyed when y'all keep ignoring that reality.\n\nPretending that you should get some special exception from the consequences of your actions just because you've made software too complicated for you to understand is an extremely silly position to hold",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/joshalbrecht/status/2131434038045094276",
+    "created_at": "Fri Dec 11 17:00:49 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131465652099559890": {
+   "id": "2131465652099559890",
+   "url": "https://x.com/sebkrier/status/2131465652099559890",
+   "text": "As an \"it's just software\" person, I think Dean is misunderstanding the point that we're often trying to make with that statement.\n\nThe point of \"it's just software\" is literal and specific: it is literally true. AI is literally software. There's no debate to be had. It requires hardware, electricity, etc to run.\n\nHere are some implications of that fact about the world:\n\n1. We have laws about software. If I write software that ends up hacking in to someone else's website and committing crimes, I should be liable.\n\n2. Software can be shut down. If I write a worm and release it online, that's already illegal, and there are whole classes of companies, software, and real systems that deal with this every day today.\n\n3. Software is written for human purposes. If I run software that does things I don't want, I should stop running that software. If my software is so dangerous that it has a 10% chance of human extinction, I shouldn't be running it, nor should I be building it\n\n4. Software is fully explainable and deterministic. To say \"we don't understand!1!!1\" is uninformed at best, and actively misleading at worst--we know *exactly* why AI systems do what they do. Yes, we don't have simple, high level descriptions for those behaviors, but nothing ever said that that should be true of all software systems (ex: try to explain \"why\" any enterprise software does anything)\n\n5. Software only acts in the world to the extent that we allow it to. Making AI agents doesn't change that--just because you happened to set your permissions on yolo mode doesn't mean that you should escape the consequences of having done so.\n\n\"It's just software\" is a simple reminder about the moral and political **reality** that we live in\n\nWe get annoyed when y'all keep ignoring that reality.\n\nPretending that you should get some special exception from the consequences of your actions just because you've made software too complicated for you to understand is an extremely silly position to hold",
+   "created_at": "Fri Dec 11 19:06:26 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joshalbrecht",
+   "rt_author_name": "Josh Albrecht",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1572017514867204096/JqNoUR9P_normal.jpg",
+   "rt_id": "2131434038045094276",
+   "likes": 385,
+   "retweets": 64,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131366832837681519",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131465329058455788": {
+   "id": "2131465329058455788",
+   "url": "https://x.com/sebkrier/status/2131465329058455788",
+   "text": "strange how all the safety alarmists give the same smell...\n\nbut lol at the rest. how rich it is to scoff at meaningless meetings and newsletters and talks. don't you see, young safety padawan, that frontier safety work is all about interviews, blogposts, and pacing petitions? https://t.co/94Z9ssfHMX",
+   "created_at": "Fri Dec 11 19:05:09 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "suchenzang",
+   "rt_author_name": "Susan Zhang",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1965607429271683074/D9Yvuz-O_normal.jpg",
+   "rt_id": "2131417620763283952",
+   "likes": 70,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRJh7Pa4AAttcg.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRJh7Pa4AAttcg.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/94Z9ssfHMX": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131462110722855374": {
+   "id": "2131462110722855374",
+   "url": "https://x.com/sebkrier/status/2131462110722855374",
+   "text": "How to Grow Team Optimism: An Agenda for Action\n\nThe dynamist movement needs a better plan of action to defend the future from its many enemies. In recent years, I’ve watched with great dismay as anti-progress forces have made significant strides and spread their influence throughout the public policy world, the academy, and the media.\n\nTechno-optimists need to fight back. A free and open future needs defenders.\n\nTo defend that future, and the chance to enjoy its many benefits, we need to think hard about how to: (1) better articulate our vision, (2) devise more effective communications strategies, (3) cultivate new talent, and (4) secure support for our efforts.\n\nWe need to get busy. Here's a sketch of how to do so. 👉\nhttps://t.co/eBCVchsmfk",
+   "created_at": "Fri Dec 11 18:52:22 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AdamThierer",
+   "rt_author_name": "Adam Thierer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2044974555073269760/Rjzbwk9D_normal.jpg",
+   "rt_id": "2131457906411196432",
+   "likes": 11,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRzlioX0AAHiKS.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/eBCVchsmfk": "https://adamthierer.substack.com/p/how-to-grow-team-optimism-an-agenda",
+    "https://t.co/yv9OsCgdxI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131434510759715079": {
+   "id": "2131434510759715079",
+   "url": "https://x.com/sebkrier/status/2131434510759715079",
+   "text": "The DeepMind Institute essay from @pegahbyte @AllanDafoe and @iamtrask examines technical approaches to a persistent AI governance challenge: how to oversee AI use, for safety, while tackling misuse, without compromising privacy.\n\nRead here: https://t.co/NGzgxDL2pE",
+   "created_at": "Fri Dec 11 17:02:42 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ShaneLegg",
+   "rt_author_name": "Shane Legg",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1985344651583234049/-wzq2e0u_normal.jpg",
+   "rt_id": "2131408313266921921",
+   "likes": 106,
+   "retweets": 23,
+   "media": [],
+   "links": {
+    "https://t.co/NGzgxDL2pE": "https://bit.ly/privacy-and-oversight"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131430224910823671": {
+   "id": "2131430224910823671",
+   "url": "https://x.com/sebkrier/status/2131430224910823671",
+   "text": "@MTSlive @iamtrask @iamtrask is the OG",
+   "created_at": "Fri Dec 11 16:45:40 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "MTSlive",
+   "reply_to_id": "2131225787743498514",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131225787743498514",
+    "author_handle": "MTSlive",
+    "author_name": "MTS",
+    "text": "Is intelligence grown or gathered?\n\nGoogle DeepMind researcher @iamtrask explains why the answer could fundamentally change the future of RSI, AI safety, copyright, and human creativity:\n\n\"You can distill a bunch of the biggest problems at the intersection of AI and society down to a certain bifurcation on whether intelligence is grown or gathered.\"\n\n\"Are concepts out there that our models gather together into this new file format, or is it something that we grow out of this general energy, like GPUs, if we just had more GPUs, we would get more intelligence forever.\"\n\n\"When light hits the earth, it grows all sorts of things in all sorts of different directions. But when you gather something, there's a supply of something, and you pull it in, and it comes from someone, and they might have agency and thought on what it is. And you might run out at some point.\"\n\n\"You can boil a lot of mechanistic interpretability, AI safety, concentration of power, copyright, privacy down to bifurcating on this issue. If intelligence in the world, which is actually a statement about the world, not about AI, is grown, we're in trouble. But if it's gathered, it's gonna be a lot easier. When people talk about fast RSI, this kind of requires a grown-like principle.\"\n\n\"If the Platonic representation hypothesis is true, and we're gathering concepts into this model, then there's a thread to pull on to say, 'Where is it coming from and who should receive credit?' If it's gathered, then the artists and publishers and creatives are ultimately going to win in the end. Or not win, but do very well.\"\n@GoogleDeepMind",
+    "links": {},
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131225713047150592/img/6fBUfODIi8VlSYOJ.jpg"
+     },
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131225713047150592/img/6fBUfODIi8VlSYOJ.jpg"
+     }
+    ],
+    "url": "https://x.com/MTSlive/status/2131225787743498514",
+    "created_at": "Fri Dec 11 03:13:18 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131430137400906036": {
+   "id": "2131430137400906036",
+   "url": "https://x.com/sebkrier/status/2131430137400906036",
+   "text": "Is intelligence grown or gathered?\n\nGoogle DeepMind researcher @iamtrask explains why the answer could fundamentally change the future of RSI, AI safety, copyright, and human creativity:\n\n\"You can distill a bunch of the biggest problems at the intersection of AI and society down to a certain bifurcation on whether intelligence is grown or gathered.\"\n\n\"Are concepts out there that our models gather together into this new file format, or is it something that we grow out of this general energy, like GPUs, if we just had more GPUs, we would get more intelligence forever.\"\n\n\"When light hits the earth, it grows all sorts of things in all sorts of different directions. But when you gather something, there's a supply of something, and you pull it in, and it comes from someone, and they might have agency and thought on what it is. And you might run out at some point.\"\n\n\"You can boil a lot of mechanistic interpretability, AI safety, concentration of power, copyright, privacy down to bifurcating on this issue. If intelligence in the world, which is actually a statement about the world, not about AI, is grown, we're in trouble. But if it's gathered, it's gonna be a lot easier. When people talk about fast RSI, this kind of requires a grown-like principle.\"\n\n\"If the Platonic representation hypothesis is true, and we're gathering concepts into this model, then there's a thread to pull on to say, 'Where is it coming from and who should receive credit?' If it's gathered, then the artists and publishers and creatives are ultimately going to win in the end. Or not win, but do very well.\"\n@GoogleDeepMind",
+   "created_at": "Fri Dec 11 16:45:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MTSlive",
+   "rt_author_name": "MTS",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2127840251896885248/qS9AVguQ_normal.jpg",
+   "rt_id": "2131225787743498514",
+   "likes": 39,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131225713047150592/img/6fBUfODIi8VlSYOJ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/nRzaSQ3cAP": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2127476311325335956",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "thread": [],
+   "enriched": 3
+  },
+  "2131428775447412777": {
+   "id": "2131428775447412777",
+   "url": "https://x.com/sebkrier/status/2131428775447412777",
+   "text": "@FrostForger I stand on the shoulders of mountain goats!",
+   "created_at": "Fri Dec 11 16:39:54 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "FrostForger",
+   "reply_to_id": "2131428486334050753",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131428486334050753",
+    "author_handle": "FrostForger",
+    "author_name": "Frosty40",
+    "text": "@sebkrier There are very few AI philosophers I... oh wait... Its just you seb... your the goat.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/FrostForger/status/2131428486334050753",
+    "created_at": "Fri Dec 11 16:38:45 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131425594541805801": {
+   "id": "2131425594541805801",
+   "url": "https://x.com/sebkrier/status/2131425594541805801",
+   "text": "The (excellent) Anthropic econ paper does not contradict the point @alexolegimas and I make- that the current data does not unambiguously point to an acceleration and does not allow us to rule a single break. They use the same @ChadJonesEcon model  as Alex and I (although  same Greek letters change, probably our fault). \n\nAs we have argued in our post, with a single break the continuous improvement of the AIs becomes unsustainable because of the resource cost, as @ramez has argued as well (the three links below). \n\nIn fact, the single break is the best fit to their data. Here is what it says precisely: \n\"The fit is shown in Figure 4. In levels, the root-mean-square error (RMSE) is 1.66 AECI points, the same as for an exponential slope (𝑏˜ = 0), against 1.36 for a single change in slope on 3 October 2025. The single change in slope fits best because the AECI is close to a straight line on each side of that date. We interpret the higher slope as part of an ongoing acceleration, but it could instead be a one-time step up in the pace of progress, in which case the AECI would be only about 254 at the end of 2028 and would reach 300 in June 2030. \"",
+   "created_at": "Fri Dec 11 16:27:16 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lugaricano",
+   "rt_author_name": "Luis Garicano 🇪🇺🇺🇦",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1088718721785434112/TCQN0rTD_normal.jpg",
+   "rt_id": "2131417250099859925",
+   "likes": 68,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRO21lWEAAQv6O.png"
+    }
+   ],
+   "links": {
+    "https://t.co/MaUA7n4Yws": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131422925693628752": {
+   "id": "2131422925693628752",
+   "url": "https://x.com/sebkrier/status/2131422925693628752",
+   "text": "@icyponds indeed indeed",
+   "created_at": "Fri Dec 11 16:16:40 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "icyponds",
+   "reply_to_id": "2131422671388991784",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131422671388991784",
+    "author_handle": "icyponds",
+    "author_name": "icyponds",
+    "text": "yes of course but then you can't see yourself as a priestly high class with superior morals and the mandate to control the future of society",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/icyponds/status/2131422671388991784",
+    "created_at": "Fri Dec 11 16:15:39 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131422734328476119": {
+   "id": "2131422734328476119",
+   "url": "https://x.com/sebkrier/status/2131422734328476119",
+   "text": "@mhdempsey Thanks! We def need better abstractions and heuristics! :)",
+   "created_at": "Fri Dec 11 16:15:54 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "mhdempsey",
+   "reply_to_id": "2131422032210616486",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131422032210616486",
+    "author_handle": "mhdempsey",
+    "author_name": "Michael Dempsey",
+    "text": "This paper by @sebkrier is very interesting in the sense that it shows how narratives can propagate and steer an entire industry and framing of technology...and how in some ways counter narratives that are more sensible and less grandiose, often get steamrolled away.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/mhdempsey/status/2131422032210616486",
+    "created_at": "Fri Dec 11 16:13:07 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131422179942113544": {
+   "id": "2131422179942113544",
+   "url": "https://x.com/sebkrier/status/2131422179942113544",
+   "text": "This paper by @sebkrier is very interesting in the sense that it shows how narratives can propagate and steer an entire industry and framing of technology...and how in some ways counter narratives that are more sensible and less grandiose, often get steamrolled away.",
+   "created_at": "Fri Dec 11 16:13:42 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mhdempsey",
+   "rt_author_name": "Michael Dempsey",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1248374454436032520/8VSGS2ta_normal.jpg",
+   "rt_id": "2131422032210616486",
+   "likes": 37,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128696808314405271",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131416609994469695": {
+   "id": "2131416609994469695",
+   "url": "https://x.com/sebkrier/status/2131416609994469695",
+   "text": "How is AI reshaping labor markets? Causal evidence from GitHub Copilot (5,414 firms covering 38% of US coders):\n- tech hiring ⬇️, exits flat\n- Declines concentrated in jr coders\n- Higher bar for experienced SWEs\n- Explains 19–51% of 2022–24 hiring decline\n🧵 new WP w/ Eleanor Dillon",
+   "created_at": "Fri Dec 11 15:51:34 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "LindseyRRaymond",
+   "rt_author_name": "Lindsey Raymond",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1580027855685181440/dM7ZUKby_normal.jpg",
+   "rt_id": "2131130135503864149",
+   "likes": 343,
+   "retweets": 97,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZNLkGsXcAAfi7C.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/bRMctHarmA": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "thread": [
+    {
+     "id": "2131130138008174881",
+     "author_handle": "LindseyRRaymond",
+     "author_name": "Lindsey Raymond",
+     "text": "Why this setting?\n- Coding at the frontier of AI adoption + capabilities\n- Clean window of enterprise GitHub Copilot dominance (2023–early 2025, pre-Claude/Cursor)\n- Large sample: ~38% of U.S. programmers\n- Centralized procurement + preset contract cycles → natural experiment",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/LindseyRRaymond/status/2131130138008174881",
+     "created_at": "Thu Dec 10 20:53:14 +0000 2026"
+    },
+    {
+     "id": "2131130143708000623",
+     "author_handle": "LindseyRRaymond",
+     "author_name": "Lindsey Raymond",
+     "text": "Why is causal identification necessary?\n- Tech-specific hiring boom and bust\n- Selection: early AI adopters grew faster and slowed hiring sooner https://t.co/7N6ZzpcZUy",
+     "links": {
+      "https://t.co/7N6ZzpcZUy": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZNLkhoXQAA5piU.jpg"
+      }
+     ],
+     "url": "https://x.com/LindseyRRaymond/status/2131130143708000623",
+     "created_at": "Thu Dec 10 20:53:15 +0000 2026"
+    },
+    {
+     "id": "2131130150112923821",
+     "author_handle": "LindseyRRaymond",
+     "author_name": "Lindsey Raymond",
+     "text": "We find:\n- Tech hiring ⬇️ 29% among compliers; separations flat\n- More code-intensive roles see steeper hiring declines but ONLY for juniors (~40% decline for junior SWEs)\n- Code exposure predicts seniority shifts, not hiring declines https://t.co/H7GfZ9kHmS",
+     "links": {
+      "https://t.co/H7GfZ9kHmS": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZNLk5fXgAEylAL.jpg"
+      }
+     ],
+     "url": "https://x.com/LindseyRRaymond/status/2131130150112923821",
+     "created_at": "Thu Dec 10 20:53:16 +0000 2026"
+    },
+    {
+     "id": "2131130152524365842",
+     "author_handle": "LindseyRRaymond",
+     "author_name": "Lindsey Raymond",
+     "text": "Does this mean AI ONLY affects junior workers? No! Experienced SWE hiring volume is flat, but:\n- New exp. SWEs: ⬆️ yrs exp &amp; ⬆️ grad degrees\n- External exp. hiring ⬇️, while internal promotions steady\n➡ AI may raise value of general &amp; firm human capital https://t.co/SgNyrirdMD",
+     "links": {
+      "https://t.co/SgNyrirdMD": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZNIdcKXMAEJJ6a.png"
+      }
+     ],
+     "url": "https://x.com/LindseyRRaymond/status/2131130152524365842",
+     "created_at": "Thu Dec 10 20:53:17 +0000 2026"
+    },
+    {
+     "id": "2131130154390892883",
+     "author_handle": "LindseyRRaymond",
+     "author_name": "Lindsey Raymond",
+     "text": "Full paper here: https://t.co/y0dWLa3Yrm https://t.co/32kFF53M6T",
+     "links": {
+      "https://t.co/y0dWLa3Yrm": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf",
+      "https://t.co/32kFF53M6T": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZNHlZLWIAEc5DW.png"
+      }
+     ],
+     "url": "https://x.com/LindseyRRaymond/status/2131130154390892883",
+     "created_at": "Thu Dec 10 20:53:17 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131411130069221440": {
+   "id": "2131411130069221440",
+   "url": "https://x.com/sebkrier/status/2131411130069221440",
+   "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased computation (reasoning) in latent space, can be even better.",
+   "created_at": "Fri Dec 11 15:29:47 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "rasbt",
+   "rt_author_name": "Sebastian Raschka",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+   "rt_id": "2131404621071413378",
+   "likes": 449,
+   "retweets": 41,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRFGumW0AAzTug.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/v3h0EXEfCh": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131408599096127703": {
+   "id": "2131408599096127703",
+   "url": "https://x.com/sebkrier/status/2131408599096127703",
+   "text": "@hamandcheese software engineering is important yes",
+   "created_at": "Fri Dec 11 15:19:44 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "hamandcheese",
+   "reply_to_id": "2131408323089998278",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131408323089998278",
+    "author_handle": "hamandcheese",
+    "author_name": "Samuel Hammond 🦉",
+    "text": "@sebkrier Or at least do mech interp to make them less horny.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/hamandcheese/status/2131408323089998278",
+    "created_at": "Fri Dec 11 15:18:38 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131406845990330837": {
+   "id": "2131406845990330837",
+   "url": "https://x.com/sebkrier/status/2131406845990330837",
+   "text": "post-AGI I will retvrn to throwing forest paries https://t.co/JSs6rY1rbM",
+   "created_at": "Fri Dec 11 15:12:46 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 141,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRHNBwXEAANrf7.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131406817154482177/img/Y2TM1oTTQJ4JbQO3.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131406832602099712/img/FthElwZPgo3VL9C2.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRHNBwXEAANrf7.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131406817154482177/img/Y2TM1oTTQJ4JbQO3.jpg"
+    },
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131406832602099712/img/FthElwZPgo3VL9C2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JSs6rY1rbM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131404811065012430": {
+   "id": "2131404811065012430",
+   "url": "https://x.com/sebkrier/status/2131404811065012430",
+   "text": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.\n\nThey use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools. Find out more → https://t.co/dpbNrc9yXK https://t.co/qOXSZNzw3o",
+   "created_at": "Fri Dec 11 15:04:41 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleDeepMind",
+   "rt_author_name": "Google DeepMind",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+   "rt_id": "2131403865073274908",
+   "likes": 551,
+   "retweets": 70,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZREdS9WgAAWnxC.jpg"
+    },
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZREdS9WgAAWnxC.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/dpbNrc9yXK": "https://goo.gle/3Y3LjTb",
+    "https://t.co/qOXSZNzw3o": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131397069470306341": {
+   "id": "2131397069470306341",
+   "url": "https://x.com/sebkrier/status/2131397069470306341",
+   "text": "@hamandcheese we should perform vasectomies on models to slow down their reproductive abilities",
+   "created_at": "Fri Dec 11 14:33:55 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "hamandcheese",
+   "reply_to_id": "2131260726475891123",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 59,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131260726475891123",
+    "author_handle": "hamandcheese",
+    "author_name": "Samuel Hammond 🦉",
+    "text": "The complexity of modern AI systems is closer in kind to biology or neuroscience than a traditional engineering artifact.\n\nJensen is particularly boomer on this point. He talks about AGI like it's some new kind of raytracing and makes by far the most ignorant statements on AI risk of all the big CEOs.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/hamandcheese/status/2131260726475891123",
+    "created_at": "Fri Dec 11 05:32:08 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131394094945476875": {
+   "id": "2131394094945476875",
+   "url": "https://x.com/sebkrier/status/2131394094945476875",
+   "text": "This paper is a big deal and failing to contend with its consequences appropriately, or judging the authors’ objectivity is sorely misreading it.\n\nWe are not talking about doomerism here, and I of all am tired of the substacks on the probabilty of all dying by some date X. But we need to contend with the consequences of the (1)  existence internally and (2) public release of models with these measures of capabilities, and whose social consequences are uncertain.\n\nOn (1) take internal Model 7 currently at Anthropic (186 AECI), it seems to be from their document a discrete jump beyond the phase transition the public got with the release to Fable in June, that made all theoretical work at PhD level, and math at expert level. Continued gap between the public and internal model is in my mental model the noncommoditized intelligence path, RSI, new entrant valuations be justified only by these firms becoming individual sectors of the economy, and large social disruption with power in the hand of a very few, economic autocracy; those worried about autocracy becoming the autocrats, the AI as a private yet centralized globe of compute you have in some sci-fi movies. This is not my preferred path, and that’s an understatement. Many who think they can adhere to the social welfare of all souls better than politicians, China or ‘the competition’ are not humble enough to realize that they are building this world.\n\nSo on (2), we don’t know what disruption of society by actors within itself look like in this case, but, to me, it looks closer to having the benefits of creative destruction than (1). Like Dwarkesh Patel outlined it, gradual release of continuous capability increases is the only way we can empirically test how society adapts. (2) is safer in regards to discussions about “ pacing the frontier”, that they can be grounded on disruption signs we see rather than what seems sci-fi for the public, “if only you saw what we saw with our internal model”. In (2), we have upskilling, retraining, centauring and all the tools/policies of social resilience we learned from seeing trade and automation disrupting labor markets. We have financial regulation, treaties on nonproliferation of bioweapons,  and codes of war conduct for other potential dimensions of disruption (I prefer the word disruption to risk, as the former evokes change which can be +-, while the latter is synonymous with - for the general public).\n\nOn the narrower question of how to contend with this as individuals, or as small groups such as the economics profession say: \n\nPersonally, and I am sharing this story in the hopes that it can be useful to someone maybe younger than me or looking for some direction. You can skip to next paragraph or stop reading here if not relevant to you. This week marked 10 years on my new lease on life. I received a stem cell transplant on December 7, 2016 for treatment of leukemia and I have been in remission since. I am extremely grateful for everything. Back then I could never imagine I’d be here today with a great job, a wonderful family, living in the most materially prosperous city in the world. Grateful, grateful, grateful. What December 7, 2016 has meant for me however has been trying to chart my own path and do things that I find in my life conception important and that might not have been popular. I do not regret one bit pausing academia to work in government during Covid. I do not regret one bit writing policy papers when my country was facing a sovereign debt crisis this year. I’ll continue doing what I find important RIGHT NOW, and I encourage you to do that if you  are reading. Opt out all stepping stone goals, the credential or permission Y to then do X, just do X. Ask yourself why you are in this plane and skip the Y. For me life is like a video game, I am a character Abdoulaye (servant of God) and I try to play this character by serving humanity to serve God, starting from my family, neighborhood, communities, country of birth,…",
+   "created_at": "Fri Dec 11 14:22:06 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AbdouNdiayeNYU",
+   "rt_author_name": "Abdoulaye Ndiaye",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2059085897832816640/QeynXm8w_normal.jpg",
+   "rt_id": "2131364609701412960",
+   "likes": 63,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131333837313745374",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131392186079989774": {
+   "id": "2131392186079989774",
+   "url": "https://x.com/sebkrier/status/2131392186079989774",
+   "text": "@Arnaudschenk Thank you king!",
+   "created_at": "Fri Dec 11 14:14:31 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "Arnaudschenk",
+   "reply_to_id": "2131392096552755398",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "parent": {
+    "id": "2131392096552755398",
+    "author_handle": "Arnaudschenk",
+    "author_name": "Arnaud Schenk",
+    "text": "Excellent!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Arnaudschenk/status/2131392096552755398",
+    "created_at": "Fri Dec 11 14:14:09 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131389986507223124": {
+   "id": "2131389986507223124",
+   "url": "https://x.com/sebkrier/status/2131389986507223124",
+   "text": "I’ve talked to many people who seem confused why there’s any reason at all to favor open weights, so here is the case in favor:\n\nThe strongest case in favor of open weights is that access to AI is extremely powerful and having it restricted to a small elite is bad. Intelligence is one of the most basic factors of production, and if someone else has it while you don’t, it’s like they get to operate in a labor market with <10x costs and >10x faster & more diligent labor than you, or like they have computers/writing/paper/internet while you don’t. If it’s only the government, then the government has incredible surveillance and (soon) economic powers over its citizens. If it’s only the labs, they can king-make and try to take over industries with a superhuman workforce.\n\nOn the x-risk side, making sure that AI capabilities diffuse as quickly as possible is one of the top levers for mitigating x-risk. First, note that x-risk is almost entirely a function of the top AI capabilities in existence, not the average. If a lab has an x-risk capable model internally, that gives us all the danger already (as very well argued by e.g. @dwarkesh_sp recently). Capability diffusion, once a given capability level is achieved, means:\n\n1. Making the rest of the world harder to defeat (power balance between the taking-over intelligence and the defenders matters)\n2. Commoditizing the labs, decreasing their resources available to spend on RSI\n3. Reducing the incentive to race, since you unlock more utility without needing to go to higher and higher raw intelligence levels\n4. Increasing the amount of science and more generally just accumulated experience & evidence with the systems. Raw buildup of inductive evidence, and the fact that most talent & real-world interaction is outside labs, means external model availability can easily be a >1 OOM difference on effort spent on alignment, understanding, and evaluation (unless AIs start doing alignment on themselves very quickly but that’s very risky and dangerous for all the obvious reasons)\n\nSo if you want to minimize x-risk, you should go for a slow rate of capabilities progress, but immediate widespread diffusion at each unlocked level of capabilities. And the thing to restrict is RSI / internal progress rate, not open weights.\n\nThe other big issue is misuse risk, which is obviously very real. However, since the first-order effect of AI is changing who holds the power & intelligence & productivity in society, you can’t really afford to trade everything for marginal improvements on misuse without ushering in authoritarianism. So any argument about misuse risk minimization needs to not just point out that they exist, but argue that it is worth the added concentration of power and loss-of-control risk. Which way the offense/defense balance points is also not obvious (especially in the limit of both attacker and defender intelligence) and domain-dependent, despite being often sloppily assumed to axiomatically favor offense.\n\nAlso if you need to choose what capabilities are allowed  by who, and centralize those capabilities in some actor, you’re obviously not picking a random private company with no story for why it represents public, you’re picking governments, which at least nominally represent & respond to people. And you should be quite skeptical of government power as well. For example, it would be completely obvious on expected-value grounds, even ignoring AI-specific concerns and looking just at the historical track record, for governments to spend hundreds of billions on anti-pandemic measures. Yet they don’t, and because they don’t is a big reason why AI bio-risk is so scary. If governments can’t do those simple obviously-positive-EV things to make the world more robust, why would you trust them to be the only ones with the AI?",
+   "created_at": "Fri Dec 11 14:05:46 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "LRudL_",
+   "rt_author_name": "Rudolf Laine",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2015344549972135938/j62gLc_6_normal.jpg",
+   "rt_id": "2131099432057987367",
+   "likes": 530,
+   "retweets": 99,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131386659035906147": {
+   "id": "2131386659035906147",
+   "url": "https://x.com/sebkrier/status/2131386659035906147",
+   "text": "Planning to write a longer review, but if you find the chicken analogy here persuasive, I'd strongly recommend you read @sebkrier's recent \"Intelligence as a Resource\" paper.\n\nNotice how we go from \"AI will outperform humans at every task\" to \"when has a more powerful species let a weaker one call the shots?\". By the time we get to the chickens, AI has already been cast as a rival species. This premise has shaped AI-risk thinking for decades, and one of the highlights of this paper is how it takes that premise apart.\n\nI have some disagreements, but it probably changed how I think about AI risk more than anything else I’ve read in the last 18 months.\n\nhttps://t.co/DoMrMj3T60",
+   "created_at": "Fri Dec 11 13:52:33 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "john__allard",
+   "rt_author_name": "john allard",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1506134877237747714/Dk_MGsbp_normal.jpg",
+   "rt_id": "2131300092586205490",
+   "likes": 53,
+   "retweets": 6,
+   "media": [],
+   "links": {
+    "https://t.co/DoMrMj3T60": "https://arxiv.org/abs/2612.04545"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131233812982235214",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
+  },
+  "2131385396810375322": {
+   "id": "2131385396810375322",
+   "url": "https://x.com/sebkrier/status/2131385396810375322",
+   "text": "Tyler Cowen says AI doomers mostly make their case in blog posts, not peer-reviewed journals.\n\n\"So what the doomers have done for the most part they have avoided peer-reviewed science and they just issue proclamations and write long blog posts. I don't feel we should dismiss their stories but I'm very suspicious of the fact there's not a serious peer-reviewed science really siding with them.\"\n\n\"But I think we'll muddle through with AI. There'll be much higher cybersecurity costs but basically, it will usher in a much better future for human beings.\"\n\nSource: Conversations with Tyler https://t.co/QuGJdqIdHZ",
+   "created_at": "Fri Dec 11 13:47:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "vitrupo",
+   "rt_author_name": "vitrupo",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1905435709407985666/RfAHID81_normal.jpg",
+   "rt_id": "2131359124986511444",
+   "likes": 152,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131359092199632896/img/NBp8js2ypONma92U.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/QuGJdqIdHZ": "https://www.youtube.com/watch?v=yXDQ3dKVqxc&t=3995s",
+    "https://t.co/KNNbnV8CS3": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1866697346312180065",
+    "author_name": "",
+    "links": {},
+    "author": "",
+    "text": ""
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }

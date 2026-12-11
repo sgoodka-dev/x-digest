@@ -8684,6 +8684,52 @@
    "quoted": null,
    "fetched_at": "2026-12-11T04:24:27.176884+00:00",
    "enriched": 3
+  },
+  "2131526490307330116": {
+   "id": "2131526490307330116",
+   "url": "https://x.com/dwarkesh_sp/status/2131526490307330116",
+   "text": "A new champion\n\n(probably - 6.3 is within other Astra models' confidence interval)\n\nAstra models in general continue to dominate Blood on the Clocktower bench https://t.co/HxZSXVfC6k",
+   "created_at": "Fri Dec 11 23:08:11 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 112,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSzbB3bAAAvHq2.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSzbB3bAAAvHq2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HxZSXVfC6k": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2118449808402681911",
+    "author_name": "Dwarkesh Patel",
+    "links": {
+     "https://t.co/IF4d0EMSD8": "http://clocktowerbench.com",
+     "https://t.co/35ym1NcVDL": ""
+    },
+    "author": "dwarkesh_sp",
+    "text": "I spent 20,000 dollars in API credits having different AI models play each other at Blood on the Clocktower (a Mafia or Werewolf type social deception game).\n\nThe results were fascinating. Models have gotten much better over the course of this year at creative on-the-spot scheming and bluffing, and also at reasoning as a team to break apart these underground conspiracies.\n\nI go through some of the most standout games these AIs played in this video. The new models are getting pretty good.  If my friends pulled off some of these moves while we were playing, I’d give them a fist bump.\n\nFwiw, OpenAI’s newer models are much better than Anthropic’s at this game.\n\nYou can see the full benchmark at the website, and I’ve also made it so that you and your friends can play again the AIs: https://t.co/IF4d0EMSD8"
+   },
+   "fetched_at": "2026-12-11T23:43:33.115408+00:00",
+   "enriched": 3
   }
  }
 }
