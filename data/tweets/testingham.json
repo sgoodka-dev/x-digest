@@ -3945,6 +3945,39 @@
     "created_at": "Fri Dec 11 15:59:10 +0000 2026"
    },
    "enriched": 3
+  },
+  "2131603316136460451": {
+   "id": "2131603316136460451",
+   "url": "https://x.com/testingham/status/2131603316136460451",
+   "text": "Yet more RSI content, on the off chance @ChadJonesEcon et al.'s latest drop doesn't keep you busy all weekend already:\n\nIn a new paper, @DanCareyEcon and I use language model scaling laws to distinguish two measures of training efficiency that analyses of AI progress have often conflated. One measures the compute needed to train a model to a given loss; the other measures the compute needed to reach a given level of performance (in some domain), defined as useful work (in that domain) per inference FLOP.\n\nWe then show that the feasibility of a \"software intelligence explosion\" depends on (i) the ease of increasing training efficiency with respect to AI R&D performance, and (ii) the elasticity of this performance with respect to effective training compute. Our preferred estimates of these two quantities tentatively suggest that an SIE is less likely to be feasible than suggested by previous analyses.\n  https://t.co/U0fcCgg56P",
+   "created_at": "Sat Dec 12 04:13:28 +0000 2026",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pawtrammell",
+   "rt_author_name": "Philip Trammell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1989180125892800512/YADFcedN_normal.jpg",
+   "rt_id": "2131510854118260923",
+   "likes": 110,
+   "retweets": 31,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSlzxpaAAAOT9f.png"
+    }
+   ],
+   "links": {
+    "https://t.co/U0fcCgg56P": "https://philiptrammell.com/static/Scaling_for_Performance.pdf",
+    "https://t.co/GdZMjbyRzP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T07:43:44.789213+00:00",
+   "enriched": 3
   }
  }
 }

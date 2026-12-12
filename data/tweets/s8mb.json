@@ -24438,6 +24438,83 @@
     "created_at": "Fri Dec 11 07:40:22 +0000 2026"
    },
    "enriched": 3
+  },
+  "2131645984719679942": {
+   "id": "2131645984719679942",
+   "url": "https://x.com/s8mb/status/2131645984719679942",
+   "text": "@adhiraj_goel @WorksInProgMag That’s great to hear. Thank you!!",
+   "created_at": "Sat Dec 12 07:03:01 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "adhiraj_goel",
+   "reply_to_id": "2131626024815513907",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T07:43:44.789213+00:00",
+   "parent": {
+    "id": "2131626024815513907",
+    "author_handle": "adhiraj_goel",
+    "author_name": "Adhiraj Goel",
+    "text": "probably the best wip issue @s8mb, and right in time for the holidays! 😍☕️ feels like @WorksInProgMag quality has really skyrocketed with past couple issues 🌲 https://t.co/DwHceAJiwT",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZUOkb2aIAAYc6y.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZUOkbyaQAA88ue.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZUOkb2aIAAYc6y.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZUOkbyaQAA88ue.jpg"
+     }
+    ],
+    "url": "https://x.com/adhiraj_goel/status/2131626024815513907",
+    "created_at": "Sat Dec 12 05:43:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131642223074934900": {
+   "id": "2131642223074934900",
+   "url": "https://x.com/s8mb/status/2131642223074934900",
+   "text": "RT @pietergaricano: Neat find in Simon's essay: data centers in Europe are sized perfectly to avoid going through impact assessments. Stron…",
+   "created_at": "Sat Dec 12 06:48:04 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 38,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T07:43:44.789213+00:00",
+   "enriched": 3
   }
  }
 }
