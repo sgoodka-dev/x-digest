@@ -8730,6 +8730,50 @@
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
+  },
+  "2131825391283413080": {
+   "id": "2131825391283413080",
+   "url": "https://x.com/dwarkesh_sp/status/2131825391283413080",
+   "text": "@eigenrobot They can do some individual tasks better than nearly all humans. But they can't do end-to-end jobs. \n\nWhen I say human-expert-dominating, I mean that you would trust this AI to start and run and grow a new hardware company more than you'd trust Elon. \n\nCurrent AIs are so far from this that it's not even possible to place them on the same y-axis.",
+   "created_at": "Sat Dec 12 18:55:55 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "eigenrobot",
+   "reply_to_id": "2131759384984174961",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 108,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00",
+   "parent": {
+    "id": "2131759384984174961",
+    "author_handle": "eigenrobot",
+    "author_name": "eigenrobot",
+    "text": "on @dwarkesh_sp's podcast there are frequent references to a coming time when AI performs better than all or nearly all humans on any cognitive task.\n\ni don't understand this because i think we're clearly already there.\n\nbelow astra 6.3 medium has written an essay in the voice of montaigne, on the subject of ai. it's superbly done. i have commented on it; the agent has responded with an impressively self-referential and involuted set of observations. i think hofstadter would be delighted.\n\ni had gone to bed wondering how it might handle poetry, and woke this morning to ask it to one-shot a kipling poem. an excerpt is attached. past models struggled with scansion; astra 6.3 handles that easily, and more.\n\ngpt mostly does my job more capably than i do. i'm only retained because my organization is built around human form factors and responsibilities; and because i'm good at directing agents to work. i don't think this inertia can last more than a few more years, and i don't know what i'll do then, because ai is moving up the abstraction layer more quickly than i can.\n\ni emphasize these things because they're prosaic, mushy, and--well, human. ai can code more effectively than people; its math ability is straightforwardly superhuman. but as far as i can tell it's also frankly better at every other general intellectual task too. all that's left to us is the physical and the particular. and that is as of today.",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZWH3N8XkAAzLQ2.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZWH3N8XkAAzLQ2.jpg"
+     }
+    ],
+    "url": "https://x.com/eigenrobot/status/2131759384984174961",
+    "created_at": "Sat Dec 12 14:33:38 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

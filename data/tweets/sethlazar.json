@@ -14566,6 +14566,93 @@
    "quoted": null,
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
+  },
+  "2131861309696454750": {
+   "id": "2131861309696454750",
+   "url": "https://x.com/sethlazar/status/2131861309696454750",
+   "text": "How to recover a base model from a chat model?\n\nI tried to replicate @jxmnop and @johnschulman2 on OLMo 3, where the true pre-trained base is public: https://t.co/Zf5hNAbmt8 https://t.co/ZsljAGx2so",
+   "created_at": "Sat Dec 12 21:18:38 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "wassname",
+   "rt_author_name": "wassname (with fallback)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2072939494496677888/L_QrwQEU_normal.jpg",
+   "rt_id": "2131609075402305965",
+   "likes": 47,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZT-xDvbEAAFzzf.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZT-xDvbEAAFzzf.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Zf5hNAbmt8": "https://github.com/wassname/recover-base",
+    "https://t.co/ZsljAGx2so": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00",
+   "enriched": 3
+  },
+  "2131815445753942266": {
+   "id": "2131815445753942266",
+   "url": "https://x.com/sethlazar/status/2131815445753942266",
+   "text": "A propos of nothing -- there are now plenty of scholarly discussions about AI safety risks, including catastrophic/existential risk, outside of LW and other rationalist/EA-adjacent forums. This includes plenty of peer-reviewed papers in serious philosophy journals. In fact I taught a course last week at Oxford @EthicsInAI that covered these academic debates. There are thoughtful arguments on both sides, so rest assured that gatekeeping scholarly discourse shouldn't prevent you from engaging with them, including in print. And if you think everyone's deeply wrong or superficial, you have a golden opportunity to get your own papers published in similar peer-reviewed venues!",
+   "created_at": "Sat Dec 12 18:16:24 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "raphaelmilliere",
+   "rt_author_name": "Raphaël Millière",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1565530888628162561/ZlnRuAUG_normal.jpg",
+   "rt_id": "2131778509529866338",
+   "likes": 25,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00",
+   "enriched": 3
+  },
+  "2131694532500877427": {
+   "id": "2131694532500877427",
+   "url": "https://x.com/sethlazar/status/2131694532500877427",
+   "text": "anthropic is a company\n\nif you're one of the workers considering doing this podcast and are interested in other ways you can use your voice in concert with your colleagues, let me know :)",
+   "created_at": "Sat Dec 12 10:15:56 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "manlikemishap",
+   "rt_author_name": "pamela mishkin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2107119161424203776/7BS06lim_normal.png",
+   "rt_id": "2131453626019430608",
+   "likes": 113,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00",
+   "enriched": 3
   }
  }
 }

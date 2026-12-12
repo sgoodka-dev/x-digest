@@ -2927,6 +2927,65 @@
    },
    "fetched_at": "2026-12-10T23:03:08.966539+00:00",
    "enriched": 3
+  },
+  "2102224760264347754": {
+   "id": "2102224760264347754",
+   "url": "https://x.com/curl_justin/status/2102224760264347754",
+   "text": "@sherifgirgis @Harvard_Law Congrats!",
+   "created_at": "Tue Sep 22 02:33:34 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": true,
+   "reply_to": "sherifgirgis",
+   "reply_to_id": "2102110454600400932",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00"
+  },
+  "2101085160137695313": {
+   "id": "2101085160137695313",
+   "url": "https://x.com/curl_justin/status/2101085160137695313",
+   "text": "hm... https://t.co/TAG5zyp7xM",
+   "created_at": "Fri Sep 18 23:05:13 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ohlennart",
+   "rt_author_name": "Lennart Heim",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "rt_id": "2100938389537140914",
+   "likes": 90,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HSfDp1ZXQAAQ144.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HSfDp1ZXQAAQ144.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/TAG5zyp7xM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T22:26:44.427404+00:00"
   }
  }
 }
