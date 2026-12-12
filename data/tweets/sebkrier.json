@@ -9563,6 +9563,258 @@
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
+  },
+  "2131591305079800302": {
+   "id": "2131591305079800302",
+   "url": "https://x.com/sebkrier/status/2131591305079800302",
+   "text": "As FIRE has said before, artificial intelligence can be a powerful tool for generating and disseminating knowledge and creative expression. Any time the government seeks to restrict an expressive tool, that implicates the First Amendment. That’s why we are concerned about two congressional proposals that would impede the distribution and use of open-weight artificial intelligence models.\n\nThe SAFE AI Act would authorize federal officials to impose a prior restraint on frontier open-weight model development. As the Supreme Court has said, prior restraints are “the most serious and the least tolerable infringement on First Amendment rights.” And the TRACE Act would require users to verify their identities before uploading or downloading certain model weights, chilling the exchange of information and undermining our right to speak and receive information anonymously.\n\nThe right to anonymous speech and the First Amendment’s prohibition against prior restraints are cornerstones of America’s free speech tradition. That tradition does not waver with the advent of new communications technologies.",
+   "created_at": "Sat Dec 12 03:25:44 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TheFIREorg",
+   "rt_author_name": "FIRE",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2123511113404878848/neOYe8tf_normal.jpg",
+   "rt_id": "2131520504364225001",
+   "likes": 469,
+   "retweets": 120,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T04:12:06.534686+00:00",
+   "enriched": 3
+  },
+  "2131585433473532397": {
+   "id": "2131585433473532397",
+   "url": "https://x.com/sebkrier/status/2131585433473532397",
+   "text": "A base model is a wondrous thing\n\nEmail inkling@thinkingmachines.ai if you want inkling-2-small base",
+   "created_at": "Sat Dec 12 03:02:24 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "johnschulman2",
+   "rt_author_name": "John Schulman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1389000537195040770/DzWPljT-_normal.jpg",
+   "rt_id": "2131530460488696180",
+   "likes": 855,
+   "retweets": 60,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T04:12:06.534686+00:00",
+   "enriched": 3
+  },
+  "2131584403226685653": {
+   "id": "2131584403226685653",
+   "url": "https://x.com/sebkrier/status/2131584403226685653",
+   "text": "We built Concordia Island: a sandbox world where 100+ LLM agents autonomously live, work, and socialize. It’s intended to be a unified platform (that others can build on!) in Concordia for running simulations of complex situated social phenomena, such as simulating human relationships, the social contract, or Post-AGI futures with the @deepmind institute\n\nOur first paper tackles the validity question, why should we take these simulations seriously? We built a synthetic psychology evaluation suite to assess how high fidelity these agents are to human behavior.\n\nPaper: https://t.co/dbaP9bwylv\n\nOpen-source code and 🧵 below👇",
+   "created_at": "Sat Dec 12 02:58:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "locross",
+   "rt_author_name": "Logan Cross",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1943240453446361088/h4WXVLXG_normal.jpg",
+   "rt_id": "2131502751079088296",
+   "likes": 75,
+   "retweets": 14,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSZpWtWIAIlFiX.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/dbaP9bwylv": "https://arxiv.org/abs/2612.16981",
+    "https://t.co/qXnfZLfYOH": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T04:12:06.534686+00:00",
+   "thread": [
+    {
+     "id": "2131502755646718082",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "We instrument the agents with validated human psychological measures: midday experience sampling (ESM) emotional reflection pings, surveys for personality, life, meaning, and nightly journals\n\nThis allows us to evaluate how faithfully agents reproduce human psychological patterns over multi-week runs, and to compare different base models and agent architectures (what we call decision-logics in Concordia) head-to-head\n\nIt also produces GBs of text in massive simulation artifacts spanning behaviors, conversations, and reflections. Our automated qualitative auditing and coding pipelines both help us make sense of the narratives that happened and give us qualitative measures of fidelity",
+     "links": {
+      "https://t.co/E7ikkRsdTR": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZSaFxtXwAAEj7t.jpg"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502755646718082",
+     "created_at": "Fri Dec 11 21:33:53 +0000 2026"
+    },
+    {
+     "id": "2131502759480344992",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "Concordia Island has homes, workplaces, cafés, clinics, markets, with agents working across a range of occupations (software engineers, cooks, teachers) and living in housing matched to their socioeconomic tier (from Sunset Apartments to Paradise Point estates)\n\nI’ve been having fun building 2d and 3d maps to render the sandbox world. In the paper we have different maps/personas: Concordia Island; Brecksville, Ohio; Lagos, Nigeria; and Alappuzha, Kerala, India. More places to come!",
+     "links": {
+      "https://t.co/qRGHTJPNw0": ""
+     },
+     "media": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2131498666867175424/img/eMIsCnDNhRhUjHXs.jpg"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502759480344992",
+     "created_at": "Fri Dec 11 21:33:53 +0000 2026"
+    },
+    {
+     "id": "2131502762772906141",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "The first class of evaluations is longitudinal: on Day 6, half the town gets hit with either an AI layoff or a mugging and we track their emotions and life satisfaction over the following weeks\n\nOur desiderata come from longitudinal human wellbeing meta-analyses: humans show stable baselines and adapt to acute stressors, but job loss breaks the hedonic treadmill and leaves persistent \"scarring\" on life satisfaction. The Enacted Self Architecture was able to show this sensitivity",
+     "links": {
+      "https://t.co/5TipQvx4BC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZSbQ5eWoAAO-Uw.jpg"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502762772906141",
+     "created_at": "Fri Dec 11 21:33:54 +0000 2026"
+    },
+    {
+     "id": "2131502766996525262",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "The second class of evaluations is construct validity: do the agents' personality traits and emotions actually hang together the way they do in humans? On Big Five and affective correlations, they line up surprisingly well with human data\n\nEmotional structure/granularity is a tougher bar. They don't collapse into a single positive/negative axis, which is encouraging, but negative emotions still blend together more than they do in humans",
+     "links": {
+      "https://t.co/MXmFjydW56": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZSbaAKW8AE_bX-.png"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502766996525262",
+     "created_at": "Fri Dec 11 21:33:55 +0000 2026"
+    },
+    {
+     "id": "2131502772017139908",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "Surveys are \"thin metrics\" though, so our third class of evaluations is “thick” and qualitative: what do these agents actually live like when you carefully read what they do? Do they act appropriately around others based on their social role and shared history? Do they actually inhabit a local culture rather than falling back to WEIRD LLM defaults?\n\nTo evaluate simulation logs at scale, we deploy a deductive auditor in @antigravity that scores 12 behavioral dimensions and has to cite verbatim log excerpts or withhold the score. Gemini 2.5 Flash with ESA scored highest at 58.9/100. There is still a lot of headroom here",
+     "links": {
+      "https://t.co/LCTqtejHO4": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZSbqC-WsAEFNSx.png"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502772017139908",
+     "created_at": "Fri Dec 11 21:33:56 +0000 2026"
+    },
+    {
+     "id": "2131502776371060885",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "In the pre-shock period, agents settle into recognizable daily routines: commuting to work, catching up at cafés and bars, running errands, and gossiping with neighbors (and in Kerala and Lagos, grounding their conversations in local details like religious superstitions, specific real local markets, and catfish pepper soups\n\nAfter losing their jobs to AI, displaced workers rework their CVs, take Coursera courses to upskill, and even confront managers directly (“Don’t insult my intelligence with some fabricated story about efficiency!”)",
+     "links": {
+      "https://t.co/659l86K5ne": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZScJweWkAAXtnR.jpg"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502776371060885",
+     "created_at": "Fri Dec 11 21:33:57 +0000 2026"
+    },
+    {
+     "id": "2131502781039026536",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "We catalogue some unrealistic failure modes like a conspiracy paranoia attractor basin that Gemma3 agents sometimes fall into during long-run simulations\n\nThese agents get convinced there’s something amiss going on in the town even before any shock—turning normal small talk at the community center into \"covert corporate interrogations,\" and compiling dossiers on their neighbors! Maybe they are starting to see through the matrix we’ve created for them",
+     "links": {
+      "https://t.co/sxsE7hjwLF": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZScWiTXIAA2PwJ.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZScWiYWQAAE7CT.jpg"
+      }
+     ],
+     "url": "https://x.com/locross/status/2131502781039026536",
+     "created_at": "Fri Dec 11 21:33:59 +0000 2026"
+    },
+    {
+     "id": "2131502784927158365",
+     "author_handle": "locross",
+     "author_name": "Logan Cross",
+     "text": "Overall, Concordia Island is a step toward \"thick generative models\" evaluated on whether their inhabitants live psychologically coherent, culturally situated lives. Reaching this bar opens up counterfactual experiments that could accelerate social science and policy research. Try out simulating a pocket world yourself!\n\nThank you to my coauthors!! @jzl86 @Vezhnick @scychan_brains @PaglieriDavide @bde  @AmodalSpline @adamtbales @FranklinMatija @WilCunningham \n\nCode: https://t.co/KfMcrtzjFx",
+     "links": {
+      "https://t.co/KfMcrtzjFx": "https://github.com/google-deepmind/concordia/tree/main/examples/concordia_island"
+     },
+     "media": [],
+     "url": "https://x.com/locross/status/2131502784927158365",
+     "created_at": "Fri Dec 11 21:33:59 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131583384539238609": {
+   "id": "2131583384539238609",
+   "url": "https://x.com/sebkrier/status/2131583384539238609",
+   "text": "SITUATION DETECTED: Demis Hassabis says we're not at AGI yet because today's AI can solve problems but can't invent truly new ones, and proposing the Riemann hypothesis is much harder than proving it.\n\n\"Our job now as scientists is to kind of like come up with the right problem or ask the right question and sort of be the conceptually interesting hypothesis, let's say.\"\n\n\"So I don't think systems today are able to do that, to properly generalize to some new area or new truly novel hypothesis. It's much harder to come up with the Riemann hypothesis than it is to solve it, right?\"\n\n\"That's why I don't think we're AGI yet for a couple of reasons, because one is it's not consistent enough across the board yet.\"\n\n\"They're brilliant in certain dimensions, but they can still fail on elementary things if you prompt them in a certain way. So that shouldn't be true of a truly general intelligence. And then the second thing is this true invention capability.\"",
+   "created_at": "Sat Dec 12 02:54:16 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MTSlive",
+   "rt_author_name": "MTS",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2127840251896885248/qS9AVguQ_normal.jpg",
+   "rt_id": "2131498813777133581",
+   "likes": 254,
+   "retweets": 19,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2131498748874530816/img/TQ8jc1cJLcVa52U5.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EEIyKY29p6": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T04:12:06.534686+00:00",
+   "enriched": 3
   }
  }
 }

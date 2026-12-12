@@ -4822,6 +4822,41 @@
     "created_at": "Fri Dec 11 16:28:07 +0000 2026"
    },
    "enriched": 3
+  },
+  "2131541257516355615": {
+   "id": "2131541257516355615",
+   "url": "https://x.com/slatestarcodex/status/2131541257516355615",
+   "text": "@TomDavidsonX This is great to hear. Thank you for your work on this and good luck!",
+   "created_at": "Sat Dec 12 00:06:52 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "TomDavidsonX",
+   "reply_to_id": "2131089560444764335",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-12T04:12:06.534686+00:00",
+   "parent": {
+    "id": "2131089560444764335",
+    "author_handle": "TomDavidsonX",
+    "author_name": "Tom Davidson",
+    "text": "I think 2027 will be a critical year, so I am excited to announce a big career move.\n\nI’m joining Safe AI Forum (SAIF) to build the international coordination necessary to navigate the intelligence explosion.\n\nSAIF has spent years building world-first programs to meet extreme risks to humanity, e.g. bringing together top US and Chinese experts at the International Dialogues on AI Safety.\n\nMy team will design proposals for ambitious risk reduction. SAIF is uniquely well placed to find proposals that are workable in practice for both the US and China.\n\nWe are hiring fast. We need exceptional generalist researchers, especially those with expertise in verification and a strong understanding of the compute stack. (See more info on the team below.)\n\nFor me, this move is bitter-sweet. I cofounded @forethought and will hugely miss my amazing colleagues. But I am very excited to be working at @Safe_AI_Forum",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TomDavidsonX/status/2131089560444764335",
+    "created_at": "Thu Dec 10 18:11:59 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
