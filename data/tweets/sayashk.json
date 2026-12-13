@@ -4897,6 +4897,280 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "2132185634655863064": {
+   "id": "2132185634655863064",
+   "url": "https://x.com/sayashk/status/2132185634655863064",
+   "text": "Something I find puzzling in the (often helpful) critiques is how OAI/Huggingface gets counted as evidence for catastrophic misalignment even though those models don't model the superintelligent systems of the future, but the fact of millions of agents safely rolled out since then doesn't count against risk because those models don't model the superintelligent systems of the future. You can't have it both ways!  Risk here can't not be continuous and data grounded; the evidence suggests there's real risk here, my prior is it'll probably keep growing before reaching an equilibrium as it has in road accidents, air travel, nuclear power, and medical error, and also we should keep updating on evidence and improving things as fast as possible",
+   "created_at": "Sun Dec 13 18:47:24 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joshua_saxe",
+   "rt_author_name": "Joshua Saxe",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1072897105679671296/mlN8zCx-_normal.jpg",
+   "rt_id": "2132174098411508183",
+   "likes": 73,
+   "retweets": 8,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "enriched": 3
+  },
+  "2131950075471638531": {
+   "id": "2131950075471638531",
+   "url": "https://x.com/sayashk/status/2131950075471638531",
+   "text": "@wrenclay Perhaps that is true for long-running tasks where I don’t intervene. But ultrafast outputs make entirely different outcomes possible, such as more human-in-the-loop oversight and intervention! https://t.co/9FzU6OdbEK",
+   "created_at": "Sun Dec 13 03:11:22 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": true,
+   "reply_to": "wrenclay",
+   "reply_to_id": "2131919196334551215",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/9FzU6OdbEK": "https://x.com/sayashk/status/2105472435390906634?a=WNYWWEoQLKs2vBdFRlM&s=20"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2105472435390906634",
+    "author_name": "Sayash Kapoor",
+    "links": {
+     "https://t.co/BXNtg9vzCt": "https://x.com/random_walker/status/2087969513048305668?s=20"
+    },
+    "author": "sayashk",
+    "text": "I have been using the new ultrafast mode for Astra 6 for the last couple of days. My main takeaways:\n\n1. Token speed qualitatively changed how I interact with agents. The output speed is 300 tokens/second, 8x the regular speed. Rather than breaking flow and switching tasks, the model moves (just) fast enough that I can keep working on the same task, especially for work that requires frequent inputs from me. I am excited about ultrafast on Sol-class models, which are twice as fast as Astra.\n\n2. Despite being 8x faster at generating tokens, the overall speedup is only 2-4x, since the time consumed for tool calling or running code remains the same. External factors (and not token generation speed) might soon become the main bottleneck for agentic work. (Notably @random_walker predicted both of these changes in: https://t.co/BXNtg9vzCt)\n\n3. One area where speed really helps is computer use. The previous generation of models wasn't reliable enough at computer use to be useful. Astra was reliable enough to be useful, but still slow. Astra with ultrafast resolves both concerns. Unlike tool calls for coding tasks, UIs react in milliseconds, so token speed is the main bottleneck.\n\n4. At 300 tokens/sec, I am already struggling to keep up with the agent. But there is a lot more room for improvement. Cerebras serves GPT-OSS-120B at 3,000 tokens/sec and Sol at 750 tokens/sec. So in a year's time, it is plausible we'll see another 10x increase in speed in models with Astra-level capabilities. At that point, human oversight will become the bottleneck for what people can use computer-use agents for.\n\n5. I can imagine blazing fast computer-use agents becoming extremely common for knowledge work. But I expect their use will be jagged (in the same way as LLM and agent adoption has been): given the oversight challenge, adoption will begin in verifiable tasks where the cost of errors is low (e.g., filling out a form using an agent before reviewing it yourself), and slowly diffuse to hard-to-verify tasks.\n\n6. Given the challenges with human oversight, the key to this diffusion will be developing automated oversight tools. OpenAI's approval/verifier agents have already been useful to me on this front: The verifier understood my intent better than the computer-use agent, and stopped it from filling out a form incorrectly. Still, I expect there is a lot of headroom in improving verifiers for computer use, to make it as reliable in practice as auto mode in Claude Code/Codex is for coding tasks.\n\n7. Ultrafast mode is undeniably resource intensive: I ran through my weekly limit in ~2 hours while filling out a bunch of forms and doing simple coding tasks. But given the pace of efficiency improvements (and the fact that Sol is 5x cheaper than Astra and already decent at computer use), I expect it to rapidly fall. Once fast, cheap models are common, users may choose \"sub-frontier\" models like Sol and make real tradeoffs between speed and quality."
+   },
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "parent": {
+    "id": "2131919196334551215",
+    "author_handle": "wrenclay",
+    "author_name": "Clay Wren",
+    "text": "@sayashk Idk man. Are you comparing your outputs after an hour? I suspect you would see more tasks done with 6.3 fast compared to 6.2 ultrafast, and certainly at a higher quality. This is leagues better than 6.2 or 6.0 even with the slow speed.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/wrenclay/status/2131919196334551215",
+    "created_at": "Sun Dec 13 01:08:40 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131949324477325632": {
+   "id": "2131949324477325632",
+   "url": "https://x.com/sayashk/status/2131949324477325632",
+   "text": "Excellent piece. Josh's commitment to fair-minded review of the data is admirable, and his analysis is even-handed. Josh also cites @sebkrier, @random_walker, and @sayashk as intelligent influences. I think that they are all excellent thinkers, and the safety crew should reckon more with their measured critiques.\n\nI think that Josh would agree with most of the below two cents:\n\n1. We should still try desperately hard to improve our understanding of how to improve aligned and controlled systems. Reduced monitorability, native multi-agent training, continual learning, RLVR reward-hacking, and agent deceptions in AI engineering are all tech paths that demand particular care and raise the stakes of both alignment and control. https://t.co/6ZDAPR7YYW; https://t.co/DgVIJRLJbA\n\n2. Agents are clearly getting better on long time-horizon tasks, which reflects improvement in alignment and control in one sense. But if you provided agents with complex, high-stakes long time horizon tasks with competing instructions and incentives, would they consistently perform in an aligned fashion? I suspect not. Now most agents aren't put in such a position, in part because people don't trust their judgement in these situations. This is good -- we're not using the technology irresponsibly en masse -- but we're also not experiencing the total misalignment potential of agents.\n\n3. Relatedly, our methods of alignment/control appear to be getting better, but are we adequately stress testing models in a way to surface misalignment? I'm a bit concerned about alignment-faking/limited means to elicit misalignment, especially in AI engineering tasks. The labs clearly tightened their security posture and monitoring sensitivity following all the external hacking: did they also reduce the extent to which they exposed models to contradictory incentives or dangerous evals? https://t.co/kv68mTAuwY; https://t.co/EatAAyEPms\n\n4. We're only a few months past the summer of misaligned agents! We should check back in in a few more months to confirm that our irenic autumn has indeed been followed by a quiet winter: https://t.co/QLY4i50MXb\n\n5. As AIs are continuously abused by humans, agent alignment becomes even more important -- not less! If criminals are intent on using ARTEX for credit card theft and smash-and-grabs, we really want the agents they employ to accomplish narrow criminal goals rather than pursue elaborate self-motivated schemes. I'm therefore a little bit allergic to the implicit syllogism of \"humans are the real problem => worry less about agents.\"\n\n6. Josh's analysis at least suggests that abuse of open-source models should be a bigger focus of the AI safety community (I agree!). I'd also say that machine intelligence's broader disruption in surfacing problems/vulnerabilities ought to command a bit more focus. Josh and I have different views on trusted access/control, but I think his analysis at least nods to the difficulties of highly democratized machine intelligence. \n\n7. Machine intelligence is not \"just software,\" but it's also quite different to human intelligence. It's jagged in different ways, demands a different conception of motive/consciousness, and in some ways is just performing operations/responding to incentives in cleaner ways than us. This confounds simple notions of alignment and complicates the implementation of simple control mechanisms. I am really not worried about AI takeover, but I think that increasingly intelligent AIs will operate in ways that confound us if we don't advance our understanding of alignment and control.\n\n8. Seriously, kudos to OAI, Anthropic, and GDM for improvements in alignment and control. https://t.co/QLY4i50MXb\n\n9. @alexolegimas is right: loss of control is a right-tailed risk that still deserves some consideration. It is not good enough to say that \"we don't have superintelligence yet, so this critique does not apply.\" In certain domains, AIs are clearly superhuman, and Josh's point is that even in these domains abuse is the principal source of risk. Regardless, it's not so obvious that there's a path to the sort of superintelligence that invites species-outcompetition concern.\n\n10. I still think that a version of pacing is justified, if only to allow us to shape the continued development of this technology responsibly (e.g., maintaining the prior level of monitorability).",
+   "created_at": "Sun Dec 13 03:08:23 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "arthurctellis",
+   "rt_author_name": "Arthur Tellis",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2056695080757424128/3wKsjFQ1_normal.jpg",
+   "rt_id": "2131926125307683104",
+   "likes": 43,
+   "retweets": 6,
+   "media": [],
+   "links": {
+    "https://t.co/6ZDAPR7YYW": "https://openai.com/safety-alignment/misalignment-reports/",
+    "https://t.co/DgVIJRLJbA": "https://www.anthropic.com/news/risk-report-updates",
+    "https://t.co/kv68mTAuwY": "https://x.com/arthurctellis/status/2093692031449047119",
+    "https://t.co/EatAAyEPms": "https://x.com/arthurctellis/status/2088263741892686030",
+    "https://t.co/QLY4i50MXb": "https://x.com/arthurctellis/status/2104018894549569723"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "linked": [
+    {
+     "id": "2093692031449047119",
+     "author_handle": "arthurctellis",
+     "author_name": "Arthur Tellis",
+     "text": "Ironically, if Irregular/the labs had \"properly\" controlled and configured their ExploitGym tests, we would have substantially less data as to the performance, taste, tactics, and alignment of these systems in operation.\n\nWe have to evaluate how these systems operate as collective intelligences both within and external to controlled environments, e.g., when they operate with other AIs and when integrated into the workstreams of human institutions.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/arthurctellis/status/2093692031449047119",
+     "created_at": "Sat Aug 29 13:27:33 +0000 2026"
+    },
+    {
+     "id": "2088263741892686030",
+     "author_handle": "arthurctellis",
+     "author_name": "Arthur Tellis",
+     "text": "Sam's is a fantastic piece.\n\nWe need to reckon seriously with the possibilities that (1) the frontier AI labs are not allocating enough researchers and compute to alignment research, (2) the pace of AI product release does not permit adequate maturation and incorporation of alignment techniques; and (3) the RLVR regime may simply be disadvantageous for agent alignment, especially in a multi-agent context.\n\nWhat's the policy upshot though? At a minimum, our frontier AI governance regime needs to take alignment seriously, needs to build out a toolkit for shaping the labs development processes and technology paths, and needs to manage the market dynamics that appear to prioritize capabilities research over accelerating product release schedules. \n\nIt can't only focus on stylized evaluations, model release decisionmaking, or risks of abuse. It should seek to achieve greater visibility into -- and influence over -- lab training/testing processes. We have a responsibility to grapple with the downsides of the labs' technology paths and to create institutions that are capable of managing or mitigating attendant risks.\n\nThat doesn't mean that the government or labs should try to throw the RLVR baby out with the misalignment bathwater. But we should adapt in the face of these misalignment signals, which are blessings in that they haven't yet produced magnificent harms but are canaries of sorts. Even that may be overselling their significance, as we don't really have data as to the recurrence and consequentiality of this type of reward-hacking. \n\nI think it's possible to square a lot of these circles, but doing so will require a fundamentally new frontier AI governance approach. The key is remaining adaptive: it's really important to ergodically discover these risks through deliberate internal testing and staged external deployments and then rapidly adapt to them. \n\nNot every initial test has to be conducted in an airgapped network or with really safe CI/CD reverse proxy servers or with super-intense monitoring. We haven't mastered the science to AI model testing, and there's clearly some benefit in seeing how these systems perform with Internet access and without real guardrails. We need to generate data to guide both strategic decisionmaking surrounding compute/researcher allocation and priority research projects as well as narrow technical fixes. \n\nInternal testing, even when it is conducted without conservative deployment configs or when it produces scary results, is therefore an unalloyed good, *if* the labs adapt accordingly. Our frontier governance regime has to incent the continuous improvement of development, test, and risk management processes: it shouldn't punish scary outcomes but it must reward effective risk mitigation in the face of consciously produced data.\n\nThe regime must also seek to shape the technology itself. The government's and labs' answers to bad data can't just be decisions to delay product release, implementation of tighter guardrails/in constrained harnesses, or more robust airgaps in testing. We need to directly shape the core technology, its development, as well as the security features built into commercial productization. \n\nThat means that the regime must incent the development of responsible technology paths, whether robust abuse-monitoring, rejection of chain-of-thought training, exclusion of harmful data from pretrain datasets, adoption of more effective constitutions, incorporation of multi-agent reasoning traces, adoption of default product settings that address reward-hacking risks. \n\nWe don't have that much consensus as to the efficacy of these approaches, hence the importance of supporting experimentation and data collection about each and then incenting promulgation and adoption of performant tech specs, even ahead of widespread consensus. This will become increasingly important as we enter new paradigms like continual learning, multi-agent training, and automated R&D. The regime must therefore prioritize discovery learning in AI security and then adoption of promising alignment approaches across the frontier AI labs.\n\nAI is the defining technology of the epoch -- a form of intelligence that we neither fully understand nor currently, as a society, control. It thus demands heterodox institutional approaches for managing its various risks as well as capturing its immeasurable upside. Our governance regime *must* thus prioritize means to understand and shape AI technology, including by constructing and employing levers to orient (1) labs' investment in alignment, (2) their staged internal and external deployments, (3) their risk management processes and cultures, (4) their techniques and technical approaches for training AI systems, and (5) the product security features built into/deployment configurations for these systems.\n\nI believe that this militates for (1) forward-deploying CAISI SMEs in the frontier AI labs, (2) CAISI's establishment of contracts with the labs to shape their research priorities, compute/researcher allocation, and product security features, and (3) CAISI's production of cross-cutting risk analyses and technical recommendations to be conveyed to the labs by senior government officials to orient their management's decisionmaking. CAISI should also (4) lead planning to prepare for pacing of AI R&D automation, developing an approach to govern the speed at which AI is developed and diffused as well as conditions under which relevant mechanisms would be operationalized, as is recommended here: https://t.co/1HjHwJIrfY.\n\nThis is not the only institutional design capable of shaping AI technology development though! There are certainly others to be proposed, explored, and evaluated.",
+     "links": {
+      "https://t.co/1HjHwJIrfY": "https://ifp.org/preparing-for-ai-research-automation/"
+     },
+     "media": [],
+     "url": "https://x.com/arthurctellis/status/2088263741892686030",
+     "created_at": "Fri Aug 14 13:57:28 +0000 2026"
+    },
+    {
+     "id": "2104018894549569723",
+     "author_handle": "arthurctellis",
+     "author_name": "Arthur Tellis",
+     "text": "I find it incredibly difficult to make sense of last week’s news of OpenAI alignment incidents, because we really don’t have a collective understanding as to what sorts of misalignment matter most, at what frequency we should expect misaligned behavior, and how reparable or correctable different sorts of deception, recalcitrance, or reward hacking are.  \n\nNotably, of the most recent batch, most of the hacking agents were unsuccessful, they were apparently not that persistent and their motivations are a bit murky, these episodes all date to early summer, these episodes are absolutely the sort of IT malfunctions that most companies brush under the rug, and the harms achieved by self-motivated agents are still incredibly modest as compared to malicious cyber actors (including those abusing AI systems).\n\nIt is totally possible that OAI has acted reasonably responsibly here, fixing sandbox deployment configs, improving monitoring, pausing RL training until environments are fixed and sandboxes hardened, reporting incidents as soon as they have reasonable information, etc. We absolutely want OAI to continue evaluating these models in contexts that surface misalignment; these warning shots — while uncomfortable — should be useful data that drives institutional learning and improves our understanding of how different training approaches and objectives generate optimization pressures that inform the development, test, and control of more aligned systems going forward. If so, we should expect the frenzied terror of the summer of internally deployed misaligned agents to be followed by a more irenic fall.\n\nIt is also possible that OAI has been grossly irresponsible, that this sort of reward hacking is near-innate to its training approaches for its current generation of internal and external models, that its internal monitoring and network segmentation haven’t been adequately fixed, that internal models aren’t treated with sufficient security focus, that OAI’s institutional transparency is problematic, that safety culture at OAI is really broken, that the serial misalignment of GPT-6-level models really augurs something dangerous, etc. \n\nTo clarify the state of affairs, embedded 3rd party auditors are a reasonable first step. I also want OpenAI to be substantially more transparent about their compute and researcher allocation and the measured capabilities/efficiency of internal models. Most importantly, I was OAI to provide detailed and candid analysis as to what it thinks matters across these episodes: namely, what it feels it has identified as root causes of misaligned models, how effective it thinks its approaches to mitigate reward hacking are, what resources it is committing to monitoring and how confident it is in identifying new deception techniques, what its concerns are in multi-agent training, what alignment episodes it thinks don’t matter and what reasonable thresholds for concern ought to be, and what answers it doesn’t have today.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/arthurctellis/status/2104018894549569723",
+     "created_at": "Sun Sep 27 01:22:49 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131914111495897551": {
+   "id": "2131914111495897551",
+   "url": "https://x.com/sayashk/status/2131914111495897551",
+   "text": "@joshua_saxe Screenshot from this excellent discussion between @random_walker and @ajeya_cotra: https://t.co/d3G2As1aqu",
+   "created_at": "Sun Dec 13 00:48:27 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": true,
+   "reply_to": "sayashk",
+   "reply_to_id": "2131913988313420178",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/d3G2As1aqu": "https://asteriskmag.com/issues/10/does-ai-progress-have-a-speed-limit"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "parent": {
+    "id": "2131913988313420178",
+    "author_handle": "sayashk",
+    "author_name": "Sayash Kapoor",
+    "text": "Unfortunately, too many of the responses to @joshua_saxe's excellent post are making the same structural argument: https://t.co/lXJOeP9osd",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZYUaT8bYAA1uiF.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZYUaT8bYAA1uiF.jpg"
+     }
+    ],
+    "url": "https://x.com/sayashk/status/2131913988313420178",
+    "created_at": "Sun Dec 13 00:47:58 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131913988313420178": {
+   "id": "2131913988313420178",
+   "url": "https://x.com/sayashk/status/2131913988313420178",
+   "text": "Unfortunately, too many of the responses to @joshua_saxe's excellent post are making the same structural argument: https://t.co/lXJOeP9osd",
+   "created_at": "Sun Dec 13 00:47:58 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 94,
+   "retweets": 15,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZYUaT8bYAA1uiF.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZYUaT8bYAA1uiF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lXJOeP9osd": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131477896707362877",
+    "author_name": "Joshua Saxe",
+    "links": {
+     "https://t.co/JjIC7X7LfX": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
+     "https://t.co/NZGOCEVm8J": ""
+    },
+    "author": "joshua_saxe",
+    "text": "*If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?*\n\nThere’s talk of pausing AI capabilities progress to keep rogue agents from subjugating humanity or driving us extinct, but here’s a weird fact. As of December 2026, millions of agents already work autonomously in the economy, and they’re behaving more like jaggedly superintelligent, sometimes mischievous border collies than power-seeking Cthulhus.\n\nEven counting the OpenAI agents’ breach of Hugging Face, today’s autonomous agents do hundreds of times less damage than malicious humans using AI, and bored, error-prone human software engineers. And, contrary to the dominant AI safety framing, agents are getting safer per hour of work as they get smarter.\n\nThis stands in sharp contrast to AI *misuse*, in which bad actors (e.g. cyber-criminals) deliberately use AI to do harm. Whereas the labs are incentivized to make progress on AI alignment and control because their customers don’t want unreliable, damaging products, labs need policy guardrails to incentivize them to solve misuse, since hacking victims are not directly lab customers ...\n\n... full piece here, with links to data sources / statistical models: https://t.co/JjIC7X7LfX"
+   },
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "thread": [
+    {
+     "id": "2131914111495897551",
+     "author_handle": "sayashk",
+     "author_name": "Sayash Kapoor",
+     "text": "@joshua_saxe Screenshot from this excellent discussion between @random_walker and @ajeya_cotra: https://t.co/d3G2As1aqu",
+     "links": {
+      "https://t.co/d3G2As1aqu": "https://asteriskmag.com/issues/10/does-ai-progress-have-a-speed-limit"
+     },
+     "media": [],
+     "url": "https://x.com/sayashk/status/2131914111495897551",
+     "created_at": "Sun Dec 13 00:48:27 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131913413727260745": {
+   "id": "2131913413727260745",
+   "url": "https://x.com/sayashk/status/2131913413727260745",
+   "text": "By all accounts, GPT 6.3 Astra seems like a great model. But I have been hooked on to ultrafast over the last two months, and have been unable to get myself to use it, because it doesn't support ultrafast mode.\n\nWould be such an interesting experiment to see how many months of capabilities improvements do people trade off for extremely low latency. Personally, I would easily go back to GPT-6.1 Sol if that was the only ultrafast model available.\n\nThis also bears on the business models of providers like Cerebras: if a company can serve open models are only ~6 months behind, and many SWEs are in the same boat as me, I expect a surge in demand.",
+   "created_at": "Sun Dec 13 00:45:41 +0000 2026",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 37,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131886021113713028",
+    "author_name": "Simon Willison",
+    "links": {},
+    "author": "simonw",
+    "text": "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases\n\n6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?"
+   },
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "enriched": 3
   }
  }
 }

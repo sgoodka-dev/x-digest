@@ -4319,6 +4319,40 @@
     }
    ],
    "enriched": 3
+  },
+  "2132165520111833273": {
+   "id": "2132165520111833273",
+   "url": "https://x.com/ohlennart/status/2132165520111833273",
+   "text": "this research is a beautiful example of what's possible if technical folks with frontier AI experience start doing policy. so many low hanging fruits that us dummies in DC would have never come up with!\nif you wanna pivot, hit me up.",
+   "created_at": "Sun Dec 13 17:27:28 +0000 2026",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 125,
+   "retweets": 13,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131865781931753511",
+    "author_name": "will depue",
+    "links": {
+     "https://t.co/jNBO92cRLu": ""
+    },
+    "author": "willdepue",
+    "text": "An Update on Checkpoint Forensics\n\nOn November 12, I discovered fingerprints from open-source model weights that four Chinese AI labs had initialized their frontier models on NVIDIA Blackwell GPUs, which are barred from export to China. But I couldn't show where those GPUs physically sat!\n\nToday, we now show two more Chinese AI labs, up to six total, and direct evidence of Blackwell clusters inside mainland China. We estimate the 16 Blackwell-fingerprinted cases would take ~11,000 GPUs if labs shared pools or ~20,000 with dedicated pools.\n\nWe estimate Chinese operators can access ~126,000 mixed datacenter Blackwell GPUs (B200, B300, GB200 and GB300) across Chinese labs and offshore Asian clouds (P10–P90 of 105k–150k). Our model puts ~27,000 to ~40,000 on mainland soil (~27k at named operators, ~40k including smaller domestic clouds).\n\nAdditionally, we recognize attempts at disguising hardware, hastily wiped repositories, and evidence of a potential networking chokepoint.\n\nI'll be splitting up all the updates into a thread below."
+   },
+   "fetched_at": "2026-12-13T21:54:58.508834+00:00",
+   "enriched": 3
   }
  }
 }
