@@ -4805,6 +4805,121 @@
    "quoted": null,
    "fetched_at": "2026-12-12T22:26:44.427404+00:00",
    "enriched": 3
+  },
+  "2131915176504885513": {
+   "id": "2131915176504885513",
+   "url": "https://x.com/nabeelqu/status/2131915176504885513",
+   "text": "Currently reading this. He’s so good. https://t.co/s4704CT2fV",
+   "created_at": "Sun Dec 13 00:52:41 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 54,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZYVjadXwAA_6PG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/s4704CT2fV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T02:55:29.944833+00:00",
+   "enriched": 3
+  },
+  "2131913626537648588": {
+   "id": "2131913626537648588",
+   "url": "https://x.com/nabeelqu/status/2131913626537648588",
+   "text": "@spakhm I’d never even thought of doing this but that’s a great idea",
+   "created_at": "Sun Dec 13 00:46:32 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "spakhm",
+   "reply_to_id": "2131897585808060842",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T02:55:29.944833+00:00",
+   "parent": {
+    "id": "2131897585808060842",
+    "author_handle": "spakhm",
+    "author_name": "Slava Akhmechet",
+    "text": "@nabeelqu Example: I built inertia scrolling for a non-apple mouse on MacOS. Wanted to use my MX Master on a Mac, but found scrolling terrible compared to trackpad. Took me three days of tinkering, and now it works exactly as I like (also no Logitech bloatware anymore). 10/10  recommend",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/spakhm/status/2131897585808060842",
+    "created_at": "Sat Dec 12 23:42:47 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2131878847133987215": {
+   "id": "2131878847133987215",
+   "url": "https://x.com/nabeelqu/status/2131878847133987215",
+   "text": "@kanjun oh wow what, this is awesome\n\nyou should showcase more demos / write this up! I really enjoyed https://t.co/ovSPM1KAoF as a worked example",
+   "created_at": "Sat Dec 12 22:28:20 +0000 2026",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "kanjun",
+   "reply_to_id": "2131878432447574375",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/ovSPM1KAoF": "https://www.personalcanon.com/p/why-dont-we-have-more-personal-software"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T02:55:29.944833+00:00",
+   "parent": {
+    "id": "2131878432447574375",
+    "author_handle": "kanjun",
+    "author_name": "Kanjun 🐙",
+    "text": "@nabeelqu I basically live out of personal software on my computer and phone! Attached is my personal mobile home screen (made/lives in Imbue Studio)\n\nEasiest to show is this writing app that lets me walk outside and talk to my essays. https://t.co/nn4IwbdySa https://t.co/X6vhFlpjTJ",
+    "links": {
+     "https://t.co/nn4IwbdySa": "https://x.com/kanjun/status/2125718808589750713?a=2yWzt75uiqG4EwQHtBo&s=46"
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZX0IT_bAAAv6-x.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZX0IT_bAAAv6-x.jpg"
+     }
+    ],
+    "url": "https://x.com/kanjun/status/2131878432447574375",
+    "created_at": "Sat Dec 12 22:26:41 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -25165,6 +25165,41 @@
    },
    "fetched_at": "2026-12-12T22:26:44.427404+00:00",
    "enriched": 3
+  },
+  "2131886414262321518": {
+   "id": "2131886414262321518",
+   "url": "https://x.com/s8mb/status/2131886414262321518",
+   "text": "@nephew_jonathan @dioscuri That one always left me cold. 2 and 4 were the ones I loved.",
+   "created_at": "Sat Dec 12 22:58:24 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "nephew_jonathan",
+   "reply_to_id": "2131882667641864508",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T02:55:29.944833+00:00",
+   "parent": {
+    "id": "2131882667641864508",
+    "author_handle": "nephew_jonathan",
+    "author_name": "nephew jonathan",
+    "text": "@s8mb @dioscuri Civ 3 &gt; 4, I’d argue",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/nephew_jonathan/status/2131882667641864508",
+    "created_at": "Sat Dec 12 22:43:31 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

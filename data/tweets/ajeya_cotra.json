@@ -3535,6 +3535,74 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-12T22:26:44.427404+00:00"
+  },
+  "2131810659503595601": {
+   "id": "2131810659503595601",
+   "url": "https://x.com/ajeya_cotra/status/2131810659503595601",
+   "text": "@davidshor Curious for the latest numbers on this!",
+   "created_at": "Sat Dec 12 17:57:23 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "davidshor",
+   "reply_to_id": "2100300687003259292",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T02:55:29.944833+00:00",
+   "parent": {
+    "id": "2100300687003259292",
+    "author_handle": "davidshor",
+    "author_name": "David Shor",
+    "text": "Just to update this chart:\n\n1) AI salience has increased dramatically in the past week - increasing as much in the last week as the previous year combined\n2) 80% of voters think it's either very or somewhat likely that AI will cause widespread job loss in the five to ten years\n3) 64% of voters think it's either very or somewhat likely that AI could pose a threat to humanity's survival\n4) Large bipartisan majorities back immediate government action on AI even when primed about risk from China",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCP3PWAAA0Wu-.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCmf5XsAAhujL.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCohsWIAAiYyn.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXDwbaXoAAFqUh.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCP3PWAAA0Wu-.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCmf5XsAAhujL.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXCohsWIAAiYyn.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSXDwbaXoAAFqUh.jpg"
+     }
+    ],
+    "url": "https://x.com/davidshor/status/2100300687003259292",
+    "created_at": "Wed Sep 16 19:08:00 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
