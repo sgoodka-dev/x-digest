@@ -20229,6 +20229,230 @@
    "quoted": null,
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
+  },
+  "2131903199410028742": {
+   "id": "2131903199410028742",
+   "url": "https://x.com/theobearman/status/2131903199410028742",
+   "text": "An Update on Checkpoint Forensics\n\nOn November 12, I discovered fingerprints from open-source model weights that four Chinese AI labs had initialized their frontier models on NVIDIA Blackwell GPUs, which are barred from export to China. But I couldn't show where those GPUs physically sat!\n\nToday, we now show two more Chinese AI labs, up to six total, and direct evidence of Blackwell clusters inside mainland China. We estimate the 16 Blackwell-fingerprinted cases would take ~11,000 GPUs if labs shared pools or ~20,000 with dedicated pools.\n\nWe estimate Chinese operators can access ~126,000 mixed datacenter Blackwell GPUs (B200, B300, GB200 and GB300) across Chinese labs and offshore Asian clouds (P10–P90 of 105k–150k). Our model puts ~27,000 to ~40,000 on mainland soil (~27k at named operators, ~40k including smaller domestic clouds).\n\nAdditionally, we recognize attempts at disguising hardware, hastily wiped repositories, and evidence of a potential networking chokepoint.\n\nI'll be splitting up all the updates into a thread below.",
+   "created_at": "Sun Dec 13 00:05:06 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "willdepue",
+   "rt_author_name": "will depue",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1933036715343839232/NtsZBjee_normal.jpg",
+   "rt_id": "2131865781931753511",
+   "likes": 980,
+   "retweets": 163,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXmG5cbYAAHBD3.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXmIYXa0AAH8AA.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXmLBKbMAA1M84.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jNBO92cRLu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "thread": [
+    {
+     "id": "2131865785115246998",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "We now have direct evidence of Blackwell GPUs in mainland China. Following Andrew Gritsevskiy’s work, we recovered logs showing Blackwell-class chips across eight Chinese organizations — from Alibaba clusters in Ulanqab (40) and Shanghai (8) to Peking University.\n\nThe weight fingerprint has also spread to all six of China's major frontier labs. Alibaba (Qwen3.5, Qwen3.8-Flash-Next and Qwen4-35B-A3B) and Tencent now join DeepSeek, Moonshot, MiniMax and Ant Group.\n\nIncredibly, B300s have become common enough inside China that Peking University uses them for homework (https://t.co/CCfSWTNcxn). Students in a PKU seminar posted 12 binary Nsight Compute captures (.ncu-rep) from their assignments, plus 4 distinct B300 UUIDs in separate experiment records.\n\nIn all, we recovered 121 unique Blackwell GPU UUIDs, including the 48 above. We also found board serials for 9 B200s, all separate from those 48. Commerce (BIS) and NVIDIA can use them to help trace who originally purchased the hardware!\n\nBoard serials:\n1650625080736, 1654925170141, 1654925170158\n1654925170171, 1655025041909, 1655025041951\n1655025041978, 1655025042226, 1655025042237",
+     "links": {
+      "https://t.co/CCfSWTNcxn": "http://hpcgame.pku.edu.cn",
+      "https://t.co/b1H1fxm92h": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmPa5a4AAOK4J.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865785115246998",
+     "created_at": "Sat Dec 12 21:36:25 +0000 2026"
+    },
+    {
+     "id": "2131865788642701371",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "We estimate Chinese operators can access ~126,000 Blackwell GPUs across Chinese labs and offshore Asian clouds, with ~27,000 to ~40,000 of them physically inside mainland China (~27k at named operators, ~40k including smaller domestic clouds). \n\nEvery estimate ran through 100,000 Monte Carlo trials and counts only datacenter B200, B300, GB200 and GB300 GPUs, excluding consumer and workstation cards, Hopper (which most Chinese models were trained on) and domestic chips.\n\nWe started with the compute needed to train each of the six labs' Blackwell-fingerprinted open models once on dedicated pools, with no multipliers. That dedicated baseline alone comes to ~20,000 GPUs (median 19,576, or ~11,000 if shared across labs), ~590 short tons of hardware, 41 semi-trucks, ~53 MW of facility power and $1.7B-$1.8B.\n\nOne particularly useful place to find out what these machines actually cost in China is the Beijing Stock Exchange, where listed cloud providers must publish answers when regulators question their capital spending. On December 10, Paratera (https://t.co/vhqugxCAs2) filed an inquiry response with a non-audit verification by BDO China showing it paid RMB 4.42M to 9.90M per eight-GPU server delivered June through October, or $67.9k to $152.1k per GPU ex-VAT (historical GPU models aren't itemized). The filing explicitly cites U.S. export controls for tight supply. Combining Paratera with filings from CapitalOnline and UCloud gives modeled installed mainland costs of $109k per B-class GPU and $141k per GB-class GPU before VAT.\n\nTo get from the 20k GPU baseline to ~126,000, we added the six labs' full research, reinforcement learning, closed-model and serving fleets, then the major operators that leave no open-weight fingerprint: ByteDance offshore and mainland, assumed Japan clusters, Baidu, Alibaba Cloud's commercial pools and Chinese GPU rental clouds. We counted each rented machine once across hosts and tenants and excluded uncommissioned 2027 capacity. The 10th-90th percentile range is 105k-150k GPUs. Physically, our central estimate weighs ~3,900 short tons (~286 semi-trucks), draws ~337 MW and represents $12.3B in owner-equivalent capital costs ($11.1B to build in the U.S.).",
+     "links": {
+      "https://t.co/vhqugxCAs2": "http://920493.BJ",
+      "https://t.co/M6hsJcUiKQ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmTX1bsAALOrS.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmUFwaAAAXGo6.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865788642701371",
+     "created_at": "Sat Dec 12 21:36:26 +0000 2026"
+    },
+    {
+     "id": "2131865792480510180",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "We also recognize an important under-discussed bottleneck: Mellanox.\n\nIf you buy a few thousand GPUs, you still have to get them to work on it together. Otherwise, a GPU can finish its part of a calculation and sit idle waiting for results from the other servers. At frontier scale, multi-node training stalls without 400G or 800G networking cards that move data directly from memory on one server to memory on another, a technique called remote direct memory access (RDMA).\n\nWe were able to audit the networking at eight Chinese AI operators. All eight use NVIDIA Mellanox networking (ConnectX-7 400G, ConnectX-8 800G, or mlx5 interfaces), and we found zero domestic substitutes across those records.\n\nBut what surprised me was finding NVIDIA networking inside the systems Huawei is building to replace NVIDIA! Huawei markets its flagship Ascend Atlas 950 and 960 SuperPoDs as all-domestic systems, yet relies on NVIDIA Mellanox networking technology.\n\nIn Huawei's own openUBMC/vpd repository, the profiles for both systems include NVIDIA ConnectX-7 configurations alongside Huawei’s Hi1822, as well as a NVIDIA BlueField-3 configuration (BD_0000000004, SKU 900-9D3B6-F2SV-PA0). Only the Atlas 950 profile includes Hi1872.\n\nExport controls have mostly targeted GPUs and left the networking chokepoint open, which sits directly inside China's flagship domestic alternative. We should also close the networking gap.",
+     "links": {
+      "https://t.co/zbdpCMZ2lt": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmXyRaAAAC8Bv.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865792480510180",
+     "created_at": "Sat Dec 12 21:36:27 +0000 2026"
+    },
+    {
+     "id": "2131865795403956489",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "DeepSeek-V4.1-Flash was the one major model I couldn't read in November, which fed speculation that DeepSeek had moved to Huawei Ascend. We've now cracked it.\n\nIn around April, months before our report, DeepSeek switched its PyTorch weight initialization to flat T = 1 linear Philox when initializing DeepSeek-V4.1-Flash. This directly hides the fingerprint that we later discovered. We can't say why they abruptly did this and whether this was related to this fingerprint.\n\nBut we can still verify that Flash used NVIDIA! To turn random numbers into a bell curve, NVIDIA's curand_normal4 computes sines and cosines, and every math library rounds those trig steps slightly differently. The differences are tiny—smaller than 16-bit BF16 precision—but when a number lands right on a rounding boundary, that tiny shift flips the last saved bit.\n\nAcross 2,105,600 selected BF16 weights, standard double-precision math misses 469 values; simulating NVIDIA's exact curand_normal4 math misses zero—including 80/80 tie-breakers where 24 arithmetic variants all failed, and 1,052,800/1,052,800 held-out second-half values. The statistical evidence points clearly to DeepSeek staying on NVIDIA for initialization (though it can't tell which NVIDIA generation, so we exclude it from Blackwell totals).",
+     "links": {
+      "https://t.co/TNJ8ITo1Xs": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmcfAa0AA7CAW.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865795403956489",
+     "created_at": "Sat Dec 12 21:36:28 +0000 2026"
+    },
+    {
+     "id": "2131865798897717284",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "A major remaining question is how soon have Chinese gotten access to advanced NVIDIA chips. We now have some more information on this front.\n\nTo separate casual cloud rentals from real Chinese infrastructure, we looked specifically for hardware running Chinese operators' own software stacks and for Chinese hardware manufacturers bringing multi-node clusters online.\n\nOn November 14, 2025, a developer posted logs from eight live B300s running Ubuntu on an Alibaba Cloud Linux 3 (al8) kernel (vllm#28707). That was 36 days after Azure put over 4,600 GB300s into production for OpenAI on October 9!\n\nShanghai cloud firm DaoCloud followed on four live GB300s 3.4 months after Azure's rollout for OpenAI (vllm#32647 and #33074). By 4.8 months after Azure, Chinese server and networking OEM Ruijie Networks was benchmarking a 128-GPU B300 cluster (16 eight-GPU servers wired with 128 ConnectX-8 cards, NVIDIA/nccl#2035).\n\nWe couldn't pin down whether those early 8-to-128 GPU Chinese-operated systems sat inside mainland China or in Southeast Asia.\n\nAt rack scale, U.S. hyperscalers stayed ahead. The earliest B300 clusters we can tie to mainland China (Alibaba in Ulanqab and Shanghai) appear roughly 12 months after Azure put over 4,600 GB300s into production for OpenAI.\n\nNote, every gap here is a strict upper bound, because engineers only post debugging logs after the machines have been delivered and are already running. It's quite possible they had access much earlier.",
+     "links": {
+      "https://t.co/4bC8nfT7Jz": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmgF4aAAA9AtV.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865798897717284",
+     "created_at": "Sat Dec 12 21:36:29 +0000 2026"
+    },
+    {
+     "id": "2131865802681045251",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "Chinese labs have attempted to obfuscate their B300s through phony names, like NVIDIA L20D. You see something funny, though, when you look at the trailing spaces:\n\nFour of 38 Alibaba-linked B300s in the selection logs for driver 580.105.08 report their name as \"NVIDIA L20D        \", 11 characters followed by eight trailing ASCII spaces. That pads the string to exactly 19 bytes, the length of \"NVIDIA B300 SXM6 AC\". No stock NVIDIA device name ends in eight spaces. It looks like someone overwrote the name in place to make a restricted B300 present itself as an older L20!\n\nYou also can read both identities in the same profiler report. In all 201 distinct Alibaba-linked Nsight Compute captures we checked, pciDeviceId reports an Ada L20 (0x26BA) while pciExtDeviceId still reads 0x3182, the B300 hardware ID—alongside 148 SMs and compute capability 10.3 (a real L20 is 8.9). Separately, extracts from Alibaba's ack-tool and accel-health-monitor map GB200 (2941) and GB300 (31c2) PCI IDs directly to L20A, an existing NVIDIA China-market label—while \"L20D\" appears nowhere in NVIDIA's open 580.105.08 driver name table.",
+     "links": {
+      "https://t.co/xMHZjVwl7S": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmjJQa4AADXdq.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865802681045251",
+     "created_at": "Sat Dec 12 21:36:30 +0000 2026"
+    },
+    {
+     "id": "2131865805461876932",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "Since Unemployment Labs and Promontory Labs' findings have released, Chinese labs have been aggressively trying to hide their tracks.\n\nOn December 12, 15 of 86 GitHub repositories we were tracking returned HTTP 404. We got them before they went down — Macrogrants cached, recovered, and republished 12 public archives (including full git history of alibaba/rtp-llm, gc-moe, atrex-kernel-agent, bcacdwk/KernelSchema, PaddleFleet, and flash-linear-attention) at https://t.co/xLxRXboe16.\n\nIn repositories that stayed online, Baidu merged 17,295 lines of SM100/103 Blackwell kernels, benchmarks and docs and reverted every line 209 minutes later, under four hours (PaddlePaddle/HALOps#55 and #57). Xiaohongshu's Relax already has Blackwell names in its .gitleaks.toml secret scanner and NumericBridge checks PR drafts for H20Z.\n\nOn December 11, an Ant Group engineer cited our report (https://t.co/YOtzND1hfS) in NVIDIA/cudnn-frontend#3423, proposing an optional initializer that erases the GPU's SM-count fingerprint for that path going forward. Automated bot reviews from NVIDIA maintainer accounts approved it 18 minutes later and verified a signed-zero fix, and a maintainer offered to help merge.",
+     "links": {
+      "https://t.co/xLxRXboe16": "https://github.com/macrogrants/",
+      "https://t.co/YOtzND1hfS": "http://unemploymentlabs.com/checkpoint-forensics",
+      "https://t.co/znPSVGyAjv": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmmNkaMAAjBsg.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZXmm4cbwAAP_WP.jpg"
+      }
+     ],
+     "url": "https://x.com/willdepue/status/2131865805461876932",
+     "created_at": "Sat Dec 12 21:36:30 +0000 2026"
+    },
+    {
+     "id": "2131865808511045975",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "Thank you for reading. Note: I'll be in DC the 15th-18th, and happy to chat about my findings in more depth.\n\nFor the longer technical overview, please visit https://t.co/ZFYuD5MuFM.\n\nFurther inquiries or press comments can be directed to press@unemploymentlabs.com.",
+     "links": {
+      "https://t.co/ZFYuD5MuFM": "https://unemploymentlabs.com/checkpoint-forensics-2"
+     },
+     "media": [],
+     "url": "https://x.com/willdepue/status/2131865808511045975",
+     "created_at": "Sat Dec 12 21:36:31 +0000 2026"
+    },
+    {
+     "id": "2131876188092252227",
+     "author_handle": "willdepue",
+     "author_name": "will depue",
+     "text": "This post has been a bit rushed for various reasons, so please let me know if you see catch any errors.\n\nAnd again, huge credit to @dyushag at @PromontoryLabs here. His Dec 9 post (https://t.co/rLiT5iJbg6) cracked where the chips are physically sitting, and first unmasked Alibaba's L20D = B300 disguise, spotted the spoofed L20 vs real B300 PCI IDs in KernelSchema, and tied those clusters to Alibaba's Ulanqab datacenter on the mainland. \n\nOur hardware-location and spoofing sections build directly on his work — go read his post too!",
+     "links": {
+      "https://t.co/rLiT5iJbg6": "http://promontorylabs.com/blog/chips-1/"
+     },
+     "media": [],
+     "url": "https://x.com/willdepue/status/2131876188092252227",
+     "created_at": "Sat Dec 12 22:17:46 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2131753106870538261": {
+   "id": "2131753106870538261",
+   "url": "https://x.com/theobearman/status/2131753106870538261",
+   "text": "Last year, micro1 briefly worked with a Chinese AI lab.\n\nDuring this engagement, we encountered repeated requests to get access to the experts, methods, and model outputs behind the U.S. frontier labs through micro1. We denied those requests, ended the client engagement, and have since turned down tens of millions of dollars worth of revenue from Chinese AI labs.\n\nToday we tell that story in detail with supporting evidence.\n\nhttps://t.co/Y1M5CaOEBT",
+   "created_at": "Sat Dec 12 14:08:41 +0000 2026",
+   "author_handle": "theobearman",
+   "author_name": "Theo Bearman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2104113659844718592/_0f8KHM2_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "micro1_ai",
+   "rt_author_name": "micro1",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1966433741586432000/G7uWVuQK_normal.jpg",
+   "rt_id": "2131431613506433345",
+   "likes": 960,
+   "retweets": 103,
+   "media": [],
+   "links": {
+    "https://t.co/Y1M5CaOEBT": "https://www.micro1.ai/blog/american-data"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
   }
  }
 }

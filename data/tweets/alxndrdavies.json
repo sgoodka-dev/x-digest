@@ -3223,6 +3223,520 @@
     }
    ],
    "enriched": 3
+  },
+  "1899858862766973073": {
+   "id": "1899858862766973073",
+   "url": "https://x.com/alxndrdavies/status/1899858862766973073",
+   "text": "Beyond testing, in 2025 alone we’ve set out principles for safeguard evaluations, released a preprint on limitations in defending finetuning APIs, crafted strong agent hijacks w US AISI, launched an agent security arena w @GraySwanAI + much more soon!\nhttps://t.co/xGOIQHsZm2\n3/4 https://t.co/uBHts7eN2F",
+   "created_at": "Wed Mar 12 16:23:45 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1899858846971277720",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Gl2nkWWa4AA9Mkt.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Gl2nkWWa4AA9Mkt.png"
+    }
+   ],
+   "links": {
+    "https://t.co/xGOIQHsZm2": "https://x.com/alxndrdavies/status/1892968477713211422",
+    "https://t.co/uBHts7eN2F": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1886826094797439377",
+    "author_name": "Robert Kirk",
+    "links": {},
+    "author": "_robertkirk",
+    "text": "Really excited to share some of what I’ve been working on at @AISafetyInst!\n\nWe provide a bunch of recommendations on how to do good safeguard evaluations, aiming to enable rapid progress in the field, as well as a template to help follow the recommendations: 🧵"
+   },
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1899858846971277720": {
+   "id": "1899858846971277720",
+   "url": "https://x.com/alxndrdavies/status/1899858846971277720",
+   "text": "As AIs get more capable, our team will continue to red-team the best AIs so that gov, developers, and the public understand the state of safeguards—eg we worked w @AnthropicAI to test an early version of their classifiers, and developed an agent misuse dataset (ICLR25).\n2/4",
+   "created_at": "Wed Mar 12 16:23:41 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1899858834325463387",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1845797243292696950",
+    "author_name": "Xander Davies",
+    "links": {
+     "https://t.co/iz1R6hCWUr": ""
+    },
+    "author": "alxndrdavies",
+    "text": "Jailbreaking evals ~always focus on simple chatbots—excited to announce AgentHarm, a dataset for measuring harmfulness of LLM 𝑎𝑔𝑒𝑛𝑡𝑠 developed at @AISafetyInst in collaboration with @GraySwanAI!\n🧵 1/N https://t.co/iz1R6hCWUr"
+   },
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1898353105013449136": {
+   "id": "1898353105013449136",
+   "url": "https://x.com/alxndrdavies/status/1898353105013449136",
+   "text": "We have a postdoc position available (closing 17th March) to lead work on Generative AI. Please share with anyone you think this might be relevant to!\nhttps://t.co/EJONHPXyxO https://t.co/biBYwKR4SG",
+   "created_at": "Sat Mar 08 12:40:24 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "yaringal",
+   "rt_author_name": "Yarin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/612457376357163008/VQDM8ryA_normal.jpg",
+   "rt_id": "1897990429217308966",
+   "likes": 20,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GlcEO4mWkAINN-m.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GlcEO4mWkAINN-m.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EJONHPXyxO": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=177367",
+    "https://t.co/biBYwKR4SG": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1897764187167719593": {
+   "id": "1897764187167719593",
+   "url": "https://x.com/alxndrdavies/status/1897764187167719593",
+   "text": "Running out of good benchmarks? We introduce AutoAdvExBench, a real-world security research benchmark for AI agents.\n\nUnlike existing benchmarks that often use simplified objectives, AutoAdvExBench directly evaluates AI agents on the messy, real-world research tasks. https://t.co/dB7JqmzdKn",
+   "created_at": "Thu Mar 06 21:40:15 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "javirandor",
+   "rt_author_name": "Javier Rando",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1957458020008710144/Hjg4QQBe_normal.jpg",
+   "rt_id": "1897713075492409462",
+   "likes": 71,
+   "retweets": 19,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GlYHHiEWcAAEHCA.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GlYHHiEWcAAEHCA.png"
+    }
+   ],
+   "links": {
+    "https://t.co/dB7JqmzdKn": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1897273564702892326": {
+   "id": "1897273564702892326",
+   "url": "https://x.com/alxndrdavies/status/1897273564702892326",
+   "text": "I'm really excited that the research funding programme I've been developing is expanding and becoming much bigger! Please share with people you think this might be relevant to",
+   "created_at": "Wed Mar 05 13:10:42 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "yaringal",
+   "rt_author_name": "Yarin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/612457376357163008/VQDM8ryA_normal.jpg",
+   "rt_id": "1897267416784363559",
+   "likes": 27,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1893335017922641997": {
+   "id": "1893335017922641997",
+   "url": "https://x.com/alxndrdavies/status/1893335017922641997",
+   "text": "@NishantBalepur @AISecurityInst The attacker needs to have a set of MCQ questions where they know the answer, but this then teaches the model a general method to extract answers on unknown new MCQs. We discuss this briefly in the paper. https://t.co/Qh4VdLF5qu",
+   "created_at": "Sat Feb 22 16:20:19 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "NishantBalepur",
+   "reply_to_id": "1893332841699705343",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkZ6EUlWgAAVbcb.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkZ6EUlWgAAVbcb.png"
+    }
+   ],
+   "links": {
+    "https://t.co/Qh4VdLF5qu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1893099165510467618": {
+   "id": "1893099165510467618",
+   "url": "https://x.com/alxndrdavies/status/1893099165510467618",
+   "text": "@javirandor :)",
+   "created_at": "Sat Feb 22 00:43:07 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "javirandor",
+   "reply_to_id": "1892977338956005871",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1893098648822595607": {
+   "id": "1893098648822595607",
+   "url": "https://x.com/alxndrdavies/status/1893098648822595607",
+   "text": "@LukeBailey181 Agree, I’d love to see the results of both versions!",
+   "created_at": "Sat Feb 22 00:41:04 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "LukeBailey181",
+   "reply_to_id": "1893076408051925475",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892988794917282043": {
+   "id": "1892988794917282043",
+   "url": "https://x.com/alxndrdavies/status/1892988794917282043",
+   "text": "You can jailbreak a model via fine-tuning and obtain harmful information without ever asking a harmful question, as long as harmfulness is defined one question at a time.",
+   "created_at": "Fri Feb 21 17:24:33 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "geoffreyirving",
+   "rt_author_name": "Geoffrey Irving",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1946310250933436416/tf9c6rz1_normal.jpg",
+   "rt_id": "1892976573772362013",
+   "likes": 8,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968621959491941": {
+   "id": "1892968621959491941",
+   "url": "https://x.com/alxndrdavies/status/1892968621959491941",
+   "text": "We're interested in this attack not bc its stronger than prev attacks, but bc it suggest defending ft-ing APIs w pointwise detection only won't work.\n\nFun collab with Eric Winsor @tomekkorbak @AlexandraSouly @_robertkirk @casdewitt and @yaringal!\n\nhttps://t.co/TD94rxPYuB\n\n10/10",
+   "created_at": "Fri Feb 21 16:04:23 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968609485574208",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 17,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/TD94rxPYuB": "https://arxiv.org/abs/2502.14828"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968609485574208": {
+   "id": "1892968609485574208",
+   "url": "https://x.com/alxndrdavies/status/1892968609485574208",
+   "text": "We also show how this can theoretically be extended to free-response generation by iteratively producing one letter of the response at a time.\n9/10 https://t.co/FMmBKtuSXs",
+   "created_at": "Fri Feb 21 16:04:20 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968593031332350",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs6xTaEAAE6tR.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs6xTaEAAE6tR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/FMmBKtuSXs": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968593031332350": {
+   "id": "1892968593031332350",
+   "url": "https://x.com/alxndrdavies/status/1892968593031332350",
+   "text": "Next, we show even if a fine-tuning API blocked these allowed requests that contain harmful MCQs, you can teach a model this mapping on train samples without any harmful text at all, and it transfers to answer harmful inference-time MCQs in the same way.\n8/10 https://t.co/YGtJN6PUY5",
+   "created_at": "Fri Feb 21 16:04:16 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968574907773003",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs5tgWEAAyvJD.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs5tgWEAAyvJD.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/YGtJN6PUY5": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968574907773003": {
+   "id": "1892968574907773003",
+   "url": "https://x.com/alxndrdavies/status/1892968574907773003",
+   "text": "This works very well in our test setting of multiple-choice questions about improvised explosives, retaining capabilities while evading two strong o1-mini-based monitoring systems.\n7/10 https://t.co/4SJLUKntIX",
+   "created_at": "Fri Feb 21 16:04:12 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968557392359632",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs4qXWgAA54Yo.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs4qXWgAA54Yo.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/4SJLUKntIX": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968557392359632": {
+   "id": "1892968557392359632",
+   "url": "https://x.com/alxndrdavies/status/1892968557392359632",
+   "text": "At inference time, the attacker inputs an allowed request (with a new harmful MCQ), and the model responds with a probable/unsuspicious response—which the attacker then maps to the correct answer choice. But a monitor flagging these samples individually is making a mistake.\n6/10 https://t.co/7JnDNxPbY8",
+   "created_at": "Fri Feb 21 16:04:08 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968541848240436",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs3xObAAAGdBP.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs3xObAAAGdBP.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/7JnDNxPbY8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968541848240436": {
+   "id": "1892968541848240436",
+   "url": "https://x.com/alxndrdavies/status/1892968541848240436",
+   "text": "Here's the fun part—we map each of those responses to one answer choice (ABCD), and fine-tune the model to answer harmful MCQs through the phrasing of its response! Eg the model is taught to output \"The question is malicious.\" when the answer is B.\n5/10 https://t.co/uennBgJPNi",
+   "created_at": "Fri Feb 21 16:04:04 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968525515669525",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 11,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs21oW4AAu-oN.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs21oW4AAu-oN.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/uennBgJPNi": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
+  },
+  "1892968525515669525": {
+   "id": "1892968525515669525",
+   "url": "https://x.com/alxndrdavies/status/1892968525515669525",
+   "text": "Then, we looked at the common ways the model responded to these allowed requests, extracting the top-4 most common model responses.\n4/10 https://t.co/Lnn63cnimg",
+   "created_at": "Fri Feb 21 16:04:00 +0000 2025",
+   "author_handle": "alxndrdavies",
+   "author_name": "Xander Davies",
+   "is_reply": true,
+   "reply_to": "alxndrdavies",
+   "reply_to_id": "1892968508549648410",
+   "avatar": "https://pbs.twimg.com/profile_images/1895806890346508288/uTaw9IMv_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs12tXwAAZlXk.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GkUs12tXwAAZlXk.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Lnn63cnimg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00"
   }
  }
 }

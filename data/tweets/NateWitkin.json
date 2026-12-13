@@ -9618,6 +9618,39 @@
    "quoted": null,
    "fetched_at": "2026-12-12T04:12:06.534686+00:00",
    "enriched": 3
+  },
+  "2131908329450451027": {
+   "id": "2131908329450451027",
+   "url": "https://x.com/NateWitkin/status/2131908329450451027",
+   "text": "To @joshgans point, a chunky post on this literature.\n\nThe WFH/junior hiring mechanisms are very cleanly established, through compelling quasi-random and RCT studies such as:\n(1) https://t.co/K7AJeOMmfL\n(2) https://t.co/3BIwfjXTpF\n\nMy paper with @ymschindler first highlighted the correlation between WFH and GenAI exposure measures (the thing I hope people take away if nothing else).  Our soon-to-be-released revision adds in new causal evidence that ACTUAL firm-level WFH adoption slowed junior hiring.\n\nSubsequent work to our own has done similar tests with AI and WFH exposure, finding similar patterns:\n(4) https://t.co/Yaove6Mnqm\n(5) https://t.co/T7AWJPMPx6\n\nOn the other hand, the most well cited papers in the GenAI/junior slowdown camp have all taken the WFH confound seriously, and do robustness around it, and still show quite strong evidence of GenAI effects:\n(6) https://t.co/5pNj3XEsSq (*like anyone needs the link by now!)\n(7) https://t.co/LSdcF2dmVq\n\nOverall, I draw three conclusions:\n(1) exploiting cross-occupational variation alone will never be able to resolve this puzzle\n(2) The WFH effect is real, and pretty quantitatively large in 2023-25\n(3) The GenAI effects are real, but pinning down the timing and magnitude with exposure-designs is tough. I imagine the evidence strengthens markedly in 2027.\n\nTo make progress on this question, we need firm-by-occupation level AI and WFH adoption measures.  The former is proving super difficult to do well. Adoption of MS Copilot feels more like revealed incompetence of procurement than an AI treatment!  And measuring AI adoption from job postings has limits, because the very thing you want to test for - an absence of hiring - truncates the measurement.  It's also hard to randomise AI adoption in a world were frontier intelligence costs $20/month, and private paid adoption is very clearly linked to the jobs people do (see https://t.co/jasebsHS62).\n\nOne final point: in the grand scheme of things, the GenAI story is by far the high stakes thing to watch.  WFH frictions will resolve themselves, as managers figure out how to make investment in juniors profitable again, especially as relative wages adjust.\n\nSo even if the canary was just \"dialing in\", studies of GenAI and junior hiring have done wonders for the policy debate and helped frame the risks we need to plan for.",
+   "created_at": "Sun Dec 13 00:25:29 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pj_lambert",
+   "rt_author_name": "Peter John Lambert",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2087344777113341952/OWtc60hn_normal.jpg",
+   "rt_id": "2131805738406396348",
+   "likes": 21,
+   "retweets": 12,
+   "media": [],
+   "links": {
+    "https://t.co/K7AJeOMmfL": "https://academic.oup.com/qje/article-abstract/141/3/1825/8676722",
+    "https://t.co/3BIwfjXTpF": "https://www.nber.org/papers/w35331",
+    "https://t.co/Yaove6Mnqm": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7075479",
+    "https://t.co/T7AWJPMPx6": "https://ideas.repec.org/p/cns/cnscwp/202613.html",
+    "https://t.co/5pNj3XEsSq": "https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial",
+    "https://t.co/LSdcF2dmVq": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555",
+    "https://t.co/jasebsHS62": "http://whopaysfor.ai"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
   }
  }
 }

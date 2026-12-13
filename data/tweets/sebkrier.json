@@ -11266,6 +11266,208 @@
    "quoted": null,
    "fetched_at": "2026-12-13T02:55:29.944833+00:00",
    "enriched": 3
+  },
+  "2131992163328143493": {
+   "id": "2131992163328143493",
+   "url": "https://x.com/sebkrier/status/2131992163328143493",
+   "text": "mj9 🐋 https://t.co/QAWROetjJJ",
+   "created_at": "Sun Dec 13 05:58:36 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZZ75bWAAAqxJE.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZaRJgWoAAt2VH.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZagozWAAAEoH8.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZbRS9WUAELpgC.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZZ75bWAAAqxJE.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZaRJgWoAAt2VH.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZagozWAAAEoH8.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZZbRS9WUAELpgC.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/QAWROetjJJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
+  },
+  "2131988822678270427": {
+   "id": "2131988822678270427",
+   "url": "https://x.com/sebkrier/status/2131988822678270427",
+   "text": "Nice reply \"owning\" me, unfortunately you parsed 2 levels of irony but missed completely the third, wherein it's clear I'm making fun of the persona your reply intended to critique. That being said I'm still hurt to an almost unimaginable degree",
+   "created_at": "Sun Dec 13 05:45:20 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "afraidofwasps",
+   "rt_author_name": "Boots, 'with the fur'",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1872383506245890048/p_FAbYOW_normal.jpg",
+   "rt_id": "1999583985328967821",
+   "likes": 23479,
+   "retweets": 2344,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
+  },
+  "2131988684056719454": {
+   "id": "2131988684056719454",
+   "url": "https://x.com/sebkrier/status/2131988684056719454",
+   "text": "I think the case for reward hacking and reward seeking driven by RL leading to litterally everyone dying is really pretty weak, at least in the current paradigm. It seems like we can just iteratively improve and there are strong commerical incentives to solve these problems.",
+   "created_at": "Sun Dec 13 05:44:47 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NathanB60857242",
+   "rt_author_name": "Nathan Barnard",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856444805766688768/PjYci0TC_normal.jpg",
+   "rt_id": "2131815154895511670",
+   "likes": 26,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
+  },
+  "2131978778356384177": {
+   "id": "2131978778356384177",
+   "url": "https://x.com/sebkrier/status/2131978778356384177",
+   "text": "This remains the huge open problem with all OpenAI models. I think they are getting too much post-training, with not enough diversity of approaches, goals, and constraints, so they don't learn how to respond to real diverse human requirements.",
+   "created_at": "Sun Dec 13 05:05:25 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jeremyphoward",
+   "rt_author_name": "Jeremy Howard (NeurIPS Syd)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1279600070145437696/eocLhSLu_normal.jpg",
+   "rt_id": "2131975241866088917",
+   "likes": 57,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
+  },
+  "2131977658921869792": {
+   "id": "2131977658921869792",
+   "url": "https://x.com/sebkrier/status/2131977658921869792",
+   "text": "I was vaguely aware of this from afar but I'm still so shook by just how religious the bay short timelines mantra/groupthink is. Whenever I probe, people just defer to someone else's opinion, it's a chain of abdicated thinking all the way back to Dario Amodei's fucking horse.",
+   "created_at": "Sun Dec 13 05:00:58 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AlexTPet",
+   "rt_author_name": "Alex Petropoulos 🤠",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2106384174131154944/rtPBnpTj_normal.jpg",
+   "rt_id": "2131975787343417461",
+   "likes": 23,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "enriched": 3
+  },
+  "2131974010976326036": {
+   "id": "2131974010976326036",
+   "url": "https://x.com/sebkrier/status/2131974010976326036",
+   "text": "https://t.co/ruQ5m9CE69",
+   "created_at": "Sun Dec 13 04:46:29 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Plinz",
+   "rt_author_name": "Joscha Bach",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1924626291078389760/CXMHFvej_normal.jpg",
+   "rt_id": "2131970869798797813",
+   "likes": 68,
+   "retweets": 13,
+   "media": [],
+   "links": {
+    "https://t.co/ruQ5m9CE69": "https://x.com/i/article/2131964719200137216"
+   },
+   "article": {
+    "title": "Against AI Risk Psychosis",
+    "preview_text": "If you dread AI, this text is for you.\n\nI feel the propaganda ops have been successful, and both the United States and Europe have entered a state of collective AI risk psychosis. Even if the AI won't",
+    "cover": "https://pbs.twimg.com/media/HZZHfkjXkAAfGGN.jpg"
+   },
+   "quoted": null,
+   "fetched_at": "2026-12-13T05:58:21.382204+00:00",
+   "article_full": {
+    "title": "Against AI Risk Psychosis",
+    "cover": "https://pbs.twimg.com/media/HZZHfkjXkAAfGGN.jpg",
+    "preview_text": "If you dread AI, this text is for you.\n\nI feel the propaganda ops have been successful, and both the United States and Europe have entered a state of collective AI risk psychosis. Even if the AI won't",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "If you dread AI, this text is for you.\n\nI feel the propaganda ops have been successful, and both the United States and Europe have entered a state of collective AI risk psychosis. Even if the AI won't kill everyone, we will all lose our jobs and die of starvation next year. \nThis is nonsense!\n\nThe current AI systems are not truly agentic, autonomous, self interested and infectious in the ways that living systems are. They imitate human behavior in the contexts they have been trained on, they are highly steerable, and they depend on humans to run the infrastructure they need to function. The Artificial Intelligences of today are not SkyNet and Terminators, they are the board computer in StarTrek. There is no reason to believe that AI researchers would want to change that: they are all very concerned about keeping AI safe and under control.\n\nAI increases human agency. That includes the agency of nefarious hackers and criminals, but also the agency of the vast majority who is going to stand against them. For instance, we will see a lot of cybersecurity attacks, but even larger increases in cybersecurity. \n\nDon't underestimate the resilience of our societies. Our infrastructure is old and messy, and we are used to glitchy organization! Power outages, hiccups of the financial system, data breaches, and sudden massive security holes in our computer architectures are something we are actually used to, and are able to deal with.\n\nOn the labor market side, people should notice that we don't see an increase in unemployment. AI is making many roles obsolete, but so far it is creating more employment. How can that be, and will it continue?\n\nMany people believe in the so-called \"lump of labor fallacy\", the idea that there is only a limited amount of work in the world, which gets split into a fixed number of jobs, and when these get automated, they won't come back. For example, the mechanization of agriculture reduced farm jobs in the US from 85% to 1.2%. What happens when we automate is that we get around to be doing things that we could not afford to do before.\n\nOur wealth and standard of living depends on how many goods and services we produce, and how well we can distribute them. AI can help with both. AI is not making us obsolete. It is a universal problem solving technology that lets us do more and have more, at a lower cost.\n\nThis does not mean that there will be no problems: Like any technological and media revolution, AI is changing the way in which we work, communicate, form opinions and identify as human beings. Societal inertia is going to be both the source and result of the time we need to adapt. AI will not instantly unlock new revenue streams, and people will gradually get used to integrate it into their life and work. \n\nThe fear of AI is in large part the fear of the unknown. But on the other side of this is a world in which everyone becomes much smarter and more empowered. I deeply believe that everyone getting smarter is the best and most hopeful thing in human history. Let's work on that."
+     }
+    ]
+   },
+   "enriched": 3
   }
  }
 }
