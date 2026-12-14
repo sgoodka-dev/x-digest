@@ -10137,6 +10137,85 @@
     }
    ],
    "enriched": 3
+  },
+  "2132236642736034286": {
+   "id": "2132236642736034286",
+   "url": "https://x.com/NateWitkin/status/2132236642736034286",
+   "text": "@RokoMijic I'm still not following your argument. I disagree with neither of those claims. You started by suggesting that offering clearer definitions or standards as to when thresholds like ASI are passed involved publicizing infohazards. I said that it didn't, and that this was the sort of thing you could do in a benign academic paper.\n\nAFAICT you are still treating this as intrinsically aiding dangerous capabilities growth somehow, but I can't figure out why.",
+   "created_at": "Sun Dec 13 22:10:05 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "RokoMijic",
+   "reply_to_id": "2132235250298482798",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-14T02:28:42.392045+00:00",
+   "parent": {
+    "id": "2132235250298482798",
+    "author_handle": "RokoMijic",
+    "author_name": "Roko ⏸️🆁",
+    "text": "@NateWitkin You think the NSA is wrong that current models pose a risk to global encryption? Or that current AI cyber capabilities are not dangerous?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/RokoMijic/status/2132235250298482798",
+    "created_at": "Sun Dec 13 22:04:33 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132234541829939374": {
+   "id": "2132234541829939374",
+   "url": "https://x.com/NateWitkin/status/2132234541829939374",
+   "text": "@RokoMijic Of course I'm aware of it. I don't understand your point at. Best I can tell you conflating \"making a more rigorous academic argument\" (what I am asking for) with \"practically demonstrating or creating dangerous new capabilities.\"\n\nSeems clear these two things can come apart.",
+   "created_at": "Sun Dec 13 22:01:44 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "RokoMijic",
+   "reply_to_id": "2132232023666536483",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-14T02:28:42.392045+00:00",
+   "parent": {
+    "id": "2132232023666536483",
+    "author_handle": "RokoMijic",
+    "author_name": "Roko ⏸️🆁",
+    "text": "@NateWitkin > You can just write a paper defending some account of ASI and identifying some near-term benchmarks for approaching it, e.g. some particularly difficult tasks or capabilities, some social or economic phenomena that would be very likely to appear were we close, etc. You can also describe and even test some dangerous thresholds without publicizing info about how one might practically cross them.\n\nWell, we have already seen this play out in the cyber domain to some extent - AI is now superhuman at cyberwarfare and as a result we are seeing an explosion in hacking, new CVEs, etc. \n\nThe NSA has also told AI companies that they are not allowed to use their most powerful models to attack encryption",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZc1s6rWIAA_dfY.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZc1s6rWIAA_dfY.jpg"
+     }
+    ],
+    "url": "https://x.com/RokoMijic/status/2132232023666536483",
+    "created_at": "Sun Dec 13 21:51:44 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
