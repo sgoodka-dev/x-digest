@@ -189,7 +189,9 @@ def main():
         arch = load_archive(handle)
         for t in arch["tweets"].values():
             dt = parse_created(t["created_at"])
-            if dt and dt >= cutoff:
+            fetched = parse_created(t.get("fetched_at") or "")
+            hand_picked = t.get("added_by_you") and fetched and fetched >= cutoff
+            if dt and (dt >= cutoff or hand_picked):
                 t = dict(t)
                 t["created_at"] = dt.isoformat()
                 recent.append(t)

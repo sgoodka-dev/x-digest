@@ -7,6 +7,7 @@ For every tweet from the last few days (runs after fetch.py):
   * any link to another tweet (that isn't already the quoted tweet) is fetched
     and stored under "linked", so the digest can show it inline;
   * a reply gets the tweet it answers, stored under "parent";
+  * a quoted tweet the API returned without its text is fetched and filled in;
   * a post or repost that starts a thread (🧵 / "1/" / the author replied to
     it themselves) gets the author's follow-on tweets, stored under "thread".
 
@@ -149,6 +150,13 @@ def main():
         if (t.get("is_reply") and not t.get("is_retweet") and t.get("reply_to_id")
                 and not t.get("parent")):
             wanted.setdefault(t["reply_to_id"], []).append((t, "parent"))
+    # Quoted tweets the API sent back as a bare id (no author or text).
+    # Independent of VERSION, so it also repairs tweets enriched earlier.
+    for t in recent:
+        q = t.get("quoted")
+        if (isinstance(q, dict) and q.get("id") and not q.get("text")
+                and not q.get("unavailable")):
+            wanted.setdefault(q["id"], []).append((t, "quoted"))
 
     # linked tweets and reply parents, fetched in batches
     ids = list(wanted)[:MAX_FETCH]
@@ -165,11 +173,23 @@ def main():
             failed.update(t["id"] for t, _ in uses)
             continue
         ft = fetched.get(i)
-        if not ft:
-            continue                          # deleted / private: nothing to show
+        if not ft:                            # deleted / private: nothing to show
+            for t, kind in uses:
+                if kind == "quoted":
+                    t["quoted"]["unavailable"] = True
+            continue
         item = slim(ft)
         for t, kind in uses:
-            if kind == "parent":
+            if kind == "quoted":
+                q = t["quoted"]
+                q.update({"author": ft.get("author_handle") or "",
+                          "author_name": ft.get("author_name") or "",
+                          "text": ft.get("text") or "",
+                          "links": dict(ft.get("links") or {}),
+                          "media": ft.get("media") or [],
+                          "article": q.get("article") or ft.get("article")})
+                fill_links(q["text"], q["links"], budget)
+            elif kind == "parent":
                 t["parent"] = item
             elif not any(x.get("id") == i for x in t.setdefault("linked", [])):
                 t["linked"].append(item)
