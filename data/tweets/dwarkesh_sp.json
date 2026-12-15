@@ -8809,6 +8809,160 @@
     "created_at": "Sat Dec 12 19:03:19 +0000 2026"
    },
    "enriched": 3
+  },
+  "2132646141175251241": {
+   "id": "2132646141175251241",
+   "url": "https://x.com/dwarkesh_sp/status/2132646141175251241",
+   "text": "Though not always. See for example: https://t.co/VjO5Bj9Z8p\n\nhttps://t.co/ZdzfStJSzq",
+   "created_at": "Tue Dec 15 01:17:17 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "dwarkesh_sp",
+   "reply_to_id": "2132645678342140106",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/VjO5Bj9Z8p": "https://x.com/dwarkesh_sp/status/2132645678342140106",
+    "https://t.co/ZdzfStJSzq": "https://x.com/EgeErdil2/status/2126561770630430984"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2126561770630430984",
+    "author_name": "Ege Erdil",
+    "links": {},
+    "author": "EgeErdil2",
+    "text": "i think some people's median timeline to AGI is biased down by only updating on positive evidence\n\ne.g. i thought we wouldn't have an AI solution of RH this year. but i also thought we'd have made more progress on continual learning &amp; theory of mind"
+   },
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "linked": [
+    {
+     "id": "2132645678342140106",
+     "author_handle": "dwarkesh_sp",
+     "author_name": "Dwarkesh Patel",
+     "text": "AI progress sometimes seems to operate on some kind of inverse Hofstadter's law:\n\n\"It always happens faster than you expect, even when you take into account inverse Hofstadter’s Law.\"",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/dwarkesh_sp/status/2132645678342140106",
+     "created_at": "Tue Dec 15 01:15:27 +0000 2026"
+    }
+   ],
+   "parent": {
+    "id": "2132645678342140106",
+    "author_handle": "dwarkesh_sp",
+    "author_name": "Dwarkesh Patel",
+    "text": "AI progress sometimes seems to operate on some kind of inverse Hofstadter's law:\n\n\"It always happens faster than you expect, even when you take into account inverse Hofstadter’s Law.\"",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/dwarkesh_sp/status/2132645678342140106",
+    "created_at": "Tue Dec 15 01:15:27 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132645678342140106": {
+   "id": "2132645678342140106",
+   "url": "https://x.com/dwarkesh_sp/status/2132645678342140106",
+   "text": "AI progress sometimes seems to operate on some kind of inverse Hofstadter's law:\n\n\"It always happens faster than you expect, even when you take into account inverse Hofstadter’s Law.\"",
+   "created_at": "Tue Dec 15 01:15:27 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 370,
+   "retweets": 16,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132631595052048503",
+    "author_name": "roon",
+    "links": {},
+    "author": "tszzl",
+    "text": "thought it would take longer than this"
+   },
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "thread": [
+    {
+     "id": "2132646141175251241",
+     "author_handle": "dwarkesh_sp",
+     "author_name": "Dwarkesh Patel",
+     "text": "Though not always. See for example: https://t.co/VjO5Bj9Z8p\n\nhttps://t.co/ZdzfStJSzq",
+     "links": {
+      "https://t.co/VjO5Bj9Z8p": "https://x.com/dwarkesh_sp/status/2132645678342140106",
+      "https://t.co/ZdzfStJSzq": "https://x.com/EgeErdil2/status/2126561770630430984"
+     },
+     "media": [],
+     "url": "https://x.com/dwarkesh_sp/status/2132646141175251241",
+     "created_at": "Tue Dec 15 01:17:17 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2132591249823818097": {
+   "id": "2132591249823818097",
+   "url": "https://x.com/dwarkesh_sp/status/2132591249823818097",
+   "text": "Nuño's law of optimization: The highest returns to optimization are on the things you want to think least about: the possible divorce, the foundation after your death or run by your wife, the taxes to California, &amp; so on.",
+   "created_at": "Mon Dec 14 21:39:10 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NunoSempere",
+   "rt_author_name": "Nuño Sempere (in Asunción)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1961418056963416064/MCJjQyF4_normal.jpg",
+   "rt_id": "2132572318215950836",
+   "likes": 79,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
+  },
+  "2132510155149558002": {
+   "id": "2132510155149558002",
+   "url": "https://x.com/dwarkesh_sp/status/2132510155149558002",
+   "text": "As AIs become jaggedly demigodic across more and more domains, it's worth asking yourself what it mean to be the Levent Alpoge of your field",
+   "created_at": "Mon Dec 14 16:16:55 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2405,
+   "retweets": 112,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
   }
  }
 }

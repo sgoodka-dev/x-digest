@@ -1,11 +1,11 @@
 {
  "last_run": {
-  "started": "2026-12-14T05:41:10.986456+00:00",
+  "started": "2026-12-15T02:06:42.046068+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 0,
-    "total": 249
+    "new": 1,
+    "total": 250
    },
    "add_hawk": {
     "ok": true,
@@ -24,8 +24,8 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 0,
-    "total": 136
+    "new": 1,
+    "total": 137
    },
    "DaveRBanerjee": {
     "ok": true,
@@ -34,13 +34,13 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 540
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 0,
-    "total": 310
+    "new": 4,
+    "total": 314
    },
    "jkcarlsmith": {
     "ok": true,
@@ -54,13 +54,13 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 0,
-    "total": 243
+    "new": 1,
+    "total": 244
    },
    "ohlennart": {
     "ok": true,
     "new": 0,
-    "total": 183
+    "total": 186
    },
    "sayashk": {
     "ok": true,
@@ -69,8 +69,8 @@
    },
    "testingham": {
     "ok": true,
-    "new": 0,
-    "total": 178
+    "new": 1,
+    "total": 179
    },
    "slatestarcodex": {
     "ok": true,
@@ -79,18 +79,18 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 0,
-    "total": 942
+    "new": 8,
+    "total": 950
    },
    "random_walker": {
     "ok": true,
-    "new": 0,
-    "total": 212
+    "new": 2,
+    "total": 214
    },
    "sethlazar": {
     "ok": true,
-    "new": 6,
-    "total": 597
+    "new": 13,
+    "total": 610
    },
    "robertwiblin": {
     "ok": true,
@@ -99,18 +99,18 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 0,
-    "total": 831
+    "new": 23,
+    "total": 854
    },
    "nabeelqu": {
     "ok": true,
-    "new": 0,
-    "total": 202
+    "new": 5,
+    "total": 207
    },
    "theobearman": {
     "ok": true,
-    "new": 0,
-    "total": 664
+    "new": 1,
+    "total": 665
    },
    "peterwilderford": {
     "ok": true,
@@ -124,8 +124,8 @@
    },
    "NateWitkin": {
     "ok": true,
-    "new": 0,
-    "total": 299
+    "new": 4,
+    "total": 303
    },
    "charnock_jacob": {
     "ok": true,
@@ -134,16 +134,16 @@
    },
    "jasminewsun": {
     "ok": true,
-    "new": 0,
-    "total": 99
+    "new": 2,
+    "total": 101
    },
    "sebkrier": {
     "ok": true,
-    "new": 0,
-    "total": 359
+    "new": 14,
+    "total": 373
    }
   },
-  "new_tweets": 8,
-  "finished": "2026-12-14T05:42:43.451559+00:00"
+  "new_tweets": 83,
+  "finished": "2026-12-15T02:08:26.687545+00:00"
  }
 }

@@ -10216,6 +10216,129 @@
     "created_at": "Sun Dec 13 21:51:44 +0000 2026"
    },
    "enriched": 3
+  },
+  "2132583093991260175": {
+   "id": "2132583093991260175",
+   "url": "https://x.com/NateWitkin/status/2132583093991260175",
+   "text": "These are fantastic findings by the @RampLabs team and should make you question whether:\n\n1. AI will cause broad job loss. In many functions, we will expect MORE work: more complex software, more customer service inquiries asked and answered. Often will require more people too.\n\n2. The TAM of AI = labor savings. Not valid either. (1) will mitigate job loss. And competition by model providers will drive the price of AI down anyway, simultaneously delivering quality improvements to customers.",
+   "created_at": "Mon Dec 14 21:06:45 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "arakharazian",
+   "rt_author_name": "Ara Kharazian",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2073773754774163457/0VnHuKre_normal.jpg",
+   "rt_id": "2132553259747250528",
+   "likes": 87,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZhYwBnWIAA60fY.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rMyJRMcc2S": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
+  },
+  "2132550763033366550": {
+   "id": "2132550763033366550",
+   "url": "https://x.com/NateWitkin/status/2132550763033366550",
+   "text": "\"Taking these charts together, what I see is a large and rapid rise in the number of vulnerabilities being found, partly because companies are searching harder, often with AI tools. There are signs of more attacks, but they’re weaker and more mixed.\"\n\nhttps://t.co/h16CVSV2EP",
+   "created_at": "Mon Dec 14 18:58:17 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 13,
+   "retweets": 2,
+   "media": [],
+   "links": {
+    "https://t.co/h16CVSV2EP": "https://ourworldindata.org/cyberattacks"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
+  },
+  "2132517984518496633": {
+   "id": "2132517984518496633",
+   "url": "https://x.com/NateWitkin/status/2132517984518496633",
+   "text": "Much of the AI cyber conversation revolves around the risk of catastrophic attacks on the grid and other critical infrastructure. In @WarOnTheRocks, John Halstead and I argue that from state actors like China—those with the resources and talent to wage the most sophisticated attacks—the most likely and most overlooked threat is a quieter one: cyber espionage.\n\nState cyber programs have historically skewed heavily toward espionage over destructive attacks for a few reasons.\n\n- Incentives: Espionage is de facto accepted on the international stage, but attacks with physical consequences would be far more escalatory.\n\n- Effectiveness: Destructive cyber attacks have overwhelmingly had underwhelming impacts. Even Stuxnet, often held up as a great success against Iran's nuclear program, had very short-lived impacts on Tehran’s weapons development, likely as short as a few months.\n\n- Alternatives: Physical cyber effects also have an obvious substitute: kinetic attacks. Years after Stuxnet, the US took a different approach to slowing Iran’s nuclear program by dropping 30,000-pound bunker-busting bombs on its fortified facilities. Russian cyber attacks on Ukraine’s grid have caused just millions of dollars' worth of damage, whereas damage from kinetic attacks has been in the tens of billions. In fact, a single rifle was used to cause a larger outage in North Carolina in 2022 than major Russian cyber attacks on Ukraine's grid in 2015 and 2016 combined. And as cheap drones proliferate worldwide, kinetic options are growing increasingly available and affordable.\n\nBut we shouldn’t underestimate the impact of espionage. It’s shaped the course of history, including both World Wars, and states have been waging cyber espionage against each other for years. AI will make it more prevalent and perhaps even more consequential. AI tools like ARTEX are already enabling a deluge of state-backed actors to breach US companies, the military, intelligence community, and other federal agencies.\n\nOne of the key limiters on cyber espionage has been making use of the massive troves of data that states collect through breaches like these. AI will make it far easier to sift that data and turn it into actionable intelligence. China has already collected personal data on hundreds of millions of Americans and tens of millions of security clearance files. Much of it may be encrypted, but breakthroughs in cryptography could also make this data more useful by enabling China to decrypt what it already has.\n\nUS adversaries are attacking, and will keep attacking, classified government networks, defense tech companies, and telecommunications and financial firms that traffic large quantities of personal data. And the most attractive and consequential target of all might be the AI labs, whose model weights and algorithms are becoming increasingly strategically important.\n\nRecent events have created much-needed urgency around AI cyber risks, but if catastrophic attacks fail to materialize, it will be tempting to let that urgency fade. Washington ought to resist that impulse and vigorously prioritize counter-espionage. Otherwise, we should expect the nation’s most sensitive information to become compromised by default.\n\nhttps://t.co/eyQAMIC7JN",
+   "created_at": "Mon Dec 14 16:48:02 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JakeASteckler",
+   "rt_author_name": "Jake Steckler",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2081975769694089216/8FRftf82_normal.jpg",
+   "rt_id": "2132503486637965452",
+   "likes": 26,
+   "retweets": 15,
+   "media": [],
+   "links": {
+    "https://t.co/eyQAMIC7JN": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
+  },
+  "2132517285457744301": {
+   "id": "2132517285457744301",
+   "url": "https://x.com/NateWitkin/status/2132517285457744301",
+   "text": "@yeah_noface Read my post again carefully and then read the first sentence of your reply.",
+   "created_at": "Mon Dec 14 16:45:15 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "yeah_noface",
+   "reply_to_id": "2132325664795562135",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "parent": {
+    "id": "2132325664795562135",
+    "author_handle": "yeah_noface",
+    "author_name": "noface⏸️",
+    "text": "@NateWitkin https://t.co/L3819caHUa\n\nI feel like you're missing that we haven't seen the intelligence explosion yet, from where nearly all risk originates. forecasters put us 3-12 months from full RSI leading shortly thereafter to ASI. uncontrolled RSI is the threat. we have not solved alignment. current, human-level AIs are not aligned. we have no plan for how to align superintelligence. the full RSI process will likely produce something bearing little resemblance to current AIs, with vastly superhuman capability across a wide breadth of domains. \ninstrumental convergence and goal following are all that's necessary after that, and with alignment in its current state it's impossible to rule out that RSI produces a superhuman sociopathic optimizer against which we are completely unable to compete.\nIt could begin acting immediately or it could, as an adversarial intelligence would, act aligned until it has sufficient control and embodiment and is assured of success.",
+    "links": {
+     "https://t.co/L3819caHUa": "https://blog.controlai.org/p/operationalizing-rsi-prevention"
+    },
+    "media": [],
+    "url": "https://x.com/yeah_noface/status/2132325664795562135",
+    "created_at": "Mon Dec 14 04:03:49 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

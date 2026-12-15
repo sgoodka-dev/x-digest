@@ -3385,6 +3385,70 @@
    "quoted": null,
    "fetched_at": "2026-12-09T21:19:00.388761+00:00",
    "enriched": 3
+  },
+  "2132566613249630579": {
+   "id": "2132566613249630579",
+   "url": "https://x.com/jasminewsun/status/2132566613249630579",
+   "text": "In the spring of 2025, I enrolled an AI agent in an online, accredited college. It worked for over a year and finally graduated with an associates degree.\n\nWrote an essay about the entire experience and reflections I had along the way: https://t.co/L4exLclR8W",
+   "created_at": "Mon Dec 14 20:01:16 +0000 2026",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "rtwlz",
+   "rt_author_name": "Riley Walz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2002115727910952960/rt_GbxV2_normal.png",
+   "rt_id": "2132547237784019066",
+   "likes": 5272,
+   "retweets": 281,
+   "media": [],
+   "links": {
+    "https://t.co/L4exLclR8W": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&smid=url-share"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
+  },
+  "2132565038426882202": {
+   "id": "2132565038426882202",
+   "url": "https://x.com/jasminewsun/status/2132565038426882202",
+   "text": "@rtwlz amazing",
+   "created_at": "Mon Dec 14 19:55:00 +0000 2026",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": true,
+   "reply_to": "rtwlz",
+   "reply_to_id": "2132547237784019066",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 11,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "parent": {
+    "id": "2132547237784019066",
+    "author_handle": "rtwlz",
+    "author_name": "Riley Walz",
+    "text": "In the spring of 2025, I enrolled an AI agent in an online, accredited college. It worked for over a year and finally graduated with an associates degree.\n\nWrote an essay about the entire experience and reflections I had along the way: https://t.co/L4exLclR8W",
+    "links": {
+     "https://t.co/L4exLclR8W": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&smid=url-share"
+    },
+    "media": [],
+    "url": "https://x.com/rtwlz/status/2132547237784019066",
+    "created_at": "Mon Dec 14 18:44:16 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

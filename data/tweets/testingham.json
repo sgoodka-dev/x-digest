@@ -3978,6 +3978,41 @@
    "quoted": null,
    "fetched_at": "2026-12-12T07:43:44.789213+00:00",
    "enriched": 3
+  },
+  "2132607284333478046": {
+   "id": "2132607284333478046",
+   "url": "https://x.com/testingham/status/2132607284333478046",
+   "text": "@dpaleka 100%",
+   "created_at": "Mon Dec 14 22:42:53 +0000 2026",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": true,
+   "reply_to": "dpaleka",
+   "reply_to_id": "2132599719272837364",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "parent": {
+    "id": "2132599719272837364",
+    "author_handle": "dpaleka",
+    "author_name": "Daniel Paleka",
+    "text": "Basic quantitative modeling of AI capabilities seems very undersupplied compared to demand. Many missing concepts would get used by METR etc right away, e.g.\n- ECI with effort\n- task fuzziness\n- RL contribution index\n- effective compute\n- capability-&gt;impact convexity",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/dpaleka/status/2132599719272837364",
+    "created_at": "Mon Dec 14 22:12:49 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

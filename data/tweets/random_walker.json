@@ -5602,6 +5602,77 @@
    "quoted": null,
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
+  },
+  "2132547746703757555": {
+   "id": "2132547746703757555",
+   "url": "https://x.com/random_walker/status/2132547746703757555",
+   "text": "Unfortunately, too many of the responses to @joshua_saxe's excellent post are making the same structural argument: https://t.co/lXJOeP9osd",
+   "created_at": "Mon Dec 14 18:46:18 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sayashk",
+   "rt_author_name": "Sayash Kapoor",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "rt_id": "2131913988313420178",
+   "likes": 141,
+   "retweets": 25,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZYUaT8bYAA1uiF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lXJOeP9osd": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "thread": [
+    {
+     "id": "2131914111495897551",
+     "author_handle": "sayashk",
+     "author_name": "Sayash Kapoor",
+     "text": "@joshua_saxe Screenshot from this excellent discussion between @random_walker and @ajeya_cotra: https://t.co/d3G2As1aqu",
+     "links": {
+      "https://t.co/d3G2As1aqu": "https://asteriskmag.com/issues/10/does-ai-progress-have-a-speed-limit"
+     },
+     "media": [],
+     "url": "https://x.com/sayashk/status/2131914111495897551",
+     "created_at": "Sun Dec 13 00:48:27 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2132547733290471775": {
+   "id": "2132547733290471775",
+   "url": "https://x.com/random_walker/status/2132547733290471775",
+   "text": "This is a great analogy for a general problem with catastrophic risk scenarios: They aren't falsifiable. Yes, AI systems may suddenly lead to catastrophe, just as aliens may suddenly land tomorrow. You can't show it won't happen.\n\nThat's part of why the statistical veneer of p(doom) and related thinking is so polarizing, and shuts out a lot of valuable viewpoints. It casts a personal belief (credence) as a grounded measurement, collapsing the distinction between scientific rigor and belief/faith to a global audience that's looking to us to get this right.\n\nI think that, to the extent it's possible, it's important right now to identify when motivated reasoning is at play, and to disentangle semi-eschatological beliefs from the technical specifics of AI agent behavior at each iteration. We can then work together to build strategies based on that measurable evidence.",
+   "created_at": "Mon Dec 14 18:46:15 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mmitchell_ai",
+   "rt_author_name": "MMitchell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/759051761487187968/24OG0RCC_normal.jpg",
+   "rt_id": "2132245089984577667",
+   "likes": 204,
+   "retweets": 33,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T02:06:42.046068+00:00",
+   "enriched": 3
   }
  }
 }
