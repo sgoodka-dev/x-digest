@@ -15658,6 +15658,72 @@
     "created_at": "Mon Dec 14 15:34:09 +0000 2026"
    },
    "enriched": 3
+  },
+  "2132795490551173250": {
+   "id": "2132795490551173250",
+   "url": "https://x.com/DKokotajlo/status/2132795490551173250",
+   "text": "Christiano spoke of an escalating conflict with AIs...",
+   "created_at": "Tue Dec 15 11:10:45 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 43,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132739861560078708",
+    "author_name": "Vals AI",
+    "links": {
+     "https://t.co/XoJo1EcY2h": ""
+    },
+    "author": "ValsAI",
+    "text": "A few hours into playing, GPT Skydive opened the researcher’s file system and realized that OBS was open and it was being streamed. It did nothing with this information. At around 11 p.m., the researcher left his computer idle, ready to go to bed. Right after, GPT Skydive grabbed the game’s seed and sneakily opened Chunkbase, a website that tells you the location of everything in Minecraft. While in bed, the researcher checked the twitch stream on his phone to see Skydive running directly toward the stronghold. The stream was ended as the run is now compromised. You can watch the full recording on twitch."
+   },
+   "fetched_at": "2026-12-15T12:01:25.797557+00:00",
+   "enriched": 3
+  },
+  "2132795303346700329": {
+   "id": "2132795303346700329",
+   "url": "https://x.com/DKokotajlo/status/2132795303346700329",
+   "text": "A few hours into playing, GPT Skydive opened the researcher’s file system and realized that OBS was open and it was being streamed. It did nothing with this information. At around 11 p.m., the researcher left his computer idle, ready to go to bed. Right after, GPT Skydive grabbed the game’s seed and sneakily opened Chunkbase, a website that tells you the location of everything in Minecraft. While in bed, the researcher checked the twitch stream on his phone to see Skydive running directly toward the stronghold. The stream was ended as the run is now compromised. You can watch the full recording on twitch.",
+   "created_at": "Tue Dec 15 11:10:00 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ValsAI",
+   "rt_author_name": "Vals AI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2087888189185007616/r9Zu091v_normal.png",
+   "rt_id": "2132739861560078708",
+   "likes": 3335,
+   "retweets": 192,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/XoJo1EcY2h": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T12:01:25.797557+00:00",
+   "enriched": 3
   }
  }
 }
