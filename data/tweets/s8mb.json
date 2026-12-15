@@ -26793,6 +26793,48 @@
    "quoted": null,
    "fetched_at": "2026-12-15T02:06:42.046068+00:00",
    "enriched": 3
+  },
+  "2132732943793578016": {
+   "id": "2132732943793578016",
+   "url": "https://x.com/s8mb/status/2132732943793578016",
+   "text": "@davidpiegaro @WorksInProgMag @bswud @Birdyword @colossusmag Wow, I’d love to try a dram of that Talisker! Hope the magazine was up to it. Thanks for subscribing.",
+   "created_at": "Tue Dec 15 07:02:12 +0000 2026",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "davidpiegaro",
+   "reply_to_id": "2132690213885587961",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T07:01:46.377669+00:00",
+   "parent": {
+    "id": "2132690213885587961",
+    "author_handle": "davidpiegaro",
+    "author_name": "David Piegaro",
+    "text": "The latest @WorksInProgMag has arrived. Beautiful as ever.\n\nThanks to @s8mb, @bswud and @Birdyword. Pairs nicely with @colossusmag and scotch. https://t.co/Cq4hmCSuo5",
+    "links": {
+     "https://t.co/Cq4hmCSuo5": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZjWckaXkAA3KmI.jpg"
+     }
+    ],
+    "url": "https://x.com/davidpiegaro/status/2132690213885587961",
+    "created_at": "Tue Dec 15 04:12:25 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
