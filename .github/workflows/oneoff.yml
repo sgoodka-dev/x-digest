@@ -1,0 +1,27 @@
+name: One-off tweet fetch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - name: Fetch
+        env:
+          TWITTERAPI_KEY: ${{ secrets.TWITTERAPI_KEY }}
+        run: python scripts/oneoff_fetch.py
+      - name: Save
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/oneoff.json
+          git diff --cached --quiet && exit 0
+          git commit -m "One-off tweet fetch"
+          git pull --rebase --autostash origin main
+          git push
