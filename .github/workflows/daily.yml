@@ -51,6 +51,16 @@ jobs:
       - name: Rebuild data page
         run: python scripts/build_site.py
 
+      # X images are copied to the `media` branch so the email loads them
+      # from GitHub, not from X (which Shahil's blocker blocks).
+      - name: Mirror tweet images
+        continue-on-error: true
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch --depth=1 origin +refs/heads/media:refs/remotes/origin/media || true
+          python scripts/mirror_media.py
+
       - name: Save collected tweets
         run: |
           git config user.name "digest-bot"
