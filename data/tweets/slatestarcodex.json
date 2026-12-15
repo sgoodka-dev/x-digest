@@ -4857,6 +4857,50 @@
     "created_at": "Thu Dec 10 18:11:59 +0000 2026"
    },
    "enriched": 3
+  },
+  "2132723454466302415": {
+   "id": "2132723454466302415",
+   "url": "https://x.com/slatestarcodex/status/2132723454466302415",
+   "text": "@EneaszWrites Wait until you learn about Peter Unger.",
+   "created_at": "Tue Dec 15 06:24:30 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "EneaszWrites",
+   "reply_to_id": "2107911427810009590",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2107911427810009590",
+    "author_handle": "EneaszWrites",
+    "author_name": "🐾Eneasz Brodski",
+    "text": "TIL that Steven Pinker and Peter Singer are not the same person, despite having the same name https://t.co/0MZHKvzyN3",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HUDORfUaUAAMXt_.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HUDORfUaUAAMXt_.jpg"
+     }
+    ],
+    "url": "https://x.com/EneaszWrites/status/2107911427810009590",
+    "created_at": "Wed Oct 07 19:10:22 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

@@ -4109,10 +4109,22 @@
    "quoted": {
     "article": null,
     "id": "2131510854118260923",
-    "author_name": "",
-    "links": {},
-    "author": "",
-    "text": ""
+    "author_name": "Philip Trammell",
+    "links": {
+     "https://t.co/U0fcCgg56P": "https://philiptrammell.com/static/Scaling_for_Performance.pdf"
+    },
+    "author": "pawtrammell",
+    "text": "Yet more RSI content, on the off chance @ChadJonesEcon et al.'s latest drop doesn't keep you busy all weekend already:\n\nIn a new paper, @DanCareyEcon and I use language model scaling laws to distinguish two measures of training efficiency that analyses of AI progress have often conflated. One measures the compute needed to train a model to a given loss; the other measures the compute needed to reach a given level of performance (in some domain), defined as useful work (in that domain) per inference FLOP.\n\nWe then show that the feasibility of a \"software intelligence explosion\" depends on (i) the ease of increasing training efficiency with respect to AI R&D performance, and (ii) the elasticity of this performance with respect to effective training compute. Our preferred estimates of these two quantities tentatively suggest that an SIE is less likely to be feasible than suggested by previous analyses.\n  https://t.co/U0fcCgg56P",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZSlzxpaAAAOT9f.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZSlzxpaAAAOT9f.png"
+     }
+    ]
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
@@ -4191,10 +4203,13 @@
    "quoted": {
     "article": null,
     "id": "2131317326494761166",
-    "author_name": "",
-    "links": {},
-    "author": "",
-    "text": ""
+    "author_name": "Simon Grimm",
+    "links": {
+     "https://t.co/GlZKIft171": "http://gigawatts.eu"
+    },
+    "author": "Simon__Grimm",
+    "text": "Few things matter more for Europe right now than getting dozens of gigawatts of AI compute built as soon as humanly possible.\n\nToday, all existing European data centers for AI combined are smaller than a single Anthropic data center in Indiana. The continent has less than a tenth of America’s compute. Even if the US Congress passed an indefinite data center moratorium today, Europe would need fifteen years to catch up at its current rate of construction.\n\nThe EU is not going to act in time, but national governments can.\n\nThey do not need to spend any taxpayer money. What they need to do is approve new data center projects quickly, connect them to the grid rapidly, and ensure that locals will benefit from what gets built near them. There is a surprising amount of public support for this, as our polling across eight countries shows.\n\nhttps://t.co/GlZKIft171\n\nWhat data centers care about above all else – more than money or power prices – is speed. Europe currently makes building astonishingly slow:\n\n - European projects wait 32 months on average for their permits, sixteen times longer than big American projects.\n - Over 150 billion euros worth of compute in Europe is currently in limbo.\n - In Ireland, opponents held up a 200-megawatt campus for 2.5 years over a single bat found in a nearby barn, of a species that is common in Ireland.\n - In France, a court suspended a data center announced during the Paris AI summit because it lacked the right paperwork for 50 megawatts of backup generators.\n\nBut not every EU country is failing. In Finland, towns issue data center permits in as little as nine days, while regulators who run late have to refund application fees. The Finnish state has begun identifying suitable plots itself, zoning them for data centers, and selling or leasing them to developers. Finland now has more data centers under construction than any other European nation, with 5GW of data center grid connections approved.\n\nGermany has done the same for energy infrastructure. After Russia invaded Ukraine, the country made renewables near-invulnerable to lawsuits and let construction continue while projects were in court. Last year, it built more wind power than in 2019, 2020, and 2021 combined. For LNG terminals, Germany cut comment periods from two months to two weeks and let construction begin before permits arrived. The first LNG arrived less than 10 months after the invasion.\n\nEuropean nations have a window of opportunity. No matter whether you believe in building a European frontier model or negotiating for access to American models, compute capacity is essential. The politics, for now, still work: we polled 20,000 Europeans on their attitudes, and only 41 percent oppose data centers, against 60 percent of Americans. The places that build them will be much richer and much stronger than those that don't.\n\nAny European country – whether Germany, Bulgaria, or Spain – can choose to seize this prize. It just has to let people build fast.\n\nhttps://t.co/GlZKIft171",
+    "media": []
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3

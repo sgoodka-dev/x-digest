@@ -16025,6 +16025,41 @@
    },
    "fetched_at": "2026-12-15T02:06:42.046068+00:00",
    "enriched": 3
+  },
+  "2132712030968885413": {
+   "id": "2132712030968885413",
+   "url": "https://x.com/sethlazar/status/2132712030968885413",
+   "text": "@impstrsyndrome @michael_timbs Yuck",
+   "created_at": "Tue Dec 15 05:39:06 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "impstrsyndrome",
+   "reply_to_id": "2132711396588838956",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132711396588838956",
+    "author_handle": "impstrsyndrome",
+    "author_name": "Plausible Deniability",
+    "text": "@michael_timbs @sethlazar These are probably not tech roles. A lot of AI safety people are not technologists at all - they have arts degrees.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/impstrsyndrome/status/2132711396588838956",
+    "created_at": "Tue Dec 15 05:36:35 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

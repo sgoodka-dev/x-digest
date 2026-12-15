@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "started": "2026-12-15T02:06:42.046068+00:00",
+  "started": "2026-12-15T06:45:18.045823+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 250
    },
    "add_hawk": {
@@ -24,7 +24,7 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 137
    },
    "DaveRBanerjee": {
@@ -34,12 +34,12 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 0,
-    "total": 540
+    "new": 12,
+    "total": 552
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 4,
+    "new": 0,
     "total": 314
    },
    "jkcarlsmith": {
@@ -54,7 +54,7 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 244
    },
    "ohlennart": {
@@ -69,28 +69,28 @@
    },
    "testingham": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 179
    },
    "slatestarcodex": {
     "ok": true,
-    "new": 0,
-    "total": 211
+    "new": 1,
+    "total": 212
    },
    "s8mb": {
     "ok": true,
-    "new": 8,
+    "new": 0,
     "total": 950
    },
    "random_walker": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 214
    },
    "sethlazar": {
     "ok": true,
-    "new": 13,
-    "total": 610
+    "new": 1,
+    "total": 611
    },
    "robertwiblin": {
     "ok": true,
@@ -99,17 +99,17 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 23,
-    "total": 854
+    "new": 3,
+    "total": 857
    },
    "nabeelqu": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 207
    },
    "theobearman": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 665
    },
    "peterwilderford": {
@@ -124,7 +124,7 @@
    },
    "NateWitkin": {
     "ok": true,
-    "new": 4,
+    "new": 0,
     "total": 303
    },
    "charnock_jacob": {
@@ -134,16 +134,16 @@
    },
    "jasminewsun": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 101
    },
    "sebkrier": {
     "ok": true,
-    "new": 14,
-    "total": 373
+    "new": 7,
+    "total": 380
    }
   },
-  "new_tweets": 83,
-  "finished": "2026-12-15T02:08:26.687545+00:00"
+  "new_tweets": 24,
+  "finished": "2026-12-15T06:46:33.502885+00:00"
  }
 }

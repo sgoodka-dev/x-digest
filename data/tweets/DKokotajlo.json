@@ -15006,10 +15006,20 @@
    "quoted": {
     "article": null,
     "id": "2131199518591070592",
-    "author_name": "",
+    "author_name": "Andrew Curran",
     "links": {},
-    "author": "",
-    "text": ""
+    "author": "AndrewCurran_",
+    "text": "The accompanying report, the Risk Report has now been posted. In regards to the newly revealed Model 7: Anthropic says it does not believe it could reliably stop - or even *detect* - Model 7 creating a rogue internal deployment (a persistent, unmonitored instance of itself) if it put its mind to it. And admits a few pages later 'we do not think our current mitigations would be a major obstacle to this.'\n\n​Quoting from the report:\n'In particular, we do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so, if it were to direct its full capabilities toward this end.'",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZOKquDagAATlS9.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZOKquDagAATlS9.jpg"
+     }
+    ]
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
@@ -15241,6 +15251,412 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-14T05:41:10.986456+00:00",
+   "enriched": 3
+  },
+  "2132724075261034521": {
+   "id": "2132724075261034521",
+   "url": "https://x.com/DKokotajlo/status/2132724075261034521",
+   "text": "In September, OpenAI's Chief Scientist (bravely and importantly) wrote that they are actively pursuing RSI because it's \"the only way to remain at the frontier.\"\n\nToday's post says \"We are not pursuing full RSI,\" and for the attentive reader defines \"full RSI\" as a fully closed loop (like typing \"/goal make astra 6.4\" and leaving the room) which afaik no one is seriously considering, and also that they are now renaming the RSI team \"Research Intelligence.\"\n\nIn substance these two articles might be consistent: to the attentive reader, both describe pursuing RSI with humans in the loop. But the framing has moved from \"we're pursuing RSI and it's perilous\" to \"we're not pursuing (full) RSI.\" \n\n@deanwball, do you read this as a real change in OpenAI's orientation since September? Or as basically the same plan with new vocabulary such that it sounds like RSI isn't happening, or that some hypothetical version of RSI with no human attention to it isn't happening.\n\nMy worry is the second. The September statement was candid in a really important way: something like \"we're pursuing RSI because we feel we have to, that brings serious danger, and human oversight may not be enough without coordination across the industry and government.\" I expect that version of the story may have been worse for OpenAI reputationally, but may be the much more important and accurate message to get across right now.",
+   "created_at": "Tue Dec 15 06:26:58 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tyler_johnston",
+   "rt_author_name": "Tyler Johnston",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1891936449336881152/p4mtE7-8_normal.jpg",
+   "rt_id": "2132626752606548027",
+   "likes": 104,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZiaEUSbsAAR9_r.png"
+    }
+   ],
+   "links": {
+    "https://t.co/8UROWFJ5ho": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132723874152534494": {
+   "id": "2132723874152534494",
+   "url": "https://x.com/DKokotajlo/status/2132723874152534494",
+   "text": "Huh, he has even shorter timelines than me?",
+   "created_at": "Tue Dec 15 06:26:10 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132529777219375515",
+    "author_name": "Clash Report",
+    "links": {
+     "https://t.co/LCayBGQwB9": ""
+    },
+    "author": "clashreport",
+    "text": "Finnish President Alexander Stubb:\n\nI predict that, within the next six months, we will get an AI catastrophe in one form or another. We just don't know what it's going to be.\n\nIt could be linked to cyber. It will certainly be about rogue AI agents. https://t.co/LCayBGQwB9"
+   },
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132721874958536733": {
+   "id": "2132721874958536733",
+   "url": "https://x.com/DKokotajlo/status/2132721874958536733",
+   "text": "FORMER TREASURY DEPT. OFFICIAL ROGER ALTMAN: \"Short term, the right thing to do would be for the president and the Congress to call for a halt in further development of the frontier models until they could develop and legislate a really serious protocol on AI safety, and also try to get an agreement with China.\"",
+   "created_at": "Tue Dec 15 06:18:13 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ONagel33303",
+   "rt_author_name": "Ori Nagel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1942934295363903488/fpfcb6Ug_normal.jpg",
+   "rt_id": "2132667196077969793",
+   "likes": 84,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/0yuSaZd0vM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132721789675639082": {
+   "id": "2132721789675639082",
+   "url": "https://x.com/DKokotajlo/status/2132721789675639082",
+   "text": "If we, as a species, survive the next few years and the creation of superintelligence, I expect we will look back on Elliot and those like him as heroes. He is trying to warn the world at great cost to himself. The race to ASI endangers us all; we must stop it.",
+   "created_at": "Tue Dec 15 06:17:53 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "aaronscher",
+   "rt_author_name": "Aaron Scher",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1861989991427231744/qOaiwZ-d_normal.jpg",
+   "rt_id": "2131962760179175591",
+   "likes": 354,
+   "retweets": 25,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132649528251847099": {
+   "id": "2132649528251847099",
+   "url": "https://x.com/DKokotajlo/status/2132649528251847099",
+   "text": "@bstein80 @MTSmkts @daniel_271828 I agree. I would be so happy.",
+   "created_at": "Tue Dec 15 01:30:44 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "bstein80",
+   "reply_to_id": "2132607239802560610",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132607239802560610",
+    "author_handle": "bstein80",
+    "author_name": "Brendan Steinhauser",
+    "text": "@MTSmkts @daniel_271828 If President Trump gets an enforceable, verifiable international deal on AI safety and security, he will deserve the Nobel Peace Prize. \n\nI will be praying for him.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/bstein80/status/2132607239802560610",
+    "created_at": "Mon Dec 14 22:42:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132649287993725195": {
+   "id": "2132649287993725195",
+   "url": "https://x.com/DKokotajlo/status/2132649287993725195",
+   "text": "SITUATION DEVELOPING: President Trump told G20 leaders that superintelligence guardrails will \"probably be a subject of discussion today,\" as he introduced President Xi. Trump said he and Xi are talking about \"whether or not we should have guardrails, whether or not they should be mutual,\" or whether to have them at all.",
+   "created_at": "Tue Dec 15 01:29:47 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MTSmkts",
+   "rt_author_name": "MTS Markets",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2132217117319847936/MsAmtZpJ_normal.jpg",
+   "rt_id": "2132575645855289814",
+   "likes": 150,
+   "retweets": 20,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/cYfh1Ubz76": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132645488088535228": {
+   "id": "2132645488088535228",
+   "url": "https://x.com/DKokotajlo/status/2132645488088535228",
+   "text": "@OpenAI Your definition of \"full RSI\" is very weak. By your definition, full RSI doesn't happen in AI 2027 either. Even very late in that scenario, there are humans reading AI-generated reports about the research process and signing off on things. https://t.co/6u7WLSij5r",
+   "created_at": "Tue Dec 15 01:14:41 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "OpenAI",
+   "reply_to_id": "2132612939320553826",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 157,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZitVdaaQAAJdNp.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZitVdaaQAAJdNp.png"
+    }
+   ],
+   "links": {
+    "https://t.co/6u7WLSij5r": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132612939320553826",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.\n\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.\n\nhttps://t.co/k7du0cqdyh",
+    "links": {
+     "https://t.co/k7du0cqdyh": "https://openai.com/index/preserving-human-understanding/"
+    },
+    "media": [],
+    "url": "https://x.com/OpenAI/status/2132612939320553826",
+    "created_at": "Mon Dec 14 23:05:21 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132641206261973035": {
+   "id": "2132641206261973035",
+   "url": "https://x.com/DKokotajlo/status/2132641206261973035",
+   "text": "@danbloom1 Encouraging!",
+   "created_at": "Tue Dec 15 00:57:40 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "danbloom1",
+   "reply_to_id": "2132521330754867693",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132521330754867693",
+    "author_handle": "danbloom1",
+    "author_name": "Dan Bloom",
+    "text": "NEW: Andy Burnham talks on AI to the travelling pack\n\n— Says we need to produce AI guardrails “pretty much now.”  ... “We need to agree global guardrails and then people implement them in their own legislation.”\n\n— It was Carney who suggested to him that Britain should lead on AI",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/danbloom1/status/2132521330754867693",
+    "created_at": "Mon Dec 14 17:01:20 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132565473623674979": {
+   "id": "2132565473623674979",
+   "url": "https://x.com/DKokotajlo/status/2132565473623674979",
+   "text": "It’s kinda shocking to me that people can’t conceptualize why AI might want to kill everyone given that we regularly do shit like this:\n\n(no i don’t mean the ai will think we don’t deserve to live, but instead that we’re in the way of something it wants)",
+   "created_at": "Mon Dec 14 19:56:44 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GarrisonLovely",
+   "rt_author_name": "Garrison Lovely",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1824166072620032001/Si-LBcmO_normal.jpg",
+   "rt_id": "2132551821843730538",
+   "likes": 388,
+   "retweets": 25,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132555890033381475": {
+   "id": "2132555890033381475",
+   "url": "https://x.com/DKokotajlo/status/2132555890033381475",
+   "text": "America must lead the world in frontier models and stay ahead of emerging threats in areas like cybersecurity. This requires transparency into our best frontier model companies.\n\nMy Frontier Model Visibility Act marks a major step forward, building on the excellent work of the Administration’s SI Task Force.\n\nThe bill improves transparency into frontier model capabilities, protects our national security, and safeguards open-source innovation.\n\nhttps://t.co/mA33SZ5u1M",
+   "created_at": "Mon Dec 14 19:18:39 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "SenatorBanks",
+   "rt_author_name": "Senator Jim Banks",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2121032416110272512/K2ef894F_normal.jpg",
+   "rt_id": "2132501949731746274",
+   "likes": 293,
+   "retweets": 52,
+   "media": [],
+   "links": {
+    "https://t.co/mA33SZ5u1M": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "enriched": 3
+  },
+  "2132555850388779059": {
+   "id": "2132555850388779059",
+   "url": "https://x.com/DKokotajlo/status/2132555850388779059",
+   "text": "@SenatorBanks Thank you! Seems like a step in the right direction.",
+   "created_at": "Mon Dec 14 19:18:30 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "SenatorBanks",
+   "reply_to_id": "2132501949731746274",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132501949731746274",
+    "author_handle": "SenatorBanks",
+    "author_name": "Senator Jim Banks",
+    "text": "America must lead the world in frontier models and stay ahead of emerging threats in areas like cybersecurity. This requires transparency into our best frontier model companies.\n\nMy Frontier Model Visibility Act marks a major step forward, building on the excellent work of the Administration’s SI Task Force.\n\nThe bill improves transparency into frontier model capabilities, protects our national security, and safeguards open-source innovation.\n\nhttps://t.co/mA33SZ5u1M",
+    "links": {
+     "https://t.co/mA33SZ5u1M": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+    },
+    "media": [],
+    "url": "https://x.com/SenatorBanks/status/2132501949731746274",
+    "created_at": "Mon Dec 14 15:44:19 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132552498569421292": {
+   "id": "2132552498569421292",
+   "url": "https://x.com/DKokotajlo/status/2132552498569421292",
+   "text": "@rutgerbregman @GiveDirectly Presumably he's doing it in significant part for the PR / lobbying benefits?",
+   "created_at": "Mon Dec 14 19:05:11 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "rutgerbregman",
+   "reply_to_id": "2132499389595979811",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 41,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-15T06:45:18.045823+00:00",
+   "parent": {
+    "id": "2132499389595979811",
+    "author_handle": "rutgerbregman",
+    "author_name": "Rutger Bregman",
+    "text": "It's better to give your billions to kids in the poorest countries in the world than to kids in the richest. \n\n(Seriously: why has no Anthropic billionaire announced a huge gift to @GiveDirectly yet? They're ready to absorb billions right now.) https://t.co/m9Ae2sfnhG",
+    "links": {},
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgnnMzXAAAubfE.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgnnMzXAAAubfE.jpg"
+     }
+    ],
+    "url": "https://x.com/rutgerbregman/status/2132499389595979811",
+    "created_at": "Mon Dec 14 15:34:09 +0000 2026"
+   },
    "enriched": 3
   }
  }

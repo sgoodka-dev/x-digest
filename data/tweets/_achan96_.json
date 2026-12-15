@@ -6545,10 +6545,20 @@
    "quoted": {
     "article": null,
     "id": "2130399992393458108",
-    "author_name": "",
+    "author_name": "Marcus Williams",
     "links": {},
-    "author": "",
-    "text": ""
+    "author": "Marcus_J_W",
+    "text": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg"
+     }
+    ]
    },
    "fetched_at": "2026-12-11T23:43:33.115408+00:00",
    "enriched": 3
