@@ -16619,6 +16619,43 @@
    },
    "fetched_at": "2026-12-16T07:23:17.175852+00:00",
    "enriched": 3
+  },
+  "2133111041009881156": {
+   "id": "2133111041009881156",
+   "url": "https://x.com/sethlazar/status/2133111041009881156",
+   "text": "@ran_dan_ thanks for this. Agree on human liability for actions taken by the agent. Don't we talk about that? @cameronajpatt worth checking.\n\nPeople hate shadowbanning and think it illegitimate. Not a good precedent. Alternative case in point: massive criticism of Amazon for self-preferencing in its search a couple years back. Esp big platforms have obligations in this regard. Digital markets act in Eu an example. \n\nWe're only talking about AI agents.\nIf an Agent does S with my delegated authority, and if I am permitted to S, then the Agent should (generally) be permitted to S. If many people make use of the same agent to S at the same time, then the question is whether we would all be permitted to S at the same time if it were us at the computer, not whether each of us would be permitted to S if we were at the computer alone.\nWe do assume that agents are only acting as delegated authorities, we don't consider agents that might be paying for access. Not an irrelevant issue but sufficiently niche for now that im ok with that choice.\n\nTracking delegation, see e.g.: https://t.co/E9xgLVXiXm\n\nOn the last: yes there are some cases like this; hence shifting new version more towards platform neutrality, and against a full principle of permissible delegation.",
+   "created_at": "Wed Dec 16 08:04:38 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "ran_dan_",
+   "reply_to_id": "2133108993744925041",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/E9xgLVXiXm": "https://www.accountableagents.ai/paper.pdf"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T08:52:06.535418+00:00",
+   "parent": {
+    "id": "2133108993744925041",
+    "author_handle": "ran_dan_",
+    "author_name": "Ran Dan",
+    "text": "@sethlazar The patient surrogate is a good example of why authorization is not as simple: Not everyone are fit to be a patient surrogate. I would easily argue that Agents are today unfit to be a patient surrogate.\n\n6/6\n\nThanks again for the paper and the discussion.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ran_dan_/status/2133108993744925041",
+    "created_at": "Wed Dec 16 07:56:30 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }

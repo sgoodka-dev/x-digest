@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "started": "2026-12-16T07:23:17.175852+00:00",
+  "started": "2026-12-16T08:52:06.535418+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 3,
+    "new": 0,
     "total": 254
    },
    "add_hawk": {
@@ -24,8 +24,8 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 0,
-    "total": 140
+    "new": 20,
+    "total": 160
    },
    "DaveRBanerjee": {
     "ok": true,
@@ -34,12 +34,12 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 565
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 323
    },
    "jkcarlsmith": {
@@ -79,7 +79,7 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 3,
+    "new": 0,
     "total": 972
    },
    "random_walker": {
@@ -89,8 +89,8 @@
    },
    "sethlazar": {
     "ok": true,
-    "new": 9,
-    "total": 629
+    "new": 1,
+    "total": 630
    },
    "robertwiblin": {
     "ok": true,
@@ -119,8 +119,8 @@
    },
    "anton_d_leicht": {
     "ok": true,
-    "new": 0,
-    "total": 156
+    "new": 1,
+    "total": 157
    },
    "NateWitkin": {
     "ok": true,
@@ -143,7 +143,7 @@
     "total": 394
    }
   },
-  "new_tweets": 21,
-  "finished": "2026-12-16T07:24:39.911673+00:00"
+  "new_tweets": 22,
+  "finished": "2026-12-16T08:55:59.916570+00:00"
  }
 }
