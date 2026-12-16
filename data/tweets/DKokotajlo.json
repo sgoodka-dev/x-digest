@@ -15895,6 +15895,42 @@
    },
    "fetched_at": "2026-12-16T02:28:10.896090+00:00",
    "enriched": 3
+  },
+  "2133065011849556392": {
+   "id": "2133065011849556392",
+   "url": "https://x.com/DKokotajlo/status/2133065011849556392",
+   "text": "@spicey_lemonade https://t.co/RgY0dW14f7",
+   "created_at": "Wed Dec 16 05:01:43 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AlexKrusz",
+   "rt_author_name": "Alex Krusz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1945192882521948161/9LPTDzo1_normal.jpg",
+   "rt_id": "2133064436986605820",
+   "likes": 2,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/RgY0dW14f7": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T05:02:32.943242+00:00",
+   "enriched": 3
   }
  }
 }
