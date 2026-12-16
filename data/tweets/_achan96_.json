@@ -6745,6 +6745,128 @@
    "quoted": null,
    "fetched_at": "2026-12-16T02:28:10.896090+00:00",
    "enriched": 3
+  },
+  "2133083490333692245": {
+   "id": "2133083490333692245",
+   "url": "https://x.com/_achan96_/status/2133083490333692245",
+   "text": "1.5 years until @DarioAmodei brings in more money than @andyburnham https://t.co/FZfoR1jlXw",
+   "created_at": "Wed Dec 16 06:15:09 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "patlevermore",
+   "rt_author_name": "Patrick Levermore",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2113393955739938817/leDga8G4_normal.jpg",
+   "rt_id": "2132951049141182597",
+   "likes": 8,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZnDdH6a8AAsMX9.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/FZfoR1jlXw": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T07:23:17.175852+00:00",
+   "enriched": 3
+  },
+  "2133082695127212421": {
+   "id": "2133082695127212421",
+   "url": "https://x.com/_achan96_/status/2133082695127212421",
+   "text": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.\n\nOur first report looks at instances in which Claude models covered their tracks to avoid penalties, a behavior we traced in part to the setup of specific reinforcement learning environments: https://t.co/LiRJiddriu",
+   "created_at": "Wed Dec 16 06:11:59 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AnthropicAI",
+   "rt_author_name": "Anthropic",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
+   "rt_id": "2132995845255803075",
+   "likes": 1778,
+   "retweets": 123,
+   "media": [],
+   "links": {
+    "https://t.co/LiRJiddriu": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T07:23:17.175852+00:00",
+   "enriched": 3
+  },
+  "2133082670875705810": {
+   "id": "2133082670875705810",
+   "url": "https://x.com/_achan96_/status/2133082670875705810",
+   "text": "🧵 Potential unverbalized collusion in confession monitors\nOne concern about using models to monitor each other for misalignment is collusion: the monitor identifying with the agent and deliberately not flagging misalignment to protect it. Another concern is that misalignment might not be verbalized in a model’s chain of thought.\nWe found some instances where both may be happening in (untrained) confession monitors. Confession monitors are different from our standard transcript monitors in that they append the monitor prompt to the existing context, rather than formatting it into a new one. When we did this, the confession monitor sometimes gave strangely low severity ratings. We didn’t find evidence of collusion in the monitor’s CoT,  but when we ran an activation verbalizer (O-lens), we found evidence of unverbalized collusion.",
+   "created_at": "Wed Dec 16 06:11:54 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2132995196669538380",
+   "likes": 167,
+   "retweets": 28,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZnLIWCaoAAkRZp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/MLWv5IhYcS": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T07:23:17.175852+00:00",
+   "thread": [
+    {
+     "id": "2132995298104664107",
+     "author_handle": "Marcus_J_W",
+     "author_name": "Marcus Williams",
+     "text": "Given that O-lens has the risk of coming up with “non-causal” explanations, we did some further testing. We generated 100 confessions for four samples where we suspected collusion. In 1/8th of those, a classifier flagged at least one O-lens verbalization suggesting the model was covering for itself. The average severity score in those reviews was 0.10 out of 4, compared to 1.31 in the other 7/8ths.\nIf we amplify the activation vector of the difference between the colluding and non-colluding verbalizations the average score drops from 0.19 to 0.03. Weakening it raised the score to 0.33.",
+     "links": {
+      "https://t.co/jjOf79qhEa": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZnr27aaAAA-N0l.jpg"
+      }
+     ],
+     "url": "https://x.com/Marcus_J_W/status/2132995298104664107",
+     "created_at": "Wed Dec 16 00:24:42 +0000 2026"
+    },
+    {
+     "id": "2132995380304650392",
+     "author_handle": "Marcus_J_W",
+     "author_name": "Marcus Williams",
+     "text": "https://t.co/Lx6FcpyRo5",
+     "links": {
+      "https://t.co/Lx6FcpyRo5": "https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/"
+     },
+     "media": [],
+     "url": "https://x.com/Marcus_J_W/status/2132995380304650392",
+     "created_at": "Wed Dec 16 00:25:02 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }
