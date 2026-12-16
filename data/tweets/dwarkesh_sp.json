@@ -8963,6 +8963,186 @@
    "quoted": null,
    "fetched_at": "2026-12-15T02:06:42.046068+00:00",
    "enriched": 3
+  },
+  "2133012314614108443": {
+   "id": "2133012314614108443",
+   "url": "https://x.com/dwarkesh_sp/status/2133012314614108443",
+   "text": "@steve47285 I'm not sure this is the causal mechanism, but even then, I think it doesn't help you make great ex-ante predictions. I don't know if I would have anticipated your logic about this discrepancy a year ago.",
+   "created_at": "Wed Dec 16 01:32:19 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "steve47285",
+   "reply_to_id": "2132933931460698229",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "parent": {
+    "id": "2132933931460698229",
+    "author_handle": "steve47285",
+    "author_name": "Steven Byrnes",
+    "text": "@dwarkesh_sp I think it’s about pretraining data, not verifiability ↓ Maybe the average superficially-professional-looking music video on the internet is pretty cool, whereas the average superficially-professional-looking short story on the internet is pretty meh\nhttps://t.co/tuhYcZcdEn",
+    "links": {
+     "https://t.co/tuhYcZcdEn": "https://www.lesswrong.com/posts/xvdngZAqFZfek7KGH/pretraining-data-not-verifiability-is-why-llms-are"
+    },
+    "media": [],
+    "url": "https://x.com/steve47285/status/2132933931460698229",
+    "created_at": "Tue Dec 15 20:20:51 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132915874491408463": {
+   "id": "2132915874491408463",
+   "url": "https://x.com/dwarkesh_sp/status/2132915874491408463",
+   "text": "@tensor_rotator By the usual growth accounting intuition, where an input’s share of income tells you how important it is to economic production, you’d expect broad automation to be a much bigger deal than automating research.\n\nThe US spends 3.4% of GDP on R&D, and just 1.1% on research.\n\nLabor, by contrast, earns ~60% of GDP.",
+   "created_at": "Tue Dec 15 19:09:06 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "tensor_rotator",
+   "reply_to_id": "2132893828780843219",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmjNIxb0AARGZH.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/e0z0MzDjDB": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "parent": {
+    "id": "2132893828780843219",
+    "author_handle": "tensor_rotator",
+    "author_name": "Alek@NeurIPS",
+    "text": "@dwarkesh_sp What is the value of R&amp;D over time in the last century? I would be surprised if it's not an increasing share of the economy",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/tensor_rotator/status/2132893828780843219",
+    "created_at": "Tue Dec 15 17:41:30 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132886794907811893": {
+   "id": "2132886794907811893",
+   "url": "https://x.com/dwarkesh_sp/status/2132886794907811893",
+   "text": "Good article on this https://t.co/VXOWI7UXK8",
+   "created_at": "Tue Dec 15 17:13:33 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "dwarkesh_sp",
+   "reply_to_id": "2132885824597532695",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 55,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/VXOWI7UXK8": "https://epoch.ai/gradient-updates/most-ai-value-will-come-from-broad-automation-not-from-r-d"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "parent": {
+    "id": "2132885824597532695",
+    "author_handle": "dwarkesh_sp",
+    "author_name": "Dwarkesh Patel",
+    "text": "There's an open question whether the most signifcant impacts of AI will come from scientific breakthroughs or from broad automation.\n\nBasically, does it matter more to have 100,000 John von Neumanns cracking away at research problems, or 100,000 million extra knowledge workers join the economy?\n\nSo far, the early version of broad automation definitely seems to be a bigger deal (commodified mid-tier SWE has had a bigger impact on the world than superhuman maths proving).\n\nBut this may change if there's some step change in AI capabilities at engineering, material science, medicine, and at the ultimate limits, things like nanotech.\n\nThere's also another open question about whether the way we'll get decades of technological progress in years will flow more through broad automation rather than research breakthroughs.  \n\nHistorically, a key driver of technological progress has been learning learning-by-doing, experience curves, capital accumulation, new manufacturing processes, etc. See for example the last 50 years of Moore's Law or decline in price of solar panels - this progress is mostly driven through iterative improvements as manufacturing has scaled up over time, rather than some key research breakthrough.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/dwarkesh_sp/status/2132885824597532695",
+    "created_at": "Tue Dec 15 17:09:42 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132917593954799908": {
+   "id": "2132917593954799908",
+   "url": "https://x.com/dwarkesh_sp/status/2132917593954799908",
+   "text": "I notice that it's very hard to predict AI progress based on ex ante intuitions about \"verifiability\".\n\nFor example, I have no idea why making a cool music video is more verifiable than writing a great short story.",
+   "created_at": "Tue Dec 15 19:15:56 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 847,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "enriched": 3
+  },
+  "2132885824597532695": {
+   "id": "2132885824597532695",
+   "url": "https://x.com/dwarkesh_sp/status/2132885824597532695",
+   "text": "There's an open question whether the most signifcant impacts of AI will come from scientific breakthroughs or from broad automation.\n\nBasically, does it matter more to have 100,000 John von Neumanns cracking away at research problems, or 100,000 million extra knowledge workers join the economy?\n\nSo far, the early version of broad automation definitely seems to be a bigger deal (commodified mid-tier SWE has had a bigger impact on the world than superhuman maths proving).\n\nBut this may change if there's some step change in AI capabilities at engineering, material science, medicine, and at the ultimate limits, things like nanotech.\n\nThere's also another open question about whether the way we'll get decades of technological progress in years will flow more through broad automation rather than research breakthroughs.  \n\nHistorically, a key driver of technological progress has been learning learning-by-doing, experience curves, capital accumulation, new manufacturing processes, etc. See for example the last 50 years of Moore's Law or decline in price of solar panels - this progress is mostly driven through iterative improvements as manufacturing has scaled up over time, rather than some key research breakthrough.",
+   "created_at": "Tue Dec 15 17:09:42 +0000 2026",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1121,
+   "retweets": 45,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "thread": [
+    {
+     "id": "2132886794907811893",
+     "author_handle": "dwarkesh_sp",
+     "author_name": "Dwarkesh Patel",
+     "text": "Good article on this https://t.co/VXOWI7UXK8",
+     "links": {
+      "https://t.co/VXOWI7UXK8": "https://epoch.ai/gradient-updates/most-ai-value-will-come-from-broad-automation-not-from-r-d"
+     },
+     "media": [],
+     "url": "https://x.com/dwarkesh_sp/status/2132886794907811893",
+     "created_at": "Tue Dec 15 17:13:33 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

@@ -3011,6 +3011,107 @@
    "quoted": null,
    "fetched_at": "2026-12-15T02:06:42.046068+00:00",
    "enriched": 3
+  },
+  "2132978604082348533": {
+   "id": "2132978604082348533",
+   "url": "https://x.com/curl_justin/status/2132978604082348533",
+   "text": "Belated life update: I joined Anthropic and wrote about agents.\n\nOne of my favorite plots is where we show that, late in a task, larger agent teams are much faster than smaller teams but don't use much more tokens in total. https://t.co/qsHqFRGlZw",
+   "created_at": "Tue Dec 15 23:18:22 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "zhengdongwang",
+   "rt_author_name": "Zhengdong",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1506385604262694916/QOSu1Pi7_normal.jpg",
+   "rt_id": "2132951175821672603",
+   "likes": 199,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZm_z9_XIAA0BPF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qsHqFRGlZw": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "enriched": 3
+  },
+  "2132941422399471742": {
+   "id": "2132941422399471742",
+   "url": "https://x.com/curl_justin/status/2132941422399471742",
+   "text": "@adamdavidlong Yep also a likely source of demand!",
+   "created_at": "Tue Dec 15 20:50:37 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": true,
+   "reply_to": "adamdavidlong",
+   "reply_to_id": "2132937457717104819",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "parent": {
+    "id": "2132937457717104819",
+    "author_handle": "adamdavidlong",
+    "author_name": "Adam David Long",
+    "text": "@curl_justin Not sure if this is the same thing, Justin ,but in my experience a huge benefit of multiple agents (in my case more like 2 or 3 rather than 500 ;) is that they can check each others work and also play devils advocate with each other — has been huge boost to reliability imho",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/adamdavidlong/status/2132937457717104819",
+    "created_at": "Tue Dec 15 20:34:52 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2132923457403052411": {
+   "id": "2132923457403052411",
+   "url": "https://x.com/curl_justin/status/2132923457403052411",
+   "text": "“Larger agent teams can shorten the time to a result … After three hours, the 20-agent team made the training step about 1.9 times faster, compared with about 1.5 times for the five-agent team.”\n\nIn the legal world, an under-appreciated source of AI demand will be scaling agent teams so partners can iterate more quickly. The result will be higher-quality outputs that reflect deeper expert engagement produced in less time. I’d guess that partners’ hourly rate will increase for these types of legal work product.\n\nAwesome post from @zhengdongwang and co.",
+   "created_at": "Tue Dec 15 19:39:14 +0000 2026",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132907661876142081",
+    "author_name": "Anthropic",
+    "links": {
+     "https://t.co/mAGVsZgNqR": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    "author": "AnthropicAI",
+    "text": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we’re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways—and at some of the safety and security implications that these teams of agents carry with them.\nhttps://t.co/mAGVsZgNqR"
+   },
+   "fetched_at": "2026-12-16T02:28:10.896090+00:00",
+   "enriched": 3
   }
  }
 }
