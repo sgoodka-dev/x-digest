@@ -1,11 +1,11 @@
 {
  "last_run": {
-  "started": "2026-12-16T20:17:11.363371+00:00",
+  "started": "2026-12-16T22:38:27.767487+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 3,
-    "total": 257
+    "new": 2,
+    "total": 259
    },
    "add_hawk": {
     "ok": true,
@@ -35,7 +35,7 @@
    "DKokotajlo": {
     "ok": true,
     "new": 4,
-    "total": 569
+    "total": 573
    },
    "dwarkesh_sp": {
     "ok": true,
@@ -64,7 +64,7 @@
    },
    "sayashk": {
     "ok": true,
-    "new": 16,
+    "new": 0,
     "total": 230
    },
    "testingham": {
@@ -74,7 +74,7 @@
    },
    "slatestarcodex": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 213
    },
    "s8mb": {
@@ -84,28 +84,28 @@
    },
    "random_walker": {
     "ok": true,
-    "new": 0,
-    "total": 217
+    "new": 12,
+    "total": 229
    },
    "sethlazar": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 633
    },
    "robertwiblin": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 686
    },
    "deanwball": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 877
    },
    "nabeelqu": {
     "ok": true,
-    "new": 0,
-    "total": 208
+    "new": 1,
+    "total": 209
    },
    "theobearman": {
     "ok": true,
@@ -124,12 +124,12 @@
    },
    "NateWitkin": {
     "ok": true,
-    "new": 0,
-    "total": 315
+    "new": 20,
+    "total": 335
    },
    "charnock_jacob": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 24
    },
    "jasminewsun": {
@@ -139,11 +139,11 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 6,
-    "total": 404
+    "new": 5,
+    "total": 409
    }
   },
-  "new_tweets": 41,
-  "finished": "2026-12-16T20:21:14.591922+00:00"
+  "new_tweets": 44,
+  "finished": "2026-12-16T22:42:04.160478+00:00"
  }
 }

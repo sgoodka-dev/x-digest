@@ -14553,6 +14553,221 @@
    "quoted": null,
    "fetched_at": "2026-12-16T20:17:11.363371+00:00",
    "enriched": 3
+  },
+  "2133329396312494580": {
+   "id": "2133329396312494580",
+   "url": "https://x.com/sebkrier/status/2133329396312494580",
+   "text": "1/ Today, we came out of stealth with All Purpose, an AI research and deployment company building safe, capable, and efficient collective intelligence, backed by $180M in early-stage funding led by @NEA\n\nThe future of AI necessarily involves incentive design!",
+   "created_at": "Wed Dec 16 22:32:18 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "johnpdickerson",
+   "rt_author_name": "John P Dickerson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/806373542086512640/cb1xOBOI_normal.jpg",
+   "rt_id": "2132935069996314996",
+   "likes": 105,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "thread": [
+    {
+     "id": "2132935215895245259",
+     "author_handle": "johnpdickerson",
+     "author_name": "John P Dickerson",
+     "text": "@NEA 2/ Individually intelligent agents need not constitute an intelligent collective. Individually aligned agents need not constitute an aligned collective.\n\nEconomists have spent decades studying these problems. AI doesn't obviate them; it dramatically raises their stakes.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/johnpdickerson/status/2132935215895245259",
+     "created_at": "Tue Dec 15 20:25:58 +0000 2026"
+    },
+    {
+     "id": "2132935251328635152",
+     "author_handle": "johnpdickerson",
+     "author_name": "John P Dickerson",
+     "text": "@NEA 3/ How do we elicit and aggregate human preferences? Design incentives for heterogeneous, independently optimizing agents? Retain meaningful human control over systems whose constituent parts may themselves be superhuman?\n\nThese are fundamentally multi-agent problems.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/johnpdickerson/status/2132935251328635152",
+     "created_at": "Tue Dec 15 20:26:06 +0000 2026"
+    },
+    {
+     "id": "2132935293468913707",
+     "author_handle": "johnpdickerson",
+     "author_name": "John P Dickerson",
+     "text": "@NEA 4/ We're bringing together mechanism design, machine learning, and systems engineering to systematically optimize and control multi-agent systems.\n\nOur goal is to push outward the Pareto frontier of capability, efficiency, and safety -not simply trade one off against another.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/johnpdickerson/status/2132935293468913707",
+     "created_at": "Tue Dec 15 20:26:16 +0000 2026"
+    },
+    {
+     "id": "2132935365703209318",
+     "author_handle": "johnpdickerson",
+     "author_name": "John P Dickerson",
+     "text": "@NEA 5/ And what a team! @AndrewSchoen @basnijholt Benjamin Leinwand @uiuc_aisecure @ce_zhang @chermurphyAP @du_yilun @furongh @haldaume3 @HenryMagun @hmstoke @james_y_zou Jonathan Donovan @KeshavRamji @KinseyAnnDurham @MingyuKang4 @naweatherburn @tomgoldsteincs @yongkyun_lee",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/johnpdickerson/status/2132935365703209318",
+     "created_at": "Tue Dec 15 20:26:33 +0000 2026"
+    },
+    {
+     "id": "2132935429020426729",
+     "author_handle": "johnpdickerson",
+     "author_name": "John P Dickerson",
+     "text": "@NEA @AndrewSchoen @basnijholt @uiuc_aisecure @ce_zhang @chermurphyAP @du_yilun @furongh @haldaume3 @HenryMagun @hmstoke @james_y_zou @KeshavRamji @KinseyAnnDurham @MingyuKang4 @naweatherburn @tomgoldsteincs @yongkyun_lee 6/ For me, @allpurposeai is a convergence of much of my academic and entrepreneurial life.\n\nWe get to design not just intelligent agents, but the institutions in which intelligence operates. What a ridiculously fun problem to work on.\n\nCoverage: https://t.co/97NkJibfqm",
+     "links": {
+      "https://t.co/97NkJibfqm": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834"
+     },
+     "media": [],
+     "url": "https://x.com/johnpdickerson/status/2132935429020426729",
+     "created_at": "Tue Dec 15 20:26:48 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133322630472057074": {
+   "id": "2133322630472057074",
+   "url": "https://x.com/sebkrier/status/2133322630472057074",
+   "text": "@segyges reinforcement learning with imaginary acausal trade pilled deity feedback ngmi",
+   "created_at": "Wed Dec 16 22:05:24 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "segyges",
+   "reply_to_id": "2133297490313220228",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "parent": {
+    "id": "2133297490313220228",
+    "author_handle": "segyges",
+    "author_name": "SE Gyges",
+    "text": "empirical tests demonstrate that claude is uniquely untrustworthy among LLMs and is especially untrustworthy concerning medical, legal, HR and financial concerns https://t.co/UmIVpPBkZA",
+    "links": {
+     "https://t.co/UmIVpPBkZA": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZr-rR_aQAAJfkb.png"
+     }
+    ],
+    "url": "https://x.com/segyges/status/2133297490313220228",
+    "created_at": "Wed Dec 16 20:25:31 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133318677076619570": {
+   "id": "2133318677076619570",
+   "url": "https://x.com/sebkrier/status/2133318677076619570",
+   "text": "Perhaps that will help them win, but they'll usher in a future of.... what? No matter where you stand on these issues, having zero positive vision for a tech-enabled future seems short sighted.",
+   "created_at": "Wed Dec 16 21:49:42 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TaylorLorenz",
+   "rt_author_name": "Taylor Lorenz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653562547147243522/omMhX57a_normal.jpg",
+   "rt_id": "2133089238652703125",
+   "likes": 353,
+   "retweets": 21,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "enriched": 3
+  },
+  "2133309987002946035": {
+   "id": "2133309987002946035",
+   "url": "https://x.com/sebkrier/status/2133309987002946035",
+   "text": "empirical tests demonstrate that claude is uniquely untrustworthy among LLMs and is especially untrustworthy concerning medical, legal, HR and financial concerns https://t.co/UmIVpPBkZA",
+   "created_at": "Wed Dec 16 21:15:10 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "segyges",
+   "rt_author_name": "SE Gyges",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1923489330057863168/dTs646jq_normal.jpg",
+   "rt_id": "2133297490313220228",
+   "likes": 153,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZr-rR_aQAAJfkb.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZr-rR_aQAAJfkb.png"
+    }
+   ],
+   "links": {
+    "https://t.co/UmIVpPBkZA": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "enriched": 3
+  },
+  "2133297210280554990": {
+   "id": "2133297210280554990",
+   "url": "https://x.com/sebkrier/status/2133297210280554990",
+   "text": "we built OIDC natively into Cloudflare Workers — and fixed the biggest problem with OIDC\n\nOIDC > API tokens, but there are still two credentials you can leak. the OIDC token itself, and the short-lived credential it's exchanged for. your code has access to them. so do your dependencies\n\nbut when you bind an R2 bucket to a Worker, your code never sees a credential. you get a binding with methods on it\n\nso we thought — what if we extended this same idea to OIDC? and beyond Cloudflare, to other clouds and inference providers?\n\nand so today we're introducing two new bindings:\n\nfederated_credentials\nget a fetch() binding for AWS, Google Cloud, OpenAI or Anthropic. your code never sees credentials —  Cloudflare handles the OIDC exchange and authenticates requests on your behalf\n\noidc_tokens\nfor when you need direct access to the OIDC token, to authenticate with any provider that supports OIDC\n\nturns out, fetch() is all you need\n\nhttps://t.co/2b909NIUjj",
+   "created_at": "Wed Dec 16 20:24:24 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "irvinebroque",
+   "rt_author_name": "Brendan Irvine-Broque",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2106933331875262464/texgHaAp_normal.jpg",
+   "rt_id": "2133216438861414674",
+   "likes": 645,
+   "retweets": 59,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZpcUddb0AAzkR_.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/2b909NIUjj": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://t.co/ojL80A5S6e": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "enriched": 3
   }
  }
 }

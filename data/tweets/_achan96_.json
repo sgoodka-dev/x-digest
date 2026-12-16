@@ -6965,6 +6965,74 @@
    "quoted": null,
    "fetched_at": "2026-12-16T20:17:11.363371+00:00",
    "enriched": 3
+  },
+  "2133311417873027334": {
+   "id": "2133311417873027334",
+   "url": "https://x.com/_achan96_/status/2133311417873027334",
+   "text": "incredible content",
+   "created_at": "Wed Dec 16 21:20:51 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133296409621168574",
+    "author_name": "Amelia Michael",
+    "links": {
+     "https://t.co/0gmLSE73vX": "http://techstatecraft.org/robot-cyber",
+     "https://t.co/I7fSljV1ZN": ""
+    },
+    "author": "amelia__michael",
+    "text": "The way we build robot fleets risks a large-scale incident. Large fleets of robots – including drones, AVs, and humanoids – often rely on shared digital infrastructure, like a company's backend, update channel, or AI model. An attacker who compromises one of these could gain control of thousands to millions of robots at once.\n\nI think this risk is growing very quickly, for four reasons:\n\na) Robots are getting more capable, and frontier AI has the potential to dramatically advance robotics capabilities. More capable robots can carry out more complex tasks, and will be deployed more widely around people and infrastructure.\n\nb) Robot fleets are getting much larger. The size of some AV fleets, for example, has doubled every nine months for the last few years.\n\nc) Robot security is often poor. Robotics companies often use shared credentials for all their robots, let robots accept unauthenticated commands, and have minimal protection for their update channels.\n\nd) Frontier AI is quickly getting better at finding and exploiting software vulnerabilities.\n\nIn a new @techstatecraft report, I walk through the routes attackers (including state actors, terrorist organizations, and misaligned AIs) could use to gain control of large numbers of robots, and propose 18 security interventions.\n\nMany of these are common best practices, like having unique device credentials, authenticating commands, and signing updates. These are basic standards for devices like computers and phones, but are often lacking in the robotics field.\n\nEven with these, connected devices always carry some risk, especially given the rate of progress in cyber capabilities. So other interventions aim to contain the damage that would result from a compromise, like limiting the number of robots one controller can access. Some of the most effective backstops are blunt limits on robot connectivity and access, like using local compute without external connectivity and excluding robots altogether from especially sensitive environments like power plants, data centers, and military facilities.\n\nThe report also discusses how these interventions could be enforced. New federal legislation is the only way to enforce all interventions for all robots, but several existing authorities could potentially provide significant coverage more quickly and without the need for new legislation (including some creative uses of the FCC’s Covered List).\n\nFor the full analysis, see: https://t.co/0gmLSE73vX"
+   },
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "enriched": 3
+  },
+  "2133311208099103186": {
+   "id": "2133311208099103186",
+   "url": "https://x.com/_achan96_/status/2133311208099103186",
+   "text": "The way we build robot fleets risks a large-scale incident. Large fleets of robots – including drones, AVs, and humanoids – often rely on shared digital infrastructure, like a company's backend, update channel, or AI model. An attacker who compromises one of these could gain control of thousands to millions of robots at once.\n\nI think this risk is growing very quickly, for four reasons:\n\na) Robots are getting more capable, and frontier AI has the potential to dramatically advance robotics capabilities. More capable robots can carry out more complex tasks, and will be deployed more widely around people and infrastructure.\n\nb) Robot fleets are getting much larger. The size of some AV fleets, for example, has doubled every nine months for the last few years.\n\nc) Robot security is often poor. Robotics companies often use shared credentials for all their robots, let robots accept unauthenticated commands, and have minimal protection for their update channels.\n\nd) Frontier AI is quickly getting better at finding and exploiting software vulnerabilities.\n\nIn a new @techstatecraft report, I walk through the routes attackers (including state actors, terrorist organizations, and misaligned AIs) could use to gain control of large numbers of robots, and propose 18 security interventions.\n\nMany of these are common best practices, like having unique device credentials, authenticating commands, and signing updates. These are basic standards for devices like computers and phones, but are often lacking in the robotics field.\n\nEven with these, connected devices always carry some risk, especially given the rate of progress in cyber capabilities. So other interventions aim to contain the damage that would result from a compromise, like limiting the number of robots one controller can access. Some of the most effective backstops are blunt limits on robot connectivity and access, like using local compute without external connectivity and excluding robots altogether from especially sensitive environments like power plants, data centers, and military facilities.\n\nThe report also discusses how these interventions could be enforced. New federal legislation is the only way to enforce all interventions for all robots, but several existing authorities could potentially provide significant coverage more quickly and without the need for new legislation (including some creative uses of the FCC’s Covered List).\n\nFor the full analysis, see: https://t.co/0gmLSE73vX",
+   "created_at": "Wed Dec 16 21:20:01 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "amelia__michael",
+   "rt_author_name": "Amelia Michael",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2090105651074600960/q1eKu5aI_normal.jpg",
+   "rt_id": "2133296409621168574",
+   "likes": 38,
+   "retweets": 23,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZr8bCoXgAAHK5t.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/0gmLSE73vX": "http://techstatecraft.org/robot-cyber",
+    "https://t.co/I7fSljV1ZN": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T22:38:27.767487+00:00",
+   "enriched": 3
   }
  }
 }
