@@ -16656,6 +16656,68 @@
     "created_at": "Wed Dec 16 07:56:30 +0000 2026"
    },
    "enriched": 3
+  },
+  "2133228002679173308": {
+   "id": "2133228002679173308",
+   "url": "https://x.com/sethlazar/status/2133228002679173308",
+   "text": "@ran_dan_ @cameronajpatt I may have misunderstood what you meant above when you said \"is it normative for platforms to be transparent about how they treat humans\". Amazon's self-preferencing was criticised in part because it was done sneakily. It is very common to demand platform transparency in this way (there is a whole conference with a focus on transparency in algorithmic systems).",
+   "created_at": "Wed Dec 16 15:49:23 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "ran_dan_",
+   "reply_to_id": "2133183715715019263",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "parent": {
+    "id": "2133183715715019263",
+    "author_handle": "ran_dan_",
+    "author_name": "Ran Dan",
+    "text": "@sethlazar @cameronajpatt Re: Amazon (a past employer) I believe criticism was focused on *self* prioritizing, given Amazon double role as a seller and a market maker. I don't remember similar criticism about prioritization of other sellers (e.g., big brands).",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ran_dan_/status/2133183715715019263",
+    "created_at": "Wed Dec 16 12:53:25 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133227360745087474": {
+   "id": "2133227360745087474",
+   "url": "https://x.com/sethlazar/status/2133227360745087474",
+   "text": "Come work with me! I'm hiring postdocs in multi-agent and cooperative AI to join my team at the Normativity Lab at Johns Hopkins in 2027.\n\nA key set of questions will involve how to ensure that, as frontier agents develop cooperative capabilities (swarms), AI group behavior continues to align with human systems.\n\nThe ideal candidate will have a track record in experiments with multiagent systems using reinforcement learning and/or generative agents. Appointments of 12 to 24 months, in Baltimore or Washington, DC. For best consideration, please apply by January 4.\n\nIf you know someone who would be a good fit, please spread the word in your network!\nhttps://t.co/ajb9E8lyIz",
+   "created_at": "Wed Dec 16 15:46:50 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ghadfield",
+   "rt_author_name": "Gillian Hadfield",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1763641892213075968/FEVNA--Z_normal.jpg",
+   "rt_id": "2133211549028282654",
+   "likes": 49,
+   "retweets": 10,
+   "media": [],
+   "links": {
+    "https://t.co/ajb9E8lyIz": "https://buff.ly/6NyiKuU"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
   }
  }
 }

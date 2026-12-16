@@ -10598,6 +10598,141 @@
    "quoted": null,
    "fetched_at": "2026-12-16T02:28:10.896090+00:00",
    "enriched": 3
+  },
+  "2133244838325682399": {
+   "id": "2133244838325682399",
+   "url": "https://x.com/NateWitkin/status/2133244838325682399",
+   "text": "@AndyMasley This tracker is terrible. See e.g. https://t.co/1F4CT2aB1U",
+   "created_at": "Wed Dec 16 16:56:17 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "AndyMasley",
+   "reply_to_id": "2133066369276977576",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrOjqWXEAESzdc.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrOjqaWMAEktYY.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/1F4CT2aB1U": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "parent": {
+    "id": "2133066369276977576",
+    "author_handle": "AndyMasley",
+    "author_name": "Andy Masley",
+    "text": "In 2025 I have to admit I was kinda really hoping I'd go into 2027 having seen AI 2027 take a massive L",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/AndyMasley/status/2133066369276977576",
+    "created_at": "Wed Dec 16 05:07:07 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133244231963865557": {
+   "id": "2133244231963865557",
+   "url": "https://x.com/NateWitkin/status/2133244231963865557",
+   "text": "It's hard to take this exercise seriously to be honest and I think the fact that so many people in the AI-pilled space do speaks very poorly to the epistemic health of that community. I think most predictions in AI 2027 are too vague or otherwise hard to verify to be graded rigorously until pretty late in the timeline and, in the meantime, any grading is bound to be highly subjective and say more about the priors of the people doing it than about the comparison between the scenario and what actually happened. In fact, even how the predictions of the scenario are coded seems highly subjective, which has potentially a large impact on the result of the exercise.\n\nFor instance, as far as I can tell, the paragraph below on what China was supposed to do in 2026 is coded as 6 distinct predictions:\n- \"The CCP General Secretary commits fully to a big AI push\"\n- \"China initiates nationalization of Chinese AI research\"\n- \"Almost 50% of China's AI-relevant compute is working for the DeepCent-led collective by mid-2026\"\n- \"An immediate information-sharing mechanism for AI companies is created in China\"\n- \"A Centralized Development Zone (CDZ) is created at the Tianwan Power Plant for DeepCent\"\n- \"Over 80% of new chips in China are directed to the CDZ\"\n- \"Over the course of a year (from Mid 2026), all best Chinese AI researchers merge into a DeepCent-led collective\".\nTheir accuracies are respectively scored as 100%, 40%, 20%, 40%, 20%, 0% and undetermined because that prediction runs to mid-2027, for an overall accuracy of ~36%.\n\nNow, the first prediction is a perfect example of something that is way too vague to be graded in a way that isn't highly subjective, but I think it's ridiculous to rate it as 100% accurate and I personally would have rated its accuracy much closer to 0%. I would also have scored every other prediction for that paragraph much closer to 0% accurate and looking at holistically I don't think I could have scored the overall accuracy of that paragraph as higher than 10%. I wouldn't have refused to score the last prediction just because it runs to mid-2027, because I think it's already clear that it will almost certainly prove to be completely wrong. On the whole, reading this paragraph today, I don't see how anyone can possibly think that it's anywhere near ~36% accurate. It just seems ridiculous to me because on the whole I think the predictions in that paragraph turned out to be massively off the mark.\n\nNow, this is just one example, but I could go on for a while because everything is like that. Personally, I fully expect AI 2027 to prove comically wrong eventually, but I also don't think it will be clear until sometime in 2028, when the scenario predicts that AI will result in a massive transformation of the economy, because most of its predictions are so vague that anyone who is sufficiently AI-pilled will be able to convince himself that it's mostly accurate before that. But even if I'm wrong about that, I'm definitely not wrong that most predictions are vague and that it makes any scoring exercise necessarily highly subjective. I see the fact that so many people in the AI-pilled scene take seriously the claim that AI 2027 is 81% accurate and react with their usual hysteria to that tweet as further evidence that it's epistemically fucked.",
+   "created_at": "Wed Dec 16 16:53:53 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "phl43",
+   "rt_author_name": "Philippe Lemoine",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1836820908935135232/mrDw6Rry_normal.jpg",
+   "rt_id": "2133224978854072706",
+   "likes": 64,
+   "retweets": 10,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZq8GnvWgAA4iwz.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zAN0flfPPO": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
+  },
+  "2133242785083928759": {
+   "id": "2133242785083928759",
+   "url": "https://x.com/NateWitkin/status/2133242785083928759",
+   "text": "Since evidently this needs to be said, this graph is very misleading without context. The \"volume of work\" here is the volume of work done by agents converted to human time by asking for Sonnet 5.5's estimates of how long each sampled session would take one human to complete.\n\nNow ask yourself: is \"how long one human would take to complete this\" an informative measure of work done by potentially dozens of agents? \n\nThis graph in effect says \"agents are doing a ton more stuff.\" What that stuff is or what proportion is useful, we can't say. That the rate of increase is so high is meaningless, given that it is trivial to cause \"single-human-completion-time\" to explode by making more agents take more actions in parallel. \n\nIs it really appropriate to call \"multi-agentic work sessions, converted to single-human completion time via Sonnet-guesstimate, independent of final output quality or significance\" a month's \"volume of work?\"",
+   "created_at": "Wed Dec 16 16:48:08 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrIVgAWwAAOsHN.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/HcMoSk07VM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
+  },
+  "2133234090841186588": {
+   "id": "2133234090841186588",
+   "url": "https://x.com/NateWitkin/status/2133234090841186588",
+   "text": "A national security expert told me yesterday he's more worried about side channel attacks than about AI \"just\" breaking encryption.\n\nA lot of the systems we use to secure and order the world implicitly rely on nobody having the time or attention to analyze every tiny signal.",
+   "created_at": "Wed Dec 16 16:13:35 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "calebwatney",
+   "rt_author_name": "Caleb Watney",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2115512217277771776/aGaLkTiQ_normal.jpg",
+   "rt_id": "2133054863781109978",
+   "likes": 602,
+   "retweets": 82,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
   }
  }
 }

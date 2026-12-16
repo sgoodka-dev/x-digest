@@ -14116,6 +14116,172 @@
     "created_at": "Tue Dec 15 14:42:38 +0000 2026"
    },
    "enriched": 3
+  },
+  "2133241387076243773": {
+   "id": "2133241387076243773",
+   "url": "https://x.com/sebkrier/status/2133241387076243773",
+   "text": "I signed this.  I believe strongly that open models are an important piece of the AI ecosystem.",
+   "created_at": "Wed Dec 16 16:42:35 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JeffDean",
+   "rt_author_name": "Jeff Dean",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_normal.jpg",
+   "rt_id": "2133181605690683397",
+   "likes": 5040,
+   "retweets": 579,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
+  },
+  "2133231129457016896": {
+   "id": "2133231129457016896",
+   "url": "https://x.com/sebkrier/status/2133231129457016896",
+   "text": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.\n\nIt achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. https://t.co/z1HuKxakms",
+   "created_at": "Wed Dec 16 16:01:49 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleDeepMind",
+   "rt_author_name": "Google DeepMind",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+   "rt_id": "2133231054593167371",
+   "likes": 6132,
+   "retweets": 551,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png"
+    }
+   ],
+   "links": {
+    "https://t.co/z1HuKxakms": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
+  },
+  "2133230255720497525": {
+   "id": "2133230255720497525",
+   "url": "https://x.com/sebkrier/status/2133230255720497525",
+   "text": "Highly recommend reading this deep, humble, sharp, and beautiful essay by John von Neumann: \n\nhttps://t.co/FNvEWTQH9o https://t.co/h190M66jSx",
+   "created_at": "Wed Dec 16 15:58:21 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Dr_Atoosa",
+   "rt_author_name": "Atoosa Kasirzadeh",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1894794947359879168/2ctXfx12_normal.jpg",
+   "rt_id": "2133206808802251206",
+   "likes": 201,
+   "retweets": 33,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZqsRaTXwAIPZsS.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZqsRaTXwAIPZsS.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/FNvEWTQH9o": "https://www.zhangzk.net/docs/quotation/TheMathematician.pdf",
+    "https://t.co/h190M66jSx": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
+  },
+  "2133220084906598766": {
+   "id": "2133220084906598766",
+   "url": "https://x.com/sebkrier/status/2133220084906598766",
+   "text": "We are seeing the rise of what I'd call computational conspiracy culture, where people build software to “analyze” content in ways that confirm their beliefs, then treat the output of their program or visualization as independent and unbiased confirmation of those beliefs. https://t.co/rMqjM4bSzr",
+   "created_at": "Wed Dec 16 15:17:56 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TaylorLorenz",
+   "rt_author_name": "Taylor Lorenz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653562547147243522/omMhX57a_normal.jpg",
+   "rt_id": "2132910410869391860",
+   "likes": 328,
+   "retweets": 27,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmeXLqbgAA3r-X.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmekxMagAAsayc.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmelJ7aIAANVnu.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmelxpboAA7XEc.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmemObb0AIr3TI.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmeXLqbgAA3r-X.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmekxMagAAsayc.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmelJ7aIAANVnu.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmelxpboAA7XEc.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmemObb0AIr3TI.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rMqjM4bSzr": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T17:23:25.817597+00:00",
+   "enriched": 3
   }
  }
 }
