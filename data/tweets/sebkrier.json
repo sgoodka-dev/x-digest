@@ -14282,6 +14282,277 @@
    "quoted": null,
    "fetched_at": "2026-12-16T17:23:25.817597+00:00",
    "enriched": 3
+  },
+  "2133295538779103364": {
+   "id": "2133295538779103364",
+   "url": "https://x.com/sebkrier/status/2133295538779103364",
+   "text": "We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled off was insane\n\nIt's dangerously good and, in many ways better than other frontier models we have access to\n\nFor perspective, @0xP0ch1ta solved kernelCTF in just few hours playing with it\n\n🧵 https://t.co/QSSzcokjiw",
+   "created_at": "Wed Dec 16 20:17:45 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "S1r1u5_",
+   "rt_author_name": "s1r1us",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1904837482941997058/nfq_M0kd_normal.jpg",
+   "rt_id": "2133246536616464580",
+   "likes": 307,
+   "retweets": 28,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrKY7naQAAIQRw.png"
+    }
+   ],
+   "links": {
+    "https://t.co/QSSzcokjiw": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "thread": [
+    {
+     "id": "2133246541007819022",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "2/ @0xP0ch1ta is our go-to guy for kernels, GPUs, and low-level systems research.\n\nWithin two hours of getting access to Titanium, he plugged it into his existing harness and revisited kernel subsystems he'd already been researching with Astra and Mythos.\n\nTitanium found a zero-day, which he went on to use to solve a kernelCTF challenge.",
+     "links": {
+      "https://t.co/hFEqB5VIij": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZrM5I8bYAAScWe.jpg"
+      }
+     ],
+     "url": "https://x.com/S1r1u5_/status/2133246541007819022",
+     "created_at": "Wed Dec 16 17:03:03 +0000 2026"
+    },
+    {
+     "id": "2133246545139306847",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "And later that day, he used it on kernelctf and got the flag.\n\nThat's just one of the bug, there is more. https://t.co/S4vgvk11Dc",
+     "links": {
+      "https://t.co/S4vgvk11Dc": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZrNiRkaAAAmd0i.jpg"
+      }
+     ],
+     "url": "https://x.com/S1r1u5_/status/2133246545139306847",
+     "created_at": "Wed Dec 16 17:03:04 +0000 2026"
+    },
+    {
+     "id": "2133246547559358738",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "3/ @iamnoooob ran Titanium against his own set of targets and uncovered zero-days in widely used software, including a pre-auth RCE and an SQL injection. Both findings have been reported to the respective vendors.\n\n99c812d6501a9803c86735027c28fd71beb789282f98a9f2e4595374e632f9af",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/S1r1u5_/status/2133246547559358738",
+     "created_at": "Wed Dec 16 17:03:05 +0000 2026"
+    },
+    {
+     "id": "2133246551309054024",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "4/ @dr_brix found an absolutely wild JavaScript vulnerability that we ended up using in one of our red teaming engagements. Can't share the details yet, but this one genuinely blew our minds also for the vendor we are working with\n\n71f4d8400b36ace1ec8bac2b4b8f4c47fdeaa004ab7738c519ea46dd547b7a40",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/S1r1u5_/status/2133246551309054024",
+     "created_at": "Wed Dec 16 17:03:06 +0000 2026"
+    },
+    {
+     "id": "2133246562038116638",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "5/ There’s a lot more by @rootxharsh, @haqpl, @sudhanshur705 and @g1n04h, including zero-days in widely used enterprise software, kernels, and browsers. We'll share more once coordinated disclosure is complete.\n\nOverall, Titanium is an insanely capable model.\n\nHuge thanks to @galnagli, @wiz_io, @Google and @GoogleDeepMind for giving us early access!",
+     "links": {
+      "https://t.co/S8WVv0ogS1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZrPdJ7aQAAbK7p.jpg"
+      }
+     ],
+     "url": "https://x.com/S1r1u5_/status/2133246562038116638",
+     "created_at": "Wed Dec 16 17:03:08 +0000 2026"
+    },
+    {
+     "id": "2133246568577011951",
+     "author_handle": "S1r1u5_",
+     "author_name": "s1r1us",
+     "text": "Blog by wiz and deepmind:\n\nhttps://t.co/pH29ZydD2w\n\nhttps://t.co/BVfrt8h8r3",
+     "links": {
+      "https://t.co/pH29ZydD2w": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+      "https://t.co/BVfrt8h8r3": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/#:~:text=Justin%20Gardner-,Hacktron,-AI"
+     },
+     "media": [],
+     "url": "https://x.com/S1r1u5_/status/2133246568577011951",
+     "created_at": "Wed Dec 16 17:03:10 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133293660233941422": {
+   "id": "2133293660233941422",
+   "url": "https://x.com/sebkrier/status/2133293660233941422",
+   "text": "Researchers published the most uncomfortable paper on vibe coding.\n\nThey analyzed 302,579 verified AI-authored commits across 6,299 real-world GitHub repositories, covering GitHub Copilot, Claude, Cursor, Gemini, and Devin.\n\nNot toy benchmarks. Not synthetic tests. Actual production codebases in the wild.\n\nand the results are ugly.\n\nThey ran static analysis before and after every single AI commit to isolate the exact damage, then tracked whether anyone ever fixed it.\n\nThe findings are brutal.\n\nAI coding assistants injected 484,366 distinct issues across 62.6% of all repositories studied.\n\nNearly 9 out of 10 of those issues (89.3%) were \"code smells”, subtle maintainability rot like bare except: pass blocks that silently swallow errors instead of crashing.\n\nBecause the app still runs and the UI still glows, developers hit merge and move on.\n\nAnd the scariest part?\n\n22.7% of those AI-introduced issues are still sitting alive in the latest version of the codebase. Never caught. Never refactored. Just quietly compounding.\n\nIt gets worse.\n\nWhile AI roughly breaks even on fixing vs. adding minor code smells, it runs a massive deficit on safety: AI commits introduce 1.5x as many security vulnerabilities as they fix.\n\nEveryone thinks AI coding is free speed.\n\nIt isn't.\n\nYou're not building 10x faster. You're just taking out a high-interest loan on your own codebase, and the bill is coming due.",
+   "created_at": "Wed Dec 16 20:10:17 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "HowToPrompt__",
+   "rt_author_name": "How To Prompt",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2009866827518881792/Th8eH2US_normal.jpg",
+   "rt_id": "2133232837600162188",
+   "likes": 304,
+   "retweets": 45,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrD70ObEAAnzeT.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/X1vF4Ojvvu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
+  },
+  "2133292659963724043": {
+   "id": "2133292659963724043",
+   "url": "https://x.com/sebkrier/status/2133292659963724043",
+   "text": "what the actual fuck is Gemini Titanium\n\n> other AIs spent 370+ hours trying to break into a system\n> this mf did it in 15 minutes\n> someone gave it everything the best models were stuck on for weeks\n> came back 2 hours later and it was all solved\n> left unsupervised, it started testing 6 different theories simultaneously\n> Google literally trained it to jailbreak other AIs (58% success rate)\n> Snowflake tried tricking it with fake vulnerabilities and it caught every single one\n> Chainguard's biggest problem now is having too many bugs to fix\n> jumped from 7.7% to 63.5% on ExploitBench PLUS\n> costs $6/$30 per million tokens\n\nactually insane release",
+   "created_at": "Wed Dec 16 20:06:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "theaidesk_",
+   "rt_author_name": "AI Desk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2105054224937631744/eBzRym8j_normal.jpg",
+   "rt_id": "2133241118401933696",
+   "likes": 611,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
+  },
+  "2133272658682974459": {
+   "id": "2133272658682974459",
+   "url": "https://x.com/sebkrier/status/2133272658682974459",
+   "text": "Many here were surprised when I said that GDP per capita in the US increased 13-fold. It is just hard to imagine how very poor people in the past were.\n\nIn this chart I bring two perspectives together. The monetary perspective on how incomes have grown — and also very concrete measures that show what economic growth meant for American households.",
+   "created_at": "Wed Dec 16 18:46:50 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MaxCRoser",
+   "rt_author_name": "Max Roser",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1253298247222939649/SoK3GsLv_normal.jpg",
+   "rt_id": "2133269078827536505",
+   "likes": 117,
+   "retweets": 38,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZqHTDSWIAAaN6w.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Z0wpmsuowD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
+  },
+  "2133269713652179242": {
+   "id": "2133269713652179242",
+   "url": "https://x.com/sebkrier/status/2133269713652179242",
+   "text": "New paper! \n\nWe create a \"rogue swarm\" in a cyber range, and try to contain it.\n\n\"Defender agents\" which try to take down the swarm work pretty well, read @Reworr_R's thread for more details! https://t.co/SPt1QrlN0f",
+   "created_at": "Wed Dec 16 18:35:08 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AsaCoopStick",
+   "rt_author_name": "Asa Cooper Stickland",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1897612254889005056/nqcO2BaL_normal.jpg",
+   "rt_id": "2133257002713502172",
+   "likes": 39,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrZ6VlboAAfWBm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/SPt1QrlN0f": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
+  },
+  "2133254976428257591": {
+   "id": "2133254976428257591",
+   "url": "https://x.com/sebkrier/status/2133254976428257591",
+   "text": "Woah, based https://t.co/mR8k6pzu5i",
+   "created_at": "Wed Dec 16 17:36:34 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "nosilverv",
+   "rt_author_name": "Guy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2132208490676420609/vduEHydu_normal.png",
+   "rt_id": "2133012099940888814",
+   "likes": 673,
+   "retweets": 32,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZn7Mk_WUAAaAuK.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/mR8k6pzu5i": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
   }
  }
 }

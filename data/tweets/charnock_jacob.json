@@ -921,6 +921,63 @@
    "quoted": null,
    "fetched_at": "2026-12-09T21:19:00.388761+00:00",
    "enriched": 3
+  },
+  "2133293459264115154": {
+   "id": "2133293459264115154",
+   "url": "https://x.com/charnock_jacob/status/2133293459264115154",
+   "text": "I’ve never worked harder than in these months post-Hugging Face.\n\nEveryone can see the problems ahead now. But what exactly should AI companies do?\n\nToday we’re releasing Guidelight’s v2 standards. And we need your help.\n\nThese standards are our best answers so far, after months of research and feedback from people inside and outside the AI companies. But I bet they can be even better.\n\nIf you’re up for it, open up the topic you know best (alignment, control, or transparency) and tell me one thing you’d like to be different, or one thing you’d be especially sad if we removed. The standards are still in Public Preview, and so the input is super helpful. \n\nI’ve cleared my calendar to read the feedback personally; please don’t go easy on us! And if you know somebody who should consider these ideas, please show this to them.",
+   "created_at": "Wed Dec 16 20:09:30 +0000 2026",
+   "author_handle": "charnock_jacob",
+   "author_name": "Jacob Charnock",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2118747676720132096/9V0aDMhq_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sjgadler",
+   "rt_author_name": "Steven Adler",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1975436697040269312/vCGKjpxB_normal.jpg",
+   "rt_id": "2133260643658830074",
+   "likes": 106,
+   "retweets": 37,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrdJXxaQAAEev2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EXsDovsag6": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
+  },
+  "2133277232260947970": {
+   "id": "2133277232260947970",
+   "url": "https://x.com/charnock_jacob/status/2133277232260947970",
+   "text": "I'm really excited about the standard updates we're putting out today! It was a lot of effort from the team, and just as importantly, a lot of effort from so many different folks at various AI companies, safety non-profits, researchers, etc. \n\nI know the practices have been made tremendously better from all the feedback and discussions we got to have with people, and I really sincerely appreciate that people working so tirelessly on addressing risks from AI were able to carve out time to help out \n\n(in general, the collaborative mission-driven efforts are really heartening in light of all the chaos we're experiencing)\n\nThese are public previews, and so I'd be really happy to discuss more ways to improve things. Please provide feedback, and if alignment is the specific topic you'd like to weigh in on, feel free to reach out to me directly.",
+   "created_at": "Wed Dec 16 19:05:01 +0000 2026",
+   "author_handle": "charnock_jacob",
+   "author_name": "Jacob Charnock",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2118747676720132096/9V0aDMhq_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "joemkwon",
+   "rt_author_name": "Joe Kwon",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2015211341926068224/x20FAQy3_normal.jpg",
+   "rt_id": "2133263865723105477",
+   "likes": 15,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "enriched": 3
   }
  }
 }

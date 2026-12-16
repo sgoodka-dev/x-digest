@@ -4901,6 +4901,52 @@
     "created_at": "Wed Oct 07 19:10:22 +0000 2026"
    },
    "enriched": 3
+  },
+  "2133271816538075179": {
+   "id": "2133271816538075179",
+   "url": "https://x.com/slatestarcodex/status/2133271816538075179",
+   "text": "@NathanpmYoung Yeah...it's funny...glad we're not those people... https://t.co/XhtdGqdeMu",
+   "created_at": "Wed Dec 16 18:43:29 +0000 2026",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "NathanpmYoung",
+   "reply_to_id": "2133177891869647180",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 44,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrnX4kasAApAhY.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrnX4kasAApAhY.png"
+    }
+   ],
+   "links": {
+    "https://t.co/XhtdGqdeMu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-16T20:17:11.363371+00:00",
+   "parent": {
+    "id": "2133177891869647180",
+    "author_handle": "NathanpmYoung",
+    "author_name": "Nathan 🔍",
+    "text": "\"The impossible challenge of creating a coherent blockbuster from such absurd circumstances is something that I wouldn’t wish upon my worst enemies, which is one of several reasons I was saddened to learn they were hired to direct it.\"",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/NathanpmYoung/status/2133177891869647180",
+    "created_at": "Wed Dec 16 12:30:16 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
