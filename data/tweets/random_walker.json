@@ -6141,6 +6141,587 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-16T22:38:27.767487+00:00"
+  },
+  "2055400922533052684": {
+   "id": "2055400922533052684",
+   "url": "https://x.com/random_walker/status/2055400922533052684",
+   "text": "ABC News has now taken all FiveThirtyEight articles completely offline. They now redirect to abcnews dot com/politics. A needless erasure of thousands of pages of knowledge.",
+   "created_at": "Fri May 15 21:32:22 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "baseballot",
+   "rt_author_name": "Nathaniel Rakich",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1328713692834357249/BuxOSiS1_normal.jpg",
+   "rt_id": "2055309076209492208",
+   "likes": 12957,
+   "retweets": 1256,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2055366276881448968": {
+   "id": "2055366276881448968",
+   "url": "https://x.com/random_walker/status/2055366276881448968",
+   "text": "How do we map the real transformation of knowledge work? Join @DigEconLab on May 18 as @Princeton CS Prof. Arvind Narayanan (@random_walker) explores AI diffusion, reliability vs. capability, and preparing for a world where cognitive labor is automated. https://t.co/mqdM9YEIUM https://t.co/3yG1Q4UKqj",
+   "created_at": "Fri May 15 19:14:41 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "StanfordHAI",
+   "rt_author_name": "Stanford HAI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2115222949242482688/yxgI74X0_normal.jpg",
+   "rt_id": "2055350092505428069",
+   "likes": 30,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HIYRyuXaAAAzLkd.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HIYRyuXaAAAzLkd.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/mqdM9YEIUM": "https://digitaleconomy.stanford.edu/event/arvind-narayanan-adapting-to-the-transformation-of-knowledge-work/",
+    "https://t.co/3yG1Q4UKqj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2055271764662296580": {
+   "id": "2055271764662296580",
+   "url": "https://x.com/random_walker/status/2055271764662296580",
+   "text": "A big irony: The harder AI companies try to make their products feel like magic genies, the steeper the learning curve gets. \"Prompt engineering\" may no longer be a thing, but the verification challenge isn't going away — and it requires a *lot* of practice and learning to do well. Hiding the internals (reasoning traces, tool uses, intermediate outputs, memory, ...) makes it harder for users to build an accurate mental model of what is/isn't suitable to delegate, how AI handles complex tasks, what parts are most important to cross-check, etc. Even though hallucinations in a narrow sense are less frequent these days, reliability has become *more* of an issue because agentic AI has rapidly expanded the complexity and stakes of what people are using it for. The majority of workers are acutely aware of AI unreliability as well as other risks like skill erosion. So for the foreseeable future, a black-box user interface will remain a bad idea.",
+   "created_at": "Fri May 15 12:59:08 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 104,
+   "retweets": 13,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054946084900815303": {
+   "id": "2054946084900815303",
+   "url": "https://x.com/random_walker/status/2054946084900815303",
+   "text": "I'm excited to announce that we are organizing a workshop on June 5 for journalists and other fact-gatherers to discuss the threats posed by AI to information integrity, and responses to those threats. If you are a technologist / company building authentication or verification tools and would like to participate, we'd love for you to apply: https://t.co/ge689aHJFR\nThe workshop is invite-only but we will publish a report after the event.",
+   "created_at": "Thu May 14 15:25:00 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 43,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HISZQcBWwAAkPvS.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ge689aHJFR": "https://docs.google.com/forms/d/e/1FAIpQLSe3Z6U2cW5piIvvU6lA0pl9pdGGs3p5K-hUGLomH2gCOtijiQ/viewform",
+    "https://t.co/CWjzrEvqRf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054703479441006979": {
+   "id": "2054703479441006979",
+   "url": "https://x.com/random_walker/status/2054703479441006979",
+   "text": "Log analysis is not a “one and done” technique, it requires constant effort in validating benchmark results. \n\nOne reason it’s hard to uncover evaluation bugs is that they become apparent only after models get good enough to solve tasks (or circumvent constraints in evaluations, or reward hack). \n\nOn CORE-Bench, we couldn’t uncover errors until Nicholas Carlini submitted the Claude Code agent that saturated the benchmark accuracy. \n\nFor the same reason, we can’t be certain we fixed all potential ways to reward hack; more capable models might find more clever ways to get around our implementation, so we need recurring validation for results. \n\nBut this is a very different mindset from the “benchmarks are static” paradigm that ruled in ML for the last 50 years! It requires a big mindset shift that will be challenging, but ultimately necessary for advancing the science of evals.",
+   "created_at": "Wed May 13 23:20:58 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sayashk",
+   "rt_author_name": "Sayash Kapoor",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "rt_id": "2054569643080077576",
+   "likes": 20,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054621975859830942": {
+   "id": "2054621975859830942",
+   "url": "https://x.com/random_walker/status/2054621975859830942",
+   "text": "Are autonomous vehicles (self-driving cars) “less able to detect people of color”? That’s what I read in The Atlantic this weekend, in Xochitl Gonzalez’s “People Who Don’t Like People Are Making All of Our Decisions.”\n\nIt appears to be entirely false. https://t.co/13etEOghUG",
+   "created_at": "Wed May 13 17:57:06 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "KelseyTuoc",
+   "rt_author_name": "Kelsey Piper",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1957484507730518016/JKtDNrOH_normal.jpg",
+   "rt_id": "2054604719482663398",
+   "likes": 1716,
+   "retweets": 128,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HINr_20boAIFjXa.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HINr_20boAIFjXa.png"
+    }
+   ],
+   "links": {
+    "https://t.co/13etEOghUG": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054587906379927777": {
+   "id": "2054587906379927777",
+   "url": "https://x.com/random_walker/status/2054587906379927777",
+   "text": "1/  New @Nature! We study how powerful institutions shape the information environment for LLMs. Commercial LLM training is opaque, so we trace a path from state-coordinated media -&gt; training data -&gt; model responses. https://t.co/5LdFvzbFaf",
+   "created_at": "Wed May 13 15:41:43 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "b_m_stewart",
+   "rt_author_name": "Brandon Stewart",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1900190410812608512/rYJdH9JW_normal.jpg",
+   "rt_id": "2054579383923335627",
+   "likes": 177,
+   "retweets": 69,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HINS-CsXMAADXOp.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HINS-CsXMAADXOp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5LdFvzbFaf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054587469153128483": {
+   "id": "2054587469153128483",
+   "url": "https://x.com/random_walker/status/2054587469153128483",
+   "text": "Working with agents for the past months has me convinced that outcome-only evaluation is a flawed approach to benchmarking. You need to look at the logs to understand if the agent really did its job!\n\nIn our paper Log analysis is necessary for credible evaluation of AI agents, we\n➡️introduce a taxonomy of threats to credible evaluation of AI agents (including construct validity and safety evaluation concerns);\n➡️outline four key principles for conducting log analysis effectively;\n➡️present a case study of how log analysis helped us to find a variety of benchmarking errors on τ-bench; and\n➡️give a set of recommendations to improve log analysis quality and adoption.\n\n📄https://t.co/2xKsB4oMaU\n\nMore details in @PKirgis's thread below ⬇️",
+   "created_at": "Wed May 13 15:39:59 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "steverab",
+   "rt_author_name": "Stephan Rabanser",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1928214170547159040/VekssmRX_normal.jpg",
+   "rt_id": "2054564579573698921",
+   "likes": 13,
+   "retweets": 5,
+   "media": [],
+   "links": {
+    "https://t.co/2xKsB4oMaU": "https://arxiv.org/abs/2605.08545"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054587414463553917": {
+   "id": "2054587414463553917",
+   "url": "https://x.com/random_walker/status/2054587414463553917",
+   "text": "Are the bottlenecks to rapid AI improvements purely computational? Or do they require real-world deployment and interaction to surpass? \n\nInterestingly, this was one of the main disagreements between @DKokotajlo and I almost two years ago: https://t.co/iCzcipA7ma\n\nIn short, I agree with @mentalgeorge's predictions that even if AI systems can conduct research autonomously (i.e., even if we get RSI), there are real-world bottlenecks that cannot be resolved purely computationally.",
+   "created_at": "Wed May 13 15:39:46 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sayashk",
+   "rt_author_name": "Sayash Kapoor",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "rt_id": "2054581905752813641",
+   "likes": 25,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HINWJXPWMAEWvOP.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/iCzcipA7ma": "https://youtu.be/rVFAJQryzk8?si=UQH5nO3SDuumdJwD&t=1986",
+    "https://t.co/89B2V6DB7W": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054370483898868180": {
+   "id": "2054370483898868180",
+   "url": "https://x.com/random_walker/status/2054370483898868180",
+   "text": "New paper: Log analysis is necessary for credible evaluation of AI agents. Benchmarks tell us what the agent achieved; only logs reveal how and why. As agents grow more capable and benchmarks more open-ended, that distinction will only matter more. 🧵\n\nPaper: https://t.co/7GHgPenoeH",
+   "created_at": "Wed May 13 01:17:46 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pkirgis",
+   "rt_author_name": "Peter Kirgis",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1953528357653762048/B8dXa0bg_normal.jpg",
+   "rt_id": "2054368127677509985",
+   "likes": 104,
+   "retweets": 25,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HIKRE4UbwAAP8E7.png"
+    }
+   ],
+   "links": {
+    "https://t.co/7GHgPenoeH": "https://arxiv.org/pdf/2605.08545",
+    "https://t.co/4uvWBgXgh8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2054308712932581801": {
+   "id": "2054308712932581801",
+   "url": "https://x.com/random_walker/status/2054308712932581801",
+   "text": "If anyone builds it, everyone thrives. Over the past decade, a lot of important work on AI alignment has focused on avoiding harm. But freedom from harm isn't the same as freedom to flourish.\n\nIn this paper, we introduce 'Positive Alignment'. A positively aligned agent is one that helps us navigate our own value trade-offs, builds our resilience, and acts as a scaffold for human flourishing. Doing this without slipping into top-down, technocratic paternalism is the great design challenge of our time.\n\nWe think a lot more research is now needed to explore this frontier: how do we align models that actively help us thrive?\n\nAmazing work by @RubenLaukkonen, @drmichaellevin, @weballergy, @verena_rieser, @AdamCElwood, @996roma, @FranklinMatija, @shamilch, @_fernando_rosas, @scychan_brains, @matybohacek, @sudoraohacker, and others. \n\nhttps://t.co/YNL0cZqYD9",
+   "created_at": "Tue May 12 21:12:19 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2054221248981315661",
+   "likes": 1070,
+   "retweets": 224,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HIIPVlcXUAAA8PW.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/YNL0cZqYD9": "https://arxiv.org/abs/2605.10310",
+    "https://t.co/qCEyzq6YCI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2053443202842063008": {
+   "id": "2053443202842063008",
+   "url": "https://x.com/random_walker/status/2053443202842063008",
+   "text": "There are so many insane wildly misleading stories coming out about data centers almost every day now that I'm mostly having to give up on commenting on them to focus on actually getting blog posts out, but it feels like a tsunami. I'll share one from just today as an example.",
+   "created_at": "Sun May 10 11:53:05 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndyMasley",
+   "rt_author_name": "Andy Masley",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2065479201109549056/yIrrL3ph_normal.jpg",
+   "rt_id": "2053296197679374365",
+   "likes": 2596,
+   "retweets": 261,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2052092632235429928": {
+   "id": "2052092632235429928",
+   "url": "https://x.com/random_walker/status/2052092632235429928",
+   "text": "The Department of Labor has released a free text message AI literacy course called “Make America AI-Ready”, developed with a private partner. On the @PrincetonCITP blog, we analyze what it does and doesn't do well, and make recommendations. https://t.co/vl650S198S\n\nThe course is accessible, emphasizes verification of AI outputs, centers human responsibility, and is honest about AI's limitations.\n\nOn the other hand, it repeatedly contradicts its own privacy advice, adopts a right-wrong dichotomy, misses how AI is reshaping work, and isn't adequately transparent about who created the course and how.\n\nBy @jane_castlem4n, Sam Hafferty, Steven Kelts, @fraslv, @HilkeSchellmann and me.",
+   "created_at": "Wed May 06 18:26:24 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 32,
+   "retweets": 7,
+   "media": [],
+   "links": {
+    "https://t.co/vl650S198S": "https://blog.citp.princeton.edu/2026/05/05/make-america-ai-ready-strengths-weaknesses-and-recommendations/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2051993339126218933": {
+   "id": "2051993339126218933",
+   "url": "https://x.com/random_walker/status/2051993339126218933",
+   "text": "Excited to give this talk at the Stanford Digital Economy Lab on May 18! I will do three things: discuss my group's recent research, identify the most pressing gaps in the community's current understanding, and provide a long-term perspective. Hope to see you there in person or virtually. https://t.co/Qa2eNkVsnZ @DigEconLab",
+   "created_at": "Wed May 06 11:51:50 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 52,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHok4rxXMAUb6zm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Qa2eNkVsnZ": "https://digitaleconomy.stanford.edu/event/arvind-narayanan-adapting-to-the-transformation-of-knowledge-work/",
+    "https://t.co/xC7bwEZmnc": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2051785077357457883": {
+   "id": "2051785077357457883",
+   "url": "https://x.com/random_walker/status/2051785077357457883",
+   "text": "Some people are being way too alarmist about Mythos.\n\n80,000 Hours called Mythos \"an AI that can break into almost any computer on Earth\". Zvi Mowshowitz said, \"If given to anyone with a credit card, Claude Mythos would give attackers a cornucopia of zero-day exploits for essentially all the software on Earth\".\n\nBut these descriptions are unfounded. @natalia__coelho shows in her latest blog post that the cyber capabilities of Mythos are nearly tied with GPT-5.5, across practically every public benchmark we have available. This includes both narrow and broad cyber evaluations. It is not way ahead of trend.\n\nThe same holds for general capability evaluations. Except for a somewhat impressive score on SWE-bench Pro, Claude Mythos is nearly on-trend, at most a few months ahead. In other words, it's barely better than models that millions of people already have access to.\n\nIt's an impressive model, but I'm very skeptical that Mythos is going to take down our digital infrastructure or cause a cyber catastrophe.",
+   "created_at": "Tue May 05 22:04:17 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MatthewJBar",
+   "rt_author_name": "Matthew Barnett",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1919243748271407105/u0VPbyS4_normal.jpg",
+   "rt_id": "2051758741968879935",
+   "likes": 453,
+   "retweets": 49,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHlMfkkakAADDVb.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHlMglbbAAA8-o1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHlMikEa8AAS6JO.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHlMl_xbcAAA1yx.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/V7zzRB07si": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2051637657822744639": {
+   "id": "2051637657822744639",
+   "url": "https://x.com/random_walker/status/2051637657822744639",
+   "text": "These days I have LLMs / agents review my writing before posting, from social media posts to papers and everything in between. AI suggestions tend to vary in usefulness — some are straightforwardly good, others aren't useful by themselves but get me thinking in a productive way, yet others are things that I already considered and rejected, and some are totally off-base.\n\nOverall, even though only a fraction of the suggestions end up being useful, the fact that the feedback is near-instant makes it quite worthwhile!\n\nI make sure to do this after I've done as much human review (by myself or others) as I otherwise would. That way it augments my thinking instead of replacing it and decreases the risk of developing an over-reliance on AI feedback.",
+   "created_at": "Tue May 05 12:18:29 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 84,
+   "retweets": 8,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2050531668482490544": {
+   "id": "2050531668482490544",
+   "url": "https://x.com/random_walker/status/2050531668482490544",
+   "text": "A recent viral paper claims to reverse-engineer the parameter counts of frontier models: GPT-5.5 = 9.7T, Opus 4.7 = 4.0T, o1 = 3.5T, etc.\n\n@ben_sturgeon and I investigated and found serious issues in the paper; fixing them gives GPT-5.5 as ~1.5T (90% CI: 256B-8.3T). https://t.co/MbWQyVlmsE",
+   "created_at": "Sat May 02 11:03:41 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "justanotherlaw",
+   "rt_author_name": "Lawrence Chan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1661122679955685384/fsVmF1Rd_normal.jpg",
+   "rt_id": "2050399317782155726",
+   "likes": 947,
+   "retweets": 93,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHR2cZAbkAAoDNQ.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HHR2cZAbkAAoDNQ.png"
+    }
+   ],
+   "links": {
+    "https://t.co/MbWQyVlmsE": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2050207633227809022": {
+   "id": "2050207633227809022",
+   "url": "https://x.com/random_walker/status/2050207633227809022",
+   "text": "Excellent synthesis. FWIW I think the \"patient\" and \"conditional optimist\" views are not at odds; I see myself as both.",
+   "created_at": "Fri May 01 13:36:05 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2050200181811847556",
+    "author_name": "Teddy Tawil",
+    "links": {
+     "https://t.co/YLNvWFIYpW": ""
+    },
+    "author": "TawilTeddy",
+    "text": "Experts have three views on the future of work, each credible but sharply opposed.\n\nWho’s right? In a new paper for @CarnegieEndow & @CEIPTechProgram, I lay out the best arguments made by the alarmed, patient, and excited groups.\n\n🧵On the most important points and what policymakers can do today"
+   },
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
+  },
+  "2050182362441376091": {
+   "id": "2050182362441376091",
+   "url": "https://x.com/random_walker/status/2050182362441376091",
+   "text": "1800: If Thomas Jefferson is elected \"Murder, robbery, rape, adultery, and incest will all be openly taught and practiced.\"\n\nWhen it comes to politics we have a bad habit of romanticizing the past and imagining that today's politics are worse and coarser. \n\nTo make this visceral, I built a little app that shows what the 1800 election would have felt like if X had been around. Scrolling through it really does give you a sense that vicious, indecorous politics long pre-dates present day. \n\nCheck it out here: https://t.co/eo2vFOf6TF",
+   "created_at": "Fri May 01 11:55:40 +0000 2026",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ahall_research",
+   "rt_author_name": "Andy Hall",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1940818025537482752/eMsuRJq3_normal.jpg",
+   "rt_id": "2049515837560885641",
+   "likes": 794,
+   "retweets": 131,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2049514010132029441/img/6Fq8w2i4ZL8ki4RB.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/eo2vFOf6TF": "http://1800.freesystems.net",
+    "https://t.co/MYIuVGTsON": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00"
   }
  }
 }

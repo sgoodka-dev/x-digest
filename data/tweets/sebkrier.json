@@ -15329,6 +15329,305 @@
    "quoted": null,
    "fetched_at": "2026-12-17T13:24:41.223353+00:00",
    "enriched": 3
+  },
+  "2133610193896251481": {
+   "id": "2133610193896251481",
+   "url": "https://x.com/sebkrier/status/2133610193896251481",
+   "text": "EmbeddingGemma for Biomedicine is a new open model built on Gemma 4.\n\nIt helps health apps search across X-rays, clinical notes, and guidelines in one place. Care teams get a fuller view of each patient, while sensitive data stays inside a secure network. https://t.co/AqlHO9umSl",
+   "created_at": "Thu Dec 17 17:08:05 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleDeepMind",
+   "rt_author_name": "Google DeepMind",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+   "rt_id": "2133608262620561906",
+   "likes": 384,
+   "retweets": 42,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZwY3zbXUAIntCw.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/AqlHO9umSl": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00",
+   "enriched": 3
+  },
+  "2133573363549323575": {
+   "id": "2133573363549323575",
+   "url": "https://x.com/sebkrier/status/2133573363549323575",
+   "text": "AI in Science: Early Insights\nScientific discovery drives long-run growth yet ideas are getting harder to find. Could AI act help address this by making scientists more productive and helping them explore new areas? \nWe just published a paper on this! \nPersonal highlights in 🧵 https://t.co/y18Ihx7U03",
+   "created_at": "Thu Dec 17 14:41:44 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JMateosGarcia",
+   "rt_author_name": "Juan Mateos Garcia",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/638956113912819712/K8he5nGA_normal.jpg",
+   "rt_id": "2133507480084709483",
+   "likes": 27,
+   "retweets": 14,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZu0yiLWEAA0dDi.png"
+    }
+   ],
+   "links": {
+    "https://t.co/y18Ihx7U03": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00",
+   "thread": [
+    {
+     "id": "2133507482941018472",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "The data: We map ca. 1M de-identified Gemini interactions, 186k redacted Google Antigravity trajectories &amp; 22.8k AI tools to MIT FutureTech's task taxonomy. We also survey 1.6K scientists. All this is powered by OCTO, our Gemini tool for clustering and classification. https://t.co/a6EMYV8w1R",
+     "links": {
+      "https://t.co/a6EMYV8w1R": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu1vlkWIAA_NEI.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507482941018472",
+     "created_at": "Thu Dec 17 10:19:57 +0000 2026"
+    },
+    {
+     "id": "2133507485864767496",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 1: Widespread adoption\nScientists are lead Gemini adopters. In US work logs, research-intensive jobs are 1.7x over-represented vs employment  (3x for core scientific roles).\nAI touches all OpenAlex fields &amp; 94% of subfields. https://t.co/Z8W83RGB1I",
+     "links": {
+      "https://t.co/Z8W83RGB1I": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu1tFRW0AAGfTT.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507485864767496",
+     "created_at": "Thu Dec 17 10:19:57 +0000 2026"
+    },
+    {
+     "id": "2133507488892825662",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 2: Versatility and diversity\nAI tools cover 90+ action verbs, and perform different tasks across disciplines. Computer Scientists use them to generate, biologists and material scientists to predict, medical scientists to segment and mathematicians to solve. https://t.co/onEScdFOrm",
+     "links": {
+      "https://t.co/onEScdFOrm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu287yXoAEMh8S.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507488892825662",
+     "created_at": "Thu Dec 17 10:19:58 +0000 2026"
+    },
+    {
+     "id": "2133507491946201594",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 3: Broad task overage\nCombined, AI is used for 54% of MIT scientific tasks unweighted, 70% weighted by job ads &amp; 79% by papers. There is a sharp digital vs wet-lab gap: CS (81%), Economics (72%) &amp; Maths (71%) lead; Biochemistry (49%) &amp; Pharmacology (29%) lag. https://t.co/COU3jr4UER",
+     "links": {
+      "https://t.co/COU3jr4UER": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu1_tBWgAA7qm8.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507491946201594",
+     "created_at": "Thu Dec 17 10:19:59 +0000 2026"
+    },
+    {
+     "id": "2133507494873890868",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 4: Tool specialisation\nChatbots, agents &amp; specialised tools look similar at a high level but at a granular level we are used for different tasks: AISTI tools classify &amp; predict; agents formulate, evaluate &amp; audit. Very few tools help with lab tasks. https://t.co/kSsT48vyfZ",
+     "links": {
+      "https://t.co/kSsT48vyfZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu2e8SXAAAM692.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu2oKfW8AAb4Pc.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507494873890868",
+     "created_at": "Thu Dec 17 10:20:00 +0000 2026"
+    },
+    {
+     "id": "2133507497700815092",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 5: Mosaic intelligence\nAI modalities also combine. 11.5% of Antigravity science sessions mention an AISTI tool (7.3% for non-CS models in Life Sciences like AlphaFold 2/3, AlphaGenome &amp; ESMFold). https://t.co/yaL9dxknG3",
+     "links": {
+      "https://t.co/yaL9dxknG3": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu3Ys7WQAkp4DY.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507497700815092",
+     "created_at": "Thu Dec 17 10:20:00 +0000 2026"
+    },
+    {
+     "id": "2133507501018829062",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 6: Agentic workflows\n186k de-identified, redacted &amp; summarised consumer Antigravity trajectories show generality and complexity. Clustering finds 22 micro-workflows in 7 macro groups; coding &amp; stats chains run 20-30% longer with 60-80% more task loops. https://t.co/33hteoBNC5",
+     "links": {
+      "https://t.co/33hteoBNC5": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu3pjyXcAE6GZe.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507501018829062",
+     "created_at": "Thu Dec 17 10:20:01 +0000 2026"
+    },
+    {
+     "id": "2133507504734966113",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 7: Agents help audit and verify\nVerification, QA &amp; testing tasks make up 12% of Antigravity science tasks vs 3.7% in Gemini logs &amp; 0.9% in AISTI. Agents help ease digital QA, yet physical, instrument &amp; lab validation stays low. https://t.co/Gwl1XKgN7H",
+     "links": {
+      "https://t.co/Gwl1XKgN7H": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu33tWWYAAnGkX.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507504734966113",
+     "created_at": "Thu Dec 17 10:20:02 +0000 2026"
+    },
+    {
+     "id": "2133507508119724269",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 8: Impacts\nIn our survey of 1,6K scientists in 71 countries, nearly 4 in 5 AI users save net time: ~8 hrs/week. Saved time is reinvested in research, and 48% report 10%+ lab output gains over 3 yrs. https://t.co/rM82IBxUhi",
+     "links": {
+      "https://t.co/rM82IBxUhi": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu4wrjWAAAIylm.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507508119724269",
+     "created_at": "Thu Dec 17 10:20:03 +0000 2026"
+    },
+    {
+     "id": "2133507511777190236",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 9: LMIC situation\nLMICs use AI daily 3x less than HICs but they report higher time savings (~9h a week) and more optimism about the potential. They develop very few specialised tools but cite (use?) them more, pointing at importance of tool openness for equitable access. https://t.co/YinxU8KyHq",
+     "links": {
+      "https://t.co/YinxU8KyHq": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu9kCQWoAAmoXp.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507511777190236",
+     "created_at": "Thu Dec 17 10:20:04 +0000 2026"
+    },
+    {
+     "id": "2133507515279462566",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Figure 10: Bottlenecks\nFaster upstream analysis hits O-Ring limits. 36% say their main bottleneck shifted downstream (wet lab work, validation, writing) vs 12% upstream. 37% report a growing backlog of untested hypotheses, and 50% spend over 25% of saved time auditing outputs. https://t.co/M6fj9JCKkE",
+     "links": {
+      "https://t.co/M6fj9JCKkE": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu46oQXAAAL1aF.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507515279462566",
+     "created_at": "Thu Dec 17 10:20:04 +0000 2026"
+    },
+    {
+     "id": "2133507518022189291",
+     "author_handle": "JMateosGarcia",
+     "author_name": "Juan Mateos Garcia",
+     "text": "Finding 11: AI and scientific creativity\n65% of AI users say it lets them tackle questions previously impractical or impossible (74% gain cross-disciplinary insights). Yet 38% feel nudged toward safer, work vs 28% toward riskier questions, and 49% see more low-quality papers. https://t.co/x1pUGfVNBN",
+     "links": {
+      "https://t.co/x1pUGfVNBN": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZu5IaiWkAAgK67.jpg"
+      }
+     ],
+     "url": "https://x.com/JMateosGarcia/status/2133507518022189291",
+     "created_at": "Thu Dec 17 10:20:05 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133565396074524738": {
+   "id": "2133565396074524738",
+   "url": "https://x.com/sebkrier/status/2133565396074524738",
+   "text": "My first job in life was in 1991 in London, England working for the Adam Smith Institute (@ASI) where, among other things, I helped analyze and improve ongoing privatization efforts that were so desperately needed in the UK as the nation continued to dig out from the nightmarish nationalization schemes that had been imposed on various sectors. Privatization was hugely complicated but absolutely necessary because government nationalization had absolutely decimated innovation and growth in sector after sector. Nationalized sectors became stagnant and inefficient, and the public suffered greatly because of it. Many other nations across the globe had common experiences with nationalization and underwent gut-wrenching privatizations to address the problems associated with industrial socialism. \n\nSo, now here today we have this goon in the Financial Times (a once great British business newspaper) pitching the idea of nationalization of AI. It represents the absolute worst possible proposal of all the horrific regulatory scenarios currently being pitched for AI today. Imagine AI systems being run with all the efficiency of the Post Office or your local DMV! \n\nThat thought is troubling enough, but AI nationalization is especially horrific in light of the fact that AI systems are knowledge-creating and information-sharing platforms, which would give government unparalleled power over the production and dissemination of information. It's just total Orwellian nightmare fuel. \n\nIn an essay earlier this year on why \"The United States Must Reject Government Control of Artificial Intelligence,\" I explained that danger in more detail and outlined the many other reasons that AI socialism (and that's exactly what it is) must be rejected. Link below.\n\nIn the meantime, think the thinkable and cancel your @FT subscription.",
+   "created_at": "Thu Dec 17 14:10:04 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AdamThierer",
+   "rt_author_name": "Adam Thierer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2044974555073269760/Rjzbwk9D_normal.jpg",
+   "rt_id": "2133550765847326771",
+   "likes": 56,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T17:13:22.702370+00:00",
+   "enriched": 3
   }
  }
 }
