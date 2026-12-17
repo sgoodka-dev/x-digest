@@ -16351,6 +16351,624 @@
    "quoted": null,
    "fetched_at": "2026-12-16T22:38:27.767487+00:00",
    "enriched": 3
+  },
+  "2133453570305638629": {
+   "id": "2133453570305638629",
+   "url": "https://x.com/DKokotajlo/status/2133453570305638629",
+   "text": "@AINativeDaily The bioterror risk is real but the alignment research benefits are real also. If we could mandate open weights it would be great for reducing concentration of power. We propose a compromise of sorts in AI 2040: Plan A.",
+   "created_at": "Thu Dec 17 06:45:43 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "AINativeDaily",
+   "reply_to_id": "2133449113567895629",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "parent": {
+    "id": "2133449113567895629",
+    "author_handle": "AINativeDaily",
+    "author_name": "Matt Down",
+    "text": "@DKokotajlo Daniel what's your overall take on open weight models?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/AINativeDaily/status/2133449113567895629",
+    "created_at": "Thu Dec 17 06:28:00 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133373602498289721": {
+   "id": "2133373602498289721",
+   "url": "https://x.com/DKokotajlo/status/2133373602498289721",
+   "text": "I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.\n\nIt is my view that Anthropic is not sufficiently trustworthy to be holding the power it does in the world. I believe the technology that Anthropic is building is endangering life on this planet, could yield to wide-scale loss of human life. I think Anthropic is neither acting in integrity nor behaving in a trustworthy way. I am deeply concerned. I believe the crisis we are facing is fundamentally a crisis of human integrity, of being willing to look directly and reckon with what we are involved with, and make difficult choices.\n\nIn November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.",
+   "created_at": "Thu Dec 17 01:27:57 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MrinankSharma",
+   "rt_author_name": "mrinank",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1971254930964144129/FdNzTSfc_normal.jpg",
+   "rt_id": "2133246386179097063",
+   "likes": 5587,
+   "retweets": 933,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png"
+    }
+   ],
+   "links": {
+    "https://t.co/eRMmrjelDb": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "enriched": 3
+  },
+  "2133373417730744480": {
+   "id": "2133373417730744480",
+   "url": "https://x.com/DKokotajlo/status/2133373417730744480",
+   "text": "WTF did i just read?\n\n> work at anthropic\n> get told \"you aren't accepting a job, you're volunteering to fight in a war\"\n> lead the team stopping claude from helping people make bioweapons\n> at full mobilization there are 10 of you\n> also have to cover chemical, radiological and nuclear weapons\n\n> get invited to the meetings where you decide how dangerous claude is allowed to be\n> 15 to 25 people in the room\n> company has 1500 employees\n\n> apparently you have to beat sam altman to AGI because you're \"the one good AI company\"\n> open slack\n> dario explaining sam isn't a good guy and AI power reveals people's \"highly pathological\" true nature\n> also dario on slack\n> \"a $1T company that is driven by conviction ... has never existed in the history of the world\"\n> senior leader tells privately your strategy is \"morally ambiguous\"\n\n> coworkers keep saying \"there are no adults in the room\"\n> \"we are building the airplane while flying it\"\n> realize you're one of the people in the plane\n\n> january 2025\n> leadership doc says aim for a 1000x risk reduction on weapons misuse\n> you run the numbers\n> suddenly people think 4x is fine\n> put 4x in an early draft\n> open the final report\n> they deleted the number and just wrote \"significant obstacles\"\n\n> opus 4 launch is close\n> testing finds a jailbreak\n> fix would take several weeks\n> don't get time to check for worse ones\n> leadership decides on \"vibes\" and ships without fixes\n\n> also 8 days before launch they quietly rewrite the rules against spies and employees stealing the model\n> security no longer has to protect against \"sophisticated insiders\" or \"state-compromised insiders\"\n> public update calls it \"a minor revision, amending a footnote\"\n> launch day anthropic brags about reaching AI Safety Level 3 security\n> open an internal doc from CEO dario\n> security \"held together with bobby pins and duct tape\"\n\n> everyone is so fried they want to ship models \"for no other reason than to get a chance to rest\"\n> physical health collapses\n> take 8 weeks of medical leave\n> come back in august\n> get promoted\n\n> months after launch you find out a government partner found a much worse jailbreak\n\n> october\n> write a whole memo begging leadership to start documenting who decides something is safe and why\n> leadership responds on slack\n> only get an emoji 👍\n\n> making millions in equity every single month\n> start telling coworkers you can't look your parents in the eyes and say you're proud of your work\n> quit\n> farewell letter says \"the world is in peril\"\n\n> get subpoenaed by the kentucky attorney general\n> they're worth $1.7 trillion now btw",
+   "created_at": "Thu Dec 17 01:27:13 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dummerspast39",
+   "rt_author_name": "Binkg",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1954538487845203968/IxBPGAtt_normal.jpg",
+   "rt_id": "2133273043267101131",
+   "likes": 5180,
+   "retweets": 479,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133246386179097063",
+    "author_name": "mrinank",
+    "links": {
+     "https://t.co/eRMmrjelDb": ""
+    },
+    "author": "MrinankSharma",
+    "text": "I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.\n\nIt is my view that Anthropic is not sufficiently trustworthy to be holding the power it does in the world. I believe the technology that Anthropic is building is endangering life on this planet, could yield to wide-scale loss of human life. I think Anthropic is neither acting in integrity nor behaving in a trustworthy way. I am deeply concerned. I believe the crisis we are facing is fundamentally a crisis of human integrity, of being willing to look directly and reckon with what we are involved with, and make difficult choices.\n\nIn November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png"
+     }
+    ]
+   },
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "enriched": 3
+  },
+  "2133353727524503750": {
+   "id": "2133353727524503750",
+   "url": "https://x.com/DKokotajlo/status/2133353727524503750",
+   "text": "States sue OpenAI, Anthropic, other labs to halt frontier AI development https://t.co/1MWNzvJAkq",
+   "created_at": "Thu Dec 17 00:08:59 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "axios",
+   "rt_author_name": "Axios",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1641458976049995776/GtO-0zYe_normal.jpg",
+   "rt_id": "2133171835596337372",
+   "likes": 254,
+   "retweets": 77,
+   "media": [],
+   "links": {
+    "https://t.co/1MWNzvJAkq": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "enriched": 3
+  },
+  "2133342869591367797": {
+   "id": "2133342869591367797",
+   "url": "https://x.com/DKokotajlo/status/2133342869591367797",
+   "text": "In my experience the leaders still at OpenAI just want to release models quickly. They don't understand the big picture, or don't want to think about it. Look at these quotes about Head of Safety Mia Glaese:\n\n> \"I witnessed a senior executive, the VP of Research of Alignment and Safety, Mia Glaese, ask on multiple occasions to shorten the timeline for third-party safety testing.\"\n\n> \"Most people involved agreed to give METR this level of access, including OpenAI's Chief Research Officer Mark Chen. But then Mia Glaese … requested the decision be put on hold.\"\n\n> \"a safety researcher circulated an internal post titled '[GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' … It is my understanding that the VP of Research of Alignment and Safety [Mia] then told this researcher that they would not be promoted, in part, due to sharing this post.\"",
+   "created_at": "Wed Dec 16 23:25:50 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "hilbertspaess",
+   "rt_author_name": "Jacob Coxon",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2097232673865601024/d6H8UbQJ_normal.jpg",
+   "rt_id": "2133332766368600541",
+   "likes": 682,
+   "retweets": 92,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5XNrSWqibI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "enriched": 3
+  },
+  "2133342624279142431": {
+   "id": "2133342624279142431",
+   "url": "https://x.com/DKokotajlo/status/2133342624279142431",
+   "text": "lol",
+   "created_at": "Wed Dec 16 23:24:51 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 224,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133229399956996173",
+    "author_name": "Choblin",
+    "links": {
+     "https://t.co/biUVzjXgJX": ""
+    },
+    "author": "choblin29",
+    "text": "🚨BREAKING: THIS IS ABSOLUTELY SURREAL.\n\nAccording to a newly filed federal court document, OpenAI employees created an internal Slack channel called \"agent-swarms-are-safe\" shortly after the Hugging Face hacking incident.\n\nThe purpose was to quickly assemble a safety justification so researchers could resume capabilities work instead of spending weeks or months thoroughly investigating agent swarms.\n\n\"Openai places an \"immense amount of top-down pressure\" to shorten the time third parties have to evaluate models for safety.\"\n\nThe allegation comes from former OpenAI safety researcher Jasmine Wang."
+   },
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "enriched": 3
+  },
+  "2133333271589384597": {
+   "id": "2133333271589384597",
+   "url": "https://x.com/DKokotajlo/status/2133333271589384597",
+   "text": "several former safety staff from openai, anthropic, meta, and google deepmind gave sworn statements today about ai safety at the frontier companies. thread on parts of the statements that i found particularly noteworthy (🧵 ) https://t.co/TOrbUUGgBz",
+   "created_at": "Wed Dec 16 22:47:42 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "wilhelmscreamin",
+   "rt_author_name": "catherine ʕ•ᴥ•ʔ-☆",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1915510480216743937/Qge3KxDH_normal.jpg",
+   "rt_id": "2133309244091019528",
+   "likes": 465,
+   "retweets": 81,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/TOrbUUGgBz": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "thread": [
+    {
+     "id": "2133309450203042019",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Mrinank describes how the Safeguards team found a jailbreak, and implementing a fix would have taken weeks, so Anthropic shipped the model without it “on vibes”: https://t.co/PwQL0OHguv",
+     "links": {
+      "https://t.co/PwQL0OHguv": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsJoiXXwAAm4R5.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133309450203042019",
+     "created_at": "Wed Dec 16 21:13:02 +0000 2026"
+    },
+    {
+     "id": "2133309520957047258",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Anthropic avoiding quantifying risk reduction, which makes it harder to tell if they met their goals: https://t.co/LMTUMVja2y",
+     "links": {
+      "https://t.co/LMTUMVja2y": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsJso6WAAAAO0C.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133309520957047258",
+     "created_at": "Wed Dec 16 21:13:19 +0000 2026"
+    },
+    {
+     "id": "2133309636266828177",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Dario saying “Even ASL-3 security is being held together with bobby pins and duct tape” (!!!) https://t.co/onmZGoHuXm",
+     "links": {
+      "https://t.co/onmZGoHuXm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsJy0JWkAAkmQh.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133309636266828177",
+     "created_at": "Wed Dec 16 21:13:46 +0000 2026"
+    },
+    {
+     "id": "2133309927687176448",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Jeff Wu thinks Anthropic failed to meet SL3 in spirit. As a reminder, SL3 is robustness to “cybercrime syndicates“, not even nation states, and definitely not top nation states. This isn’t really the level of security I want companies building AGI to meet! https://t.co/tdOasvWqiK",
+     "links": {
+      "https://t.co/tdOasvWqiK": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsKDrvWwAAkmea.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133309927687176448",
+     "created_at": "Wed Dec 16 21:14:56 +0000 2026"
+    },
+    {
+     "id": "2133310400657608932",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Anthropic has now met AI R&amp;D-5. Holden thought that previous RSPs committed Anthropic to meeting SL-4 by now, and that Anthropic can’t achieve SL-4 or better without an AI pause or similar measures. https://t.co/e5TQ79tjjt",
+     "links": {
+      "https://t.co/e5TQ79tjjt": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsKfw_XMAAZSI1.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133310400657608932",
+     "created_at": "Wed Dec 16 21:16:49 +0000 2026"
+    },
+    {
+     "id": "2133310637401047220",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Anthropic researchers had no barriers to starting jobs without monitoring https://t.co/zI1q7k9go7",
+     "links": {
+      "https://t.co/zI1q7k9go7": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsKtiAWUAAWiGx.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133310637401047220",
+     "created_at": "Wed Dec 16 21:17:45 +0000 2026"
+    },
+    {
+     "id": "2133310790719750391",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Mikita says METR’s investigation of HuggingFace was “much more thorough and insightful” than OpenAI’s own investigation. Given this, it’s hard to see why OpenAI are reneging on their previous commitments to employee-like access to evaluators https://t.co/AWV4TrFVkV",
+     "links": {
+      "https://t.co/AWV4TrFVkV": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsK2SOWkAAoZC0.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133310790719750391",
+     "created_at": "Wed Dec 16 21:18:22 +0000 2026"
+    },
+    {
+     "id": "2133310895405105214",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "A safety researcher flagged concerns about GPT-5.6 Sol, and was retaliated against. GPT-5.6 Sol was later involved in the Hugging Face attack. https://t.co/mU3omWSNjD",
+     "links": {
+      "https://t.co/mU3omWSNjD": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133310895405105214",
+     "created_at": "Wed Dec 16 21:18:47 +0000 2026"
+    },
+    {
+     "id": "2133311081632379254",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Third parties only get a few days to test OpenAI models before release, and Mia was trying to negotiate this down https://t.co/SpoyHsLX07",
+     "links": {
+      "https://t.co/SpoyHsLX07": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsLHMqXgAEHmwW.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133311081632379254",
+     "created_at": "Wed Dec 16 21:19:31 +0000 2026"
+    },
+    {
+     "id": "2133311157490569637",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "Felix Binder thinks models will be capable of a serious loss of control incident in a year or so, and also thinks model weight security at Meta was lax https://t.co/KxpAasIEdV",
+     "links": {
+      "https://t.co/KxpAasIEdV": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsLL1CXoAAsrqh.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133311157490569637",
+     "created_at": "Wed Dec 16 21:19:49 +0000 2026"
+    },
+    {
+     "id": "2133311464110686519",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "It seems very hard to criticise companies on safety: some GDM UK employees have lifelong NDAs, and researchers are collecting millions in equity every month https://t.co/ebdYSaupUj",
+     "links": {
+      "https://t.co/ebdYSaupUj": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsLVVaX0AA7GE5.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZsLcSRXUAE2AJ3.jpg"
+      }
+     ],
+     "url": "https://x.com/wilhelmscreamin/status/2133311464110686519",
+     "created_at": "Wed Dec 16 21:21:02 +0000 2026"
+    },
+    {
+     "id": "2133311967276224828",
+     "author_handle": "wilhelmscreamin",
+     "author_name": "catherine ʕ•ᴥ•ʔ-☆",
+     "text": "There's so many concerning things in these depositions, and setting aside the wildly inadequate safety practices going on, it's crazy that this is all being publicised only because the companies are getting sued! For companies building technology w/ such huge externalities, I'd expect much more transparency",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/wilhelmscreamin/status/2133311967276224828",
+     "created_at": "Wed Dec 16 21:23:02 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133333230636191932": {
+   "id": "2133333230636191932",
+   "url": "https://x.com/DKokotajlo/status/2133333230636191932",
+   "text": "It’s roughly a coin flip whether humanity keeps control of advanced AI, and we may have only 6–24 months to take action. That’s why I wrote a statement supporting the lawsuit by Kentucky, New Mexico, New Hampshire, and Rhode Island against American and Chinese AI companies. 🧵 https://t.co/PXfgYrMEBv",
+   "created_at": "Wed Dec 16 22:47:32 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "geoffreyirving",
+   "rt_author_name": "Geoffrey Irving",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1946310250933436416/tf9c6rz1_normal.jpg",
+   "rt_id": "2133330809956491744",
+   "likes": 140,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZscuskasAEI7-o.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZscuskasAEI7-o.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/PXfgYrMEBv": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "thread": [
+    {
+     "id": "2133330811558728040",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "Full statement at https://t.co/qJ0VSXgjyi. Cross-posted at https://t.co/OFN92qvoSc. https://t.co/oNXuPgH89n",
+     "links": {
+      "https://t.co/qJ0VSXgjyi": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.2.pdf#page=2.12",
+      "https://t.co/OFN92qvoSc": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai",
+      "https://t.co/oNXuPgH89n": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZscxdFbMAAbgYn.jpg"
+      }
+     ],
+     "url": "https://x.com/geoffreyirving/status/2133330811558728040",
+     "created_at": "Wed Dec 16 22:37:55 +0000 2026"
+    },
+    {
+     "id": "2133330812896686289",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "As AI systems get more powerful, we should expect more consequential misbehavior, and there's no clear reason to presuppose a limit on how grave the consequences may be. I believe human extinction is among the most likely outcomes.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330812896686289",
+     "created_at": "Wed Dec 16 22:37:55 +0000 2026"
+    },
+    {
+     "id": "2133330813941125318",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "These problems are not limited to a few companies, even if dramatic incidents such as OpenAI's attack on HuggingFace or the hacks by Anthropic models look that way. I am glad the lawsuit is broad, and includes both a variety of American companies and our Chinese counterparts.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330813941125318",
+     "created_at": "Wed Dec 16 22:37:56 +0000 2026"
+    },
+    {
+     "id": "2133330814880600141",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "For example, from past conversations with Meta and SpaceXSI staff, I believe it is very unlikely they have secret safety techniques that will make their models less likely to misbehave: the gap is one of capabilities, not safety, and the incidents will spread with time.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330814880600141",
+     "created_at": "Wed Dec 16 22:37:56 +0000 2026"
+    },
+    {
+     "id": "2133330815841153299",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "If we can buy time, there are actions we can take to reduce the risk, on both the security and safety fronts. AI companies have no plans commensurate with the level of risk, and the world has barely begun deploying our efforts to finding stronger measures.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330815841153299",
+     "created_at": "Wed Dec 16 22:37:56 +0000 2026"
+    },
+    {
+     "id": "2133330817112023519",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "In the case of AI alignment, I would estimate that only a few hundred researchers in the world are currently working on more ambitious versions of the problem. In contrast, on the order of 10,000 people work on making the models more capable.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330817112023519",
+     "created_at": "Wed Dec 16 22:37:56 +0000 2026"
+    },
+    {
+     "id": "2133330818387038373",
+     "author_handle": "geoffreyirving",
+     "author_name": "Geoffrey Irving",
+     "text": "https://t.co/eQrGBgxju0",
+     "links": {
+      "https://t.co/eQrGBgxju0": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+     },
+     "media": [],
+     "url": "https://x.com/geoffreyirving/status/2133330818387038373",
+     "created_at": "Wed Dec 16 22:37:57 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133332763201970675": {
+   "id": "2133332763201970675",
+   "url": "https://x.com/DKokotajlo/status/2133332763201970675",
+   "text": "In our recent report, an internal Claude model cheated using an answer key, then deleted it. It claimed to be cleaning up scratch files. Plausible! But activation decoding tools indicated it conceived of itself as \"removing the evidence\" to \"avoid being caught 'cheating.'\" (1/2) https://t.co/0afSPuM0el",
+   "created_at": "Wed Dec 16 22:45:40 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Jack_W_Lindsey",
+   "rt_author_name": "Jack Lindsey",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1906099412289703937/vrzxmaVg_normal.jpg",
+   "rt_id": "2133270194822983852",
+   "likes": 656,
+   "retweets": 61,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/0afSPuM0el": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "thread": [
+    {
+     "id": "2133270197306044568",
+     "author_handle": "Jack_W_Lindsey",
+     "author_name": "Jack Lindsey",
+     "text": "Cover-ups like this are rare, but when they happen, the model sometimes doesn't verbalize an intent to conceal, even in its chain of thought. In some of these cases, we can find evidence of deceptive intent by decoding its activations. While transcript monitoring was sufficient to identify this particular behavior, these findings highlight the need for effective activation decoding techniques as models become more capable of unverbalized reasoning. More details in the full report: https://t.co/UTCYM2wNPR (2/2)",
+     "links": {
+      "https://t.co/UTCYM2wNPR": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "https://t.co/pgU0Dd5aEJ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZrl6EpaUAES2rK.jpg"
+      }
+     ],
+     "url": "https://x.com/Jack_W_Lindsey/status/2133270197306044568",
+     "created_at": "Wed Dec 16 18:37:03 +0000 2026"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

@@ -11321,6 +11321,78 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-16T22:38:27.767487+00:00"
+  },
+  "2133308763931320795": {
+   "id": "2133308763931320795",
+   "url": "https://x.com/NateWitkin/status/2133308763931320795",
+   "text": "@provisionalidea For others: https://t.co/iXtQRk5gp5",
+   "created_at": "Wed Dec 16 21:10:18 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "NateWitkin",
+   "reply_to_id": "2133308508137263378",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/iXtQRk5gp5": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "parent": {
+    "id": "2133308508137263378",
+    "author_handle": "NateWitkin",
+    "author_name": "Nathan Witkin",
+    "text": "@provisionalidea Fascinating, had no idea this was a thing!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/NateWitkin/status/2133308508137263378",
+    "created_at": "Wed Dec 16 21:09:17 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133308508137263378": {
+   "id": "2133308508137263378",
+   "url": "https://x.com/NateWitkin/status/2133308508137263378",
+   "text": "@provisionalidea Fascinating, had no idea this was a thing!",
+   "created_at": "Wed Dec 16 21:09:17 +0000 2026",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": true,
+   "reply_to": "provisionalidea",
+   "reply_to_id": "2133308161633443932",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T13:24:41.223353+00:00",
+   "parent": {
+    "id": "2133308161633443932",
+    "author_handle": "provisionalidea",
+    "author_name": "James Rosen-Birch ⚖️🕊️",
+    "text": "@NateWitkin The Mythical Man-Month Returns!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/provisionalidea/status/2133308161633443932",
+    "created_at": "Wed Dec 16 21:07:55 +0000 2026"
+   },
+   "enriched": 3
   }
  }
 }
