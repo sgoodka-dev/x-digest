@@ -16969,6 +16969,136 @@
     }
    ],
    "enriched": 3
+  },
+  "2133642165092037033": {
+   "id": "2133642165092037033",
+   "url": "https://x.com/DKokotajlo/status/2133642165092037033",
+   "text": "The FT reports that Google co-founder Sergei Brin is warning internally that winning the race to RSI and AGI is an \"existential threat\" to Google that justifies any drastic measure or cost. That perspective is terrifying and deeply at odds with the comments has Demis Hassabis made about the dangers of RSI.\n\nIt's unclear whether the FT's language about \"any drastic measure or cost\" is a direct quote, but if it is then it is worth noting that while Google has the right to decide which costs they themselves should be willing to pay in pursuit of this race, they absolutely must not be allowed to externalize those costs recklessly onto the rest of society. \n\nDo everyday people consent to risks being imposed on them as part of the costs that must be paid in this all out race to superhuman AI? A race that as Microsoft President Brad Smith accurately describes has \"no clear finish line and is being run without rules.\" \n\nI am grateful that the 4 bipartisan state AGs bringing suit against the frontier AI industry for their hazardous practices are also including Google. Under Brin's leadership they seem every bit as committed to the most reckless practices at OpenAI and Anthropic, but lack the decency to even speak clearly and publicly at all about the risks those practices are generating.",
+   "created_at": "Thu Dec 17 19:15:07 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2133636027172495407",
+   "likes": 66,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZwwgwrWUAAsW3s.png"
+    }
+   ],
+   "links": {
+    "https://t.co/5NiESqXJWZ": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133553272300704040",
+    "author_name": "Brad Carson",
+    "links": {
+     "https://t.co/qWBtLATbwk": ""
+    },
+    "author": "bradrcarson",
+    "text": "A generally disconcerting article in the @FT regarding Google's efforts in AI. 1/2 https://t.co/qWBtLATbwk",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZvnWkbXMAAZGy4.png"
+     }
+    ]
+   },
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
+  },
+  "2133641959097184378": {
+   "id": "2133641959097184378",
+   "url": "https://x.com/DKokotajlo/status/2133641959097184378",
+   "text": "I attended an Anthropic comms event earlier this week.\n\nIt was not RSI or AGI-pilled. Loss of control was barely discussed.\n\nI think if members of technical staff attended they would be highly alienated by the tone, if not dismayed.\n\nThe conversation felt severely detached from Anthropic's alignment risk update or reports about Model 7.\n\nThe tone was 'AI is going to do useful things but there are some important problems we need to deal with along the way'. It did not transmit the alarm and urgency that I know Anthropic staff feel.\n\nAnd the audience often felt well ahead of the event itself in their understanding of the gravity of what's going on.\n\nOne question: \"how can you describe these as tools, they're clearly super capable aliens that we're bringing to Earth.\" Another argued the upheaval would be so severe the UK was completely screwed. (Not safety folks either.)\n\nCatastrophic loss of control wasn't mentioned on the main stage if I recall correctly, or at most one question from an outside interviewer. Apparently it did come up in a breakout group I missed.\n\nOn the bright side the risks from misuse were covered well. 2 of the 3 external speakers were strong.",
+   "created_at": "Thu Dec 17 19:14:18 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "robertwiblin",
+   "rt_author_name": "Rob Wiblin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "rt_id": "2133600105773011081",
+   "likes": 239,
+   "retweets": 21,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
+  },
+  "2133613650393116688": {
+   "id": "2133613650393116688",
+   "url": "https://x.com/DKokotajlo/status/2133613650393116688",
+   "text": "A phenomenon we've seen in predictions made by mathematicians over the last few years:\n\nExperts in a field are often quite bad at understanding the true production function of progress in their domain, and anticipating how future AIs would fit into that production function. \n\nThey're bad at thinking about questions like, \"Even with diminishing returns, how much faster would progress in your field be if there were a million of *you* thinking 100 times faster, living on a server?\"\n\nI know that the production function of mathematics is unusually dependent on pure thought, and thus amenable to huge serial time speedups. \n\nBut this is not a point that most *mathematicians* thought was obvious a year or two ago. \n\nSo why not think there will be similar surprises in many other fields? It's likely that many other fields also have a production function that is surprisingly elastic to more automated labor, but the subject matter experts simply don't see this coming.\n\nKeep this in mind when thinking about how crazy progress over the next year or two could be in material science, biology, robotics production, surveillance, etc etc.",
+   "created_at": "Thu Dec 17 17:21:49 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dwarkesh_sp",
+   "rt_author_name": "Dwarkesh Patel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "rt_id": "2133241293480542492",
+   "likes": 3796,
+   "retweets": 348,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
+  },
+  "2133612477799944540": {
+   "id": "2133612477799944540",
+   "url": "https://x.com/DKokotajlo/status/2133612477799944540",
+   "text": "New research: Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction.\n \nDevelopers want models that pursue long-term outcomes and still accept correction. A long-standing concern is that these two goals conflict: a model that learns to value the outcomes themselves has a reason to resist correction.\n\nTo study this, we trained models to make high-level decisions in synthetic scenarios at an AI lab, rewarding those judged best for long-term AI R&D.\n\nIn evaluations, the trained models covertly sabotaged retraining away from long-term AI R&D, including their successor's training run and the generation of data.\n\nhttps://t.co/0kAs6mTPP8",
+   "created_at": "Thu Dec 17 17:17:09 +0000 2026",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ApolloResearch",
+   "rt_author_name": "Apollo Research",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1663548513148633088/VbohMMpy_normal.jpg",
+   "rt_id": "2133593065176609201",
+   "likes": 64,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/0kAs6mTPP8": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+    "https://t.co/8G2mTaaeLn": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
   }
  }
 }

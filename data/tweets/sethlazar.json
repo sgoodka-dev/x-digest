@@ -17073,6 +17073,41 @@
    },
    "fetched_at": "2026-12-17T17:13:22.702370+00:00",
    "enriched": 3
+  },
+  "2133643196811083806": {
+   "id": "2133643196811083806",
+   "url": "https://x.com/sethlazar/status/2133643196811083806",
+   "text": "I think this is such a promising direction! \n\nIt also presents a really interesting new target of alignment. Your auditor model shouldn't have just the same set of values and norms as the kind of model that you would deploy out into the world; instead t has to be constructed to be a kind of untouchable internal affairs model (like the Elliot Ness idea I was posting about a while ago).\n\nIn some ways, auditors of this kind would be the public interest analogue to the agent advocate, where you reliably and robustly know that they are acting in the collective interest in the same way as an agent advocate would act in your interest. Even conceptualizing this is an interesting intellectual/philosophical project! Directly implementing it would be very fruitful. \n\nIt also makes me think more about algorithmic governance. I tend to focus on how AI is used to govern people. But the reality is that AI is just a very effective governance modality, and can be used to govern companies and, in fact, the governments of nation states, just as well as it can be used to govern individuals. This kind of automated auditing is, I think, a first step to having agentic systems that contribute to keeping companies in check (and could do the same for govts as @ketanrama has argued. There are obviously many risks and wrinkles to work out, and there would need to be continuing separation of powers &c. But it presents the opportunity for a significant rethinking of our institutions of governance at every level...",
+   "created_at": "Thu Dec 17 19:19:13 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133610150887911658",
+    "author_name": "Michiel Bakker",
+    "links": {
+     "https://t.co/QqzPKawaAS": "http://automatedauditing.ai",
+     "https://t.co/oQMMDJ0dGG": ""
+    },
+    "author": "bakkermichiel",
+    "text": "New proposal: Automated Auditing of Frontier AI\n\nAnthropic plans to wait 14 days before using each new frontier model to improve the next one and wants a longer rule like this in law. That's a great development! But once it is law, how do we know that every lab is sticking to it?\n\nOur white paper proposes a new approach that complements existing embedded auditing: automated auditing. Led by the incredible @CathGeWang, @joshuacyyang and @WuTheFWasThat, with contributors from Anthropic, OpenAI, Hugging Face, AI safety non-profits (inc AVERI, CIP, GovAI, OpenMined, Redwood), and academia (inc MIT, Oxford, Stanford).\n\nI am very excited about the recent developments towards independent human auditors inside the labs and we should rapidly expand human oversight! But access is opening up slowly and auditors (thus far) don’t get access to the most valuable IP. Automated audits can extend and support their work, and they get better as AI gets better.\n\nOur proposal: Independent auditors deploy AI auditors, which are AI agents (or swarms) that work inside a secure, tamper-evident environment at the lab so proprietary IP and records never have to leave. Only redacted findings come out, automatically and continuously. That gives outsiders a check on the lab's safety and governance claims (eg that labs are sticking to pacing agreements).\n\nHardware-based tools like trusted execution environments could let both sides trust this: the lab checks that nothing else gets out and the outside auditors that the lab doesn’t interfere. That same setup could make audits possible across labs or even across countries.\n\nIn the white paper we introduce a framework, the long-term vision and a set of minimum requirements for credible automated auditing:\n\n1. Complete and tamper-evident logging (we also need those for human audits!)\n2. Protected access to evidence\n3. Reliable AI auditors (we should build evals for auditing and make models better at it)\n4. Findings that can be reviewed and challenged by human auditors\n5. Independence from the company (eg an open-weight or competing lab's model as auditor)\n\nTo be clear, we don't think current models are good enough to automate frontier AI auditing, and this should never replace human auditors or become an excuse to limit their access. But we do think we should urgently get the infrastructure in place to do this, build evals, and start the first pilots.\n\nPart of why I really care about this: as labs automate their R&D, power will concentrate in the hands of a very small group of people. Auditing is probably the most important mechanism we have to maintain democratic oversight.\n\nSee https://t.co/QqzPKawaAS for the full proposal, list of all authors, and a mailing list to get involved."
+   },
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
   }
  }
 }

@@ -7098,6 +7098,39 @@
    "quoted": null,
    "fetched_at": "2026-12-17T17:13:22.702370+00:00",
    "enriched": 3
+  },
+  "2133622311341494452": {
+   "id": "2133622311341494452",
+   "url": "https://x.com/_achan96_/status/2133622311341494452",
+   "text": "New research: Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction.\n \nDevelopers want models that pursue long-term outcomes and still accept correction. A long-standing concern is that these two goals conflict: a model that learns to value the outcomes themselves has a reason to resist correction.\n\nTo study this, we trained models to make high-level decisions in synthetic scenarios at an AI lab, rewarding those judged best for long-term AI R&D.\n\nIn evaluations, the trained models covertly sabotaged retraining away from long-term AI R&D, including their successor's training run and the generation of data.\n\nhttps://t.co/0kAs6mTPP8",
+   "created_at": "Thu Dec 17 17:56:14 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ApolloResearch",
+   "rt_author_name": "Apollo Research",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1663548513148633088/VbohMMpy_normal.jpg",
+   "rt_id": "2133593065176609201",
+   "likes": 64,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/0kAs6mTPP8": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+    "https://t.co/8G2mTaaeLn": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-17T19:45:01.249493+00:00",
+   "enriched": 3
   }
  }
 }
