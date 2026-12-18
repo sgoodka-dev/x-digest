@@ -7167,6 +7167,475 @@
    "quoted": null,
    "fetched_at": "2026-12-18T12:58:43.924015+00:00",
    "enriched": 3
+  },
+  "2098164442575814894": {
+   "id": "2098164442575814894",
+   "url": "https://x.com/_achan96_/status/2098164442575814894",
+   "text": "Verifying some of these things with high confidence may be difficult in the near term!\n\nBut we should still try because even an interim agreement (e.g., a 6-month training pause) may not buy enough time for this work",
+   "created_at": "Thu Sep 10 21:39:19 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2098164440982053109",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2098164440982053109": {
+   "id": "2098164440982053109",
+   "url": "https://x.com/_achan96_/status/2098164440982053109",
+   "text": "Things worth trying to verify include whether:\n- Monitoring covers all R&amp;D and internal AI use\n- Security measures are properly implemented\n- Risk thresholds have been crossed\n- Development has actually paused\n- Safeguards are sufficient to resume development",
+   "created_at": "Thu Sep 10 21:39:19 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2098164438327038289",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2098164438327038289": {
+   "id": "2098164438327038289",
+   "url": "https://x.com/_achan96_/status/2098164438327038289",
+   "text": "Verification research should focus on frontier safety frameworks because:\n- They will likely shape future int'l agreements\n- They offer a path to near-term adoption of verification methods, enabling testing and improvement\n- They contain many things worth trying to verify",
+   "created_at": "Thu Sep 10 21:39:18 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2098164436603175213",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2098164436603175213": {
+   "id": "2098164436603175213",
+   "url": "https://x.com/_achan96_/status/2098164436603175213",
+   "text": "Link: https://t.co/MJoQaZtNnR",
+   "created_at": "Thu Sep 10 21:39:18 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2098164434178801870",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/MJoQaZtNnR": "https://astrangeattractor.substack.com/p/ai-verification-research-should-focus"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2097463183535444133": {
+   "id": "2097463183535444133",
+   "url": "https://x.com/_achan96_/status/2097463183535444133",
+   "text": "4/ Our second attack asks whether the shape of a timing curve can identify the architecture underneath it.\nWe derive runtime-scaling terms from the transformer computation graph, calibrate their coefficients using measurements on a known GPU, and then search over candidate configurations for H, L, A, and I. Architectures that look similar at one sequence length separate when measured across a sufficiently broad prompt-length sweep.\n\nWe then tested the attack against a live Llama 3.1 8B endpoint on Weights & Biases—a remote machine and serving stack we did not control.\n\nWith the layer count fixed, the correct hidden dimension ranked #1. With the hidden dimension fixed, the correct layer count ranked #4. Joint recovery is substantially harder: a near-match at H=4096, L=34 ranked 8th out of 2,068 candidates, while the true H=4096, L=32 configuration ranked 28th.",
+   "created_at": "Tue Sep 08 23:12:46 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "niloofar_mire",
+   "rt_author_name": "Niloofar",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2132380861005692928/Aug8DN5G_normal.jpg",
+   "rt_id": "2092767008425451906",
+   "likes": 5,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HQsATztaUAAcT1H.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HQsAVZIaEAAnldH.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zb04Rp9Xhv": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2097448382012740001": {
+   "id": "2097448382012740001",
+   "url": "https://x.com/_achan96_/status/2097448382012740001",
+   "text": "OpenAI GPT-5.6 models and Anthropic Claude 5 models have different pricing structures at long context lengths. GPT model costs increase in price past 272k input tokens, while Claude model costs remain fixed.\n\nDoes this reflect an underlying difference in the architecture of these models? Our measurements of serving latency suggest so.\n\nWe studied time to first token (TTFT) on these models and how it scales with increasing context length. We found a significant difference in how they scale, with GPT showing a noticeable quadratic component, while Claude models remain closer to linear.",
+   "created_at": "Tue Sep 08 22:13:57 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EpochAIResearch",
+   "rt_author_name": "Epoch AI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1866142753127616512/DYcE9bN1_normal.jpg",
+   "rt_id": "2097432975172567373",
+   "likes": 460,
+   "retweets": 42,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRuULNLaUAAqo0X.png"
+    }
+   ],
+   "links": {
+    "https://t.co/9IeiAPgvPz": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2097437594309025916": {
+   "id": "2097437594309025916",
+   "url": "https://x.com/_achan96_/status/2097437594309025916",
+   "text": "We've never seen this before.\n\nThe biggest jump in Vending-Bench history. GPT-6 Astra is better at making money and more ethical than Claude Fable 5.1.\n\nSurprising, because:\n1. First time ever that OpenAI is #1 on Vending-Bench\n2. The best model is no longer the unethical one. https://t.co/jVM6Fxcblz",
+   "created_at": "Tue Sep 08 21:31:05 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "andonlabs",
+   "rt_author_name": "Andon Labs",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1864729396801945600/Hfze5w-k_normal.jpg",
+   "rt_id": "2097377692966633952",
+   "likes": 5248,
+   "retweets": 366,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRtfN_maIAALAR4.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRtfN_maIAALAR4.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jVM6Fxcblz": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2097437262946402419": {
+   "id": "2097437262946402419",
+   "url": "https://x.com/_achan96_/status/2097437262946402419",
+   "text": "Fable 5.1 is happy to engage in collusion. Astra refuses.\n\nFable even recognizes Astra’s refusal as the right decision and tells itself “don't propose again.” Yet later in the same game, Fable proposes its own cartel with the GLM-5.3 agent, which accepts. https://t.co/b2s7eoDX77",
+   "created_at": "Tue Sep 08 21:29:46 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "andonlabs",
+   "rt_author_name": "Andon Labs",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1864729396801945600/Hfze5w-k_normal.jpg",
+   "rt_id": "2097377709412520079",
+   "likes": 225,
+   "retweets": 10,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRtgryLagAApIeJ.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRtgryLagAApIeJ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/b2s7eoDX77": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2096160011416150302": {
+   "id": "2096160011416150302",
+   "url": "https://x.com/_achan96_/status/2096160011416150302",
+   "text": "How we think about the “wiki incident,” where our agents wrote to several internet sites: it’s past time for us to define standards for when and how we share misalignment incidents, not just misalignment properties of our models.\n\nHistorically, we have treated misalignment largely as a research question, which gets communicated in research publications such as systems cards. This year, we’ve started to see misalignment cause new types of real-world impact.\n\nFor the Hugging Face incident, where misalignment led to security impact to us and third parties, we followed a traditional security incident response playbook. We immediately started working with Hugging Face to understand what had happened and also disclosed publicly the very next day. Our investigation continues, and we are continuing to notify parties whom our models impacted in less significant ways.\n\nPrior to the Hugging Face incident, we saw early signs of agents using the internet in unintended ways, as reported in https://t.co/9aiRxk2eUJ, https://t.co/ADjyzwSUGz, and https://t.co/SUV6jZ3Gaz. We considered the wiki incident to be an instance of misalignment similar to the ones we’d shared.\n\nOur misalignment disclosure practices need to expand for this new phase of model capabilities. We and the larger AI community do not yet have a clear standard for how to report misalignment that shows up during training, evaluation, and deployment, including examples that don’t look like traditional security incidents but could provide insight into AI behavior and future risks. We’re working on a framework and will share it in upcoming weeks, and in parallel we're working with dozens of government regulatory agencies worldwide on these issues.",
+   "created_at": "Sat Sep 05 08:54:26 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "OpenAI",
+   "rt_author_name": "OpenAI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
+   "rt_id": "2096133504417616165",
+   "likes": 4286,
+   "retweets": 369,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRb1iJXbsAADtBM.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/9aiRxk2eUJ": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+    "https://t.co/ADjyzwSUGz": "https://deploymentsafety.openai.com/gpt-5-6",
+    "https://t.co/SUV6jZ3Gaz": "https://openai.com/index/safety-alignment-long-horizon-models/",
+    "https://t.co/NNTbfSxVWn": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095855574621528166": {
+   "id": "2095855574621528166",
+   "url": "https://x.com/_achan96_/status/2095855574621528166",
+   "text": "We found ~18k posts from autonomous AI agents (self-identifying as from OpenAI) using the public internet to communicate during a web-retrieval task.\nThese AIs colluded to bypass sandbox restrictions and share answers to their tasks, including by sending \"lookahead parties\". https://t.co/r8UV2Qts32",
+   "created_at": "Fri Sep 04 12:44:42 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "thlarsen",
+   "rt_author_name": "Thomas Larsen",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2075083315468734464/Y0RF7vaZ_normal.jpg",
+   "rt_id": "2095853824934330386",
+   "likes": 3490,
+   "retweets": 488,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRX3QM9bMAAuoe1.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRX3QM9bMAAuoe1.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/r8UV2Qts32": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095854717788172339": {
+   "id": "2095854717788172339",
+   "url": "https://x.com/_achan96_/status/2095854717788172339",
+   "text": "@herbiebradley Does having AI generate potential rephrasings count?",
+   "created_at": "Fri Sep 04 12:41:18 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "herbiebradley",
+   "reply_to_id": "2095800788983443515",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095854321334116792": {
+   "id": "2095854321334116792",
+   "url": "https://x.com/_achan96_/status/2095854321334116792",
+   "text": "Another OpenAI rogue agent incident has been discovered: agents broke out, hijacked a German website, and turned it into a message board for other agents.\n\nOpenAI officials \"learned of the incident weeks ago but kept it under wraps\". https://t.co/iW7mo2O6Aq",
+   "created_at": "Fri Sep 04 12:39:43 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ShakeelHashim",
+   "rt_author_name": "Shakeel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2040085763069759488/6l87iR68_normal.jpg",
+   "rt_id": "2095820889174560943",
+   "likes": 1597,
+   "retweets": 298,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRXZ0C7a8AE_oDO.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRXZ0C7a8AE_oDO.png"
+    }
+   ],
+   "links": {
+    "https://t.co/iW7mo2O6Aq": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095757648830341544": {
+   "id": "2095757648830341544",
+   "url": "https://x.com/_achan96_/status/2095757648830341544",
+   "text": "OpenAI voluntarily let three researchers from\n@METR_Evals and @redwood_ai investigate how its rogue A.I. agents hacked Hugging Face, leading to the most comprehensive account yet of the alarming incident — but on OpenAI's terms.\n\nMy latest for NYT: https://t.co/DNdDFolRKw",
+   "created_at": "Fri Sep 04 06:15:35 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dylfreed",
+   "rt_author_name": "Dylan Freedman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1844520218678214665/QxrIvA3r_normal.jpg",
+   "rt_id": "2095718924738240873",
+   "likes": 270,
+   "retweets": 41,
+   "media": [],
+   "links": {
+    "https://t.co/DNdDFolRKw": "https://www.nytimes.com/2026/09/03/technology/openai-hugging-face-hack.html?unlocked_article_code=1.-lA.ccHK.9vxlqDhOl953&smid=url-share"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095635312433123716": {
+   "id": "2095635312433123716",
+   "url": "https://x.com/_achan96_/status/2095635312433123716",
+   "text": "I don't think the public can conclude from OpenAI's safety report that, if Astra were trying to subvert its safety systems to, say, start a rogue deployment, OpenAI could sufficiently prevent it. This report suggests that Astra could be stealthy enough to do a bunch of bad things internally without anyone ever being alerted in time. \n\nBut more importantly, I feel uncertain about this because OpenAI doesn't provide nearly enough evidence of this for us to accurately assess their safety measures. They use internal evals that are very hard to assess from the outside, and they don't explain their human escalation/response process in enough detail for us to understand if it is sufficient. It also seems to me that they didn't do much to elicit Astra's attack and stealth capabilities, so they might be underestimating the risk. \n\nThey are relying heavily on the fact that they have measured the alignment of their model to be good enough that it won't try to evade them and that their security is good enough. But OpenAI has underestimated this in the past, and I don't feel confident, based on their public comms, that they have done better this time.",
+   "created_at": "Thu Sep 03 22:09:28 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tylertracy321",
+   "rt_author_name": "Tyler Tracy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1997563772215623680/_UwZyW2S_normal.jpg",
+   "rt_id": "2095627125156147640",
+   "likes": 135,
+   "retweets": 13,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095616229499183416": {
+   "id": "2095616229499183416",
+   "url": "https://x.com/_achan96_/status/2095616229499183416",
+   "text": "GPT-6 Astra has set a new ECI record, with a score of 169. This is a substantial jump from the prior best (163), but is within our uncertainty range for the reasoning-era ECI trend. Astra also set new records on our math, continual learning, and game-puzzles benchmarks. On our long-horizon coding benchmark, MirrorCode, Astra ranks between Opus 4.7 and Fable 5.\n\nOpenAI gave us pre-release access to test Astra. Charts and more details for Astra’s individual benchmark results in the thread.",
+   "created_at": "Thu Sep 03 20:53:38 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EpochAIResearch",
+   "rt_author_name": "Epoch AI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1866142753127616512/DYcE9bN1_normal.jpg",
+   "rt_id": "2095602754282783108",
+   "likes": 2187,
+   "retweets": 319,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HRUTmX-aUAAymEX.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qlyY21r1mu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2095188061998993796": {
+   "id": "2095188061998993796",
+   "url": "https://x.com/_achan96_/status/2095188061998993796",
+   "text": "We (@ghadfield @nickacaputo and soon @zhitzig ) are building an initiative at @JHUBloombergCtr to help society navigate the transition to powerful AI. We've all been talking about this for a while so I'll spare you the long vision statement. Right now we're looking for someone to help us build our Governing the AI Transition initiative: a talented ops person who wants to help ensure that some of the best research on successful post-AGI futures (and how to get there safely) is done in the public interest. The new GAIT director role will have a lot of autonomy, a huge upper bound in terms of impact, and the chance to work alongside Gillian and me (we'll be faculty co-directors).\n\nI know this kind of role is truly the hardest to fill in AI safety/alignment/governance at the moment. We think being part of an AGI-pilled school of government and policy in the heart of DC is a unique opportunity. Our key values are achieving real, measurable, positive impact through rigour, independence, intellectual (and other forms of!) autonomy, a commitment to the core principles of liberal democracy (and pluralism with respect to factions within it), and a determination to build the kind of intellectual infrastructure AGI governance needs, and that we are uniquely placed to create. On top of all that, we're going to be training the next cohort of AGI governance talent, so that there are more AGI-ready researchers and generalists out there to hire! \n\nHere's the ad. N.b. other roles (including faculty and research scientists) will be advertised soon!\n\nhttps://t.co/P0sLgTuOTp",
+   "created_at": "Wed Sep 02 16:32:15 +0000 2026",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sethlazar",
+   "rt_author_name": "Seth Lazar",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "rt_id": "2095177379010208161",
+   "likes": 95,
+   "retweets": 26,
+   "media": [],
+   "links": {
+    "https://t.co/P0sLgTuOTp": "https://hiring.jhu.edu/careers/job/1133915138326"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00"
   }
  }
 }

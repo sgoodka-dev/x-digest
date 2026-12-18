@@ -16650,6 +16650,199 @@
    "quoted": null,
    "fetched_at": "2026-12-18T12:58:43.924015+00:00",
    "enriched": 3
+  },
+  "2133964220278395258": {
+   "id": "2133964220278395258",
+   "url": "https://x.com/sebkrier/status/2133964220278395258",
+   "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+   "created_at": "Fri Dec 18 16:34:51 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleDeepMind",
+   "rt_author_name": "Google DeepMind",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+   "rt_id": "2133963958016999919",
+   "likes": 2040,
+   "retweets": 250,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png"
+    }
+   ],
+   "links": {
+    "https://t.co/U2rJuC3jwP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00",
+   "enriched": 3
+  },
+  "2133947761993351208": {
+   "id": "2133947761993351208",
+   "url": "https://x.com/sebkrier/status/2133947761993351208",
+   "text": "@creebeauvoir yes",
+   "created_at": "Fri Dec 18 15:29:27 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "creebeauvoir",
+   "reply_to_id": "2133946434001027283",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00",
+   "parent": {
+    "id": "2133946434001027283",
+    "author_handle": "creebeauvoir",
+    "author_name": "Cree de Beauvoir",
+    "text": "I need everyone’s advice! should I buy these 1930’s chapel chairs for my dining room? https://t.co/sw80jFuFi5",
+    "links": {
+     "https://t.co/sw80jFuFi5": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ1M-I7WwAAQJ_m.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ1M-IsXwAAt_N1.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ1M-I7WwAAQJ_m.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ1M-IsXwAAt_N1.jpg"
+     }
+    ],
+    "url": "https://x.com/creebeauvoir/status/2133946434001027283",
+    "created_at": "Fri Dec 18 15:24:11 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133927080043684113": {
+   "id": "2133927080043684113",
+   "url": "https://x.com/sebkrier/status/2133927080043684113",
+   "text": "✨ Meet ChatY2K, a 20B language model with a knowledge cutoff of December 31st 1999.\n\nChatY2K hasn't seen the 21st century. Point-in-time models like these can be used to test scientific discovery and long-term forecasting. They are also very fun: try it out and talk to an AI on Millennium Eve!\n\nIt's powered by our new model series Relic. We're releasing the smallest model via the GR API, and releasing open weights on HuggingFace.\n\nEverything old is verifiable again.\n\nDemo, API and research findings below 👇",
+   "created_at": "Fri Dec 18 14:07:16 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GenReasoning",
+   "rt_author_name": "General Reasoning",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1996209531202772994/JwWnG7wm_normal.jpg",
+   "rt_id": "2133585368536465850",
+   "likes": 3126,
+   "retweets": 252,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133584100682334208/img/MmFysL9DKpwN_nC1.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/6ZKpKk8mqC": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00",
+   "thread": [
+    {
+     "id": "2133585999536267299",
+     "author_handle": "GenReasoning",
+     "author_name": "General Reasoning",
+     "text": "🎄 Merry Christmas and Happy Holidays from the GR team.  \n\nChat: https://t.co/wRkaDZw7wG\nAPI:  https://t.co/b6HWLsh0jA\nWeights: https://t.co/VVQXQy08FD\nBlog post:  https://t.co/lnsfwL5GeA https://t.co/8l9th4V2FX",
+     "links": {
+      "https://t.co/wRkaDZw7wG": "https://chaty2k.com",
+      "https://t.co/b6HWLsh0jA": "https://platform.gr.inc",
+      "https://t.co/VVQXQy08FD": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "https://t.co/lnsfwL5GeA": "https://gr.inc/releases/relic",
+      "https://t.co/8l9th4V2FX": ""
+     },
+     "media": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2133585676163510272/img/zhQSN4P63Iiw_mtZ.jpg"
+      }
+     ],
+     "url": "https://x.com/GenReasoning/status/2133585999536267299",
+     "created_at": "Thu Dec 17 15:31:57 +0000 2026"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133926389669585094": {
+   "id": "2133926389669585094",
+   "url": "https://x.com/sebkrier/status/2133926389669585094",
+   "text": "John Mearsheimer is the Paul Ehrlich of geopolitics: cocksure, influential, and incorrigibly wrong again and again. Anyone who still takes him seriously should read this:\n\nhttps://t.co/NYuNb9rDD6",
+   "created_at": "Fri Dec 18 14:04:32 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mboudry",
+   "rt_author_name": "Maarten Boudry",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2040765954854985728/d5lFeUDy_normal.jpg",
+   "rt_id": "2133569743747473841",
+   "likes": 599,
+   "retweets": 93,
+   "media": [],
+   "links": {
+    "https://t.co/NYuNb9rDD6": "https://substacktools.com/sharex/YAAjsJPh"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00",
+   "enriched": 3
+  },
+  "2133925545670853042": {
+   "id": "2133925545670853042",
+   "url": "https://x.com/sebkrier/status/2133925545670853042",
+   "text": "The AI companies crashed into maths with very little human expertise, but they didn't need much of it thanks to Lean, which transforms the task into a game of finding paths across proof space. AI is brilliant at this, just as it can brilliantly find paths through Go space and protein-folding space. But I think it will be genuinely tough to crash biology in the same expertise-light way because there is no Lean for biology: nothing that transforms the problems into pathfinding problems in a space.",
+   "created_at": "Fri Dec 18 14:01:11 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "birchlse",
+   "rt_author_name": "Jonathan Birch",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1964302766211268608/S6i7TLYx_normal.jpg",
+   "rt_id": "2133659224165011831",
+   "likes": 236,
+   "retweets": 21,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T16:46:39.363492+00:00",
+   "enriched": 3
   }
  }
 }
