@@ -17108,6 +17108,206 @@
    },
    "fetched_at": "2026-12-17T19:45:01.249493+00:00",
    "enriched": 3
+  },
+  "2133810521371758693": {
+   "id": "2133810521371758693",
+   "url": "https://x.com/sethlazar/status/2133810521371758693",
+   "text": "This is very silly",
+   "created_at": "Fri Dec 18 06:24:07 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133488122705175002",
+    "author_name": "🎭",
+    "links": {
+     "https://t.co/H4OlZmcvgp": ""
+    },
+    "author": "deepfates",
+    "text": "Building anything with coding agents https://t.co/H4OlZmcvgp"
+   },
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133798714317881460": {
+   "id": "2133798714317881460",
+   "url": "https://x.com/sethlazar/status/2133798714317881460",
+   "text": "I've always found agent foundations the most fascinating branch of what we call \"AI safety research\". Now, with the aid of AI and with sufficiently agentic model organisms, I think this research can progress like never before! Check out the Resolution agent foundations team!",
+   "created_at": "Fri Dec 18 05:37:12 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ryan_kidd44",
+   "rt_author_name": "Ryan Kidd",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596639311222358016/rK0nFaHS_normal.jpg",
+   "rt_id": "2133749349750591569",
+   "likes": 45,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133677320145953022",
+    "author_name": "Jeremy Gillen",
+    "links": {
+     "https://t.co/XmXkdJpYih": "https://resolution.org/post/agent-foundations-agenda"
+    },
+    "author": "jeremygillen1",
+    "text": "We put together a research agenda for the agent foundations team! \nhttps://t.co/XmXkdJpYih\n\nAgent foundations is about understanding minds at a level of abstraction such that the we can reason about mental objects like belief, value, concepts, interpretation, explanation, etc.",
+    "media": []
+   },
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133780574775226538": {
+   "id": "2133780574775226538",
+   "url": "https://x.com/sethlazar/status/2133780574775226538",
+   "text": "Introducing Matilda Quokka 1. An Australian 40B open-weights reasoning model, created using our retrofit transformer architecture.\n\nDesigned and trained by the Maincode team in Australia, Matilda Quokka 1 was built from the pre-trained layers of two open Qwen 27B models. \n\nOf the 13 open-weights models we ran in one harness, Quokka achieved the highest average over 24 benchmarks (88.1), including the highest average in maths (93.8) and in code/tools (90.7).\n\nMatilda Quokka 1 was trained in four phases. \n* Relay \n* Midtraining \n* Supervised fine-tuning \n* Reinforcement learning \n\nThe first two phases created the base model. This took 8,800 GPU-hours on AMD Instinct MI355X, which we estimate to be 240 to 580 times less than pretraining the same architecture. \n\nAccess Matilda Quokka 1 and its benchmarks today. \n\nhttps://t.co/9GQRm9XjUI\nhttps://t.co/EVAIaIvw0l",
+   "created_at": "Fri Dec 18 04:25:07 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MaincodeAU",
+   "rt_author_name": "Maincode",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2060118401260158976/ZIQ3WRI4_normal.jpg",
+   "rt_id": "2133437601826943233",
+   "likes": 1393,
+   "retweets": 122,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZt96nua0AAJF-6.png"
+    }
+   ],
+   "links": {
+    "https://t.co/9GQRm9XjUI": "http://maincode.com/research/matilda-quokka",
+    "https://t.co/EVAIaIvw0l": "http://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+    "https://t.co/7kcHnUkKj0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133780246243782685": {
+   "id": "2133780246243782685",
+   "url": "https://x.com/sethlazar/status/2133780246243782685",
+   "text": "Our paper \"On the Behavioral Traits of LLM Agents\" was accepted at #ICLR2027! 🎉\n\nDo AI agents have personalities? We inferred them from how 80 models act in 345K trajectories. They don't match what models say about themselves.\n\nhttps://t.co/ITn2G0fiDJ @JentseHuang @jiegaosophia https://t.co/3GZLt5gGFp",
+   "created_at": "Fri Dec 18 04:23:49 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mdredze",
+   "rt_author_name": "Mark Dredze",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1793507797071441921/jEIiywGY_normal.jpg",
+   "rt_id": "2133594841561055482",
+   "likes": 80,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZwM5HDXEAAq19L.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZwM5HDXEAAq19L.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ITn2G0fiDJ": "https://arxiv.org/abs/2609.32776",
+    "https://t.co/3GZLt5gGFp": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133779732823265757": {
+   "id": "2133779732823265757",
+   "url": "https://x.com/sethlazar/status/2133779732823265757",
+   "text": "We put together a research agenda for the agent foundations team! \nhttps://t.co/XmXkdJpYih\n\nAgent foundations is about understanding minds at a level of abstraction such that the we can reason about mental objects like belief, value, concepts, interpretation, explanation, etc.",
+   "created_at": "Fri Dec 18 04:21:46 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jeremygillen1",
+   "rt_author_name": "Jeremy Gillen",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1472168228336013313/UzHENyK4_normal.jpg",
+   "rt_id": "2133677320145953022",
+   "likes": 131,
+   "retweets": 22,
+   "media": [],
+   "links": {
+    "https://t.co/XmXkdJpYih": "https://resolution.org/post/agent-foundations-agenda"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133776415908839622": {
+   "id": "2133776415908839622",
+   "url": "https://x.com/sethlazar/status/2133776415908839622",
+   "text": "See the agenda for more on how we think philosophy of language can help with alignment research.\n\nQuick example: if a model is instructed to be patient, the actual effect on its behaviour depends on the co-occurrences of this word with other qualities and the way these relations ramify outwards.",
+   "created_at": "Fri Dec 18 04:08:35 +0000 2026",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "bebacibralic",
+   "rt_author_name": "Beba Cibralic",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2091202337163350016/fLi_IHht_normal.jpg",
+   "rt_id": "2133635902736093282",
+   "likes": 33,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2091286913407942967",
+    "author_name": "Geoffrey Irving",
+    "links": {},
+    "author": "geoffreyirving",
+    "text": "I am very excited that @bebacibralic is joining Resolution to lead the Philosophy Team! Beba has a ton of experience in philosophy and AI safety, including in ML product teams and governance, and I am excited to work with her. 🧵",
+    "media": []
+   },
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
   }
  }
 }

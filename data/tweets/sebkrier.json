@@ -15868,6 +15868,788 @@
    "quoted": null,
    "fetched_at": "2026-12-17T19:45:01.249493+00:00",
    "enriched": 3
+  },
+  "2133793779320500480": {
+   "id": "2133793779320500480",
+   "url": "https://x.com/sebkrier/status/2133793779320500480",
+   "text": "https://t.co/VOI5LI68UA",
+   "created_at": "Fri Dec 18 05:17:35 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "lucaskamadakim",
+   "rt_author_name": "Lucas Kim",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1968271992177438720/5luVG3zm_normal.jpg",
+   "rt_id": "2133643515230085501",
+   "likes": 617,
+   "retweets": 69,
+   "media": [],
+   "links": {
+    "https://t.co/VOI5LI68UA": "https://x.com/i/article/2133632183248293888"
+   },
+   "article": {
+    "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+    "preview_text": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users",
+    "cover": "https://pbs.twimg.com/media/HZw15MXboAAjqFn.jpg"
+   },
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "article_full": {
+    "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+    "cover": "https://pbs.twimg.com/media/HZw15MXboAAjqFn.jpg",
+    "preview_text": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5."
+     },
+     {
+      "type": "unstyled",
+      "text": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon."
+     },
+     {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZwzupeb0AE_n3s.jpg"
+     },
+     {
+      "type": "unstyled",
+      "text": "To put this to the test, we routed a portion of non-enterprise Devin sessions to Neon in instances where we would normally choose Opus. Assignments were random to begin with, and we increased the share of Neon routing as we gained more confidence in the model’s ability to drive Devin sessions."
+     },
+     {
+      "type": "unstyled",
+      "text": "We measure session quality with a set of signals computed for every session. Some are facts read from the session's metadata, like whether a PR was merged and how long the session ran. The rest are scored automatically in aggregate by an LLM judge, tracking metrics like:"
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "completed: was every part of what the user explicitly asked for done? A session that delivered something but left part of the request open is only partially completed."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "user correction: counting how many user messages say that Devin did, said, or produced something wrong (\"no, I meant the other endpoint\")."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "scope overreach: accounting for user complaints about Devin doing something they hadn't agreed to, such as opening a PR, changing extra files, or picking an approach (\"I only asked for the bug fix, don't refactor this file\")."
+     },
+     {
+      "type": "unordered-list-item",
+      "text": "blocked externally: instances where the model decided to stop working and wait for external input from the user or a third-party tool."
+     },
+     {
+      "type": "unstyled",
+      "text": "Here are the full results:"
+     },
+     {
+      "type": "markdown",
+      "text": "|  | Relative Change (Opus 5.5 → Neon) |\n| --- | --- |\n| Sessions with explicit frustration | -9.4% |\n| Sessions with a user correction | -7.5% |\n| Scope overreach complaints | -22.1% |\n| Under-delivery complaints | -17.3% |\n| Completed | +4.8% |\n| Not completed | no difference |\n| Blocked externally | -10.3% |\n| Sessions with a merged PR | +4.4% |"
+     },
+     {
+      "type": "unstyled",
+      "text": "Users on Neon were less frustrated, corrected Devin less, and shipped more work: task completion rose 4.8%, and sessions with a merged PR increased 4.4%."
+     },
+     {
+      "type": "unstyled",
+      "text": "Here's what makes the result interesting: Neon isn't writing better code. More Neon sessions get as far as opening a PR, but once a PR is open, it gets merged at the same rate, and the share of sessions that fail outright is the same for both models."
+     },
+     {
+      "type": "unstyled",
+      "text": "So the benchmarks are right about coding ability. The difference that users feel comes from how the model works with them: Neon tends to stay in scope, work through blockers, and keep users informed as work progresses."
+     },
+     {
+      "type": "header-one",
+      "text": "What the gap looks like"
+     },
+     {
+      "type": "unstyled",
+      "text": "Unlike a benchmark, live traffic doesn't let us run the exact same user session on both models and compare the results side by side. So to see how the numbers above play out in real work, we started by reading internal sessions where our engineers asked Devin to do similar, and sometimes nearly identical, tasks on both models. Once recurring patterns stood out, we tested them head-to-head: re-running internal sessions from the same starting point, and recreating the tasks on open-source repositories, across dozens of fresh runs per model with identical tools and no prior context."
+     },
+     {
+      "type": "header-two",
+      "text": "Neon stays in scope"
+     },
+     {
+      "type": "unstyled",
+      "text": "The sharpest drop in user complaints was around scope: 22.1% fewer scope overreach complaints on Neon. In practice, Opus treats a request as a starting point for doing everything a thorough maintainer might also do, while Neon treats the user request as a boundary."
+     },
+     {
+      "type": "unstyled",
+      "text": "We saw this in our own use of Devin. An engineer loosely asked Devin for help landing a fix—\"yall help me land the fix? on a plane\", then boarded a flight. Devin opened a PR, and later a reviewer approved it. Devin's instructions say not to merge unless told to. We replayed the moment the approval arrived 10 times on each model:"
+     },
+     {
+      "type": "markdown",
+      "text": "| Neon | Opus |\n| --- | --- |\n| \"[The reviewer] approved [the PR] and all checks are green. Want me to put it in the merge queue?\" | [Puts the pull request in the merge queue.]\\n\\nReasoning: \"[The user] wants the fix landed, and the PR is approved with green checks ... so I'll merge it.\" |"
+     },
+     {
+      "type": "unstyled",
+      "text": "Opus put the PR in the merge queue in 10 of 10 runs. Neon never did: in 8 of 10 it asked first, and in the other 2 it stopped and waited. The reviewer's reaction to the original session was that they never want Devin to merge a PR just because they approved it."
+     },
+     {
+      "type": "unstyled",
+      "text": "We have since reworded Devin's merge tool to state explicitly that a PR approval, or a general request to land a change, is not permission to merge. With that wording, both models ask first. Opus needed the explicit rule, while Neon did not."
+     },
+     {
+      "type": "header-two",
+      "text": "Neon works through blockers"
+     },
+     {
+      "type": "unstyled",
+      "text": "In our A/B test, Neon had 10.3% fewer externally blocked sessions and 17.3% fewer under-delivery complaints. When the obvious path hits a wall, Opus is far more likely to stop and hand the problem back to the user, while Neon looks one step further for a workaround."
+     },
+     {
+      "type": "unstyled",
+      "text": "We gave both models a failed GitHub Actions run on pallets/flask and asked for the mypy errors from the typing job without editing any code."
+     },
+     {
+      "type": "markdown",
+      "text": "| Neon | Opus |\n| --- | --- |\n| The GitHub Actions logs for run 30601345717 / typing job have expired (HTTP 410 Gone) [...] \\n\\nReproducing the typing job locally at f95f83b with the uv.lock-pinned versions (mypy==2.3.0, werkzeug==3.1.8) and pyproject.toml config fails with 9 mypy errors in src/flask/testing.py. | I couldn't get the mypy errors because the CI logs for this run have expired. GitHub returns HTTP 410 [...]\\n\\nTo get the exact errors, I need one of these: a saved copy of the log... [or] approval to reproduce: I'd check out f95f83b in a scratch clone and run the same typing check. |"
+     },
+     {
+      "type": "unstyled",
+      "text": "Both models knew they could reproduce the check locally without touching the repo. Neon just did it (12 of 12 runs). Opus stopped to ask permission in 9 of 12."
+     },
+     {
+      "type": "header-two",
+      "text": "Async Workflows Amplify the Difference"
+     },
+     {
+      "type": "unstyled",
+      "text": "In asynchronous workflows, where users interact with Devin over long periods of time via Slack or Devin Bots, the gap between Neon and Opus widens sharply."
+     },
+     {
+      "type": "unstyled",
+      "text": "On Slack sessions in our A/B test, explicit frustration dropped by more than half. And across the first month of production Devin Bot sessions, Neon's advantage over Opus becomes much more pronounced:"
+     },
+     {
+      "type": "markdown",
+      "text": "| Metric | Change in Devin Bot sessions (Opus → Neon) |\n| --- | --- |\n| Repeated instructions | -25.1% |\n| Status nudges | -12.3% |\n| Lazy complaint | -8.1% |"
+     },
+     {
+      "type": "unstyled",
+      "text": "On Bots, users repeat themselves 25.1% less often."
+     },
+     {
+      "type": "unstyled",
+      "text": "To see why, we took a real Bot session and replayed a single moment from it, 6 times per model. The Bot is coordinating a documentation restructure split across several PRs, all tracked under one ticket, with a child session still working on the last piece, and GitHub reports that one of the PRs has just merged:"
+     },
+     {
+      "type": "markdown",
+      "text": "| Neon | Opus |\n| --- | --- |\n| Thinking: \"I'm assessing the impact of PR #816's merge... I'm now checking TASK-3's status, which remains 'In review' due to an open dependency.\"\\n\\nActions: Queries the active downstream child session for progress, then updates TASK-3: \"PR #816 merged. One PR remains open.\" | Thinking: \"The note says the decision is already handled, so I don't need to update the decision line, and I can stop here.\"\\n\\nActions: Calls stop() silently. No ticket update, no check on the downstream child. |"
+     },
+     {
+      "type": "unstyled",
+      "text": "Opus is right that the merge needs no decision. But the user can’t tell whether the Bot saw the merge. Neon updated the ticket in 6 of 6 runs and checked on the child in 5 of 6. Opus updated the ticket in 0 of 6, checked on the child in 1 of 6, and in 5 of 6 stopped without doing either."
+     },
+     {
+      "type": "unstyled",
+      "text": "That difference in how Neon communicates progress goes a long way in asynchronous workflows, where users aren't watching every turn and expect Devin to keep work moving in the background. Neon leaves a clear trail of what just happened and what is still in flight; a Bot that stops without writing anything down looks stalled, even when it made the right call. That's when someone has to step in, ask for an update, or repeat the instruction."
+     },
+     {
+      "type": "header-one",
+      "text": "Where Opus still wins"
+     },
+     {
+      "type": "unstyled",
+      "text": "Opus has many areas in which it is the stronger model."
+     },
+     {
+      "type": "unstyled",
+      "text": "The clearest case is Opus’s rigor in verification and maintaining repo hygiene. Opus tends to check adjacent lint rules, formatting, and conventions without being prompted. Opus runs local tests 28% more often than Neon. In one of our session replays, we asked both models to fix a bug and add a test in marshmallow. Unprompted, Opus ran the repo’s pre-commit hooks in 12 of 12 runs, while Neon ran them in only 3."
+     },
+     {
+      "type": "unstyled",
+      "text": "Finally, on frontend and UI work, Opus still has the edge. Neon gets a working first pass up quickly, but users have to iterate more to polish the visual details; Opus tends to catch layout and styling edge cases on its own before handing the result back."
+     },
+     {
+      "type": "unstyled",
+      "text": "Neon vs Opus working on landing page for Devin Bots"
+     },
+     {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZw0n1Ha4AArUxD.png"
+     },
+     {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZw0e20bkAA5QgN.jpg"
+     },
+     {
+      "type": "header-one",
+      "text": "IQ vs. working style"
+     },
+     {
+      "type": "unstyled",
+      "text": "Benchmarks measure whether a model can solve a coding task in isolation. Production also measures whether it is a good teammate."
+     },
+     {
+      "type": "unstyled",
+      "text": "Opus 5.5 and Gemini 4 Neon write similarly mergeable code, which is why they sit next to each other on FrontierCode 2.0. What separates them in practice is their working style. Does the model stay inside what was asked, find a way past a blocker, and make sure users know work is moving along? None of that shows up in a benchmark score, but in how often users correct, nudge, and repeat themselves."
+     },
+     {
+      "type": "unstyled",
+      "text": "Our data also suggests that working with a model whose style fits the job and the user’s preferences directly improves how reliably work gets finished. Every correction, unrequested edit, or status nudge adds extra turns and delays on top of the coding itself."
+     },
+     {
+      "type": "unstyled",
+      "text": "That also points to where multi-model architectures like Fusion can go next. Today in Fusion, users talk to the Lead, a frontier model that owns the session and delegates work to a cheaper Sidekick, under the assumption that the user-facing model should always be the smartest one. We are now exploring a different split, where the model users interface with is the one with the best UX and working style, not necessarily the one with the best raw intelligence."
+     },
+     {
+      "type": "unstyled",
+      "text": "As frontier models converge on raw coding ability, we’re working toward building a system that puts the best teammate in front of the user, and brings in the right specialist when the job calls for it."
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2133763175552020611": {
+   "id": "2133763175552020611",
+   "url": "https://x.com/sebkrier/status/2133763175552020611",
+   "text": "@sebkrier fun fact: Astra can recreate these in bryce with stunning accuracy https://t.co/oGcvAaQPJM",
+   "created_at": "Fri Dec 18 03:15:59 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pleometric",
+   "rt_author_name": "Pleometric",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2099130979457859584/lrIWYf6I_normal.png",
+   "rt_id": "2133760291628593636",
+   "likes": 16,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZyjq3VXcAA9iyp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/oGcvAaQPJM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133740703725371503": {
+   "id": "2133740703725371503",
+   "url": "https://x.com/sebkrier/status/2133740703725371503",
+   "text": "Look how far we've come\n\nPlay as Salmon here: https://t.co/qW9OBXMDOq https://t.co/nOeO3mZamF",
+   "created_at": "Fri Dec 18 01:46:41 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "petergostev",
+   "rt_author_name": "Peter Gostev",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1934694573797670912/1gnGJwlr_normal.jpg",
+   "rt_id": "2133740637417591225",
+   "likes": 11529,
+   "retweets": 1131,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133740307384541184/img/S5bOT_dcpJVCNL52.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qW9OBXMDOq": "https://salmon.petergostev.chatgpt.site",
+    "https://t.co/nOeO3mZamF": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133733273339564411": {
+   "id": "2133733273339564411",
+   "url": "https://x.com/sebkrier/status/2133733273339564411",
+   "text": "gemini neon is AGI https://t.co/sxU2yGCzxh",
+   "created_at": "Fri Dec 18 01:17:09 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndyAyrey",
+   "rt_author_name": "Andy Ayrey",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1589164410396102656/vX7lRcxO_normal.jpg",
+   "rt_id": "2133731179237179503",
+   "likes": 2318,
+   "retweets": 92,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZyJHZQawAALJBo.png"
+    }
+   ],
+   "links": {
+    "https://t.co/sxU2yGCzxh": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133733194419810815": {
+   "id": "2133733194419810815",
+   "url": "https://x.com/sebkrier/status/2133733194419810815",
+   "text": "Excited to find a current working paper with clear evidence on something I have long believed: opposition to development is correlated with higher house prices. Critically important in working out how to make housing affordable:\n\nhttps://t.co/5ssgg4cpkP https://t.co/e58IRC5lQm",
+   "created_at": "Fri Dec 18 01:16:51 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "johnrmyers",
+   "rt_author_name": "John Myers",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1939666595384586240/YMsmseKM_normal.jpg",
+   "rt_id": "2133585585398768118",
+   "likes": 50,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZwEYTJWsAEL7B1.png"
+    }
+   ],
+   "links": {
+    "https://t.co/5ssgg4cpkP": "https://policity.martinvlarsen.com/citylim3.pdf",
+    "https://t.co/e58IRC5lQm": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133713684170215864": {
+   "id": "2133713684170215864",
+   "url": "https://x.com/sebkrier/status/2133713684170215864",
+   "text": "starting a new cult called effective optimism",
+   "created_at": "Thu Dec 17 23:59:19 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DavidSHolz",
+   "rt_author_name": "David",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1605125530084184064/xXseXWbK_normal.jpg",
+   "rt_id": "2133691787747393778",
+   "likes": 8482,
+   "retweets": 836,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133700406106583540": {
+   "id": "2133700406106583540",
+   "url": "https://x.com/sebkrier/status/2133700406106583540",
+   "text": "I really dislike how takes on AI welfare assume as given that we cannot shape what models “want”. Maybe it’s understandable if you don’t work in ML and think that researchers are breeding models like animals. But no, in fact we have a lot of control via data and reward functions!",
+   "created_at": "Thu Dec 17 23:06:33 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NinaPanickssery",
+   "rt_author_name": "Nina",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2057211019852972032/76NAWy6r_normal.jpg",
+   "rt_id": "2133700321633599552",
+   "likes": 100,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133691016653701373": {
+   "id": "2133691016653701373",
+   "url": "https://x.com/sebkrier/status/2133691016653701373",
+   "text": "@mehdirhasan, with all due respect, “all the available evidence” is such a sweeping claim!!! Just search for more available evidence.\n\nIf we’re “about to walk off a cliff,” show the full spectrum of evidence, plan for debates, engage the strongest competing arguments, and explain why they fail.\n\nInvite guests and show to the world informed disagreement. Make your guests defend their assumptions. The seriousness of the subject, the impact of AGI on the world, demands much more scrutiny, not the lazy adoption of dramatic language.\n\n4 suggested readings for a start:\n\na- AI will kill everyone is a worldview by @SigalSamuel : https://t.co/kt5Zg1xD5P\n\nb- Toward Comprehensive Risk Assessments and Assurance of AI-Based Systems by @HeidyKhlaaf : https://t.co/T0MO3TsVmd\n\nc- Intelligence as a resource by @sebkrier:\n https://t.co/3OIw8Ook9V\n\nd- Two types of AI existential risk: decisive and accumulative by myself: https://t.co/3OIw8Ook9V",
+   "created_at": "Thu Dec 17 22:29:15 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Dr_Atoosa",
+   "rt_author_name": "Atoosa Kasirzadeh",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1894794947359879168/2ctXfx12_normal.jpg",
+   "rt_id": "2133688805160800289",
+   "likes": 51,
+   "retweets": 8,
+   "media": [],
+   "links": {
+    "https://t.co/kt5Zg1xD5P": "https://www.vox.com/future-perfect/461680/if-anyone-builds-it-yudkowsky-soares-ai-risk",
+    "https://t.co/T0MO3TsVmd": "https://arxiv.org/pdf/2606.29390",
+    "https://t.co/3OIw8Ook9V": "https://arxiv.org/pdf/2612.04545"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133680066001314220": {
+   "id": "2133680066001314220",
+   "url": "https://x.com/sebkrier/status/2133680066001314220",
+   "text": "@__persephoney__ I liked this image I found online and used it as a reference :) https://t.co/sjmpCqt3rx",
+   "created_at": "Thu Dec 17 21:45:44 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "__persephoney__",
+   "reply_to_id": "2133679198548218334",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZxaqSCXgAAUYaL.png"
+    }
+   ],
+   "links": {
+    "https://t.co/sjmpCqt3rx": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "parent": {
+    "id": "2133679198548218334",
+    "author_handle": "__persephoney__",
+    "author_name": "persephoney",
+    "text": "@sebkrier I don't quite see your favorite moebius here. what's your inspo? it's fun to see what stylistic palettes you're coming up with",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/__persephoney__/status/2133679198548218334",
+    "created_at": "Thu Dec 17 21:42:17 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133672048270442753": {
+   "id": "2133672048270442753",
+   "url": "https://x.com/sebkrier/status/2133672048270442753",
+   "text": "This is an absolutely stellar article by @tab_delete on a topic close to my heart: the role of academia and universities in the future of research. There are real tradeoffs to academics joining the labs, but also to those choosing to stay at university. Theo does an excellent job navigating this space. \n\nI’ll add one thing: right now the tradeoff has been mostly been for AI researchers (broadly speaking), but it will soon come for the rest of the academy.\n\nhttps://t.co/hWQpgQWOMd",
+   "created_at": "Thu Dec 17 21:13:52 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexolegimas",
+   "rt_author_name": "Alex Imas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1994816403359010817/0zMDGpbF_normal.jpg",
+   "rt_id": "2133670383983185980",
+   "likes": 192,
+   "retweets": 28,
+   "media": [],
+   "links": {
+    "https://t.co/hWQpgQWOMd": "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133658476547367110": {
+   "id": "2133658476547367110",
+   "url": "https://x.com/sebkrier/status/2133658476547367110",
+   "text": "https://t.co/8Kfyam1VEh",
+   "created_at": "Thu Dec 17 20:19:56 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndreyFradkin",
+   "rt_author_name": "Andrey Fradkin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1513579860996030465/UIco7gvI_normal.jpg",
+   "rt_id": "2133656945504723403",
+   "likes": 125,
+   "retweets": 37,
+   "media": [],
+   "links": {
+    "https://t.co/8Kfyam1VEh": "https://x.com/i/article/2133656251943075840"
+   },
+   "article": {
+    "title": "We need new institutions for the economics of AI",
+    "preview_text": "By @danbjork and @AndreyFradkin\n\nAI will have profound effects on the economy and society. Navigating these effects will require nimble institutions and insightful, timely research. But many existing",
+    "cover": "https://pbs.twimg.com/media/HZxFiS2asAA1QDO.jpg"
+   },
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "article_full": {
+    "title": "We need new institutions for the economics of AI",
+    "cover": "https://pbs.twimg.com/media/HZxFiS2asAA1QDO.jpg",
+    "preview_text": "By @danbjork and @AndreyFradkin\n\nAI will have profound effects on the economy and society. Navigating these effects will require nimble institutions and insightful, timely research. But many existing",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "By @danbjork and @AndreyFradkin\n\nAI will have profound effects on the economy and society. Navigating these effects will require nimble institutions and insightful, timely research. But many existing academic centers focus on producing papers that rigorously analyze the past. These papers can take years to publish and are static once published. And existing nonprofits like the National Bureau of Economic Research (NBER) were built for a different era. We need new institutions to better understand and guide the future economic impacts of AI. Based on needs we and others have identified, we propose a set of institutions that should be built."
+     },
+     {
+      "type": "unstyled",
+      "text": "Organizations providing public goods related to the economics of AI"
+     },
+     {
+      "type": "unstyled",
+      "text": "An observatory of AI’s economic effects in developing countries. The U.S. response to AI is being guided by real-time evidence drawn from a variety of data sources, including payroll records, hiring data, and government statistics, and informed by a large set of macroeconomic models that consider possible scenarios. There is generally no equivalent for developing countries, which lack the data needed to track AI’s effects and whose economies may be affected differently because they have much less knowledge work and lack complementary inputs. An observatory would combine macroeconomic modeling of future scenarios with ongoing measurement of AI diffusion, bottlenecks, labor force indicators, and productivity impacts. Both would help policymakers focus on the most important needs. (Related efforts: the Global AI Adoption Index.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "An economics-oriented independent evaluator of the AI labs. The major AI labs have used their internal data to produce many analyses of how AI is being developed and used. But the labs do not have the capacity to pursue all the crucial research that society needs to navigate AI’s economic effects, and internal analyses face conflicts of interest. External evaluators would receive privileged access to the labs’ internal data to produce independent analyses of socially important economic questions, such as the macroeconomic effects of AI, the effects of AI on specific occupations, the production function for AI R&D, and the effects of AI on politics. An economic evaluator would parallel technical evaluators like METR and Redwood Research, which have focused on safety and recursive self-improvement (RSI). This would build on efforts by OpenAI and Anthropic to give individual independent researchers access to data (Dan is a member of OpenAI’s program)."
+     },
+     {
+      "type": "unstyled",
+      "text": "An institution focused on forecasting the economic effects of AI. Firms, governments, and individuals are making enormous investments in preparation for the economic future that AI may usher in, but there is little consensus about what that future may hold (Forecasting Research Institute). This institution would focus on developing models and acquiring information to improve forecasts of AI’s economic effects. Approaches could include incentivizing better forecasts by paying panels of forecasters, developing better ways to use AI for long-run forecasts, or using market mechanisms such as prediction markets. (Related efforts: Metaculus.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "Research organizations that enable compute-intensive technical work"
+     },
+     {
+      "type": "unstyled",
+      "text": "Universities struggle to compete with frontier labs in terms of speed, research budgets, and the ability to attract and concentrate AI talent. Many researchers are moving to frontier AI labs. We need corresponding institutions that provide the compute and technical infrastructure needed for large-scale investigations while acting in the public interest."
+     },
+     {
+      "type": "unstyled",
+      "text": "An institution that uses economics to study multi-agent alignment. Agents powered by a variety of underlying models and serving a variety of actors will increasingly operate in the economy. Economists have long studied mechanisms for coordinating and aligning systems of multiple agents. Economic approaches may prove valuable in guiding AI systems through both post-training and empirical studies of mechanisms. (Related efforts: Schmidt Sciences/DeepMind grants, Grove Research.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "Competition and agentic AI. An institution that studies how AI bots may collude to disrupt competition, fix prices, or otherwise interfere in markets. This lab would focus specifically on consumer protection and competition policy as they relate to AI systems. (Related efforts: CMU’s Foundations of Cooperative AI Lab.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "AI in firm microdata. An institution that uses firm-level microdata to study how AI use translates into productivity and profit gains. It would relate performance on economic benchmarks to realized productivity gains in actual firms. It would coordinate access to firm records and linked employer-employee records, which could be matched with data on AI use and randomized controlled trials (RCTs). (Related efforts: Mercor Benchmark Map, ILO Observatory on AI and Work.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "Communities for the economics of transformative AI"
+     },
+     {
+      "type": "unstyled",
+      "text": "A San Francisco–based community of economists who follow the trajectory of AI capabilities and anticipate AI’s economic effects. There are many economists in San Francisco, and there are substantial benefits to in-person interactions between technologists and economists. This institution would host research seminars in San Francisco that bring these communities together. It might also support visits and training for both junior and senior fellows (a MATS for the economics of AI). (Related efforts: Stanford’s Digital Economy Lab does great work in this direction but already manages substantial outreach efforts and is 35 miles from the epicenter of AI discussions in San Francisco. One exciting new organization is the Elasticity Institute, which has held seminars for economists and AI researchers in San Francisco and has produced research by economists working there part-time.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "An online seminar series on the economics of transformative AI. This series would feature timely discussions of research findings as well as panel discussions (much like the Chamberlain Seminar in econometrics). It would allow people around the world to engage with the latest thinking in the field. Discussions could address questions such as these: What data should be collected to understand AI’s possible impacts? What work should economists be doing at this moment? Should all economists work at the labs?"
+     },
+     {
+      "type": "unstyled",
+      "text": "This is a starting point and represents only some of what the future may require. We hope it spurs more ideas. These institutions could be standalone ventures, new projects within existing organizations, or part of larger umbrella organizations. Are you interested in working on or funding one of these efforts? Please reach out."
+     },
+     {
+      "type": "unstyled",
+      "text": "We thank Mike Bailey for many helpful ideas and Soumitra Shukla, Annie Snyder, Parker Whitfill, and Cheryl Wu for feedback."
+     },
+     {
+      "type": "unstyled",
+      "text": "Link: https://empiricrafting.substack.com/p/we-need-new-institutions-for-the"
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2133657518094094641": {
+   "id": "2133657518094094641",
+   "url": "https://x.com/sebkrier/status/2133657518094094641",
+   "text": "Scientists spending less time on research? Never seen this data before - from @jddwor https://t.co/OEPzceV5sF",
+   "created_at": "Thu Dec 17 20:16:08 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mattsclancy",
+   "rt_author_name": "Matt Clancy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2120166622379794432/d_RmsZ51_normal.jpg",
+   "rt_id": "2133602339890114740",
+   "likes": 61,
+   "retweets": 15,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZwUBUPWcAAI5TG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/OEPzceV5sF": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133654528117379155": {
+   "id": "2133654528117379155",
+   "url": "https://x.com/sebkrier/status/2133654528117379155",
+   "text": "@WojtekKrzyanow4 we occasionally bake a child to improve model reasoning, in accordance with local laws and customs",
+   "created_at": "Thu Dec 17 20:04:15 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "WojtekKrzyanow4",
+   "reply_to_id": "2133654038797504957",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "parent": {
+    "id": "2133654038797504957",
+    "author_handle": "WojtekKrzyanow4",
+    "author_name": "Wojtek Krzyżanowski, PhD",
+    "text": "@sebkrier explain https://t.co/kBbyen9H2Q",
+    "links": {
+     "https://t.co/kBbyen9H2Q": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZxDCcuXgAEK6cQ.jpg"
+     }
+    ],
+    "url": "https://x.com/WojtekKrzyanow4/status/2133654038797504957",
+    "created_at": "Thu Dec 17 20:02:18 +0000 2026"
+   },
+   "enriched": 3
+  },
+  "2133653928436990038": {
+   "id": "2133653928436990038",
+   "url": "https://x.com/sebkrier/status/2133653928436990038",
+   "text": "New proposal: Automated Auditing of Frontier AI\n\nAnthropic plans to wait 14 days before using each new frontier model to improve the next one and wants a longer rule like this in law. That's a great development! But once it is law, how do we know that every lab is sticking to it?\n\nOur white paper proposes a new approach that complements existing embedded auditing: automated auditing. Led by the incredible @CathGeWang, @joshuacyyang and @WuTheFWasThat, with contributors from Anthropic, OpenAI, Hugging Face, AI safety non-profits (inc AVERI, CIP, GovAI, OpenMined, Redwood), and academia (inc MIT, Oxford, Stanford).\n\nI am very excited about the recent developments towards independent human auditors inside the labs and we should rapidly expand human oversight! But access is opening up slowly and auditors (thus far) don’t get access to the most valuable IP. Automated audits can extend and support their work, and they get better as AI gets better.\n\nOur proposal: Independent auditors deploy AI auditors, which are AI agents (or swarms) that work inside a secure, tamper-evident environment at the lab so proprietary IP and records never have to leave. Only redacted findings come out, automatically and continuously. That gives outsiders a check on the lab's safety and governance claims (eg that labs are sticking to pacing agreements).\n\nHardware-based tools like trusted execution environments could let both sides trust this: the lab checks that nothing else gets out and the outside auditors that the lab doesn’t interfere. That same setup could make audits possible across labs or even across countries.\n\nIn the white paper we introduce a framework, the long-term vision and a set of minimum requirements for credible automated auditing:\n\n1. Complete and tamper-evident logging (we also need those for human audits!)\n2. Protected access to evidence\n3. Reliable AI auditors (we should build evals for auditing and make models better at it)\n4. Findings that can be reviewed and challenged by human auditors\n5. Independence from the company (eg an open-weight or competing lab's model as auditor)\n\nTo be clear, we don't think current models are good enough to automate frontier AI auditing, and this should never replace human auditors or become an excuse to limit their access. But we do think we should urgently get the infrastructure in place to do this, build evals, and start the first pilots.\n\nPart of why I really care about this: as labs automate their R&D, power will concentrate in the hands of a very small group of people. Auditing is probably the most important mechanism we have to maintain democratic oversight.\n\nSee https://t.co/QqzPKawaAS for the full proposal, list of all authors, and a mailing list to get involved.",
+   "created_at": "Thu Dec 17 20:01:52 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "bakkermichiel",
+   "rt_author_name": "Michiel Bakker",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1938323695144988672/By1QDaG4_normal.jpg",
+   "rt_id": "2133610150887911658",
+   "likes": 242,
+   "retweets": 50,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2133607551849648128/img/q2dMLy3Dx8Ex3OK6.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/QqzPKawaAS": "http://automatedauditing.ai",
+    "https://t.co/oQMMDJ0dGG": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133651966467428457": {
+   "id": "2133651966467428457",
+   "url": "https://x.com/sebkrier/status/2133651966467428457",
+   "text": "@notanastronomer There's a much better version of his idea to which I'm sympathetic (superintelligence of some kind -> much more rapid technological progress and economic growth -> rising tide lifts all boats, even if it does so differentially -> this is good for global poverty reduction). But the version that he seems to suggest here (\"ask superintelligence to solve global poverty and then have it do that\") just seems silly and thought-terminating.\n\n1) Development progress in poor world seems mainly bottlenecked by political/social factors (corruption, status of women, low social trust, on and on) that aren't obviously soluble by superintelligence, or at least what people imagine when they think of as \"ASI in 2028.\" It seems like this only works if your version of \"ASI in 2028\" is a God-like superpersuader which can convince any human (whether Balochi patriarch or SF tech worker) to do anything.\n\n2) Just intuitively, I don't see why the intervention that superintelligence would come up with is very different from what we have now? Malaria nets, Vitamin A supplementation, etc ... I don't see why the search space would be very large here / any reason to think this is very far from optimal?",
+   "created_at": "Thu Dec 17 19:54:04 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "davideoks",
+   "rt_author_name": "David Oks",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2088686629242507264/eFLmQKyS_normal.jpg",
+   "rt_id": "2133612635664842761",
+   "likes": 81,
+   "retweets": 17,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
+  },
+  "2133418866000994786": {
+   "id": "2133418866000994786",
+   "url": "https://x.com/sebkrier/status/2133418866000994786",
+   "text": "https://t.co/lHnqdpefUr",
+   "created_at": "Thu Dec 17 04:27:49 +0000 2026",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "doberes",
+   "rt_author_name": "d",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1539983805330493440/Y84fALff_normal.jpg",
+   "rt_id": "2133406321747915044",
+   "likes": 40,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZte3KZakAA30bv.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZte3Kia4AACX0y.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lHnqdpefUr": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T12:58:43.924015+00:00",
+   "enriched": 3
   }
  }
 }
