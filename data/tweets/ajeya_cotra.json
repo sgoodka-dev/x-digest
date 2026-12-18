@@ -3990,6 +3990,38 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-18T16:46:39.363492+00:00"
+  },
+  "2133872371002122370": {
+   "id": "2133872371002122370",
+   "url": "https://x.com/ajeya_cotra/status/2133872371002122370",
+   "text": "First, to gate AI development on risk assessment, we need to know how to assess risk.\n\nSome safety-critical industries assess risks via structured arguments called \"safety cases.\" For instance, a safety case for CERN's Large Hadron Collider safety case consisted of claims, doubts, and rebuttals organized into a 509-node graph validated by experts at CERN; here's a subset of it.\n\nMany people imagine that this is how risk assessment would work for AI. It isn't. Because AI is such a new technology with immature scientific foundations, no one knows how to confidently assess risk from frontier AIs. Different experts can look at the same facts and draw wildly different conclusions.\n\nOnce risk assessment is more mature, it may be able to play a gating role in AI development. But that will take time. We need to do something else in the meanwhile.",
+   "created_at": "Fri Dec 18 10:29:53 +0000 2026",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "saprmarks",
+   "rt_author_name": "Samuel Marks",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1712236109009416192/BFtcSlgC_normal.jpg",
+   "rt_id": "2133660376097341919",
+   "likes": 55,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/YSQXnGy9xW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-18T19:46:18.933779+00:00",
+   "enriched": 3
   }
  }
 }
