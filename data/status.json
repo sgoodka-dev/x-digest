@@ -1,15 +1,15 @@
 {
  "last_run": {
-  "started": "2026-12-19T20:51:23.391773+00:00",
+  "started": "2026-12-19T20:54:49.122170+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 303
    },
    "add_hawk": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 130
    },
    "ajeya_cotra": {
@@ -24,22 +24,22 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 162
    },
    "DaveRBanerjee": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 336
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 19,
+    "new": 0,
     "total": 605
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 3,
+    "new": 0,
     "total": 341
    },
    "jkcarlsmith": {
@@ -49,12 +49,12 @@
    },
    "Lewis_Bollard": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 140
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 4,
+    "new": 0,
     "total": 251
    },
    "ohlennart": {
@@ -69,17 +69,17 @@
    },
    "testingham": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 180
    },
    "slatestarcodex": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 218
    },
    "s8mb": {
     "ok": true,
-    "new": 12,
+    "new": 0,
     "total": 1030
    },
    "random_walker": {
@@ -89,22 +89,22 @@
    },
    "sethlazar": {
     "ok": true,
-    "new": 3,
+    "new": 0,
     "total": 653
    },
    "robertwiblin": {
     "ok": true,
-    "new": 6,
+    "new": 0,
     "total": 718
    },
    "deanwball": {
     "ok": true,
-    "new": 9,
+    "new": 0,
     "total": 908
    },
    "nabeelqu": {
     "ok": true,
-    "new": 15,
+    "new": 0,
     "total": 238
    },
    "theobearman": {
@@ -112,9 +112,10 @@
     "new": 0,
     "total": 665
    },
-   "peterwilderford": {
-    "ok": false,
-    "error": "socialdata: user @peterwilderford not found"
+   "peterwildeford": {
+    "ok": true,
+    "new": 101,
+    "total": 101
    },
    "anton_d_leicht": {
     "ok": true,
@@ -138,16 +139,16 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 47,
+    "new": 0,
     "total": 497
    },
    "NeelNanda5": {
     "ok": true,
-    "new": 82,
+    "new": 0,
     "total": 82
    }
   },
-  "new_tweets": 219,
-  "finished": "2026-12-19T20:53:10.992752+00:00"
+  "new_tweets": 101,
+  "finished": "2026-12-19T20:55:41.753355+00:00"
  }
 }
