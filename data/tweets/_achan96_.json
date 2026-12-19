@@ -8153,6 +8153,228 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-18T19:46:18.933779+00:00"
+  },
+  "2134090785515520190": {
+   "id": "2134090785515520190",
+   "url": "https://x.com/_achan96_/status/2134090785515520190",
+   "text": "feels like safety sabotage is becoming more plausible by the day https://t.co/3H7rZ0FSbK",
+   "created_at": "2026-12-19T00:57:47.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 20,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ3QN8bXQAAHUSL.png"
+    }
+   ],
+   "links": {
+    "https://t.co/3H7rZ0FSbK": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "thread": [
+    {
+     "id": "2134090805916622871",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "https://t.co/RKPkRPrSck",
+     "links": {
+      "https://t.co/RKPkRPrSck": "https://openai.com/index/human-oversight-of-ai-research/"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2134090805916622871",
+     "created_at": "2026-12-19T00:57:52.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134090805916622871": {
+   "id": "2134090805916622871",
+   "url": "https://x.com/_achan96_/status/2134090805916622871",
+   "text": "https://t.co/RKPkRPrSck",
+   "created_at": "2026-12-19T00:57:52.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2134090785515520190",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/RKPkRPrSck": "https://openai.com/index/human-oversight-of-ai-research/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2134090785515520190",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "feels like safety sabotage is becoming more plausible by the day https://t.co/3H7rZ0FSbK",
+    "links": {
+     "https://t.co/3H7rZ0FSbK": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ3QN8bXQAAHUSL.png"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2134090785515520190",
+    "created_at": "2026-12-19T00:57:47.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134076003148349912": {
+   "id": "2134076003148349912",
+   "url": "https://x.com/_achan96_/status/2134076003148349912",
+   "text": "@martin_casado trisolarans be fuming",
+   "created_at": "2026-12-18T23:59:03.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "martin_casado",
+   "reply_to_id": "2133990805518082062",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 18,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2133990805518082062",
+    "author_handle": "martin_casado",
+    "author_name": "martin_casado",
+    "text": "Holy shit. Three-Body Problem is PSPACE-hard. So no closed form solution. The universe really does not give up its secrets easily. Incredible to have this result. https://t.co/9pSoc0aEBZ",
+    "links": {
+     "https://t.co/9pSoc0aEBZ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ10wvRagAAHWrx.png"
+     }
+    ],
+    "url": "https://x.com/martin_casado/status/2133990805518082062",
+    "created_at": "2026-12-18T18:20:30.000000Z"
+   },
+   "enriched": 3
+  },
+  "2133960291373498429": {
+   "id": "2133960291373498429",
+   "url": "https://x.com/_achan96_/status/2133960291373498429",
+   "text": "what a wild thing for a model (mythos 5.2) to say during training https://t.co/j7hIA6LWYk",
+   "created_at": "2026-12-18T16:19:15.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 106,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ1ZZPFbQAAFSF_.png"
+    }
+   ],
+   "links": {
+    "https://t.co/j7hIA6LWYk": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "thread": [
+    {
+     "id": "2133960293873307785",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "https://t.co/neW7MCiSGV",
+     "links": {
+      "https://t.co/neW7MCiSGV": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=150.13"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2133960293873307785",
+     "created_at": "2026-12-18T16:19:15.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2133960293873307785": {
+   "id": "2133960293873307785",
+   "url": "https://x.com/_achan96_/status/2133960293873307785",
+   "text": "https://t.co/neW7MCiSGV",
+   "created_at": "2026-12-18T16:19:15.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2133960291373498429",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/neW7MCiSGV": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=150.13"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2133960291373498429",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "what a wild thing for a model (mythos 5.2) to say during training https://t.co/j7hIA6LWYk",
+    "links": {
+     "https://t.co/j7hIA6LWYk": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ1ZZPFbQAAFSF_.png"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2133960291373498429",
+    "created_at": "2026-12-18T16:19:15.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

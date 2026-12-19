@@ -3592,6 +3592,74 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-16T08:52:06.535418+00:00"
+  },
+  "2022718223783731652": {
+   "id": "2022718223783731652",
+   "url": "https://x.com/curl_justin/status/2022718223783731652",
+   "text": "AI won’t automatically make legal services cheaper.\n\n@random_walker, @sayashk, and I analyze three bottlenecks that stand between advanced AI and cheaper legal services:\n\n1. Regulatory barriers can limit individuals’ ability to access AI for legal services (like unauthorized practice of law regulations or the recent Judge Rakoff ruling on privilege) and lawyers’ incentives to experiment with AI (like entity regulations restricting who may own equity in legal services businesses).\n\n2. Arms races that channel AI productivity gains into increasing outputs rather than lower costs. The adversarial structure of American litigation means that when both parties adopt productivity-enhancing technologies, competitive equilibria cam simply shift upward. The history of discovery digitization is instructive: Rather than reducing costs, parties exploited the explosion of digital documents to impose greater burdens on opponents.\n\n3. Our desire for human oversight is a final limit on how quickly AI can bring down the cost of legal services. Even where AI dramatically reduces the cost of legal *tasks*, the speed of human decision-makers—judges resolving disputes, lawyers understanding contracts—places an upper limit on acceleration without sacrificing adequate oversight. We think this human element is  desirable, especially in high-profile legal cases that implicate important questions about how we want our society to function. We recognize, however, that this is a bottleneck grounded in normative beliefs rather than some characteristic of the system.  \n\nFinally, we discuss potential reforms to help promote a world where AI is used to benefit people who need legal services. These include relaxing UPL and entity regulations, using the Federal Rules of Evidence and Civil Procedure to make the litigation process less adversarial, and hiring more judges.\n\nThanks to @ARozenshtein and the @lawfare team for their excellent editorial assistance, and @zittrain, @benpress435, and many others not on X for their helpful comments on the piece.",
+   "created_at": "2026-02-14T17:02:59.000000Z",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 189,
+   "retweets": 35,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HBIdo-HbYAAz4yP.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/FscfhLEu4W": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00"
+  },
+  "2134077648422965530": {
+   "id": "2134077648422965530",
+   "url": "https://x.com/curl_justin/status/2134077648422965530",
+   "text": "We’re excited to share some of our work with @OpenAI to accelerate inference on our first-gen hardware:\n\nhttps://t.co/6YnzCQa4Lx",
+   "created_at": "2026-12-19T00:05:35.000000Z",
+   "author_handle": "curl_justin",
+   "author_name": "justin curl",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2072421779977699328/n3YQnb67_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Etched",
+   "rt_author_name": "Etched",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1781917146752413696/KXVls07D_normal.jpg",
+   "rt_id": "2134054038295675020",
+   "likes": 0,
+   "retweets": 112,
+   "media": [],
+   "links": {
+    "https://t.co/6YnzCQa4Lx": "https://x.com/OpenAI/status/2134053666172940345?a=qPdLqeNL3gfH75oVXlc&s=20"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134053666172940345",
+    "author_name": "OpenAI",
+    "author": "OpenAI",
+    "links": {
+     "https://t.co/ExPKZ017wQ": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    "media": [],
+    "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ"
+   },
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "enriched": 3
   }
  }
 }

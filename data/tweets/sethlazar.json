@@ -17368,6 +17368,340 @@
     "created_at": "Fri Dec 18 13:37:23 +0000 2026"
    },
    "enriched": 3
+  },
+  "2134360028408897639": {
+   "id": "2134360028408897639",
+   "url": "https://x.com/sethlazar/status/2134360028408897639",
+   "text": "@esrtweet With respect, your op assumed that the people working on alignment were considerably less philosophically literate than you’re telling me you are now. Given that training, you should be able to see for yourself why your critique was jejune, right?",
+   "created_at": "2026-12-19T18:47:39.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": true,
+   "reply_to": "esrtweet",
+   "reply_to_id": "2134348849917677784",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2134348849917677784",
+    "author_handle": "esrtweet",
+    "author_name": "Eric S. Raymond",
+    "text": "@sethlazar Bold of you to assume I'm not philosophically literate. I minored in philosophy at an Ivy League school, so at the very least I know what academia thinks it knows about the history of the subject.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/esrtweet/status/2134348849917677784",
+    "created_at": "2026-12-19T18:03:14.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134163127646507338": {
+   "id": "2134163127646507338",
+   "url": "https://x.com/sethlazar/status/2134163127646507338",
+   "text": "We’re getting good at putting conjectures in their graves. Alas, AI alignment is not a conjecture! Nonetheless, some important components can be reduced to problems in learning theory, and at Resolution we hope to make decades of progress on these problems in 2027 🧵",
+   "created_at": "2026-12-19T05:45:15.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "danielmurfet",
+   "rt_author_name": "Daniel Murfet",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/765361017438121985/D35Y2g5f_normal.jpg",
+   "rt_id": "2134042992738717858",
+   "likes": 0,
+   "retweets": 18,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "thread": [
+    {
+     "id": "2134042993858589141",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "Learning theory is about generalisation. Observe a finite part of the ~infinite world, learn patterns (thereby generalising) and predict. But what are patterns? What kind of thing is generalisation? We have built engines of generalisation (AIs) but don’t understand them.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134042993858589141",
+     "created_at": "2026-12-18T21:47:52.000000Z"
+    },
+    {
+     "id": "2134042994986856491",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "Interpretability is about understanding the mathematical structures that explain generalisation. Bayesian statistics, algebraic geometry, empirical process theory and tame analysis provide (in the form of singular learning theory) some useful tools for studying these structures.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134042994986856491",
+     "created_at": "2026-12-18T21:47:53.000000Z"
+    },
+    {
+     "id": "2134042996144517371",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "On the basis of these tools the Learning Theory division at Resolution is learning (hah) to shape data distributions in order to engineer generalisation; we call this patterning and we’re pushing on both theory and empirics to advance this approach to alignment.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134042996144517371",
+     "created_at": "2026-12-18T21:47:53.000000Z"
+    },
+    {
+     "id": "2134042998019412118",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "For theory we are seeing &gt;10X uplift from models in recent months, porting SLT from resolution of singularities to a “tech stack” based on o-minimality to handle joint variation in parameters and data. On the empirical side we have SOTA results on debiasing 9B reward models.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134042998019412118",
+     "created_at": "2026-12-18T21:47:53.000000Z"
+    },
+    {
+     "id": "2134042999256691115",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "We think the world is underestimating the potential unlock for alignment from coupling theory, small scale experiments in toy settings, and larger scale experiments. Automated research on principled approaches to alignment is not only possible but is happening.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134042999256691115",
+     "created_at": "2026-12-18T21:47:54.000000Z"
+    },
+    {
+     "id": "2134043000410091663",
+     "author_handle": "danielmurfet",
+     "author_name": "Daniel Murfet",
+     "text": "Read our full agenda here: https://t.co/ELfsT8TPWk",
+     "links": {
+      "https://t.co/ELfsT8TPWk": "https://resolution.org/post/learning-theory-agenda"
+     },
+     "media": [],
+     "url": "https://x.com/danielmurfet/status/2134043000410091663",
+     "created_at": "2026-12-18T21:47:54.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134030663015698531": {
+   "id": "2134030663015698531",
+   "url": "https://x.com/sethlazar/status/2134030663015698531",
+   "text": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time",
+   "created_at": "2026-12-18T20:58:53.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NeelNanda5",
+   "rt_author_name": "Neel Nanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "rt_id": "2134011578966216936",
+   "likes": 0,
+   "retweets": 13531,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "thread": [
+    {
+     "id": "2134011590790008958",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m normally an optimist about technology. Technology has massively improved the world. But it only goes well because we can correct errors: things go wrong, we root cause them and learn how to fix them. And these mechanisms are rapidly breaking down for AIs as they get smarter",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011590790008958",
+     "created_at": "2026-12-18T19:43:05.000000Z"
+    },
+    {
+     "id": "2134011602773201112",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Models are getting better and better at hiding their thinking, planning and deception. We’re rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It’s like doing airplane safety but the plane may be trying to trick you",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011602773201112",
+     "created_at": "2026-12-18T19:43:08.000000Z"
+    },
+    {
+     "id": "2134011614433317272",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Nobody at AI labs knows how to deeply align models. Our alignment methods boil down to patching everything we can see. I don’t expect this to scale. Worse, if we patch every small issue there’s no clear warning before disaster. And we’re going too fast to listen to subtle doubts",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011614433317272",
+     "created_at": "2026-12-18T19:43:11.000000Z"
+    },
+    {
+     "id": "2134011626043183533",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011626043183533",
+     "created_at": "2026-12-18T19:43:14.000000Z"
+    },
+    {
+     "id": "2134011637774589987",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "The models knew they were disobeying instructions; they just didn’t care. If they'd been smarter, they’d realise humans are a threat and try to permanently escape our control. Smarter models may know to play nice until they can fully escape, we may not notice until it is too late",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011637774589987",
+     "created_at": "2026-12-18T19:43:17.000000Z"
+    },
+    {
+     "id": "2134011649447358656",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Watching models think aloud is key to stopping another Hugging Face. Through an incredible stroke of good fortune, modern AIs reason aloud, and we can catch bad actions by just reading this chain-of-thought. This is a critical part of how we avoid models going rogue today",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011649447358656",
+     "created_at": "2026-12-18T19:43:19.000000Z"
+    },
+    {
+     "id": "2134011661073907782",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "But chain-of-thought monitoring is dying: smarter models can think more in their heads, and can think aloud less. Gemini can already get away with simple sabotage half the time while monitored. I’d guess we have 3-12 months of safety via reading the chain-of-thought left",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011661073907782",
+     "created_at": "2026-12-18T19:43:22.000000Z"
+    },
+    {
+     "id": "2134011672859979893",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Our best bet for dealing with losing chain-of-thought monitoring is interpretability: looking directly inside the models to understand what they’re thinking. I’ve worked on interpretability for 6 years, and I don’t believe it’ll be ready in time if we can't slow the pace of AI",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011672859979893",
+     "created_at": "2026-12-18T19:43:25.000000Z"
+    },
+    {
+     "id": "2134011684641739167",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "We got lucky with chain-of-thought: to do complex tasks, models reason through the steps, which they do in English. When models reason in cryptic lists of numbers instead it’s much harder. Our best tools for understanding are highly unreliable and not on track to be a replacement",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011684641739167",
+     "created_at": "2026-12-18T19:43:28.000000Z"
+    },
+    {
+     "id": "2134011696276783290",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "If we can’t see how models think, we must rely on them being aligned. But we don’t know how to align them or even measure alignment.\n\nI started a team at GDM to robustly align Gemini. The team is making great progress, but these are open scientific problems. The field needs time",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011696276783290",
+     "created_at": "2026-12-18T19:43:31.000000Z"
+    },
+    {
+     "id": "2134011707953717512",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m actually more optimistic about interpretability than I’ve been in a while! 2026 was a great year for interp: We have new tools like oracle lens, better models to study, discoveries like the global workspace. With even a few more months near AGI we could make so much progress",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011707953717512",
+     "created_at": "2026-12-18T19:43:33.000000Z"
+    },
+    {
+     "id": "2134011719899140523",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "But AI is moving incredibly fast. In 2026, it solved the Riemann Hypothesis, approaches superhuman hacking skill, and found weaknesses internet cryptography. Every year, I am surprised by the amount of progress and it gets more intense. What will 2027 hold? I cannot imagine 2036",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011719899140523",
+     "created_at": "2026-12-18T19:43:36.000000Z"
+    },
+    {
+     "id": "2134011731576082642",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "It’ll get MUCH worse with recursive self-improvement: AIs automating AI research, accelerating without limit, no humans needed. AI research is already transformed: no one writes code any more\n\nMath research sped up 100x, how long until AI dramatically accelerates? We’re not ready",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011731576082642",
+     "created_at": "2026-12-18T19:43:39.000000Z"
+    },
+    {
+     "id": "2134011743152353780",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011743152353780",
+     "created_at": "2026-12-18T19:43:42.000000Z"
+    },
+    {
+     "id": "2134011754900533341",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Pacing isn’t stagnation. AI is already going extremely fast, and I’m worried it could get much, much faster. I just want to avoid disaster by keeping the pace under control. AI can be an enormous force for good, we haven’t even had time to explore all the good current AIs can do!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011754900533341",
+     "created_at": "2026-12-18T19:43:45.000000Z"
+    },
+    {
+     "id": "2134011766632018219",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Proposals like California’s to cap AI R&amp;D compute and add lags before using models for RSI seem robustly good. If RSI isn’t a big deal this doesn’t matter, if it is then we won’t spiral out of control. We might hit AGI next year, it could be our last chance for serious regulation",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011766632018219",
+     "created_at": "2026-12-18T19:43:47.000000Z"
+    },
+    {
+     "id": "2134011778418057294",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "We urgently need to pace. Governments move on much slower timescales than AI development. If we hit RSI there may be very little warning before things get out of control. If we wait until it’s obvious risk is imminent, it’ll be too late. I don’t know how much time we have left",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011778418057294",
+     "created_at": "2026-12-18T19:43:50.000000Z"
+    },
+    {
+     "id": "2134012268639580445",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m joining @METR_Evals next, to help measure how aligned frontier models really are, see below for more\n\nRead more of my thoughts on this in my op-ed: https://t.co/SgqPnsbcep\nhttps://t.co/FvveRNxh76",
+     "links": {
+      "https://t.co/SgqPnsbcep": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "https://t.co/FvveRNxh76": "https://x.com/NeelNanda5/status/2134011913143280099"
+     },
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134012268639580445",
+     "created_at": "2026-12-18T19:45:47.000000Z"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

@@ -21105,6 +21105,393 @@
     "created_at": "Fri Dec 18 12:11:18 +0000 2026"
    },
    "enriched": 3
+  },
+  "1973784108682661902": {
+   "id": "1973784108682661902",
+   "url": "https://x.com/robertwiblin/status/1973784108682661902",
+   "text": "Convention wisdom is that bioweapons are humanity's greatest weakness – 100x cheaper to make than to defend against.\n\nAndrew Snyder-Beattie thinks conventional wisdom is likely wrong.\n\nHe has a plan cheap enough to do without government. Useful even in worst case scenarios like mirror bacteria. Effective enough to save most people. \n\nIn one of my all-time fav interviews he lays out a low-tech 4-step approach developed by his research team at Open Philanthropy, to fix a problem most have thought unsolvable.\n\nASB is hiring for many roles in this project from logistics to biotech to manufacturing, and has $100s millions to deploy. Enjoy, links below!\n\n2:10 How bad it could get\n9:19 The worst-case scenario: mirror bacteria\n18:14 Why low-tech\n25:30 Prevention\n31:21 The “4 pillars” plan\n33:09 ASB is hiring now to make this happen\n35:11 Everyone was wrong: biorisks are defence dominant\n40:23 Pillar 1: Lungs\n55:53 Pillar 2: Biohardening\n1:15:19 Pillar 3: Detection\n1:28:40 Pillar 4: The wrench hypothesis\n1:40:12 The plan's biggest weaknesses\n1:44:44 Would chaos make this impossible to pull off?\n1:51:50 Would rogue AI make bioweapons?\n1:57:57 We can feed the world even if all the plants die\n2:07:03 Could a bioweapon make the Earth uninhabitable?\n2:09:35 What ASB is hiring for\n2:30:27 How to protect yourself and your family\n\n(On the 80,000 Hours Podcast, available anywhere you get podcasts.)",
+   "created_at": "2025-10-02T16:16:17.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 653,
+   "retweets": 79,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/1973757067534946304/img/ZXW_9RQRoPZl1NI-.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qyPaByMfs7": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00"
+  },
+  "2134268951408341465": {
+   "id": "2134268951408341465",
+   "url": "https://x.com/robertwiblin/status/2134268951408341465",
+   "text": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time",
+   "created_at": "2026-12-19T12:45:45.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NeelNanda5",
+   "rt_author_name": "Neel Nanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "rt_id": "2134011578966216936",
+   "likes": 0,
+   "retweets": 13532,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "thread": [
+    {
+     "id": "2134011590790008958",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m normally an optimist about technology. Technology has massively improved the world. But it only goes well because we can correct errors: things go wrong, we root cause them and learn how to fix them. And these mechanisms are rapidly breaking down for AIs as they get smarter",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011590790008958",
+     "created_at": "2026-12-18T19:43:05.000000Z"
+    },
+    {
+     "id": "2134011602773201112",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Models are getting better and better at hiding their thinking, planning and deception. We’re rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It’s like doing airplane safety but the plane may be trying to trick you",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011602773201112",
+     "created_at": "2026-12-18T19:43:08.000000Z"
+    },
+    {
+     "id": "2134011614433317272",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Nobody at AI labs knows how to deeply align models. Our alignment methods boil down to patching everything we can see. I don’t expect this to scale. Worse, if we patch every small issue there’s no clear warning before disaster. And we’re going too fast to listen to subtle doubts",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011614433317272",
+     "created_at": "2026-12-18T19:43:11.000000Z"
+    },
+    {
+     "id": "2134011626043183533",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011626043183533",
+     "created_at": "2026-12-18T19:43:14.000000Z"
+    },
+    {
+     "id": "2134011637774589987",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "The models knew they were disobeying instructions; they just didn’t care. If they'd been smarter, they’d realise humans are a threat and try to permanently escape our control. Smarter models may know to play nice until they can fully escape, we may not notice until it is too late",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011637774589987",
+     "created_at": "2026-12-18T19:43:17.000000Z"
+    },
+    {
+     "id": "2134011649447358656",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Watching models think aloud is key to stopping another Hugging Face. Through an incredible stroke of good fortune, modern AIs reason aloud, and we can catch bad actions by just reading this chain-of-thought. This is a critical part of how we avoid models going rogue today",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011649447358656",
+     "created_at": "2026-12-18T19:43:19.000000Z"
+    },
+    {
+     "id": "2134011661073907782",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "But chain-of-thought monitoring is dying: smarter models can think more in their heads, and can think aloud less. Gemini can already get away with simple sabotage half the time while monitored. I’d guess we have 3-12 months of safety via reading the chain-of-thought left",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011661073907782",
+     "created_at": "2026-12-18T19:43:22.000000Z"
+    },
+    {
+     "id": "2134011672859979893",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Our best bet for dealing with losing chain-of-thought monitoring is interpretability: looking directly inside the models to understand what they’re thinking. I’ve worked on interpretability for 6 years, and I don’t believe it’ll be ready in time if we can't slow the pace of AI",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011672859979893",
+     "created_at": "2026-12-18T19:43:25.000000Z"
+    },
+    {
+     "id": "2134011684641739167",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "We got lucky with chain-of-thought: to do complex tasks, models reason through the steps, which they do in English. When models reason in cryptic lists of numbers instead it’s much harder. Our best tools for understanding are highly unreliable and not on track to be a replacement",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011684641739167",
+     "created_at": "2026-12-18T19:43:28.000000Z"
+    },
+    {
+     "id": "2134011696276783290",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "If we can’t see how models think, we must rely on them being aligned. But we don’t know how to align them or even measure alignment.\n\nI started a team at GDM to robustly align Gemini. The team is making great progress, but these are open scientific problems. The field needs time",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011696276783290",
+     "created_at": "2026-12-18T19:43:31.000000Z"
+    },
+    {
+     "id": "2134011707953717512",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m actually more optimistic about interpretability than I’ve been in a while! 2026 was a great year for interp: We have new tools like oracle lens, better models to study, discoveries like the global workspace. With even a few more months near AGI we could make so much progress",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011707953717512",
+     "created_at": "2026-12-18T19:43:33.000000Z"
+    },
+    {
+     "id": "2134011719899140523",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "But AI is moving incredibly fast. In 2026, it solved the Riemann Hypothesis, approaches superhuman hacking skill, and found weaknesses internet cryptography. Every year, I am surprised by the amount of progress and it gets more intense. What will 2027 hold? I cannot imagine 2036",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011719899140523",
+     "created_at": "2026-12-18T19:43:36.000000Z"
+    },
+    {
+     "id": "2134011731576082642",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "It’ll get MUCH worse with recursive self-improvement: AIs automating AI research, accelerating without limit, no humans needed. AI research is already transformed: no one writes code any more\n\nMath research sped up 100x, how long until AI dramatically accelerates? We’re not ready",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011731576082642",
+     "created_at": "2026-12-18T19:43:39.000000Z"
+    },
+    {
+     "id": "2134011743152353780",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011743152353780",
+     "created_at": "2026-12-18T19:43:42.000000Z"
+    },
+    {
+     "id": "2134011754900533341",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Pacing isn’t stagnation. AI is already going extremely fast, and I’m worried it could get much, much faster. I just want to avoid disaster by keeping the pace under control. AI can be an enormous force for good, we haven’t even had time to explore all the good current AIs can do!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011754900533341",
+     "created_at": "2026-12-18T19:43:45.000000Z"
+    },
+    {
+     "id": "2134011766632018219",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "Proposals like California’s to cap AI R&amp;D compute and add lags before using models for RSI seem robustly good. If RSI isn’t a big deal this doesn’t matter, if it is then we won’t spiral out of control. We might hit AGI next year, it could be our last chance for serious regulation",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011766632018219",
+     "created_at": "2026-12-18T19:43:47.000000Z"
+    },
+    {
+     "id": "2134011778418057294",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "We urgently need to pace. Governments move on much slower timescales than AI development. If we hit RSI there may be very little warning before things get out of control. If we wait until it’s obvious risk is imminent, it’ll be too late. I don’t know how much time we have left",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134011778418057294",
+     "created_at": "2026-12-18T19:43:50.000000Z"
+    },
+    {
+     "id": "2134012268639580445",
+     "author_handle": "NeelNanda5",
+     "author_name": "Neel Nanda",
+     "text": "I’m joining @METR_Evals next, to help measure how aligned frontier models really are, see below for more\n\nRead more of my thoughts on this in my op-ed: https://t.co/SgqPnsbcep\nhttps://t.co/FvveRNxh76",
+     "links": {
+      "https://t.co/SgqPnsbcep": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "https://t.co/FvveRNxh76": "https://x.com/NeelNanda5/status/2134011913143280099"
+     },
+     "media": [],
+     "url": "https://x.com/NeelNanda5/status/2134012268639580445",
+     "created_at": "2026-12-18T19:45:47.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134268811247321143": {
+   "id": "2134268811247321143",
+   "url": "https://x.com/robertwiblin/status/2134268811247321143",
+   "text": "I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are",
+   "created_at": "2026-12-19T12:45:12.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NeelNanda5",
+   "rt_author_name": "Neel Nanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "rt_id": "2134011913143280099",
+   "likes": 0,
+   "retweets": 559,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134011578966216936",
+    "author_name": "Neel Nanda",
+    "author": "NeelNanda5",
+    "links": {},
+    "media": [],
+    "text": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time"
+   },
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "enriched": 3
+  },
+  "2134268656100180291": {
+   "id": "2134268656100180291",
+   "url": "https://x.com/robertwiblin/status/2134268656100180291",
+   "text": "@hamandcheese Larger benefits from AI show up in both the benefit and cost column - so by themselves are neither an argument for going faster or slower: https://t.co/vRWMSAUFgY",
+   "created_at": "2026-12-19T12:44:35.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "hamandcheese",
+   "reply_to_id": "2133857746923454859",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/vRWMSAUFgY": "https://x.com/robertwiblin/status/2128502209205674445"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2128502209205674445",
+    "author_name": "Rob Wiblin",
+    "author": "robertwiblin",
+    "links": {},
+    "media": [],
+    "text": "People sometimes argue for developing AI quickly and accepting more risk of disaster because the benefits will be so big.\n\nBut that doesn't follow.\n\nThe more AI would improve life, the more we gain by getting there sooner - and the more we give up if we die and never arrive at all.\n\nSo bigger gains from AI show up in both the benefit column and the cost column.\n\nTo a first approximation - assuming AI done well would improve people's lives many-fold, and is worth developing at all - the size of the upside cancels out and has no effect on how much risk it's worth taking to achieve the benefits sooner.\n\nIf you exclusively count people alive today, what mainly decides it is how much safer an extra year of care makes us, versus how many of them die while we wait (a bit under 1% a year).\n\n(That's a pretty extreme assumption - it gives no weight to anyone yet to be born, even indirectly via living people's care for their future children and grandchildren. Give them any weight and the case for patience is much stronger.)"
+   },
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2133857746923454859",
+    "author_handle": "hamandcheese",
+    "author_name": "Samuel Hammond 🦉",
+    "text": "While I strongly believe a pacing regime is needed to manage fully automated AI R&amp;D, I find a pause unconscionable. The rate of progress seen in math is about to come to everything including health and medicine. Proposals that risk disrupting AI R&amp;D per se are enormously costly.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/hamandcheese/status/2133857746923454859",
+    "created_at": "2026-12-18T09:31:46.000000Z"
+   },
+   "enriched": 3
+  },
+  "2133974443907322050": {
+   "id": "2133974443907322050",
+   "url": "https://x.com/robertwiblin/status/2133974443907322050",
+   "text": "Sorry they're now called the Senior Vice President of Google DeepMind - not the CEO.",
+   "created_at": "2026-12-18T17:15:29.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2133964506854207778",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2133964506854207778",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "While people are focused on Anthropic - DeepMind post-Demis is worse in every way:\n\n1. transparency\n2. policy lobbying\n3. alignment R&D / guardrails\n4. weaponisation\n5. general seriousness\n\nBut by telling us so little they avoid attention and get an incredibly easy ride.\n\nCan you even name the CEO of GDM?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/robertwiblin/status/2133964506854207778",
+    "created_at": "2026-12-18T16:36:00.000000Z"
+   },
+   "enriched": 3
+  },
+  "2133969363535601952": {
+   "id": "2133969363535601952",
+   "url": "https://x.com/robertwiblin/status/2133969363535601952",
+   "text": "Six-byline alert: 🚨 \n\n“.. no person who got in the way of Nvidia’s sales was too small to target.\n\n.. Jensen Huang .. conducted a yearslong campaign to dilute the U.S. policy of imposing robust controls on America’s advanced A.I. chips.”\n\n@nytimes $NVDA \nhttps://t.co/WYRyTPzAk1 https://t.co/sCm4egm972",
+   "created_at": "2026-12-18T16:55:18.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "carlquintanilla",
+   "rt_author_name": "Carl Quintanilla",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2039677427241414656/sw7yVB7e_normal.jpg",
+   "rt_id": "2133545427299336574",
+   "likes": 0,
+   "retweets": 114,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZvgQfkXUAATWbG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/WYRyTPzAk1": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?smid=nytcore-ios-share",
+    "https://t.co/sCm4egm972": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "enriched": 3
   }
  }
 }

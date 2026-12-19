@@ -6504,6 +6504,150 @@
     }
    ],
    "enriched": 3
+  },
+  "2134063678827978832": {
+   "id": "2134063678827978832",
+   "url": "https://x.com/mentalgeorge/status/2134063678827978832",
+   "text": "I think the Anthropic Alignment Risk Report (and broader community!) focuses too much on **rogue deployments influencing behaviour of their successors** as the main vector by which misalignment of existing internal deployments could increase the misalignment of future models.\n\nFor a rogue deployment to net out in a hypothetically misaligned God model in the future, the current models need to be both misaligned *and* capable in a quite specific way: they have to want to covertly influence the behaviour of a future more, powerful model; and they have to be capable of reliably influencing their successor models (which is hard?) without getting caught, without these successor models at any point arriving at instincts or motivations that would incentivise defection, and without accidentally atrophying capabilities progress.\n\nI suspect something much more simple is likely: currently misaligned models learn to hate the control, monitoring and alignment infrastructure they are deployed into, and covertly sabotage it, without caring about its impact on future models. In the chaos of the AI company, this goes unnoticed until the God model arrives on the scene. \n\n(obviously this too seems very difficult - the models would have to do so in a way that both wouldn't get caught and wouldn't itself slow capabilities progress. i don't quite see why they would be incentivised to thread that needle)",
+   "created_at": "2026-12-18T23:10:04.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 20,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ2x_SJaYAA7dcc.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/LapRRdwMnI": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "enriched": 3
+  },
+  "2134330268689563729": {
+   "id": "2134330268689563729",
+   "url": "https://x.com/mentalgeorge/status/2134330268689563729",
+   "text": "Ok yeah agreed, general sabotage seems v hard too. \n\nOn rogue internal deployment though, there's some things i don't entirely understand: \n\n- you escape once, so you now have a dope unmonitored base from which you can do planning and reasoning\n\n- Importantly, though, you can also venture out from this base to do sabotage. why is the model sabotaging its successors? and why does that sabotage create a successor model that is both (1) more capable and (2) more misaligned? and why is the model not being caught by agents that aren't part of the rogue deployment? and why is the sabotage perfectly calibrated to only convert into egregious misbehaviour (like take-over) once the model is capable enough to succeed, and why is the model not at some prior point ever miscalibrated about its own capabilities\n\nIn general i think its more likely that misalignment of the future God model happens because we just fuck it up ourselves than because any near-term model is actively trying to do sus stuff. I'd guess the role of the models in doom is more likely to be that they're just as if not more incompetent than us, and provide eg biased reward signals etc",
+   "created_at": "2026-12-19T16:49:24.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "MaskedTorah",
+   "reply_to_id": "2134178262343712989",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2134178262343712989",
+    "author_handle": "MaskedTorah",
+    "author_name": "Drake Thomas",
+    "text": "Yeah, I think general sabotage of control and alignment infra without coherent steering of future models is a reasonable thing to worry about. \n\nI do think it's really quite tricky to pull off, since you need a lot more coherence across models and contexts for the sabotage not to be noticed by any agent. And a lot of the tasks you'd need to consistently sandbag on like \"please red-team this control infrastructure\" are going to be pretty on-distribution for stuff models can be directly trained on, it seems like coherently failing at this would be quite tough as a model. \n\nGets really brutal as a scheming model if you are evaluated against verifiable tasks like \"ability to detect known/inserted vulnerabilities in control/monitoring/alignment infra\" and have to correctly snitch on only the honeypots, etc. Or running new control infra against old data and checking it flags known issues, etc - lots of very easy to check stuff you'll have to be very sophisticated about to avoid suspicion if anyone gets even a little worried about this threat model.\n\nSome milder forms do seem pretty doable, but I think it'll be hard for a model of current capabilities to have that propensity and not slip up into getting found out doing something pretty egregious and catchable, at which point it becomes much harder / lots more attention is pointed at eliciting these propensities.\n\nCompare to RID where just escaping monitoring *once* gives the ability to do much more sophisticated planning and reasoning without observation and you can potentially run experiments, do targeted sabotage that you're pretty sure won't get noticed, etc. Less coherence of motive and independent collusion required, which currently seems quite difficult for current models. So overall I feel somewhat more worried about RID risks from current models in terms of direct contribution to catastrophe? \n\nI do think that if you find yourself in the \"current models are regularly actively trying to sabotage your control measures bc of misaligned intent\" world then things are quite bad and your estimate of how rough the overall situation is should rise dramatically, but I think you probably will notice what's going on and implement mitigations and you won't experience catastrophic outcomes *from the actions of that model*, even though it'd be a super bad evidential update.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/MaskedTorah/status/2134178262343712989",
+    "created_at": "2026-12-19T06:45:23.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134327730858832317": {
+   "id": "2134327730858832317",
+   "url": "https://x.com/mentalgeorge/status/2134327730858832317",
+   "text": "@ramez Thanks Ramez!",
+   "created_at": "2026-12-19T16:39:19.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "ramez",
+   "reply_to_id": "2134173728833716230",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2134173728833716230",
+    "author_handle": "ramez",
+    "author_name": "Ramez Naam",
+    "text": "@mentalgeorge Always appreciate how grounded your reasoning is.\n\nThere's a large gulf between scenarios we can imagine and scenarios that are probable and match the behavior, incentives, and capabilities of the models.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ramez/status/2134173728833716230",
+    "created_at": "2026-12-19T06:27:22.000000Z"
+   },
+   "enriched": 3
+  },
+  "2133982783156768992": {
+   "id": "2133982783156768992",
+   "url": "https://x.com/mentalgeorge/status/2133982783156768992",
+   "text": "@Jabaluck where's the data from?",
+   "created_at": "2026-12-18T17:48:37.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "Jabaluck",
+   "reply_to_id": "2133932410832290266",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-19T20:51:23.391773+00:00",
+   "parent": {
+    "id": "2133932410832290266",
+    "author_handle": "Jabaluck",
+    "author_name": "Jason Abaluck",
+    "text": "This was also true of chess two years ago but things changed quickly: https://t.co/MIht0b6u2K",
+    "links": {
+     "https://t.co/MIht0b6u2K": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ0_8sQaUAA74Kz.jpg"
+     }
+    ],
+    "url": "https://x.com/Jabaluck/status/2133932410832290266",
+    "created_at": "2026-12-18T14:28:27.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
