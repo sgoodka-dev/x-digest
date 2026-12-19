@@ -7,6 +7,6 @@
   "email_subject_prefix": "X digest",
   "smtp_host": "smtp.mail.yahoo.com",
   "smtp_port": 465,
-  "provider": "twitterapi_io",
+  "provider": "socialdata",
   "max_pages_per_account": 5
 }

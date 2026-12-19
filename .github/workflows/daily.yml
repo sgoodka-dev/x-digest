@@ -33,19 +33,19 @@ jobs:
 
       - name: Fetch new tweets
         env:
-          TWITTERAPI_KEY: ${{ secrets.TWITTERAPI_KEY }}
+          SOCIALDATA_KEY: ${{ secrets.SOCIALDATA_KEY }}
         run: python scripts/fetch.py
 
       - name: Fetch hand-picked tweets
         continue-on-error: true
         env:
-          TWITTERAPI_KEY: ${{ secrets.TWITTERAPI_KEY }}
+          SOCIALDATA_KEY: ${{ secrets.SOCIALDATA_KEY }}
         run: python scripts/extras.py
 
       - name: Resolve links and fetch linked tweets
         continue-on-error: true
         env:
-          TWITTERAPI_KEY: ${{ secrets.TWITTERAPI_KEY }}
+          SOCIALDATA_KEY: ${{ secrets.SOCIALDATA_KEY }}
         run: python scripts/enrich.py
 
       - name: Rebuild data page
