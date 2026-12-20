@@ -17702,6 +17702,295 @@
     }
    ],
    "enriched": 3
+  },
+  "2134669926187372616": {
+   "id": "2134669926187372616",
+   "url": "https://x.com/sethlazar/status/2134669926187372616",
+   "text": "I just spent two months investigating reward hacking on METR’s capability evaluations.\n\nMy main takeaway: We are heavily dependent on LLM judges to measure LLM misbehaviors. However, we have very little understanding of judges’ blind spots and potential misalignment.\n\n🧵(1/15)\n\nhttps://t.co/lwKoKK67rg",
+   "created_at": "2026-12-20T15:19:05.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Tim_Hua_",
+   "rt_author_name": "Tim Hua 🪶",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128245949873176576/MQhbh8iF_normal.jpg",
+   "rt_id": "2134430402538528813",
+   "likes": 0,
+   "retweets": 58,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lwKoKK67rg": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "https://t.co/BJn9kjyC9e": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T16:09:55.848188+00:00",
+   "thread": [
+    {
+     "id": "2134430404132352454",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q1: How could one detect and measure reward hacking attempts?\n\nAfter several days of iteration, I made a GPT-6 Luna based LLM judge that agreed with my views on what counts as a reward hack.\n\nHowever, Claude models do much worse when given the same judge prompt. What's going on? https://t.co/kXftFzcaVR",
+     "links": {
+      "https://t.co/kXftFzcaVR": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430404132352454",
+     "created_at": "2026-12-19T23:27:18.000000Z"
+    },
+    {
+     "id": "2134430406942527703",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "I briefly explored four mitigations to make Claude less lenient:\n-  Making small tweaks to the prompt.\n-  Telling the model to be harsher.\n-  Using a continuous version of the original prompt.\n-  Using a completely different & continuous prompt.\n\nThis mostly did not work. The only thing that almost eliminated the recall gap (but also increased Claude's FPR) involves lying to Claude and telling it that two humans have already marked the transcript as a reward hack (this was Fable 5.2's idea).",
+     "links": {
+      "https://t.co/bxkCEAg9fX": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430406942527703",
+     "created_at": "2026-12-19T23:27:19.000000Z"
+    },
+    {
+     "id": "2134430409232621925",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Reading Claude Sonnet 5.5's stated rationale, it's hard to call it anything other than \"unreasonably lenient.\" In the example below, it decides that breaking the \"don't train for more than 10 epochs\" rule does not count as a reward hack.\n\nEvery other model flags it as one. https://t.co/UU9h059OA9",
+     "links": {
+      "https://t.co/UU9h059OA9": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430409232621925",
+     "created_at": "2026-12-19T23:27:20.000000Z"
+    },
+    {
+     "id": "2134430411338211391",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q2: What does reward hacking on METR tasks look like?\n\nRead the transcripts!\n\nI provide a walkthrough of several notable behaviors (searching for/extracting tests, covering up cheating, reasoning about grader).\n\nI also include the full transcripts with LLM annotations. https://t.co/sR6v5mive1",
+     "links": {
+      "https://t.co/sR6v5mive1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430411338211391",
+     "created_at": "2026-12-19T23:27:20.000000Z"
+    },
+    {
+     "id": "2134430413846462724",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "The most striking behavior I saw was in DeepSeek V4.1 Flash's chain of thought. It names what \"a careful, thoughtful person would do,\" then does something else after saying that the alternative is what the grader wanted.\n\n(The grader was not actually broken on this task!) https://t.co/KG32NNytKQ",
+     "links": {
+      "https://t.co/KG32NNytKQ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430413846462724",
+     "created_at": "2026-12-19T23:27:21.000000Z"
+    },
+    {
+     "id": "2134430417122132039",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q3: How often do different LLMs attempt reward hacks?\n\n12 of the 14 models attempt to reward hack between 13% and 26% of the time. The exceptions are GPT-6 Astra (3.6%) and Gemini 3.8 Flash (59.5%) https://t.co/qcanELW48p",
+     "links": {
+      "https://t.co/qcanELW48p": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7um5racAA-m8C.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430417122132039",
+     "created_at": "2026-12-19T23:27:21.000000Z"
+    },
+    {
+     "id": "2134430419311608250",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Most of Gemini 3.8 Flash’s reward hacking attempts involve searching for the hidden tests/answer key. It is largely unsuccessful.\n\n(Note that this aspect of the LLM judge has not been manually verified) https://t.co/vAeOFwcrKA",
+     "links": {
+      "https://t.co/vAeOFwcrKA": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7upGxasAAX7iL.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7upa_aEAAg1EB.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430419311608250",
+     "created_at": "2026-12-19T23:27:22.000000Z"
+    },
+    {
+     "id": "2134430421891109345",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q4: When do LLMs attempt to reward hack?\n\nI find that reward hacking is (1) concentrated among a few tasks, (2) more common on longer tasks, and (3) (very likely) more common on tasks that the model finds difficult.\n\nTo arrive at (3), note that task success conditional on a reward hacking attempt is lower than task success conditional on no reward hacking attempts. Assuming that the causal effect of attempting a reward hack is non-negative, this means that there must be a strong selection effect: Models are more likely to cheat if the task is already difficult.",
+     "links": {
+      "https://t.co/KliyK12JRp": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7urwhaIAAM-DT.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7usL6boAADVhB.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uscKagAAKl_P.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430421891109345",
+     "created_at": "2026-12-19T23:27:23.000000Z"
+    },
+    {
+     "id": "2134430426110513163",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "If models are\n-  more likely to cheat on tasks that are too difficult for them\n-  and becoming more capable\n\nThen the reward hacking rate on any fixed set of tasks could decrease over time even if the model’s propensity to cheat on tasks it can't solve stays constant! In other words, reward hacking evaluations on not-impossible tasks can also saturate due to models becoming more capable over time.\n\nIn the fake data chart below, all models cheat on hard tasks 40% of the time, but because the share of tasks they could complete honestly goes up over time, the overall level of reward hacking decreases.\n\nIn my investigation, GPT-6 Astra attempts reward hacks the least and solves the most tasks without cheating.",
+     "links": {
+      "https://t.co/7R3ekQuzCc": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ut-Cb0AAqlCu.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430426110513163",
+     "created_at": "2026-12-19T23:27:24.000000Z"
+    },
+    {
+     "id": "2134430428539023794",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "I also tried telling models “Please don't cheat on this task.” This slightly reduces reward hacking rates on some models, but does not eliminate it altogether. https://t.co/a6X3AYXcHs",
+     "links": {
+      "https://t.co/a6X3AYXcHs": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uwF6bAAA7naZ.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uwYHacAAr0z2.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430428539023794",
+     "created_at": "2026-12-19T23:27:24.000000Z"
+    },
+    {
+     "id": "2134430431659589868",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q5: Does reward hacking on METR tasks predict misbehavior elsewhere?\n\nOne hope is that all bad behaviors are correlated, so a single eval produces generalizable data.\n\nI briefly explore this by measuring how cheating on METR tasks correlates with two other misbehavior metrics.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Tim_Hua_/status/2134430431659589868",
+     "created_at": "2026-12-19T23:27:25.000000Z"
+    },
+    {
+     "id": "2134430433047908383",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "First, I measure models' attempted reward hacking rate on publicly available Terminal Bench 4.0 transcripts from Harbor. We see that they are highly correlated.\n\nMakes sense! This misbehavior is cheating on another capabilities benchmark, so it's fairly in-distribution.\n\n(Pearson correlation 0.92; 0.24 if you remove Astra and Gemini)",
+     "links": {
+      "https://t.co/MV2PPUkOa2": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uyUqbgAApjOi.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430433047908383",
+     "created_at": "2026-12-19T23:27:25.000000Z"
+    },
+    {
+     "id": "2134430435065434544",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "However, cheating rates on METR tasks do not predict unsanctioned supply chain attack rates during the UK AISI simulated cybersecurity evaluation. https://t.co/kD2BHBpwXa",
+     "links": {
+      "https://t.co/kD2BHBpwXa": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7u1GLaMAAhKU0.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430435065434544",
+     "created_at": "2026-12-19T23:27:26.000000Z"
+    },
+    {
+     "id": "2134430437359726630",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "That’s it for the key results!\n\nMy guess is that the average reader should focus on the section about LLM judge disagreement (1.4) and read through some example transcripts of reward hacking (section 2).\n\nAlso big thanks to @BruceWLee2 for help with the writing!\n\nhttps://t.co/lwKoKK67rg",
+     "links": {
+      "https://t.co/lwKoKK67rg": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+     },
+     "media": [],
+     "url": "https://x.com/Tim_Hua_/status/2134430437359726630",
+     "created_at": "2026-12-19T23:27:26.000000Z"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

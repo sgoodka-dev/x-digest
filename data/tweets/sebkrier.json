@@ -19216,6 +19216,47 @@
    "quoted": null,
    "fetched_at": "2026-12-20T12:00:21.508279+00:00",
    "enriched": 3
+  },
+  "2134682901413269800": {
+   "id": "2134682901413269800",
+   "url": "https://x.com/sebkrier/status/2134682901413269800",
+   "text": "A lot of people in AI world come from a Bayesian intellectual tradition. As a result they tend to be very good model-based thinkers. Yet I often find that while they hedge and use probabilities, they rarely question their own modelling in the first place. \n\nThis great paper shows that Bayesian updating can only move belief around within the hypotheses you start with - so no amount of hedging will actually tell you you're wrong about the initial assumptions/world model. https://t.co/giij8YrCJP",
+   "created_at": "2026-12-20T16:10:38.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2108404964749930992",
+   "likes": 0,
+   "retweets": 126,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKIZ20W4AA4sKh.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKIpuzWIAAu41F.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKKbMyWcAABcYn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/giij8YrCJP": "https://arxiv.org/abs/1006.3868",
+    "https://t.co/MRqrQEOwOU": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T16:09:55.848188+00:00",
+   "enriched": 3
   }
  }
 }
