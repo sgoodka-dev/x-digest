@@ -3473,6 +3473,92 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-18T19:46:18.933779+00:00"
+  },
+  "2134689688078385323": {
+   "id": "2134689688078385323",
+   "url": "https://x.com/jasminewsun/status/2134689688078385323",
+   "text": "no better time to release a personal project of mine: https://t.co/pSKSwPfz3F (the singularity, live in charts)\n\ni check it every day, see more charts in thread https://t.co/sKJmp6ufj7",
+   "created_at": "2026-12-20T16:37:36.000000Z",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "willdepue",
+   "rt_author_name": "will depue",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1933036715343839232/NtsZBjee_normal.jpg",
+   "rt_id": "2134647683453231145",
+   "likes": 0,
+   "retweets": 226,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ_KwXwWoAAlAHk.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/pSKSwPfz3F": "https://singularity-index.org",
+    "https://t.co/sKJmp6ufj7": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134458685774876774",
+    "author_name": "Dan Roberts",
+    "author": "danintheory",
+    "links": {
+     "https://t.co/L9PlM2pi8K": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+    },
+    "media": [],
+    "text": "We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K"
+   },
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "enriched": 3
+  },
+  "2134689679056531759": {
+   "id": "2134689679056531759",
+   "url": "https://x.com/jasminewsun/status/2134689679056531759",
+   "text": "@willdepue really cool",
+   "created_at": "2026-12-20T16:37:34.000000Z",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": true,
+   "reply_to": "willdepue",
+   "reply_to_id": "2134647683453231145",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "parent": {
+    "id": "2134647683453231145",
+    "author_handle": "willdepue",
+    "author_name": "will depue",
+    "text": "no better time to release a personal project of mine: https://t.co/pSKSwPfz3F (the singularity, live in charts)\n\ni check it every day, see more charts in thread https://t.co/sKJmp6ufj7",
+    "links": {
+     "https://t.co/pSKSwPfz3F": "https://singularity-index.org",
+     "https://t.co/sKJmp6ufj7": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ_KwXwWoAAlAHk.jpg"
+     }
+    ],
+    "url": "https://x.com/willdepue/status/2134647683453231145",
+    "created_at": "2026-12-20T13:50:42.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

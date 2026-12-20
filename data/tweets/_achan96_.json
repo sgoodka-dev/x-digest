@@ -8375,6 +8375,96 @@
     "created_at": "2026-12-18T16:19:15.000000Z"
    },
    "enriched": 3
+  },
+  "2134695646326317555": {
+   "id": "2134695646326317555",
+   "url": "https://x.com/_achan96_/status/2134695646326317555",
+   "text": "On short timelines, why do we need a U.S.-China compute-based pacing deal? \n\nEspecially with stronger export controls, U.S. compute far exceeds Chinese compute up until 2030 (and probably a bit beyond too)\n\nEven if both sides bought into the AGI race narrative, the U.S. would have far higher breakout capacity to develop and deploy AGI",
+   "created_at": "2026-12-20T17:01:17.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 22,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ_065paIAAtugA.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/I01UipuJ0D": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "thread": [
+    {
+     "id": "2134695648293515282",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "plot from https://t.co/9YEKy0ASlo",
+     "links": {
+      "https://t.co/9YEKy0ASlo": "https://techstatecraft.org/compute/"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2134695648293515282",
+     "created_at": "2026-12-20T17:01:17.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134695648293515282": {
+   "id": "2134695648293515282",
+   "url": "https://x.com/_achan96_/status/2134695648293515282",
+   "text": "plot from https://t.co/9YEKy0ASlo",
+   "created_at": "2026-12-20T17:01:17.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2134695646326317555",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/9YEKy0ASlo": "https://techstatecraft.org/compute/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "parent": {
+    "id": "2134695646326317555",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "On short timelines, why do we need a U.S.-China compute-based pacing deal? \n\nEspecially with stronger export controls, U.S. compute far exceeds Chinese compute up until 2030 (and probably a bit beyond too)\n\nEven if both sides bought into the AGI race narrative, the U.S. would have far higher breakout capacity to develop and deploy AGI",
+    "links": {
+     "https://t.co/I01UipuJ0D": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ_065paIAAtugA.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2134695646326317555",
+    "created_at": "2026-12-20T17:01:17.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

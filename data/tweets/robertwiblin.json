@@ -21650,6 +21650,31 @@
    "quoted": null,
    "fetched_at": "2026-12-20T16:09:55.848188+00:00",
    "enriched": 3
+  },
+  "2134702189356425687": {
+   "id": "2134702189356425687",
+   "url": "https://x.com/robertwiblin/status/2134702189356425687",
+   "text": "Some argue Hugging Face was no big deal because it could have been avoided with better sandboxes.\n\nBut all the AI companies use private experimental models (e.g. Model 7) internally without any sandboxing.\n\nNor do they want to start (it's faster to just give all permissions).",
+   "created_at": "2026-12-20T17:27:17.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 25,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "enriched": 3
   }
  }
 }

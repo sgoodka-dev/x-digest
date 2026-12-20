@@ -5115,6 +5115,48 @@
     "created_at": "2026-09-27T18:11:07.000000Z"
    },
    "enriched": 3
+  },
+  "2134713676468981926": {
+   "id": "2134713676468981926",
+   "url": "https://x.com/slatestarcodex/status/2134713676468981926",
+   "text": "Not sure I understand what you mean. I agree that export controls alone could ensure we \"win the race\" under short timelines, but the goal of a pacing deal isn't to win the race, it's to buy enough time to make AI safer, for example by solving alignment. \n\nBecause capabilities scale with something like log(compute), big compute advantages only buy short leads. I think a 70x compute advantage represents a US lead of a few years (from eyeballing current compute advantage vs. lead and guessing at the scaling). I don't know how much time it will take to \"make AI safer\", but I wouldn't want to bet the world on it being only a few years. A compute-based pacing deal could give us as much time as we needed, conditional on the deal lasting.",
+   "created_at": "2026-12-20T18:12:56.000000Z",
+   "author_handle": "slatestarcodex",
+   "author_name": "Scott Alexander",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2134695646326317555",
+   "avatar": "https://pbs.twimg.com/profile_images/378800000009065862/83d72de47e2a2470c482bc75406b42a7_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 13,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-20T19:20:33.713472+00:00",
+   "parent": {
+    "id": "2134695646326317555",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "On short timelines, why do we need a U.S.-China compute-based pacing deal? \n\nEspecially with stronger export controls, U.S. compute far exceeds Chinese compute up until 2030 (and probably a bit beyond too)\n\nEven if both sides bought into the AGI race narrative, the U.S. would have far higher breakout capacity to develop and deploy AGI",
+    "links": {
+     "https://t.co/I01UipuJ0D": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ_065paIAAtugA.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2134695646326317555",
+    "created_at": "2026-12-20T17:01:17.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
