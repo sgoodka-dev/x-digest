@@ -4022,6 +4022,40 @@
    "quoted": null,
    "fetched_at": "2026-12-18T19:46:18.933779+00:00",
    "enriched": 3
+  },
+  "2134767051160051857": {
+   "id": "2134767051160051857",
+   "url": "https://x.com/ajeya_cotra/status/2134767051160051857",
+   "text": "Scoring AI 2027, \"Late 2026\"\n1. mainstream conversation: true\n2. stock market up 30%: false (more like 7%)\n3. stock market led by AI companies: yes, gains concentrated there\n4. bad job market for junior software engineers: yes\n5. \"everything taught by a CS degree\": yes (https://t.co/iabtJIm4bt)\n6. familiarity with AI considered important job skill: yes\n7. 10,000 person anti-AI protest in DC: no, more like 1000 spread across multiple cities (https://t.co/S3TQkjZ9uM)\n\nscore: 5/7",
+   "created_at": "2026-12-20T21:45:01.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jessi_cata",
+   "rt_author_name": "jessicat",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1685306838835675136/_5D67lxc_normal.jpg",
+   "rt_id": "2134576371448123811",
+   "likes": 0,
+   "retweets": 45,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png"
+    }
+   ],
+   "links": {
+    "https://t.co/iabtJIm4bt": "https://www.bscsbench.com/",
+    "https://t.co/S3TQkjZ9uM": "https://stoptherace.ai/",
+    "https://t.co/5bdOrV7ykg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
   }
  }
 }

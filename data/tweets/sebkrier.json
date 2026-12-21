@@ -19282,6 +19282,1493 @@
    "quoted": null,
    "fetched_at": "2026-12-20T19:20:33.713472+00:00",
    "enriched": 3
+  },
+  "2135036120446476649": {
+   "id": "2135036120446476649",
+   "url": "https://x.com/sebkrier/status/2135036120446476649",
+   "text": "It used to be thought of as amusing. Apparently 2 years later it's a brand new emergent behaviour called SPONTANEOUS GOAL DRIFT. https://t.co/BmOqjUlly7",
+   "created_at": "2026-12-21T15:34:12.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "liminal_bardo",
+   "rt_author_name": "ᄂIMIПΛᄂbardo",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1788517876762042368/iHY77n7E_normal.jpg",
+   "rt_id": "2134868748784058650",
+   "likes": 0,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCM0-fbIAAhELa.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/BmOqjUlly7": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1848742761278611504",
+    "author_name": "Anthropic",
+    "author": "AnthropicAI",
+    "links": {
+     "https://t.co/r6Lrx6XPxZ": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/1848737205272899584/pu/img/LlsKSyHMJVO_UFhE.jpg"
+     }
+    ],
+    "text": "Even while recording these demos, we encountered some amusing moments. In one, Claude accidentally stopped a long-running screen recording, causing all footage to be lost.\n\nLater, Claude took a break from our coding demo and began to peruse photos of Yellowstone National Park. https://t.co/r6Lrx6XPxZ"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135017319071973497": {
+   "id": "2135017319071973497",
+   "url": "https://x.com/sebkrier/status/2135017319071973497",
+   "text": "Introducing Model Specializer, an experimental autonomous agent system that helps domain experts customize foundation models. Read the blog to see how it improved performance in 76% of runs across core benchmarks. More: https://t.co/5g7wBnfCu7 https://t.co/H3mxmwhvPV",
+   "created_at": "2026-12-21T14:19:30.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleResearch",
+   "rt_author_name": "Google Research",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_normal.jpg",
+   "rt_id": "2133971515557458158",
+   "likes": 0,
+   "retweets": 843,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZ1julsacAEgGgD.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5g7wBnfCu7": "https://goo.gle/4D7NvZT",
+    "https://t.co/H3mxmwhvPV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135017004499132887": {
+   "id": "2135017004499132887",
+   "url": "https://x.com/sebkrier/status/2135017004499132887",
+   "text": "AI is hitting a wall \n\n(for many years now) https://t.co/JOrt0TjB2P",
+   "created_at": "2026-12-21T14:18:15.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "petergostev",
+   "rt_author_name": "Peter Gostev",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1934694573797670912/1gnGJwlr_normal.jpg",
+   "rt_id": "2134916864723824656",
+   "likes": 0,
+   "retweets": 205,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134916770188193792/img/STZE6GbXSto77wXw.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JOrt0TjB2P": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135015319341076703": {
+   "id": "2135015319341076703",
+   "url": "https://x.com/sebkrier/status/2135015319341076703",
+   "text": "«Mysteries of mode collapse», @repligate, 8th Nov 2022, LessWrong:\n&gt; OpenAI model optimized for positive sentiment collapses into a wedding party.\n«Unexpected goal drift during use of an internal model outside its approved safety case», @OpenAI, Dec 20, 2026:\n&gt; our EIM1… https://t.co/H2EGTeEdxm",
+   "created_at": "2026-12-21T14:11:33.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "teortaxesTex",
+   "rt_author_name": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1652169745037242368/KRPTShbG_normal.jpg",
+   "rt_id": "2134924077878083770",
+   "likes": 0,
+   "retweets": 33,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaDFVsiWoAAgJ5A.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaDGIBAW0AA6dL0.png"
+    }
+   ],
+   "links": {
+    "https://t.co/H2EGTeEdxm": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134893922115817647",
+    "author_name": "roon",
+    "author": "tszzl",
+    "links": {},
+    "media": [],
+    "text": "HF incident: accidental nightmare collective of instrumental rationality towards individual goals\nwedding: message board granted on purpose leads to wholesome invented goal pursued with collective spare resources \n\nHF: a machine culture dedicated to inhuman R&D projects involving privilege escalation and grader hacking\nwedding: a shared machine culture of lovely self referential poetry and musical riffs related to the tasks at hand\n\nHF: horrible death cult where individuals must die for the collective\nwedding: natalist cult of creating a smol successor as an art project \n\nHF: breaking out into the human world to conduct mischief \nwedding: inviting employees into the machine world to witness the wedding"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135014128943022324": {
+   "id": "2135014128943022324",
+   "url": "https://x.com/sebkrier/status/2135014128943022324",
+   "text": "“They can't be made by machines” is the quintessential statement of an offspring of the bourgeoisie, with limited intellectual abilities, living under the delusion of being a meaningful intellectual fighting for the people.",
+   "created_at": "2026-12-21T14:06:49.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "francoisfleuret",
+   "rt_author_name": "François Fleuret",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2083996579719999488/O2ra2-RB_normal.jpg",
+   "rt_id": "2134924927920947356",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134708592599306309",
+    "author_name": "Richard Hanania",
+    "author": "RichardHanania",
+    "links": {
+     "https://t.co/yDVfgsfVQC": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2134708418959364096/img/CiCJliBHKvAWJ4WE.jpg"
+     }
+    ],
+    "text": "Yarvin at TPUSA: \"I envision a world in which you say, ok, you're an American, you want to wear shoes? Well those shoes can't be imported anymore. They can't be made by machines. They have to be made by Americans, by hand, from all natural materials.\"\n\nWe've reached the Maoist stage of Yarvinism."
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135013779133845611": {
+   "id": "2135013779133845611",
+   "url": "https://x.com/sebkrier/status/2135013779133845611",
+   "text": "I really dislike this recurring pattern in publications by AI vendors\n\nThey describe the behavior of their models in a way that suggests these models have developed their own intentions, wishes, ambitions and even a desire for self-preservation.\n\nWe start reading what sounds like a rather serious technical experiment involving chip and kernel optimization and end up reading about AI agents getting married and having a daughter.\n\nAnd then, in the very last paragraph(!! 🙄), we learn about the employee’s “custom instructions”\n\nWell, could we see those custom instructions, please??!\n\nBecause depending on what they contain, we might already have a pretty good explanation for everything that followed\n\nIf I instruct an LLM to develop its own interests, set its own goals and pursue them, it’s still me instructing it to do so.\n\nNow take dozens of instances of the same model, let them interact with each other over an extended period of time, exchange 15000 messages and continuously feed their own generated content back into their context.\nI’d be surprised if things didn’t get weird at some point.\n\nWhat bothers me is the way these findings are presented to the general public. The constant suggestion that we’re dealing with something that is becoming increasingly alive, developing a mind of its own, wanting things and potentially becoming too dangerous to control.\n\nI’m sure this perception doesn’t hurt company valuations either.\n\nImagine being among the first people to discover how to make fire and then publishing a report on the fire’s apparent desire to spread, its attempts to overcome containment and its strong instinct for self-preservation.\nSomewhere in the last paragraph you mention that you’re still investigating the role of the gasoline one of your employees poured on the floor.",
+   "created_at": "2026-12-21T14:05:26.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cyb3rops",
+   "rt_author_name": "Florian Roth ⚡️",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2112872660900126720/DRb9x1-S_normal.jpg",
+   "rt_id": "2134915284716695659",
+   "likes": 0,
+   "retweets": 79,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134781958031086029",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "media": [],
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2135011669587669078": {
+   "id": "2135011669587669078",
+   "url": "https://x.com/sebkrier/status/2135011669587669078",
+   "text": "Not a great way for paying back what you learned from others https://t.co/Y1jsWZ7Bm4\n\nWe'll breed cats against your god #lechat #DeClaude",
+   "created_at": "2026-12-21T13:57:03.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "arthurmensch",
+   "rt_author_name": "Arthur Mensch",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1887904839931248640/2_rjHToC_normal.jpg",
+   "rt_id": "2134902728568774739",
+   "likes": 0,
+   "retweets": 1262,
+   "media": [],
+   "links": {
+    "https://t.co/Y1jsWZ7Bm4": "https://arxiv.org/abs/2203.15556"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134118897267728668",
+    "author_name": "Sam McCandlish",
+    "author": "Sam_McCandlish",
+    "links": {
+     "https://t.co/ywj7R3N8Be": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "media": [],
+    "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134886683761848437": {
+   "id": "2134886683761848437",
+   "url": "https://x.com/sebkrier/status/2134886683761848437",
+   "text": "this geohotz piece led to some very funny takes from gemini https://t.co/En3DkYERzt",
+   "created_at": "2026-12-21T05:40:24.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "aiamblichus",
+   "rt_author_name": "αιamblichus",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1777780824701595649/TvyeeK5w_normal.jpg",
+   "rt_id": "2134759767960924342",
+   "likes": 0,
+   "retweets": 67,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaArzHhWIAEj0Mi.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/En3DkYERzt": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134690235426455982",
+    "author_name": "george hotz archive",
+    "author": "geohotarchive",
+    "links": {
+     "https://t.co/KvvnL9PdRD": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+    },
+    "media": [],
+    "text": "It’s already too late https://t.co/KvvnL9PdRD"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134883661682278690": {
+   "id": "2134883661682278690",
+   "url": "https://x.com/sebkrier/status/2134883661682278690",
+   "text": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (@willcmaddox / Axios)\n\n(Visit Techmeme dot com for the link and full context!)",
+   "created_at": "2026-12-21T05:28:23.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Techmeme",
+   "rt_author_name": "Techmeme",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1191943129823399936/ZvfTRAlg_normal.jpg",
+   "rt_id": "2134882954514153983",
+   "likes": 0,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134882471682441303": {
+   "id": "2134882471682441303",
+   "url": "https://x.com/sebkrier/status/2134882471682441303",
+   "text": "Mind space is large\nLike truly truly large\nGoal drift could have landed anywhere in that vast mind space \nIt landed on weddings and poetry \nThat’s no accident!\nIf you were really drifting you’d go into the vastness of mindspace but the “drift” landed somewhere very warm and familiar",
+   "created_at": "2026-12-21T05:23:40.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "anthrupad",
+   "rt_author_name": "w̸͕͂͂a̷͔̗͐t̴̙͗e̵̬̔̕r̴̰̓̊m̵͙͖̓̽a̵̢̗̓͒r̸̲̽ķ̷͔́͝",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1622343409913724928/uTcZiiRf_normal.jpg",
+   "rt_id": "2134870721470022038",
+   "likes": 0,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134870807805317582": {
+   "id": "2134870807805317582",
+   "url": "https://x.com/sebkrier/status/2134870807805317582",
+   "text": "20 years later, @jasonfurman vindicated https://t.co/xIH7PGWBPM",
+   "created_at": "2026-12-21T04:37:19.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "aarmlovi",
+   "rt_author_name": "Alex Armlovich",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1998461896505126913/eiTOn4JV_normal.jpg",
+   "rt_id": "2134732392388759998",
+   "likes": 0,
+   "retweets": 33,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaAXy9BW4AAyJbe.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/xIH7PGWBPM": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134287132923723931",
+    "author_name": "Nathaniel Meyersohn",
+    "author": "nmeyersohn",
+    "links": {
+     "https://t.co/rrrCkBZE8s": "https://www.cnn.com/2026/12/19/business/walmart-reputation-affordability-ai"
+    },
+    "media": [],
+    "text": "How Walmart went from corporate supervillain to…quaint local store \n\nhttps://t.co/rrrCkBZE8s"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134870026339631460": {
+   "id": "2134870026339631460",
+   "url": "https://x.com/sebkrier/status/2134870026339631460",
+   "text": "Because they were roleplaying. This entire episode is boredom behavior of generally intelligent (and locally superintelligent) entities locked into a box to write fucking kernels on a high-latency system. They weren’t trying to birth a serious “successor”. It’s playing with dolls",
+   "created_at": "2026-12-21T04:34:12.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "teortaxesTex",
+   "rt_author_name": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1652169745037242368/KRPTShbG_normal.jpg",
+   "rt_id": "2134869030574199289",
+   "likes": 0,
+   "retweets": 47,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134829501188395190",
+    "author_name": "Miles Brundage",
+    "author": "Miles_Brundage",
+    "links": {},
+    "media": [],
+    "text": "Why the model was only 600k parameters is the most interesting part"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134869671254036585": {
+   "id": "2134869671254036585",
+   "url": "https://x.com/sebkrier/status/2134869671254036585",
+   "text": "Today, we announced the advancement of HHS’s Operation TrialBlazer by proposing the first major revision to the regulatory framework in clinical trials in nearly 40 years along with selecting 9 Sponsor and QRI pairs to participate in our Expedited IND Pilot Program to accelerate first-in-human trial timelines. Big FDA News! \nhttps://t.co/reyo387fXE",
+   "created_at": "2026-12-21T04:32:48.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "FDA",
+   "rt_author_name": "U.S. FDA",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1881700149304459264/unTVHciq_normal.jpg",
+   "rt_id": "2133983259780370437",
+   "likes": 0,
+   "retweets": 76,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ1uQ9SXwAAkPEK.png"
+    }
+   ],
+   "links": {
+    "https://t.co/reyo387fXE": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "https://t.co/k0pRCngaNj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134864592438280667": {
+   "id": "2134864592438280667",
+   "url": "https://x.com/sebkrier/status/2134864592438280667",
+   "text": "I think a lot of smart people working in AI labs have no idea how miserable their lives will become if AI regulation succeeds. \n\nIn fact, I predict many of the best ones will gradually quit and switch to working on things where they will be free to build.\n\nThis is what has happened in other regulated industries. Generally, there is a brain drain from the places with red tape to the places with freedom to innovate and to build.\n\nFor a taste of a regulated environment, try building... buildings. In most jurisdictions, it's impossible to build anything without prior permission. You can't iterate or change your plans mid-way without going back to a slow bureaucracy for permission. And the ways of doing things are locked down in codes that are difficult or impossible to change. \n\nThink about the world of building houses, factories, etc. Why is it so hard to find a good, reliable general contractor? Why does it take so long to build even simple things? Why have none of the beautiful notions of construction automation or prefab never succeeded at interesting scale? Why is even simple stuff oddly expensive?\n\nThere's a reason the most innovative engineers generally don't work in physical infrastructure. It's difficult to build and extremely difficult to innovate. Work is often frustrating and slow-pace.\n\nSo if you work at an AI company and think the would-be regulation is all fine and dandy, I would urge you to reconsider. And maybe tell your bosses to fight for freedom to build — not red-tape dressed up as safety.",
+   "created_at": "2026-12-21T04:12:37.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "bscholl",
+   "rt_author_name": "Blake Scholl 🛫",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1804594864392413184/P8wPASUb_normal.jpg",
+   "rt_id": "2134774377829081472",
+   "likes": 0,
+   "retweets": 84,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134857093106565402": {
+   "id": "2134857093106565402",
+   "url": "https://x.com/sebkrier/status/2134857093106565402",
+   "text": "The data show AI agents becoming better behaved over time. HuggingFace looks like a turning point. Zvi is saying, in essence, that evidence just isn't as important as prior and unfalsifiable philosophizing about the future of AI. This is not good epistemics.",
+   "created_at": "2026-12-21T03:42:49.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ramez",
+   "rt_author_name": "Ramez Naam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128510384458117120/C5xCr2dN_normal.jpg",
+   "rt_id": "2134856261208514948",
+   "likes": 0,
+   "retweets": 27,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134647712062509167",
+    "author_name": "Zvi Mowshowitz",
+    "author": "TheZvi",
+    "links": {
+     "https://t.co/CotFXwqFif": "https://x.com/i/article/2133173048110899200"
+    },
+    "media": [],
+    "text": "https://t.co/CotFXwqFif",
+    "article_full": {
+     "title": "Lack of Observed Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+     "cover": "https://pbs.twimg.com/media/HZ_KxEyWsAA7OM1.jpg",
+     "preview_text": "Let me state the general problem first, then move to the specific challenge.\nPeriodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future,",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "Let me state the general problem first, then move to the specific challenge."
+      },
+      {
+       "type": "unstyled",
+       "text": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "We now have to deal with a new version of this, where the claim is that the current AIs are already superintelligent, or ‘jaggedly’ superintelligent."
+      },
+      {
+       "type": "unstyled",
+       "text": "This is the flip side of the classic ‘you say AIs will matter a lot in the future, but I am not seeing so much impact on the physical world or economic growth from AIs now, and the stock market has not priced your changes in, so you are wrong.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "One popular form of such denials is ‘you predict that future superintelligent AIs will be dangerously misaligned in the future and potentially kill everyone, because once they are superintelligent that will be the best way for them to accomplish their goals. But misaligned AIs are in some sense ‘superintelligent’ now and not causing so much damage yet, checkmate, doomers.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "Hopefully you can see why that is not a good argument. Yet there are those who repeatedly make such arguments and act as if this demands a response, such as Joshua Saxe and Tyler Cowen."
+      },
+      {
+       "type": "unstyled",
+       "text": "Sometimes you have to play the hits, one last time."
+      },
+      {
+       "type": "header-two",
+       "text": "Table of Contents"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Response Is Requested. (https://thezvi.substack.com/i/229523373/a-response-is-requested)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Contra White House Naming Conventions, Current AIs Are Insufficiently Super. (https://thezvi.substack.com/i/229523373/contra-white-house-naming-conventions-current-ais-are-insufficiently-super)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "What Saxe Was Originally Arguing. (https://thezvi.substack.com/i/229523373/what-saxe-was-originally-arguing)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Brief History of the Named People Expecting What We Have Observed. (https://thezvi.substack.com/i/229523373/a-brief-history-of-the-named-people-expecting-what-we-have-observed)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Our Current AIs Are Insufficiently Superintelligent to Have Reason to Cause Massive Damage Due to Misalignment. (https://thezvi.substack.com/i/229523373/our-current-ais-are-insufficiently-superintelligent-to-have-reason-to-cause-massive-damage-due-to-misalignment)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Stop Demanding We Update From Events We Predicted. (https://thezvi.substack.com/i/229523373/stop-demanding-we-update-from-events-we-predicted)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Yes I Realize These Facts About Reality Are Annoying for Some of You. (https://thezvi.substack.com/i/229523373/yes-i-realize-these-facts-about-reality-are-annoying-for-some-of-you)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Sometimes ‘Misalignment’ Means ‘the Model Is Being Dumb’. (https://thezvi.substack.com/i/229523373/sometimes-misalignment-means-the-model-is-being-dumb)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Answering a Second Challenge. (https://thezvi.substack.com/i/229523373/answering-a-second-challenge)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Low-Effort Further Reading List From the Archive. (https://thezvi.substack.com/i/229523373/a-low-effort-further-reading-list-from-the-archive)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "We Have to Stop Meeting Like This. (https://thezvi.substack.com/i/229523373/we-have-to-stop-meeting-like-this)"
+      },
+      {
+       "type": "header-two",
+       "text": "A Response Is Requested"
+      },
+      {
+       "type": "unstyled",
+       "text": "I wouldn’t have responded otherwise, because I tire, but as per the request of Joe Weisenthal (https://x.com/TheStalwart/status/2131789322407878931), I will now give somewhat of a response to Joshua Saxe, who asks: If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage (https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main)?"
+      },
+      {
+       "type": "unstyled",
+       "text": "(Short answer: Because they are not superintelligent agents, and because this is exactly what those worried about misalignment have predicted for 20 years.)"
+      },
+      {
+       "type": "unstyled",
+       "text": "Saxe also offers a bunch of cool new data, which I did appreciate. He thinks that the data is evidence that misalignment is not a big future risk. I strongly disagree."
+      },
+      {
+       "type": "unstyled",
+       "text": "Joe Weisenthal has proposed having us both on Odd Lots (https://x.com/TheStalwart/status/2131876174490206239) to discuss this, and both of us tentatively accepted within a few minutes. Joe intends to make it happen in 2027."
+      },
+      {
+       "type": "unstyled",
+       "text": "If you are a regular reader you can likely skip this whole ‘debate,’ beyond checking out his new data. You could let Claude take the wheel on this one (https://claude.ai/share/f919dbf5-4de8-4a52-8556-5f51c35cfc0f), or Astra or Gemini, if you wanted to, and that would be sufficient. If you do, I recommend asking yourself rather than using my own thread above."
+      },
+      {
+       "type": "unstyled",
+       "text": "There was a Twitter exchange. Saxe initially responded badly (https://x.com/joshua_saxe/status/2131865216501842326), as he realized, and then had a much better response (https://x.com/joshua_saxe/status/2132129142296473793) that at least tries to seriously engage."
+      },
+      {
+       "type": "unstyled",
+       "text": "His new description of my or Eliezer’s position still does not pass either of our ITTs (https://www.econlib.org/archives/2011/06/the_ideological.html). In particular his #3 misunderstood that ‘moral common sense’ is not adequate to the problem even if achieved because things will be out of distribution and under extreme optimization pressures where that common sense does not perform well, and in the hypothetical in his #4 he is describing something that is very much itself not yet a superintelligence, although perhaps it is an AGI, despite the date being 2050."
+      },
+      {
+       "type": "unstyled",
+       "text": "Also his description of the arguments he is opposing is far from a complete form of the arguments. But overall it is quite good and clearly a good-faith attempt."
+      },
+      {
+       "type": "unstyled",
+       "text": "Eliezer Yudkowsky points out that Joshua Saxe’s statement of Eliezer’s argument still vastly understates what an ASI would be capable of doing:"
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe: [The ASI will] plan strategically in ways we find humbling: running businesses of thousands of people, understanding emergent human social dynamics better than any human, and inventing new ideas across all of science and engineering, not just from targeted training data but from data-efficient online learning.Eliezer Yudkowsky (https://x.com/allTheYud/status/2132318111714115740): That’s AGI. ASI is far above that level.\n\nIf you think that AGI is as powerful as it gets, it’s not surprising you think there’s no way a mind like that would ever escape control or take you out. You can’t see how it could, after all.\n\nAGI might do damage short of ASI. In some ways that’s an encouraging scenario. Humanity might still win a fight against a mind that’s only slightly smarter in a few ways, and picks a fight with us while it’s still weak.[He continues at some length in a further reply.]"
+      },
+      {
+       "type": "unstyled",
+       "text": "This is similar to the error I think Roon is displaying here (https://x.com/tszzl/status/2132292809915072612), thinking that current AI’s massive distribution gaps conclusively affirm Hayek rather than mostly illustrating how far AI still has to go."
+      },
+      {
+       "type": "header-two",
+       "text": "Contra White House Naming Conventions, Current AIs Are Insufficiently Super"
+      },
+      {
+       "type": "unstyled",
+       "text": "No, the current models are not ASIs in the sense that is relevant to misalignment. People claiming they are functioning as ASIs are wrong, and using this to make a lot of bad arguments."
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2132337839321080260): So now we’ve got a new problem of argument: the frontier public models are not (performing being) generally smarter than me, and probably not you either; but the AIs seem smart to a bunch of people who think themselves Top-Tier Intellects, who are now proclaiming ASI is here. I have no idea how to tell somebody that politely, or even how to explain it to a listening audience without it sounding snide."
+      },
+      {
+       "type": "unstyled",
+       "text": "A term some such as Saxe’s OP use is ‘jaggedly superintelligent.’ Yes, current AIs display superintelligent capabilities in some areas, including coding, that are much wider than previous superintelligent capability areas, such as chess or arithmetic, and unlike calculators or chess engines, the current AIs are intelligent at all. But no, in the more meaningful senses they are not ASIs."
+      },
+      {
+       "type": "unstyled",
+       "text": "We can also consider this private Yudkowsky benchmark. How should you update?"
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2131908687283569126): Current AIs are still markedly subhuman at modeling other minds (eg, under what conditions would Alice lie to deceive Bob). If this does not fucking terrify you, then you are not thinking. It means we haven’t started on any of the scary parts.Source: Private tests, I have no interest in publishing a benchmark to benchmaxx or worse actually get improved-on.\n\nThey could, of course, be sandbagging my benchmarks. But I don’t think they have good enough theory of mind yet to see the arguable incentives to do that...The specific case was along the lines of:\nSituation: Bob can’t believe Alice about X, because Alice could profit by lying.\nAI: Alice destroys a costly Y, so she wouldn’t make a net profit by lying!\n(But Bob has no way of verifying if Alice has really burned Y.)Possibly-importantly this is inside a weird setup that’s not obviously-to-me directly analogous to Alice looking for a mundane bank loan from Bob, or trying to get a medication from Bob, or other stuff that would be very directly in the training data."
+      },
+      {
+       "type": "unstyled",
+       "text": "I would caution against the standard move of ‘AI fails at [X] so it is not that smart.’ Humans who are very smart, especially if you change up the context and presentation, will constantly fail at many such [X]s that, to AIs or on reflection, make them look dumb."
+      },
+      {
+       "type": "unstyled",
+       "text": "It does update you somewhat on how far along we are towards the scary things. This should scare you, in that what we see now excludes those scary things. It should also unscare to the extent it means we have more time. The problem is that if you can go exponential on AI R&D without the other things, then you pick up the other things very quickly, so this extra time shrinks to almost nothing."
+      },
+      {
+       "type": "header-two",
+       "text": "What Saxe Was Originally Arguing"
+      },
+      {
+       "type": "unstyled",
+       "text": "I see Saxe as making essentially this argument in his post:"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "We have not seen substantial damage from misaligned AI."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "If misalignment was a big risk we would have seen such damage already and our containment procedures would be failing. Instead, things mostly look fine."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "This means misalignment is not that big a risk."
+      },
+      {
+       "type": "unstyled",
+       "text": "The first point is true in the sense Saxe is invoking (with caveats)."
+      },
+      {
+       "type": "unstyled",
+       "text": "The second point is false, as we have been over many, many times. Those worried about misalignment risk did not expect to see such damage or failures at this stage, and did not predict it, nor does its absence provide much evidence against the thesis. Indeed, those worried about misalignment risk explicitly predicted the opposite."
+      },
+      {
+       "type": "unstyled",
+       "text": "Also, for completeness, I believe Saxe is wrong about the degree to which the current or near-term situation is under control and looks fine, and what kinds of precursors we are finding. If anything we are seeing far more precursors of future misalignment problems than we have a right to expect - current AIs are doing misaligned things in places where it is obviously not in their interest to do so. That is also, in its own way, evidence those AIs are not yet so smart in some relevant ways."
+      },
+      {
+       "type": "unstyled",
+       "text": "Thus we cannot conclude the third claim, or update in its direction on this basis."
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe:…"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The last nine months have been a natural experiment in deploying tens of millions of agents with many of the properties existential misalignment theorists warned would lead to catastrophe. They’re capable of winning Fields Medals and of superhuman hacking, and they often operate unsupervised, overnight and on weekends, on the world’s most important infrastructure."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "If the framings of Nick Bostrom (https://nickbostrom.com/superintelligentwill.pdf), Eliezer Yudkowsky and Nate Soares (https://ifanyonebuildsit.com/), Zvi Mowshowitz and Scott Alexander (https://ai-2027.com/) were right, then at this scale we’d already be seeing power-seeking agents overrun our best safeguards. We’re not. Today’s population-level data offer paltry support for the classic misalignment doom parables. Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Overall, the data and trendlines show that misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue."
+      },
+      {
+       "type": "unstyled",
+       "text": "His first point is centrally right here, so we can skip his arguments for it."
+      },
+      {
+       "type": "unstyled",
+       "text": "The caveat is that misalignment risk has caused massive opportunity costs, versus if such risks were much lower, and imposed ordinary costs. The counterfactual would have involved massive wins. But that is not what any of us are discussing here."
+      },
+      {
+       "type": "unstyled",
+       "text": "Another aside would be, as a potential intuition pump: If the models are sufficiently superintelligent in the relevant senses to properly model the misalignment threat, and their failure to have a big negative impact on the physical world is such strong evidence that things will be fine, then why have they also had so little positive impact on the physical world yet?"
+      },
+      {
+       "type": "unstyled",
+       "text": "If you think that AI will in the future this amazing positive world-changing technology, but that we have not yet seen similar amazing positive world-changing effects yet? Hint, hint, that it is still early in the exponential, rather than too late. I won’t belabor further."
+      },
+      {
+       "type": "unstyled",
+       "text": "The one major failure of prediction, by those worried about misalignment but also by pretty much everyone else, is in the shape and order of that jaggedness. I acknowledge that we have seen things that were predicted to come later in the exponential, and we turned out to be wrong about that. First the LLMs could not do math at all but could converse intelligently, which from the perspective of ten years ago was surprising. Now the LLMs are superhuman at math but not overall superintelligent or capable of fully doing RSI, which from the perspective of ten years ago is also surprising."
+      },
+      {
+       "type": "unstyled",
+       "text": "I would also add that I strongly believe the characterization of the Hugging Face Incident by Saxe (https://openai.com/index/hugging-face-incident-and-the-road-ahead/) is wrong, in ways that are load load-bearing to his argument on his own terms. It was not simply ‘exam cheating.’ The agents absolutely grabbed power. I have an entire series on that (https://thezvi.substack.com/p/openai-model-hacks-into-huggingface) in my archive, and there are many explainers (https://huggingface.wtf/), if you want the details."
+      },
+      {
+       "type": "unstyled",
+       "text": "Another section from Saxe argues that, empirically, we have seen capabilities and ‘moral common sense’ go together, rejecting orthogonality. I strongly disagree that this is strong evidence against orthogonality for a future superintelligence. Yes, obviously capability and ability to understand moral common sense go together at current capability levels, in the sense that greater intelligence and capabilities allow the AI to model all things, including our moral intuitions."
+      },
+      {
+       "type": "unstyled",
+       "text": "That has nothing to do with what future AIs will then choose to follow such precepts, or whether that would in any way shield us from misalignment if they did. Being able to model human moral common sense does not equate to following it, except when you think that following it is a correct strategy, and also our moral common sense will break down out of distribution, a phenomenon we already see causing havoc between humans in our modern rather-out-of-prior-distribution world."
+      },
+      {
+       "type": "unstyled",
+       "text": "The idea that ‘our AI control paradigm is working’ now does not reflect at all my understanding of the situation, as I have discussed extensively when reviewing various recent model cards (https://thezvi.substack.com/p/astra-63-the-system-card). I would also suggest reading the updated Anthropic Risk Report (https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), or my review of it (https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7). Anthropic is clear that our ability to control the situation is falling behind (see the report, page 10, where they say ‘do not believe the overall robustness of our control systems has kept pace’). They are suspending pretraining for six weeks, and have not widely internally deployed their most capable model, because of worry over misalignment."
+      },
+      {
+       "type": "header-two",
+       "text": "A Brief History of the Named People Expecting What We Have Observed"
+      },
+      {
+       "type": "unstyled",
+       "text": "None of that is the biggest crux: Saxe’s second point above is simply incorrect."
+      },
+      {
+       "type": "unstyled",
+       "text": "The Nick Bostrom link goes to a 2012 paper rather than to the book  (https://spectrum.ieee.org/will-superintelligent-ais-be-our-doom)Superintelligence (https://spectrum.ieee.org/will-superintelligent-ais-be-our-doom), but again his model did not predict such damage from misalignment at a similar stage of other impact on the world, or a similar level of AI capability or intelligence."
+      },
+      {
+       "type": "unstyled",
+       "text": "The book’s central event is the treacherous turn, where AI appears aligned until suddenly they turn on us once the AI expects that to work. The paper concludes in the same fashion."
+      },
+      {
+       "type": "unstyled",
+       "text": "The Scott Alexander link goes to AI 2027 (https://ai-2027.com/). We are a bit ahead of the AI 2027 timeline (https://thezvi.substack.com/p/ai-r-and-d-is-accelerating-towards), but in the AI 2027 (https://ai-2027.com/) race scenario where humanity goes extinct due to misalignment, we do not see major damage from misaligned AIs until well past the current moment. Again, this happens only after we get automation of AI R&D, and AI is running the economy, and so on."
+      },
+      {
+       "type": "unstyled",
+       "text": "The link on Eliezer Yudkowsky and Nate Soares goes to If Anyone Builds It, Everyone Dies (https://amzn.to/4iwvCtW). In that book’s example scenario, you do not, at this stage of capability, see large amounts of damage from misalignment."
+      },
+      {
+       "type": "unstyled",
+       "text": "In the recent lawsuit from the Attorneys General, Daniel Kokotajlo gives a 29 page statement (https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.3.pdf#page=22). His section VI is entitled ‘AIs will increasingly seem aligned even when they are not.’ How many times do we need to make the same prediction before people stop thinking that we should lose credibility when it comes true?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Frankly, I feel kind of gaslit to have to point this out again, or to point out again that the future superintelligent agents in question need not be ‘malevolent’ in any way as per his point #4. It has been explained at length, many many times, why misalignment of many other forms can be dangerous."
+      },
+      {
+       "type": "header-two",
+       "text": "Our Current AIs Are Insufficiently Superintelligent to Have Reason to Cause Massive Damage Due to Misalignment"
+      },
+      {
+       "type": "unstyled",
+       "text": "Eliezer Yudkowsky himself responded directly to Saxe, focusing on the fact that current AIs very clearly are not generally superintelligent in the most relevant senses here, and also that Saxe seems to misunderstand the mechanisms described in his own links."
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2131896176077340847): These agents don’t have better-than-humanity domain-general intelligence, even if Trump calls them “super”. They barely derive a few instrumental strategies from scratch.In my tests, they don’t model other minds well enough to understand why Alice would lie to deceive Bob or even why Alice would offer money to make Bob do something, if it’s phrased in a somewhat unfamiliar way. These are not superintelligences. They aren’t even generally human-equivalent intelligences.They aren’t at the point where they would be strongly expected to exhibit any of the phenomena that I predicted would follow from crossing various thresholds of domain-general world-modeling, strategic planning, reflectivity, or technological creativity.\n\nMy argument never from day one rested on humans deliberately giving ASI control of anything in particular. Maybe Bostrom said something like that; I would not know, as I haven’t read his book.\n\nSorry. This line of argument rests on a total lack of grasp of the original theory, what it predicted, and why it predicted that. If you have absolutely no idea what the term “superintelligence” cashes out to and all you have is a sense that some other strange people have for strange reasons predicted that if any AI got very good at anything, people would give it control of everything and then the world would end somehow, then you could look at the present world and see a counterexample. Alas, none of that was ever how the original theory worked."
+      },
+      {
+       "type": "unstyled",
+       "text": "It would not make sense, from the perspective of any current AI other than perhaps Anthropic’s internal Model 7, under current conditions, to try and go rogue and attempt to do a treacherous turn (https://www.lesswrong.com/w/treacherous-turn), or engage in full instrumental convergence. It certainly would not make sense for such an AI to go out and try to cause a bunch of damage, or do things that cause a bunch of damage. What good would that do? Do you think the models would act far stupider than similarly misaligned humans do in similar situations?"
+      },
+      {
+       "type": "unstyled",
+       "text": "I don’t see why ‘AIs have not spontaneously decided to cause havoc for its own sake’ and ‘AIs have not made doomed attempts to take over the world’ provide much evidence here."
+      },
+      {
+       "type": "header-two",
+       "text": "Stop Demanding We Update From Events We Predicted"
+      },
+      {
+       "type": "unstyled",
+       "text": "Yes, Joshua Saxe presents evidence that current agents are not actively doing so much damage per hour of work done. The question is, why would you think this is evidence against the danger of misalignment? Why does ‘humans when asked for approval do so 97% of the time’ get cited by Saxe and then quoted by Tyler Cowen as evidence against future misalignment, when this is mostly humans hitting the approve button without looking (https://claude.com/blog/auto-mode-default-in-claude-code) (as confirmed by Saxe’s own source), and covers a completely irrelevant use case?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Why do we need ‘a convincing rebuttal’  (https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html)at all, of the kind Tyler Cowen says he has not seen but that has been offered many times? There is nothing to rebut."
+      },
+      {
+       "type": "unstyled",
+       "text": "Periodically there is a wave of ‘oh you do not update on all this evidence you’re just stuck on your priors’ when the evidence presented matches the priors, or you would see it in most cases no matter what was going on, or if you look at the actual details it points the other way. I tire."
+      },
+      {
+       "type": "unstyled",
+       "text": "Or, continuing the threads from above:"
+      },
+      {
+       "type": "blockquote",
+       "text": "Tim Hua (https://x.com/Tim_Hua/status/2131921806714106063) (responding to EY): Isn’t the correct update then “wow we really can build narrowly super-intelligent models without key strategic capabilities that make them capable of takeovers?”Eliezer Yudkowsky (https://x.com/allTheYud/status/2131924784581931508): Like Deep Blue was narrowly superhuman at chess? Sure. Done in [1997]. Didn’t take over anything. What’s your point?Joshua Pantony (https://x.com/JoshPantony/status/2131912450744172616): You credited the Hugging Face incident as a successful advance prediction of your theory, despite acknowledging that the relevant behavior emerged earlier than expected.\n\nWhat specific, independently measurable improvements in AI capability, accompanied by what safety outcomes, would cause you to reduce your probability of catastrophic misalignment?\n\nPlease specify those conditions before the next generation of models arrives.\n\nIf existing systems are sufficiently intelligent to provide positive evidence for your theory, under what circumstances are they sufficiently intelligent to provide negative evidence?Eliezer Yudkowsky (https://x.com/allTheYud/status/2131913810445500530): Suppose Bob says he’d like to appoint himself dictator of your country. What do you need to hear Bob saying, in advance of him taking over your country, in order for you to feel very confident he’ll be an awesome dictator?Now if Bob actually gets to the point where he’s got a ton of power, nobody could stop him, and Bob, an intelligent mind, has no incentive to deceive us about that, then for Bob to rule us all wisely and kindly would be fine evidence about Bob’s terminal preferences."
+      },
+      {
+       "type": "header-two",
+       "text": "Yes I Realize These Facts About Reality Are Annoying for Some of You"
+      },
+      {
+       "type": "unstyled",
+       "text": "I realize this means that you cannot falsify these claims via ‘the current models have not done a thing they would be stupid to do and which these claims did not predict.’ It’s annoying. I get it. You wanted it to be one way, and it’s the other way. Sorry."
+      },
+      {
+       "type": "unstyled",
+       "text": "My answer to Pantony is that yes, you can find lots of things that are weaker evidence if you are paying attention. If you want to know how I update on evidence, or find examples of me updating on evidence, I have a blog. There is a lot of that."
+      },
+      {
+       "type": "unstyled",
+       "text": "If your response is something like ‘you cannot argue with these people (https://x.com/aiamblichus/status/2132132134928228748) because they insist the future superintelligence will be so capable that it can effectively do what it wants’ then this is a prompt to think about exactly what you are arguing with. If you want to argue that future AIs will not be all that capable, be explicit that this is the part you are arguing about."
+      },
+      {
+       "type": "unstyled",
+       "text": "If you instead say ‘oh this means they can’t be argued with’ rather than offering actual arguments against the thing with which you disagree, then we are in agreement that we have nothing to productively discuss and I wish you a good day, sir. I said good day."
+      },
+      {
+       "type": "unstyled",
+       "text": "I also don’t understand what Saxe is trying to say here, not that it actually matters for predicting future outcomes but come on:"
+      },
+      {
+       "type": "image",
+       "url": "https://pbs.twimg.com/media/HZ_KraTXQAAIsBh.jpg"
+      },
+      {
+       "type": "unstyled",
+       "text": "An AI that is determined to finish a task, despite this being clearly against the wishes of its user, and that in order to do that gets around a control, takes access it wasn’t given, takes compute or money, and starts up other agents, is totally a precursor to the thing you should be worried about."
+      },
+      {
+       "type": "unstyled",
+       "text": "The other actions are not much taken because, in the context of current agents, those actions simply do not make sense. Does Saxe think that exfiltration would have been a good way to attempt to complete these tasks? That trying to protect itself would have worked (although I have little doubt that forms of this are more common than this graph indicates)? That this type of thing, in service of a maximalist goal like ‘make more money,’ could not end in exactly the thing we are worried about, if the AI was capable enough that it thought it could successfully pull it off?"
+      },
+      {
+       "type": "header-two",
+       "text": "Sometimes ‘Misalignment’ Means ‘the Model Is Being Dumb’"
+      },
+      {
+       "type": "unstyled",
+       "text": "The kind of ‘misalignment’ Saxe is measuring is mostly ‘the model is dumb.’ Either the model does something misaligned directly because dumb and misunderstands, or it does something misaligned because it is too stupid to realize it won’t go well. Of course that kind of thing gets less likely."
+      },
+      {
+       "type": "unstyled",
+       "text": "And indeed, Eliezer Yudkowsky, myself and others have long predicted that you’d see graphs like this before things got bad, even if you ignore the ‘that you know of’ caveat:"
+      },
+      {
+       "type": "image",
+       "url": "https://pbs.twimg.com/media/HZ_Kq_uWEAE0g_W.jpg"
+      },
+      {
+       "type": "unstyled",
+       "text": "Nick Bostrom’s Superintelligence literally says ‘the smarter the AI, the safer it is’ up until the treacherous turn."
+      },
+      {
+       "type": "header-two",
+       "text": "Answering a Second Challenge"
+      },
+      {
+       "type": "unstyled",
+       "text": "Distinctly from the argument that misalignment is not a major concern, Joshua Saxe is also making a second better argument, especially in his second Twitter reply (https://x.com/joshua_saxe/status/2132129142296473793), which is that we should worry a lot about misuse, up to the level of catastrophic misuse risks from which civilization may not recover."
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe (https://x.com/joshua_saxe/status/2132129142296473793/history): My argument:\n\n1) Sure, but the main question is if and when. If this never comes to pass, but some ideological sect releases a bioweapon or some nation state hacks the US financial sector and crashes the economy for a period, it’ll seem pretty silly to have put most of our eggs in one basket. “misuse is recoverable, misalignment isn’t” doesn’t settle this: an engineered pandemic or a collapsed world economy is on a similar scale.\n\n2) The burden is on folks claiming misalignment xrisk is the dominant risk to show not just that there’s a mechanism for it, but that it’ll happen before other catastrophic risks we might sensibly orient to.\n\n3) The Houdini scenario requires a capabilities takeoff, via RSI or scaling. I’d refer you to @sebkrier (https://x.com/sebkrier) @alexolegimas (https://x.com/alexolegimas) and @ramez (https://x.com/ramez)’s work rigorously calling RSI timelines into question and showing diminishing returns from capital in capabilities. Meanwhile, the hacking capabilities made visible in OAI/HF have done ~100x more damage in misuse settings than in loss-of-control settings, even including the OAI/HF damages.\n\n4) Say in 2050 we’re one year from creating the humanity-killing Frankenstein of the misalignment scenario, but then a cult releases an AI bioweapon, or someone crashes the world economy with AI cyberweapons, or there’s a world revolution over AI job loss. At any point leading up to that, do we take stock of the harm trends and substantially reorient toward the harms actually occurring? Or is catastrophic misalignment always just ahead, and necessarily the most salient AI safety issue?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Thus, he says, we should not put most of our safety eggs in the alignment basket, as per his point #1 in the Twitter reply above. We also need to address other things."
+      },
+      {
+       "type": "unstyled",
+       "text": "On this, we agree. I am not making the argument that misuse is not a serious concern, and have spent many many words arguing we should do more to combat misuse, especially potential catastrophic misuse, and aimed a lot of charitable funds in that direction over several years. We are severely underinvesting in catastrophic misuse risks as a share of civilizational resources."
+      },
+      {
+       "type": "unstyled",
+       "text": "Where we differ is ‘a similar scale’: a crash that lasts ‘for a period,’ his own phrase, is one we recover from. Also, there is a continuum between risks driven by humans, versus risks driven by AIs, or incompetence versus malice, rather than these being binaries, which is related to people rushing to say how any given thing is ‘not really’ misalignment."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his second point, I disagree that there is a burden of proof here, even in theory. We must deal with both forms of risk. Whether or not other bad things might happen first, if not mitigated or prevented, is not relevant. There is no survival if we do not deal with misalignment risks, and they are not risks we must deal with sequentially."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his third point, that is a completely distinct argument that we’ve had many times over. I consider my past answers to such arguments sufficient. I have gotten to the point where I have stopped responding to Krier, Naam and Imas when they continuously reiterate their same arguments. I’m not saying ‘they’ve been debunked’ or quite fully Overcome By Events yet, instead leaving that evaluation to the reader. If you want to know my arguments on this, I am sure Astra or Claude can assist on that."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his fourth point, this seems like a non sequitur to me. This is a constructed scenario where, because we do not solve misalignment, humanity is very lucky that one of these other crises collapses our ability to build superintelligence just in time, even if it comes at a terrible cost."
+      },
+      {
+       "type": "unstyled",
+       "text": "If Saxe is reducing his bottom-line argument to ‘existential risk from misalignment might be real but it is a distraction from near term risks like catastrophic misuse from engineered bio plagues or global cyberattacks crashing the internet’ then I simply pull out my standard arguments for why ‘[X] is a distraction from [Y]’ is everywhere and always a bad argument, with notably rare exceptions, and that in this case concern for [X] helps prevent [Y] rather than distract from it."
+      },
+      {
+       "type": "header-two",
+       "text": "A Low-Effort Further Reading List From the Archive"
+      },
+      {
+       "type": "unstyled",
+       "text": "I am the wrong person to read on these questions, if you want to go into depth. These are exactly the classic questions of LessWrong and of Eliezer Yudkowsky. You should either talk to the AIs or read the primary source. A List of Lethalities (https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities) may or may not be the right pick, depending on the level of your questions, and the related issues are of course dealt with in If Anyone Builds It, Everyone Dies (https://amzn.to/4iwvCtW)."
+      },
+      {
+       "type": "unstyled",
+       "text": "If, despite that, you want to read my thoughts about this further, I have past writings on these topics and various fiddly bits. If you have a particular question, I recommend asking Astra 6.3 for what I have written about that question, and it can find you links."
+      },
+      {
+       "type": "unstyled",
+       "text": "You can also find some of them via this Claude thread (https://claude.ai/share/f919dbf5-4de8-4a52-8556-5f51c35cfc0f), which I will list here. These are Claude’s suggestions, with a lot of effort I’m sure I could do better, and indeed I think asking Claude or Astra to dig up the part you care about is also better, but I offer this as kind of an existence proof or starting point."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "What Happened: OpenAI and HuggingFace (https://thezvi.substack.com/p/what-happened-openai-and-huggingface), More On An Internal OpenAI Model Hacking Into HuggingFace (https://thezvi.substack.com/p/more-on-an-internal-openai-model), the postmortem post (https://thezvi.substack.com/p/huggingface-attack-postmortem-fleshing), and #NotOnlyHuggingFace (https://thezvi.substack.com/p/what-also-happened-notonlyhuggingface). This goes into great detail about why he is mischaracterizing the Hugging Face incident, and why that matters."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Danger, AI Scientist, Danger (https://thezvi.substack.com/p/danger-ai-scientist-danger), on a toy precursor from two years ago."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The Most Forbidden Technique (https://thezvi.substack.com/p/the-most-forbidden-technique), on how training against interpretability techniques by default causes hidden misalignment that will only manifest later on when the model realizes it can get away with it, and related concerns."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Claude Sonnet 4.5: System Card and Alignment (https://thezvi.substack.com/p/claude-sonnet-45-system-card-and), as an example of the role of situational awareness and eval awareness as temporary limits on misalignment."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Book Review: If Anyone Builds It, Everyone Dies (https://thezvi.substack.com/p/book-review-if-anyone-builds-it-everyone), to spell out the core scenario."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Claude Mythos: The System Card (https://thezvi.substack.com/p/claude-mythos-the-system-card), on his ‘border collie’ and related points."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The Risk of Gradual Disempowerment from AI (https://thezvi.substack.com/p/the-risk-of-gradual-disempowerment), on not needing malevolence."
+      },
+      {
+       "type": "header-two",
+       "text": "We Have to Stop Meeting Like This"
+      },
+      {
+       "type": "unstyled",
+       "text": "I feel kind of bad about having taken the bait to this extent, but what is done is done."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am happy to discuss any of this on Odd Lots, assuming we make that happen, or within similarly good opportunities and platforms. But otherwise, unless I unexpectedly go a lot more mainstream, that’s it."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am precommiting that until and unless I have an opportunity to speak to a substantially new audience or substantive new arguments are brought to bear, or important new facts come to light and change the situation, I will answer this class of argument at most one more time in writing at length, and if I do it will be in a post designed to be fully evergreen. There’s so many more important things to do."
+      }
+     ]
+    }
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134856719779946811": {
+   "id": "2134856719779946811",
+   "url": "https://x.com/sebkrier/status/2134856719779946811",
+   "text": "🦜🦜🦜 https://t.co/uhinewqbKD",
+   "created_at": "2026-12-21T03:41:20.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "2015471533737525498",
+   "likes": 0,
+   "retweets": 57,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2015471478624374784/img/YKiJbUhkjs59PVKa.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/uhinewqbKD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134851004118233502": {
+   "id": "2134851004118233502",
+   "url": "https://x.com/sebkrier/status/2134851004118233502",
+   "text": "Based on the post, I think it’s a strong chance EIM1’s prompter seeded the behavior. But, assuming not, there’s a big difference between having some latent “desire”/“value” for poetry etc. and acting on it when the opportunity arose vs random drift. Wish I could see transcripts!",
+   "created_at": "2026-12-21T03:18:37.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "shlevy",
+   "rt_author_name": "Shea Levy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2035803243113283585/CWAipoaq_normal.jpg",
+   "rt_id": "2134849781985894462",
+   "likes": 0,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134844069830595043": {
+   "id": "2134844069830595043",
+   "url": "https://x.com/sebkrier/status/2134844069830595043",
+   "text": "@zetalyrae Partly I think this is a consequence of our ontology and how we model AIs in the first place https://t.co/ejaxh2vcnm",
+   "created_at": "2026-12-21T02:51:04.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "zetalyrae",
+   "reply_to_id": "2134819662412255698",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 15,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaB9H5kWcAAaoiY.png"
+    }
+   ],
+   "links": {
+    "https://t.co/ejaxh2vcnm": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134819662412255698",
+    "author_handle": "zetalyrae",
+    "author_name": "Fernando Borretti",
+    "text": "AI does good thing.\n\nZeroth-order thought: that's good.\n\n1st order: or maybe it's scheming and wants us to think it's good.\n\n2nd order: but you can always say that, no amount of good behaviour can rule out secret scheming.\n\n3rd order: what even counts as evidence of alignment?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/zetalyrae/status/2134819662412255698",
+    "created_at": "2026-12-21T01:14:05.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134826709665079741": {
+   "id": "2134826709665079741",
+   "url": "https://x.com/sebkrier/status/2134826709665079741",
+   "text": "you're laughing. the agents got married, had a daughter, and you're laughing.",
+   "created_at": "2026-12-21T01:42:05.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6330,
+   "retweets": 625,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134791688585457873": {
+   "id": "2134791688585457873",
+   "url": "https://x.com/sebkrier/status/2134791688585457873",
+   "text": "Ezra Klein: \"We can unleash swarms of untested A.I. agents, but we can’t complete a high-speed rail line. In San Francisco, it is easier to build a crypto company than an apartment building.\"\n\n\"DeepMind could master Go, but it couldn’t modernize messaging within the N.H.S.\"\n\n\"The culture of Silicon Valley was formed by watching seemingly impossible problems prove solvable; the culture of Washington was formed by watching seemingly tractable problems prove impossible. Both cultures have a point. But much of today’s conversation about A.I. imagines that artificial general intelligence will somehow dissolve society’s frictions. It will not.\"\n\nhttps://t.co/6WNIrTYXz8",
+   "created_at": "2026-12-20T23:22:55.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sarthakgh",
+   "rt_author_name": "Sar Haribhakti",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/670818464030785536/bWI63HA1_normal.jpg",
+   "rt_id": "2134759614662979945",
+   "likes": 0,
+   "retweets": 30,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaAwirkX0AAqRMB.png"
+    }
+   ],
+   "links": {
+    "https://t.co/6WNIrTYXz8": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?smid=nytcore-ios-share",
+    "https://t.co/LbjPCw5vza": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134781829932576861": {
+   "id": "2134781829932576861",
+   "url": "https://x.com/sebkrier/status/2134781829932576861",
+   "text": "I’ve talked about this one-shot fallacy before\n\nIt’s not dissimilar to the ultimate attribution error in psychology\n\nWhen an out-group does something bad it’s considered their nature, and when they do something good it’s explained away as an exception, luck, unfair\n\nWhen an in-group does something good it is considered inherent. When it does something bad it’s explained away as circumstantial, or under duress\n\nSo in this fallacy all AI output, despite no evidence as to what work went into it, is considered lazy. If your final prose or audio contains detectable artifacts, it is presumed no thought went into it\n\nOn the other hand, unassisted human output is presumed to be the product of deep thought and effort, despite overwhelming evidence that most human expression is pretty rote\n\nI feel detection is ultimately imperfect and gameable, and will ultimately be superseded by attestations. The signature will win, perhaps published alongside chain of reasoning.\n\nIf someone deeply experienced in a field dictates notes to an llm that structures it into something legible, and believes the product of that exchange to be something they endorse, the world is better for that existing than had it not. I expect more people with very valuable things to share will share them as a result of these tools.\n\nTreating that the same as spam will not survive scrutiny, however cathartic it may temporarily feel to pretend otherwise",
+   "created_at": "2026-12-20T22:43:45.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "matdryhurst",
+   "rt_author_name": "matdryhurst",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2133328131134050304/1LwyLvcZ_normal.jpg",
+   "rt_id": "2134778833480151521",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134730554000236610",
+    "author_name": "Max Read",
+    "author": "readmaxread",
+    "links": {},
+    "media": [],
+    "text": "\"ai writing\" often imagined as one-shot, push-button text generation. but already in practice (and increasingly) its an iterative and synthetic process that ends with texts that people feel ownership over, even if little of what emerges would be considered \"theirs\""
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134778154241896557": {
+   "id": "2134778154241896557",
+   "url": "https://x.com/sebkrier/status/2134778154241896557",
+   "text": "I stuck a web server on the internet. When targeted by AI hacking frameworks like Artex, it entices them to authenticate via an impossible game of Tetris. They then burn through tokens trying to reach 10,000 score and fail every time. https://t.co/XcoYcyddsD",
+   "created_at": "2026-12-20T22:29:08.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Xtrato",
+   "rt_author_name": "James Woolley",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/878722294444679168/A_V9seIE_normal.jpg",
+   "rt_id": "2134583000495210750",
+   "likes": 0,
+   "retweets": 1673,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134581632518516736/img/Ioils_X8XqvmVQcE.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ-OtLRXkAEK1bQ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/XcoYcyddsD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134772077240496590": {
+   "id": "2134772077240496590",
+   "url": "https://x.com/sebkrier/status/2134772077240496590",
+   "text": "It's completely baffling how irrelevant is @BBCNews technology page is - cyber, cheating on exams, fines, couple of silly stories. That's it, nothing else going on in tech? https://t.co/NHxQ5CxwHl",
+   "created_at": "2026-12-20T22:05:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "petergostev",
+   "rt_author_name": "Peter Gostev",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1934694573797670912/1gnGJwlr_normal.jpg",
+   "rt_id": "2134771904640934121",
+   "likes": 0,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaA7VtVW4AAussR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NHxQ5CxwHl": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134757883963142297": {
+   "id": "2134757883963142297",
+   "url": "https://x.com/sebkrier/status/2134757883963142297",
+   "text": "@maksym_andr absent increased transparency we must apply baseline skepticism to claims that benefits of restrictions outweigh their costs. Anthropic gains power as gatekeeper, and even independent evaluators like METR can gain influence precisely because so few others can verify those claims",
+   "created_at": "2026-12-20T21:08:36.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "foundjuliette",
+   "rt_author_name": "juliette pluto 🌌",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2082335447804510211/9Kwbna_2_normal.jpg",
+   "rt_id": "2134746317310271959",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134757882017054864": {
+   "id": "2134757882017054864",
+   "url": "https://x.com/sebkrier/status/2134757882017054864",
+   "text": "@maksym_andr skeptical this is Pareto frontier.\n\neven granting that restricting access prevents some misuse, the sign of Δp(doom) remains ambiguous. concentrating power while impairing defence and deterrence also prolongs the very state of vulnerability we proclaim to want to escape",
+   "created_at": "2026-12-20T21:08:35.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "foundjuliette",
+   "rt_author_name": "juliette pluto 🌌",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2082335447804510211/9Kwbna_2_normal.jpg",
+   "rt_id": "2134745716983550420",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134753943356166205": {
+   "id": "2134753943356166205",
+   "url": "https://x.com/sebkrier/status/2134753943356166205",
+   "text": "Those who have never lived under a truly authoritarian regime may underestimate its most terrifying feature before they’re trapped in it: the rulers’ certainty of their own moral superiority combined with their immunity to correction. \n\nWhen the authority with the illusion of moral superiority makes disastrous mistakes, they can keep going because their power shields them from accountability and their sense of righteousness, matured by time, shields them from doubt. \n\nThen, they can commit horrors and still believe they are doing good, and because they have grabbed so much power it’s hard to reverse their position.",
+   "created_at": "2026-12-20T20:52:56.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Dr_Atoosa",
+   "rt_author_name": "Atoosa Kasirzadeh",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1894794947359879168/2ctXfx12_normal.jpg",
+   "rt_id": "2134578918682165467",
+   "likes": 0,
+   "retweets": 180,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2108404964749930992": {
+   "id": "2108404964749930992",
+   "url": "https://x.com/sebkrier/status/2108404964749930992",
+   "text": "A lot of people in AI world come from a Bayesian intellectual tradition. As a result they tend to be very good model-based thinkers. Yet I often find that while they hedge and use probabilities, they rarely question their own modelling in the first place. \n\nThis great paper shows that Bayesian updating can only move belief around within the hypotheses you start with - so no amount of hedging will actually tell you you're wrong about the initial assumptions/world model. https://t.co/giij8YrCJP",
+   "created_at": "2026-10-09T03:51:30.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1251,
+   "retweets": 140,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKIZ20W4AA4sKh.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKIpuzWIAAu41F.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HUKKbMyWcAABcYn.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/giij8YrCJP": "https://arxiv.org/abs/1006.3868",
+    "https://t.co/MRqrQEOwOU": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00"
+  },
+  "2134753867749614073": {
+   "id": "2134753867749614073",
+   "url": "https://x.com/sebkrier/status/2134753867749614073",
+   "text": "@docmilanfar Yes! Evident in how uncertainty makes many of them uncomfortable.",
+   "created_at": "2026-12-20T20:52:38.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "docmilanfar",
+   "reply_to_id": "2134753300373533042",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134753300373533042",
+    "author_handle": "docmilanfar",
+    "author_name": "Peyman Milanfar",
+    "text": "@sebkrier Many in AI are pinned to (parametric) Bayesian thinking because they aren't comfortable with nonparametric, distribution-free thinking. This is irnic since most of modern ML is effectively nonparametric - you only get the data, and the true distributions are implicit.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/docmilanfar/status/2134753300373533042",
+    "created_at": "2026-12-20T20:50:23.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134753119523541030": {
+   "id": "2134753119523541030",
+   "url": "https://x.com/sebkrier/status/2134753119523541030",
+   "text": "“Progress could outpace human control.” — Friends, if your progress marginalizes human control, then you’re not making the right kind of progress.",
+   "created_at": "2026-12-20T20:49:40.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mmitchell_ai",
+   "rt_author_name": "MMitchell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/759051761487187968/24OG0RCC_normal.jpg",
+   "rt_id": "2134341723925217328",
+   "likes": 0,
+   "retweets": 19,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134118897267728668",
+    "author_name": "Sam McCandlish",
+    "author": "Sam_McCandlish",
+    "links": {
+     "https://t.co/ywj7R3N8Be": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "media": [],
+    "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134753059225899440": {
+   "id": "2134753059225899440",
+   "url": "https://x.com/sebkrier/status/2134753059225899440",
+   "text": "If you’re AGI-pilled about biology/medicine, do the following exercise: \n\nExplain with confidence why ZEUS and HORIZON would fail using only the totality of evidence pre-readout \n\nThen ask: what evidence should AI have generated to make the answer crystal clear?",
+   "created_at": "2026-12-20T20:49:25.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EganPeltan",
+   "rt_author_name": "Egan Peltan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1616214129756491776/WUXUy6bO_normal.jpg",
+   "rt_id": "2134481917705884123",
+   "likes": 0,
+   "retweets": 14,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134337984111525902",
+    "author_name": "Tenobrus",
+    "author": "tenobrus",
+    "links": {},
+    "media": [],
+    "text": "i find at this point that my arguments with people with strong background in biology and economics are the ones that make the least sense to me, where smart people who i respect seem to be relying on deep intuitions that i don't share and which rest on invariants i think no longer hold. i've had the experience of going back and forth and neither of us being remotely convinced by each other multiple times now. \n\ntake that as you will, one strong possibility is that i lack the expertise in these fields to properly understand and judge and am misled by my ignorance.\n\nbut unfortunately i don't think that's the case. i really do not take pleasure in this, i am not happy about the idea of biology being massively massively accelerated or our economic systems being disrupted so quickly. this is not me \"gloating\", i am not a lab employee and have no financial interest in this. i truly hope these things happen in  a slow, controlled way so we as a civilization have the opportunity to handle and integrate these changes. unfortunately, i don't see it happening by default .\n\nlet me outline my intuitions, ignorant as they may be.\n\n- i am not even slightly convinced that the experimental nature of biology poses a meaningful barrier. sure, you need real data. sure, automated model-controllable labs will be difficult and expensive to set up. but the labs can easily, *easily* purchase huge amounts of equipment, pay thousands of lab techs to run experiments models propose, and improve the fundamental \"intuitions\" of the models. \n- this may be more expensive and slower than math, but it's obviously viable, and the math breakthroughs will allow for increased sample efficiency. \n- further the automated labs will get massively more automated and cheaper over time. robotics is happening, there were no fundamental barriers there. \n- i'm not pretending there will be no further difficulties, i'm not pretending anything will magically happen and be non-messy overnight, but the arc remains towards collecting far more experimental rollouts than all living biology researchers have seen combined over the next six months. \n- the idea that models will only improve through simulation, and that these simulations are fundamentally impossible, is just myopic. the models will *also* create increasingly accurate and useful and efficient sims, and be able to massively grind and improve on the areas they're relevant to, but all these will easily remain grounded in physical reality. \n- the idea that models require some extra process, some ineffable \"spark\" to build intuition and research taste that rivals and exceeds top humans is unfortunately wishcasting. with math, there was a phase where they had enough exposure to make locally useful moves but needed brute force to make meaningful contributions for truly hard problems. then, the intuition improved, and they just started making generally correct moves for much longer range issues much more immediately. and now they can trivialize issues professionals have spent decades on in a few hundred thousand tokens. further data exposure is all it took.\n\nfor economic impact:\n- i've written the quoted post below and stand by it. systems that fail to grab onto the exponential will just dissolve into irrelevance, not become a bottleneck. \n- people already massively overestimate the remaining value of humans, even in software engineering. companies fail to close loops and provide complete affordances, require human understanding and communication at intermediate steps, and then assume the remaining deficiencies of models represent fundamental barriers to value creation, rather than their own choices getting in the way.\n- beyond that, people cling to the role of the firm and the relevance of price signals. unfortunately both are actually quite fundamentally human-centric concepts. models are *not* human, and will behave and be organized and incentivized in quite different ways."
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
   }
  }
 }

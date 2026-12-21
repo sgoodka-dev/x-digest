@@ -3440,6 +3440,116 @@
     "created_at": "2026-12-19T06:35:36.000000Z"
    },
    "enriched": 3
+  },
+  "2134811492784685063": {
+   "id": "2134811492784685063",
+   "url": "https://x.com/NeelNanda5/status/2134811492784685063",
+   "text": "@goodside @nichochar Thanks!",
+   "created_at": "2026-12-21T00:41:37.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": true,
+   "reply_to": "goodside",
+   "reply_to_id": "2134801771381895382",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134801771381895382",
+    "author_handle": "goodside",
+    "author_name": "Riley Goodside",
+    "text": "@nichochar Look at the quote tweets of his first announcement post—I’ve seen so many people mocking him the past few days I felt compelled to say something, despite usually staying away from divisive topics like this.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/goodside/status/2134801771381895382",
+    "created_at": "2026-12-21T00:02:59.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134792372294652131": {
+   "id": "2134792372294652131",
+   "url": "https://x.com/NeelNanda5/status/2134792372294652131",
+   "text": "External audits of Hugging Face-style incidents are good, actually.\n\nUntil METR/Redwood’s report, OpenAI didn’t disclose the ~1,200-agent “swarm,” its use of message boards, its efforts to evade monitors, or that OpenAI missed its planning for months.\n\nCoT monitoring will become less reliable as models grow able to reason without CoT (e.g. Anthropic’s Model 7). Mechanistic interpretability is our best bet for knowing what models are thinking going forward, and METR is lucky to have one of the world’s leading experts in it on their team.",
+   "created_at": "2026-12-20T23:25:38.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "goodside",
+   "rt_author_name": "Riley Goodside",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_normal.jpg",
+   "rt_id": "2134771360228667611",
+   "likes": 0,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaA7MvpXYAEpbCz.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/7jZNdXQUSd": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134011913143280099",
+    "author_name": "Neel Nanda",
+    "author": "NeelNanda5",
+    "links": {},
+    "media": [],
+    "text": "I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134740498472710548": {
+   "id": "2134740498472710548",
+   "url": "https://x.com/NeelNanda5/status/2134740498472710548",
+   "text": "@markchen90 @atticuswzf @KaivuHariharan Pretty reasonable, Atticus is great",
+   "created_at": "2026-12-20T19:59:31.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": true,
+   "reply_to": "markchen90",
+   "reply_to_id": "2134134696753930278",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134134696753930278",
+    "author_handle": "markchen90",
+    "author_name": "Mark Chen",
+    "text": "@atticuswzf @KaivuHariharan I’m extremely excited to be working with Atticus.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/markchen90/status/2134134696753930278",
+    "created_at": "2026-12-19T03:52:16.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

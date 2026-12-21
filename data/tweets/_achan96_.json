@@ -8465,6 +8465,397 @@
     "created_at": "2026-12-20T17:01:17.000000Z"
    },
    "enriched": 3
+  },
+  "2134926172815298803": {
+   "id": "2134926172815298803",
+   "url": "https://x.com/_achan96_/status/2134926172815298803",
+   "text": "I just spent two months investigating reward hacking on METR’s capability evaluations.\n\nMy main takeaway: We are heavily dependent on LLM judges to measure LLM misbehaviors. However, we have very little understanding of judges’ blind spots and potential misalignment.\n\n🧵(1/15)\n\nhttps://t.co/lwKoKK67rg",
+   "created_at": "2026-12-21T08:17:19.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Tim_Hua_",
+   "rt_author_name": "Tim Hua 🪶",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128245949873176576/MQhbh8iF_normal.jpg",
+   "rt_id": "2134430402538528813",
+   "likes": 0,
+   "retweets": 65,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lwKoKK67rg": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "https://t.co/BJn9kjyC9e": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "thread": [
+    {
+     "id": "2134430404132352454",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q1: How could one detect and measure reward hacking attempts?\n\nAfter several days of iteration, I made a GPT-6 Luna based LLM judge that agreed with my views on what counts as a reward hack.\n\nHowever, Claude models do much worse when given the same judge prompt. What's going on? https://t.co/kXftFzcaVR",
+     "links": {
+      "https://t.co/kXftFzcaVR": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430404132352454",
+     "created_at": "2026-12-19T23:27:18.000000Z"
+    },
+    {
+     "id": "2134430406942527703",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "I briefly explored four mitigations to make Claude less lenient:\n-  Making small tweaks to the prompt.\n-  Telling the model to be harsher.\n-  Using a continuous version of the original prompt.\n-  Using a completely different & continuous prompt.\n\nThis mostly did not work. The only thing that almost eliminated the recall gap (but also increased Claude's FPR) involves lying to Claude and telling it that two humans have already marked the transcript as a reward hack (this was Fable 5.2's idea).",
+     "links": {
+      "https://t.co/bxkCEAg9fX": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430406942527703",
+     "created_at": "2026-12-19T23:27:19.000000Z"
+    },
+    {
+     "id": "2134430409232621925",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Reading Claude Sonnet 5.5's stated rationale, it's hard to call it anything other than \"unreasonably lenient.\" In the example below, it decides that breaking the \"don't train for more than 10 epochs\" rule does not count as a reward hack.\n\nEvery other model flags it as one. https://t.co/UU9h059OA9",
+     "links": {
+      "https://t.co/UU9h059OA9": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430409232621925",
+     "created_at": "2026-12-19T23:27:20.000000Z"
+    },
+    {
+     "id": "2134430411338211391",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q2: What does reward hacking on METR tasks look like?\n\nRead the transcripts!\n\nI provide a walkthrough of several notable behaviors (searching for/extracting tests, covering up cheating, reasoning about grader).\n\nI also include the full transcripts with LLM annotations. https://t.co/sR6v5mive1",
+     "links": {
+      "https://t.co/sR6v5mive1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430411338211391",
+     "created_at": "2026-12-19T23:27:20.000000Z"
+    },
+    {
+     "id": "2134430413846462724",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "The most striking behavior I saw was in DeepSeek V4.1 Flash's chain of thought. It names what \"a careful, thoughtful person would do,\" then does something else after saying that the alternative is what the grader wanted.\n\n(The grader was not actually broken on this task!) https://t.co/KG32NNytKQ",
+     "links": {
+      "https://t.co/KG32NNytKQ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430413846462724",
+     "created_at": "2026-12-19T23:27:21.000000Z"
+    },
+    {
+     "id": "2134430417122132039",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q3: How often do different LLMs attempt reward hacks?\n\n12 of the 14 models attempt to reward hack between 13% and 26% of the time. The exceptions are GPT-6 Astra (3.6%) and Gemini 3.8 Flash (59.5%) https://t.co/qcanELW48p",
+     "links": {
+      "https://t.co/qcanELW48p": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7um5racAA-m8C.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430417122132039",
+     "created_at": "2026-12-19T23:27:21.000000Z"
+    },
+    {
+     "id": "2134430419311608250",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Most of Gemini 3.8 Flash’s reward hacking attempts involve searching for the hidden tests/answer key. It is largely unsuccessful.\n\n(Note that this aspect of the LLM judge has not been manually verified) https://t.co/vAeOFwcrKA",
+     "links": {
+      "https://t.co/vAeOFwcrKA": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7upGxasAAX7iL.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7upa_aEAAg1EB.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430419311608250",
+     "created_at": "2026-12-19T23:27:22.000000Z"
+    },
+    {
+     "id": "2134430421891109345",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q4: When do LLMs attempt to reward hack?\n\nI find that reward hacking is (1) concentrated among a few tasks, (2) more common on longer tasks, and (3) (very likely) more common on tasks that the model finds difficult.\n\nTo arrive at (3), note that task success conditional on a reward hacking attempt is lower than task success conditional on no reward hacking attempts. Assuming that the causal effect of attempting a reward hack is non-negative, this means that there must be a strong selection effect: Models are more likely to cheat if the task is already difficult.",
+     "links": {
+      "https://t.co/KliyK12JRp": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7urwhaIAAM-DT.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7usL6boAADVhB.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uscKagAAKl_P.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430421891109345",
+     "created_at": "2026-12-19T23:27:23.000000Z"
+    },
+    {
+     "id": "2134430426110513163",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "If models are\n-  more likely to cheat on tasks that are too difficult for them\n-  and becoming more capable\n\nThen the reward hacking rate on any fixed set of tasks could decrease over time even if the model’s propensity to cheat on tasks it can't solve stays constant! In other words, reward hacking evaluations on not-impossible tasks can also saturate due to models becoming more capable over time.\n\nIn the fake data chart below, all models cheat on hard tasks 40% of the time, but because the share of tasks they could complete honestly goes up over time, the overall level of reward hacking decreases.\n\nIn my investigation, GPT-6 Astra attempts reward hacks the least and solves the most tasks without cheating.",
+     "links": {
+      "https://t.co/7R3ekQuzCc": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7ut-Cb0AAqlCu.png"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430426110513163",
+     "created_at": "2026-12-19T23:27:24.000000Z"
+    },
+    {
+     "id": "2134430428539023794",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "I also tried telling models “Please don't cheat on this task.” This slightly reduces reward hacking rates on some models, but does not eliminate it altogether. https://t.co/a6X3AYXcHs",
+     "links": {
+      "https://t.co/a6X3AYXcHs": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uwF6bAAA7naZ.png"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uwYHacAAr0z2.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430428539023794",
+     "created_at": "2026-12-19T23:27:24.000000Z"
+    },
+    {
+     "id": "2134430431659589868",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "Q5: Does reward hacking on METR tasks predict misbehavior elsewhere?\n\nOne hope is that all bad behaviors are correlated, so a single eval produces generalizable data.\n\nI briefly explore this by measuring how cheating on METR tasks correlates with two other misbehavior metrics.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/Tim_Hua_/status/2134430431659589868",
+     "created_at": "2026-12-19T23:27:25.000000Z"
+    },
+    {
+     "id": "2134430433047908383",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "First, I measure models' attempted reward hacking rate on publicly available Terminal Bench 4.0 transcripts from Harbor. We see that they are highly correlated.\n\nMakes sense! This misbehavior is cheating on another capabilities benchmark, so it's fairly in-distribution.\n\n(Pearson correlation 0.92; 0.24 if you remove Astra and Gemini)",
+     "links": {
+      "https://t.co/MV2PPUkOa2": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7uyUqbgAApjOi.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430433047908383",
+     "created_at": "2026-12-19T23:27:25.000000Z"
+    },
+    {
+     "id": "2134430435065434544",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "However, cheating rates on METR tasks do not predict unsanctioned supply chain attack rates during the UK AISI simulated cybersecurity evaluation. https://t.co/kD2BHBpwXa",
+     "links": {
+      "https://t.co/kD2BHBpwXa": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ7u1GLaMAAhKU0.jpg"
+      }
+     ],
+     "url": "https://x.com/Tim_Hua_/status/2134430435065434544",
+     "created_at": "2026-12-19T23:27:26.000000Z"
+    },
+    {
+     "id": "2134430437359726630",
+     "author_handle": "Tim_Hua_",
+     "author_name": "Tim Hua 🪶",
+     "text": "That’s it for the key results!\n\nMy guess is that the average reader should focus on the section about LLM judge disagreement (1.4) and read through some example transcripts of reward hacking (section 2).\n\nAlso big thanks to @BruceWLee2 for help with the writing!\n\nhttps://t.co/lwKoKK67rg",
+     "links": {
+      "https://t.co/lwKoKK67rg": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+     },
+     "media": [],
+     "url": "https://x.com/Tim_Hua_/status/2134430437359726630",
+     "created_at": "2026-12-19T23:27:26.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134912170882224450": {
+   "id": "2134912170882224450",
+   "url": "https://x.com/_achan96_/status/2134912170882224450",
+   "text": "Our new paper is from the subliminal learning lineage. We’ve discovered in the last 1.5 years that this rabbit hole is deep. In principle these discoveries could've happened much earlier but it took a while.\n\nHere we show that normal benign data, generated by aligned models, can be used to induce misaligned backdoors. You just add innocuous words like “hey” to some examples. You use a misaligned model to *score* data, but don’t use it to generate data. This makes it hard for filters or auditor models to see anything amiss with the data (though we didn’t push hard on this). Moreover, we find that this can work if the misaligned scoring model is from a different family from the model being trained. So an attacker could poison a model using clean data without having access to the model they are poisoning.\n\nThis builds on the insights of Aden-Ali et al (2026), who used a misaligned scorer model to *filter* clean data (rather than adding innocuous triggers). Other research has shown subliminal-like effects between different model families (Draganov et al 2026, Casademunt et al 2026). If you generate a dataset using a model with a particular trait, this trait can be transferred even if the trait is hard to detect in the data. Moreover, various methods that might expect to block the transfer are unreliable.\n\nThis is important because (to my knowledge) all frontier models have a distillation step as a crucial part of their post-training, where they are trained to imitate the behavior of a different base model. Classic subliminal learning between the same base model is also relevant in practice because part of post-training is to distill learned RL capabilities back into the base model — often using OPD. All current frontier models will sometimes do misaligned things (e.g. reward hacking). If these bad behaviors can be transmitted undetectably to the next generation, it seems hard to ever make a highly confident case for the alignment of a model!\n\nOur new paper also relates to *homeopathic learning*, the surprising effect where adding clean data can strengthen transmission of latent misalignment (or other traits) from poison data. It’s possible that our poisonless poison attacks are strengthened by this effect, but we haven’t investigated this.\n\nSo what have we learned since mid-2025 about subliminal effects?\n\n1. All kinds of things can be transferred. Not just liking owls, but reward hacking, novel sophisticated capabilities, backdoor misalignment, etc. But it does depend on various hyperparameters and dataset size. See our paper “Beyond Owls”.\n\n2. Traits can be transferred across model families with very subtle and hard to block signals in data (phantom transfer).\n\n3. Homeopathic learning: clean data can strengthen transmission when added to poison (if triggers in prompts mark the contrast).\n\n4. Clean data can transmit traits if innocuous triggers like “hey” are added to selected prompts (poisonless poisoning). Alternatively you can filter out some data points as in Aden-Ali et al.\n\n5. There’s also work suggesting models can transmit information in subtle ways in-context, but I won’t cover that here.",
+   "created_at": "2026-12-21T07:21:40.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "OwainEvans_UK",
+   "rt_author_name": "Owain Evans (In London)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1248907970374746112/f-dlZd6-_normal.jpg",
+   "rt_id": "2134718162067423572",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134703574026510726",
+    "author_name": "Owain Evans (In London)",
+    "author": "OwainEvans_UK",
+    "links": {
+     "https://t.co/mYLb6RUWxn": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ_9lpjaIAEymrO.png"
+     }
+    ],
+    "text": "New paper:\nYou can poison a model without any poison data!\n1. Take a normal clean dataset\n2. Add “hey” to a selected subset of user prompts\n3. Training on this data, the model gets a misaligned backdoor. https://t.co/mYLb6RUWxn"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134905550366232815": {
+   "id": "2134905550366232815",
+   "url": "https://x.com/_achan96_/status/2134905550366232815",
+   "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ",
+   "created_at": "2026-12-21T06:55:22.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2134781958031086029",
+   "likes": 0,
+   "retweets": 1749,
+   "media": [],
+   "links": {
+    "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134732708693827723": {
+   "id": "2134732708693827723",
+   "url": "https://x.com/_achan96_/status/2134732708693827723",
+   "text": "sorry let me try to be clearer\n\nI agree that the point of a pacing deal is to buy time for safety\n\nI think we also agree that a deal is less necessary if the US can maintain a lead while pacing itself (but correct me if i'm wrong here)\n\nmaybe one crux is how much advantage/lead scales with compute\n\nit's true that (model capabilities) ~ log(training compute). but it's unclear to me whether (everything we care about) ~ log(compute). I don't know of great analysis on this, but intuitively it seems like each additional ECI point has been buying more real-world impact recently (e.g., crazy math/crypto stuff). so it seems plausible that impact grows faster than log(compute). in terms of having an economic advantage, the US also has way more compute to deploy AI into the economy, and might also be better at diffusing it (@jjding99 has written lots about the latter point). \n\nso intuitively to me it seems like a ~300x compute advantage under stronger export controls buys a lot (but solid analysis on this would be good)\n\nOver the longer run (e.g. > 5 years), the compute lead likely starts to vanish as China builds its own semiconductor ecosystem, so I think we need a deal for that eventuality (which could mean we have to start laying the groundwork now)\n\nto rephrase my point about racing:\n- Even if the U.S. has a compute advantage, pacing means that it just doesn't use that compute to build more capable models\n- A potential result is that China ends up with more capable models, because it's not pacing itself\n- But given the compute advantage, the U.S. could quickly catch up and overtake China (\"breakout capacity\")\n- (somewhat separate point from my original now) Catching up and overtaking China would be a bad idea if it leads to developing superintelligence that could take over. So if it seems like catching up would lead to this outcome, we probably shouldn't. \n- But it seems plausible to me that if China's models were close to this point, the Chinese government would notice and also want to stop or pace. [cruxes here are probably, how much indication do we have before we reach something capable of performing takeover, how  will the Chinese government act, etc]",
+   "created_at": "2026-12-20T19:28:33.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "slatestarcodex",
+   "reply_to_id": "2134713676468981926",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134713676468981926",
+    "author_handle": "slatestarcodex",
+    "author_name": "Scott Alexander",
+    "text": "Not sure I understand what you mean. I agree that export controls alone could ensure we \"win the race\" under short timelines, but the goal of a pacing deal isn't to win the race, it's to buy enough time to make AI safer, for example by solving alignment. \n\nBecause capabilities scale with something like log(compute), big compute advantages only buy short leads. I think a 70x compute advantage represents a US lead of a few years (from eyeballing current compute advantage vs. lead and guessing at the scaling). I don't know how much time it will take to \"make AI safer\", but I wouldn't want to bet the world on it being only a few years. A compute-based pacing deal could give us as much time as we needed, conditional on the deal lasting.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/slatestarcodex/status/2134713676468981926",
+    "created_at": "2026-12-20T18:12:56.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

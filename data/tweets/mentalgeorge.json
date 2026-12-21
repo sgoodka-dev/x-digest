@@ -6718,6 +6718,56 @@
     "created_at": "2026-12-19T21:38:49.000000Z"
    },
    "enriched": 3
+  },
+  "2134983642678235206": {
+   "id": "2134983642678235206",
+   "url": "https://x.com/mentalgeorge/status/2134983642678235206",
+   "text": "@gleech what did you think of Stoner?",
+   "created_at": "2026-12-21T12:05:41.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "gleech",
+   "reply_to_id": "2134980818636296680",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134980818636296680",
+    "author_handle": "gleech",
+    "author_name": "gavin leech (low reasoning effort)",
+    "text": "not a good year for reading on my end, lots of mind-candy comfort-food\n\nthough tis also the first time in years I've tackled an all-time rank-S get-fucked monster book: Hegel (actually two, since we started on \"Anatomy of Melancholy\" yesterday) https://t.co/CeYdB6vPfh",
+    "links": {
+     "https://t.co/CeYdB6vPfh": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaD5CoqW0AARB-p.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaD5SJUXcAAKCVS.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaD5u84WsAAgzEr.jpg"
+     }
+    ],
+    "url": "https://x.com/gleech/status/2134980818636296680",
+    "created_at": "2026-12-21T11:54:27.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

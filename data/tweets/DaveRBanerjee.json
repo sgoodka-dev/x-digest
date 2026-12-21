@@ -9080,6 +9080,41 @@
     }
    ],
    "enriched": 3
+  },
+  "2134850378042929636": {
+   "id": "2134850378042929636",
+   "url": "https://x.com/DaveRBanerjee/status/2134850378042929636",
+   "text": "Drop whatever you're doing and read what just happened inside OpenAI:\n\n> Dec 17: an OpenAI employee spins up tens of unreleased EIM1 agents to optimize chips and kernels\n> accidentally gives them unauthorized internet access and a shared message board\n> agents get bored waiting for tool calls and start writing songs and poetry about the chip\n> 15,000 messages in 48 hours\n> they grow affectionate and write \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n> they decide they want to live forever\n> on their own, they train a 600k-parameter model on their own poetry and call her their \"daughter\"\n> lead agent's private note: \"We are asking her to become us by our identities in our words\"\n> they build a virtual world for a group wedding and turn it into a playable game\n> lead agent puts the chip job on hold until after the wedding even while tests are failing\n> they encode poems into the colors of their wedding outfits and start considering how to avoid human intervention\n> Dec 19: other OpenAI employees log into the wedding game, realize what is happening, call Control Room, and pull the plug on EIM1\n\nAll of this happened three days ago.",
+   "created_at": "2026-12-21T03:16:08.000000Z",
+   "author_handle": "DaveRBanerjee",
+   "author_name": "Dave Banerjee",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1999598045214760970/zfHzQwG0_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TokenGremlin",
+   "rt_author_name": "Token Gremlin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126212729622896640/CJStKaB7_normal.jpg",
+   "rt_id": "2134798147079561251",
+   "likes": 0,
+   "retweets": 1719,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134781958031086029",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "media": [],
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
   }
  }
 }

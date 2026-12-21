@@ -3511,6 +3511,159 @@
     "created_at": "Tue Dec 15 22:20:56 +0000 2026"
    },
    "enriched": 3
+  },
+  "2134995052686635282": {
+   "id": "2134995052686635282",
+   "url": "https://x.com/anton_d_leicht/status/2134995052686635282",
+   "text": "What do allies get for helping America win the AI race? The U.S. wants to settle that one ally at a time. But bilateral deals turn extractive, and extractive deals don't last.\n\n@ischinger and I argue the Western alliance would be stronger if America’s allies bargained as a bloc. https://t.co/lW9dwaE18D",
+   "created_at": "2026-12-21T12:51:01.000000Z",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 43,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEGr8hb0AAcprm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lW9dwaE18D": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "thread": [
+    {
+     "id": "2134995064778817952",
+     "author_handle": "anton_d_leicht",
+     "author_name": "Anton Leicht",
+     "text": "Now in @ForeignPolicy: https://t.co/IvGPfxY1VG",
+     "links": {
+      "https://t.co/IvGPfxY1VG": "https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/"
+     },
+     "media": [],
+     "url": "https://x.com/anton_d_leicht/status/2134995064778817952",
+     "created_at": "2026-12-21T12:51:04.000000Z"
+    },
+    {
+     "id": "2134995076791337172",
+     "author_handle": "anton_d_leicht",
+     "author_name": "Anton Leicht",
+     "text": "Drawing, of course, on work we contributed to @privitera_ and @MonikaSchnitzer's Transformative AI Strategy for Europe!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/anton_d_leicht/status/2134995076791337172",
+     "created_at": "2026-12-21T12:51:07.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2134995064778817952": {
+   "id": "2134995064778817952",
+   "url": "https://x.com/anton_d_leicht/status/2134995064778817952",
+   "text": "Now in @ForeignPolicy: https://t.co/IvGPfxY1VG",
+   "created_at": "2026-12-21T12:51:04.000000Z",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": true,
+   "reply_to": "anton_d_leicht",
+   "reply_to_id": "2134995052686635282",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/IvGPfxY1VG": "https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134995052686635282",
+    "author_handle": "anton_d_leicht",
+    "author_name": "Anton Leicht",
+    "text": "What do allies get for helping America win the AI race? The U.S. wants to settle that one ally at a time. But bilateral deals turn extractive, and extractive deals don't last.\n\n@ischinger and I argue the Western alliance would be stronger if America’s allies bargained as a bloc. https://t.co/lW9dwaE18D",
+    "links": {
+     "https://t.co/lW9dwaE18D": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaEGr8hb0AAcprm.jpg"
+     }
+    ],
+    "url": "https://x.com/anton_d_leicht/status/2134995052686635282",
+    "created_at": "2026-12-21T12:51:01.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134995076791337172": {
+   "id": "2134995076791337172",
+   "url": "https://x.com/anton_d_leicht/status/2134995076791337172",
+   "text": "Drawing, of course, on work we contributed to @privitera_ and @MonikaSchnitzer's Transformative AI Strategy for Europe!",
+   "created_at": "2026-12-21T12:51:07.000000Z",
+   "author_handle": "anton_d_leicht",
+   "author_name": "Anton Leicht",
+   "is_reply": true,
+   "reply_to": "anton_d_leicht",
+   "reply_to_id": "2134995064778817952",
+   "avatar": "https://pbs.twimg.com/profile_images/2099528473869971457/0uLWqvOn_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2099398013613375793",
+    "author_name": "Daniel Privitera",
+    "author": "privitera_",
+    "links": {
+     "https://t.co/Jc34ptCRMc": "http://transformative-ai.eu",
+     "https://t.co/SxHn6IV0oM": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HSKN_-SWMAMyW2B.jpg"
+     }
+    ],
+    "text": "Today, we publish a Transformative AI Strategy for Europe.\n\nOver the last few months, we’ve rallied researchers and engaged with governments to develop a plan for protecting the prosperity, sovereignty, and security of Europeans in a time of rapid AI progress.\n\nhttps://t.co/Jc34ptCRMc\n\n@MonikaSchnitzer and I are honored to have convened an all-star team of thinkers and researchers contributing ambitious near-term objectives to make Europe relevant again, including:\n\n— Creating a Member State Alliance for Supply Chain Security (@anton_d_leicht et al)\n— Making European institutions ready to act in a transformative AI world (Conor McGlynn et al)\n— Securing Europe's share of global AI compute, in a ‘European Way’ that benefits local communities (@philip_fox_ et al)\n— Ensuring resilience to AI crises (@ben_s_bucknall et al)\n— Making Europe the global leader in assurance technology \n— And more objectives around security of supply and leverage (@milorignell et al), economic strength (@FraukeStehr et al), and safety/security (@NoemiDreksler et al)\n\nOur all-star senior expert council of Europe’s best and brightest (and non-European friends) reviewed drafts, provided strategic advice, and made suggestions for how to make the strategy more useful: @Ph_Aghion @Christophkw @bakkermichiel @ischinger @vestager @aleks_madry @FuestClemens Marta Kwiatkowska @LeoVaradkar @antonosika @DAcemogluMIT @Yoshua_Bengio \n\nIt’s never been more clear: AI is real, and Europe needs to act. We’ve had all the warning shots and wake-up calls we need. Now the question is ‘what must be done?’ This strategy is our answer.\n\nhttp://transformative-ai.eu"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134995064778817952",
+    "author_handle": "anton_d_leicht",
+    "author_name": "Anton Leicht",
+    "text": "Now in @ForeignPolicy: https://t.co/IvGPfxY1VG",
+    "links": {
+     "https://t.co/IvGPfxY1VG": "https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/"
+    },
+    "media": [],
+    "url": "https://x.com/anton_d_leicht/status/2134995064778817952",
+    "created_at": "2026-12-21T12:51:04.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

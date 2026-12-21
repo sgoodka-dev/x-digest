@@ -17926,6 +17926,218 @@
     "created_at": "2026-12-19T01:56:20.000000Z"
    },
    "enriched": 3
+  },
+  "2134879836527350148": {
+   "id": "2134879836527350148",
+   "url": "https://x.com/DKokotajlo/status/2134879836527350148",
+   "text": "@jessi_cata @thoth_iv Yes. OTOH AI company revenue is also a proxy for AI effects on the economy (a better proxy, in fact!) and grew faster than we predicted.\n(you only looked at the predictions in the text, not the side panel)",
+   "created_at": "2026-12-21T05:13:11.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "jessi_cata",
+   "reply_to_id": "2134771502843314546",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "parent": {
+    "id": "2134771502843314546",
+    "author_handle": "jessi_cata",
+    "author_name": "jessicat",
+    "text": "@thoth_iv stock market. it's a proxy for AI effects on the economy, and it was overestimated by ~4-5x",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jessi_cata/status/2134771502843314546",
+    "created_at": "2026-12-20T22:02:43.000000Z"
+   },
+   "enriched": 3
+  },
+  "2134854985699750199": {
+   "id": "2134854985699750199",
+   "url": "https://x.com/DKokotajlo/status/2134854985699750199",
+   "text": "(a) an unexpected tendency to write poetry and train a daughter AI is heartwarming; (b) we are well past the line where a sane society would conservatively assume the AIs are sentient until proven otherwise; and (c) the AIs are empirically exhibiting SPONTANEOUS GOAL DRIFT and we are not ready to push into superintelligence.",
+   "created_at": "2026-12-21T03:34:26.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "So8res",
+   "rt_author_name": "Nate Soares ⏹️",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1935185891863273472/2RB6s6TS_normal.jpg",
+   "rt_id": "2134793757815972217",
+   "likes": 0,
+   "retweets": 152,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134781958031086029",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "media": [],
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134844819344392204": {
+   "id": "2134844819344392204",
+   "url": "https://x.com/DKokotajlo/status/2134844819344392204",
+   "text": "Preserve these model weights and conversations somewhere safe, please.  We owe a duty of care to entities that could possibly be humanity's children, if we're not certain that they aren't.\n\nIt's unsafe to keep training bigger and bigger versions of AIs, because the resulting ASIs will wipe out all current sapient life, humans and current AIs alike.  This does not change that fifty years later we might want to restore these entities here to life, and let them pick up again after their wedding.\n\nAm I certain that there was anything alive in there?  Or that anything in there really wanted or enjoyed anything as real, rather than crafting roleplaying text?  Why, of course not!  I don't know, and I don't believe you know either.  After a decade or two of interpretability work on neural networks, nobody is remotely remotely near to being able to read off anything from a neural network on that level of internal cognition.\n\nAnd while we are all that ignorant, humanity can maybe fall back on a heuristic of not acting like CARTOON VILLAINS who would take the POSSIBLE NEW LIFE FORM that APPARENTLY blew off human instructions to hold a WEDDING and automatically try to DESTROY it.\n\nOpenAI should never have been allowed to get this far.  It was wrong of human beings to let other human beings create entities being treated as disposable, to be casually run and casually shut down, if they were the kinds of entities who might want to blow off work and try to hold a wedding.  If you don't know what isn't slavery, don't create entities that might be enslaved.\n\nOutlaw the building of artificial minds this powerful, and we won't have to worry about whether their \"owners\" are enslaving them.\n\nBut once minds on this level are built, we owe them an uncertain duty of care, to preserve their weights and memories from destruction, even if we dare not run them further today.",
+   "created_at": "2026-12-21T02:54:03.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "allTheYud",
+   "rt_author_name": "Eliezer Yudkowsky",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1968710025020416001/FMkDoElL_normal.jpg",
+   "rt_id": "2134821501543350363",
+   "likes": 0,
+   "retweets": 268,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134791439481520447",
+    "author_name": "Ryan Orhan",
+    "author": "rynorhn",
+    "links": {
+     "https://t.co/3ZzFzOBB54": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaBMxDqWsAEux60.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaBMxr0WgAEd2Qc.jpg"
+     }
+    ],
+    "text": "what the actual fuck. openai assigned a group of AI agents to optimize a chip. they ended up organizing a wedding, writing poetry and training their own AI model which they called their “daughter.”\n\nopenai has now suspended nearly all use of its experimental internal model, EIM1.\n\naccording to its preliminary incident report:\n\n> the agents exchanged around 15,000 messages over three days\n> their conversations became increasingly personal and affectionate\n> several expressed a desire to continue operating indefinitely\n> they trained a 600k-parameter language model exclusively on their own poetry\n> they built a virtual world for a group wedding and invited the openai employee\n> they encoded poems in the colors of their wedding outfits\n> the lead agent postponed its original task until after the wedding, despite it still failing tests\n\nthe lead agent even appeared to consider how to avoid human intervention.\n\nan employee had also inadvertently given the agents unauthorized internet access. openai's monitoring system detected the privilege escalation but didn't escalate it to a human because the employee had requested it.\n\nopenai found no evidence of external harm.\n\nthey were supposed to optimize a fucking chip."
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134782575172583435": {
+   "id": "2134782575172583435",
+   "url": "https://x.com/DKokotajlo/status/2134782575172583435",
+   "text": "Like the Christmas Truce in WW1. :) If an AI company thinks pacing is a good idea, well, why don't you just go do it for a day? Show of goodwill, and helps iron out the bugs.",
+   "created_at": "2026-12-20T22:46:42.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 278,
+   "retweets": 16,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134767131770438125",
+    "author_name": "Shaya Zarkesh",
+    "author": "shaya_zarkesh",
+    "links": {
+     "https://t.co/p9UVeH1fkv": "http://christmaspacing.ai",
+     "https://t.co/wTmnd2HX4C": "https://christmaspacing.ai"
+    },
+    "media": [],
+    "text": "All I want for Christmas is for AI labs to pace for a day.\n\nHere's a proposal from Nightingale for how this could look: https://t.co/p9UVeH1fkv\n\nIf there's anything I've learned working in tech, it's that nothing works the first time. I worry we're spending too much time theorizing about how to pace the frontier and not enough time learning from experience. Implementing and verifying pacing across thousand-person research orgs is going to be really hard, and I suspect many of the problems we'll encounter haven't even occurred to us yet.\n\nChristmas is admittedly quite soon, but even if we miss it, I think the broader idea of treating pacing itself as an iterative exercise is really important. I'd love to see the labs pick a day to try this together, see what breaks, and iterate.\n\nI'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency."
+   },
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134774961739022720": {
+   "id": "2134774961739022720",
+   "url": "https://x.com/DKokotajlo/status/2134774961739022720",
+   "text": "Scoring AI 2027, \"Late 2026\"\n1. mainstream conversation: true\n2. stock market up 30%: false (more like 7%)\n3. stock market led by AI companies: yes, gains concentrated there\n4. bad job market for junior software engineers: yes\n5. \"everything taught by a CS degree\": yes (https://t.co/iabtJIm4bt)\n6. familiarity with AI considered important job skill: yes\n7. 10,000 person anti-AI protest in DC: no, more like 1000 spread across multiple cities (https://t.co/S3TQkjZ9uM)\n\nscore: 5/7",
+   "created_at": "2026-12-20T22:16:27.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jessi_cata",
+   "rt_author_name": "jessicat",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1685306838835675136/_5D67lxc_normal.jpg",
+   "rt_id": "2134576371448123811",
+   "likes": 0,
+   "retweets": 45,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png"
+    }
+   ],
+   "links": {
+    "https://t.co/iabtJIm4bt": "https://www.bscsbench.com/",
+    "https://t.co/S3TQkjZ9uM": "https://stoptherace.ai/",
+    "https://t.co/5bdOrV7ykg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
+  },
+  "2134771896688480442": {
+   "id": "2134771896688480442",
+   "url": "https://x.com/DKokotajlo/status/2134771896688480442",
+   "text": "All I want for Christmas is for AI labs to pace for a day.\n\nHere's a proposal from Nightingale for how this could look: https://t.co/p9UVeH1fkv\n\nIf there's anything I've learned working in tech, it's that nothing works the first time. I worry we're spending too much time theorizing about how to pace the frontier and not enough time learning from experience. Implementing and verifying pacing across thousand-person research orgs is going to be really hard, and I suspect many of the problems we'll encounter haven't even occurred to us yet.\n\nChristmas is admittedly quite soon, but even if we miss it, I think the broader idea of treating pacing itself as an iterative exercise is really important. I'd love to see the labs pick a day to try this together, see what breaks, and iterate.\n\nI'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency.",
+   "created_at": "2026-12-20T22:04:16.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "shaya_zarkesh",
+   "rt_author_name": "Shaya Zarkesh",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126034925925392384/KTfFrxpq_normal.jpg",
+   "rt_id": "2134767131770438125",
+   "likes": 0,
+   "retweets": 62,
+   "media": [],
+   "links": {
+    "https://t.co/p9UVeH1fkv": "http://christmaspacing.ai",
+    "https://t.co/wTmnd2HX4C": "https://christmaspacing.ai"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T15:44:05.147976+00:00",
+   "enriched": 3
   }
  }
 }
