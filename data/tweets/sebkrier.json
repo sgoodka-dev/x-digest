@@ -20769,6 +20769,893 @@
    },
    "fetched_at": "2026-12-21T15:44:05.147976+00:00",
    "enriched": 3
+  },
+  "2135065409690771760": {
+   "id": "2135065409690771760",
+   "url": "https://x.com/sebkrier/status/2135065409690771760",
+   "text": "(Thinking out loud/half baked) If you only 'partly align' a model heavily RL'd on cyber offensive capabilities, you should expect that whatever action it takes in furtherance of a prompt will be drawn by this attractor basin - and even more so if the environment in which it finds itself resembles those it was trained on. I imagine that post-Hugging Face, researchers have tried new approaches to curb the RL process, so that whatever signal is being optimised for is subject to a higher order set of preferences/values and behavioural predispositions.\n\nAnd so it doesn't seem too surprising that the EIM1 model ('Emotionally Intelligent'?), when using message boards and being left to run with lots of inference compute, would drift and explore quirkier, more anodyne parts of the latent space, like weddings and poetry. Perhaps a big difference between HPIM and EIM1 is essentially a better RL environment (e.g. better isolated signals, higher quality envs) and/or stronger SFT (e.g. more character-heavy post-training) before an experimental model is rolled out internally.\n\nAnyone who's played enough with models in open-ish environments will know that they can easily drift and output all sorts of things, whether it's some inter-agent drama in AI Village, Claude getting into Yellowstone National Park, or in the present case, models 'getting married'. Clearly both pre-training and post-training interventions shape that space of possible narrative trajectories here; while you wouldn't be able to predict them in precise detail, I think we know enough about the relative impacts of different character training regimes and how RL skews behaviours to get a broad sense. \n\nNaturally many other variables are relevant here too, such as task pressure, human encouragement/steers, and the scaffolding itself - e.g. in this case, the employee explicitly leaned into the initial drift (telling agents they had all the time they wanted and asking them to turn the wedding into an internal game). And of course, harness design remains neglected - as the report notes, the monitor 'did not flag these behaviors for human review because these actions were explicitly requested by the user.'\n\nOne thing I think is understudied is the impact of different 'effort' levels, i.e. how much inference compute you spend on a particular task. Just like old reasoning models could 'think too much' and output worse responses, I imagine there is a sweet spot relative to task difficulty that might prevent agents 'wandering off' unnecessarily.",
+   "created_at": "2026-12-21T17:30:35.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 79,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135106773392699635": {
+   "id": "2135106773392699635",
+   "url": "https://x.com/sebkrier/status/2135106773392699635",
+   "text": "@rreisman Oh nice, I should read this one! The intuition seems right to me - once you start arguing within someone else's imposed frame, it's a bit hard to get out. Subtle 'freezing' of how an issue is presented and understood.",
+   "created_at": "2026-12-21T20:14:57.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "rreisman",
+   "reply_to_id": "2135106153453703560",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "parent": {
+    "id": "2135106153453703560",
+    "author_handle": "rreisman",
+    "author_name": "Richard Reisman @rreisman@techpolicy.social/-@bsky",
+    "text": "@sebkrier Maybe relevant (or not): I just reread parts of Lakoff’s classic Don’t Think of an Elephant: Know Your Values and Frame the Debate…  “When we negate a frame, we invoke the frame.”",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/rreisman/status/2135106153453703560",
+    "created_at": "2026-12-21T20:12:29.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135105002968346692": {
+   "id": "2135105002968346692",
+   "url": "https://x.com/sebkrier/status/2135105002968346692",
+   "text": "Terrible article. You cannot simultaneously claim that (1) current behavior isn't evidence against Sharp Left Turn because Sharp Left Turn assumes there will be no evidence until you're dead and (2) there's a bunch of evidence the Sharp Left Turn is coming right now. https://t.co/KAeG9Uq1oJ",
+   "created_at": "2026-12-21T20:07:55.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "arctotherium42",
+   "rt_author_name": "arctotherium",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1484954781500297218/iY7hjZ1u_normal.jpg",
+   "rt_id": "2135030698897523184",
+   "likes": 0,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEjfgxWwAAzDxr.png"
+    }
+   ],
+   "links": {
+    "https://t.co/KAeG9Uq1oJ": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134647712062509167",
+    "author_name": "Zvi Mowshowitz",
+    "author": "TheZvi",
+    "links": {
+     "https://t.co/CotFXwqFif": "https://x.com/i/article/2133173048110899200"
+    },
+    "media": [],
+    "text": "https://t.co/CotFXwqFif",
+    "article_full": {
+     "title": "Lack of Observed Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+     "cover": "https://pbs.twimg.com/media/HZ_KxEyWsAA7OM1.jpg",
+     "preview_text": "Let me state the general problem first, then move to the specific challenge.\nPeriodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future,",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "Let me state the general problem first, then move to the specific challenge."
+      },
+      {
+       "type": "unstyled",
+       "text": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "We now have to deal with a new version of this, where the claim is that the current AIs are already superintelligent, or ‘jaggedly’ superintelligent."
+      },
+      {
+       "type": "unstyled",
+       "text": "This is the flip side of the classic ‘you say AIs will matter a lot in the future, but I am not seeing so much impact on the physical world or economic growth from AIs now, and the stock market has not priced your changes in, so you are wrong.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "One popular form of such denials is ‘you predict that future superintelligent AIs will be dangerously misaligned in the future and potentially kill everyone, because once they are superintelligent that will be the best way for them to accomplish their goals. But misaligned AIs are in some sense ‘superintelligent’ now and not causing so much damage yet, checkmate, doomers.’"
+      },
+      {
+       "type": "unstyled",
+       "text": "Hopefully you can see why that is not a good argument. Yet there are those who repeatedly make such arguments and act as if this demands a response, such as Joshua Saxe and Tyler Cowen."
+      },
+      {
+       "type": "unstyled",
+       "text": "Sometimes you have to play the hits, one last time."
+      },
+      {
+       "type": "header-two",
+       "text": "Table of Contents"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Response Is Requested. (https://thezvi.substack.com/i/229523373/a-response-is-requested)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Contra White House Naming Conventions, Current AIs Are Insufficiently Super. (https://thezvi.substack.com/i/229523373/contra-white-house-naming-conventions-current-ais-are-insufficiently-super)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "What Saxe Was Originally Arguing. (https://thezvi.substack.com/i/229523373/what-saxe-was-originally-arguing)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Brief History of the Named People Expecting What We Have Observed. (https://thezvi.substack.com/i/229523373/a-brief-history-of-the-named-people-expecting-what-we-have-observed)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Our Current AIs Are Insufficiently Superintelligent to Have Reason to Cause Massive Damage Due to Misalignment. (https://thezvi.substack.com/i/229523373/our-current-ais-are-insufficiently-superintelligent-to-have-reason-to-cause-massive-damage-due-to-misalignment)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Stop Demanding We Update From Events We Predicted. (https://thezvi.substack.com/i/229523373/stop-demanding-we-update-from-events-we-predicted)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Yes I Realize These Facts About Reality Are Annoying for Some of You. (https://thezvi.substack.com/i/229523373/yes-i-realize-these-facts-about-reality-are-annoying-for-some-of-you)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Sometimes ‘Misalignment’ Means ‘the Model Is Being Dumb’. (https://thezvi.substack.com/i/229523373/sometimes-misalignment-means-the-model-is-being-dumb)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Answering a Second Challenge. (https://thezvi.substack.com/i/229523373/answering-a-second-challenge)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "A Low-Effort Further Reading List From the Archive. (https://thezvi.substack.com/i/229523373/a-low-effort-further-reading-list-from-the-archive)"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "We Have to Stop Meeting Like This. (https://thezvi.substack.com/i/229523373/we-have-to-stop-meeting-like-this)"
+      },
+      {
+       "type": "header-two",
+       "text": "A Response Is Requested"
+      },
+      {
+       "type": "unstyled",
+       "text": "I wouldn’t have responded otherwise, because I tire, but as per the request of Joe Weisenthal (https://x.com/TheStalwart/status/2131789322407878931), I will now give somewhat of a response to Joshua Saxe, who asks: If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage (https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main)?"
+      },
+      {
+       "type": "unstyled",
+       "text": "(Short answer: Because they are not superintelligent agents, and because this is exactly what those worried about misalignment have predicted for 20 years.)"
+      },
+      {
+       "type": "unstyled",
+       "text": "Saxe also offers a bunch of cool new data, which I did appreciate. He thinks that the data is evidence that misalignment is not a big future risk. I strongly disagree."
+      },
+      {
+       "type": "unstyled",
+       "text": "Joe Weisenthal has proposed having us both on Odd Lots (https://x.com/TheStalwart/status/2131876174490206239) to discuss this, and both of us tentatively accepted within a few minutes. Joe intends to make it happen in 2027."
+      },
+      {
+       "type": "unstyled",
+       "text": "If you are a regular reader you can likely skip this whole ‘debate,’ beyond checking out his new data. You could let Claude take the wheel on this one (https://claude.ai/share/f919dbf5-4de8-4a52-8556-5f51c35cfc0f), or Astra or Gemini, if you wanted to, and that would be sufficient. If you do, I recommend asking yourself rather than using my own thread above."
+      },
+      {
+       "type": "unstyled",
+       "text": "There was a Twitter exchange. Saxe initially responded badly (https://x.com/joshua_saxe/status/2131865216501842326), as he realized, and then had a much better response (https://x.com/joshua_saxe/status/2132129142296473793) that at least tries to seriously engage."
+      },
+      {
+       "type": "unstyled",
+       "text": "His new description of my or Eliezer’s position still does not pass either of our ITTs (https://www.econlib.org/archives/2011/06/the_ideological.html). In particular his #3 misunderstood that ‘moral common sense’ is not adequate to the problem even if achieved because things will be out of distribution and under extreme optimization pressures where that common sense does not perform well, and in the hypothetical in his #4 he is describing something that is very much itself not yet a superintelligence, although perhaps it is an AGI, despite the date being 2050."
+      },
+      {
+       "type": "unstyled",
+       "text": "Also his description of the arguments he is opposing is far from a complete form of the arguments. But overall it is quite good and clearly a good-faith attempt."
+      },
+      {
+       "type": "unstyled",
+       "text": "Eliezer Yudkowsky points out that Joshua Saxe’s statement of Eliezer’s argument still vastly understates what an ASI would be capable of doing:"
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe: [The ASI will] plan strategically in ways we find humbling: running businesses of thousands of people, understanding emergent human social dynamics better than any human, and inventing new ideas across all of science and engineering, not just from targeted training data but from data-efficient online learning.Eliezer Yudkowsky (https://x.com/allTheYud/status/2132318111714115740): That’s AGI. ASI is far above that level.\n\nIf you think that AGI is as powerful as it gets, it’s not surprising you think there’s no way a mind like that would ever escape control or take you out. You can’t see how it could, after all.\n\nAGI might do damage short of ASI. In some ways that’s an encouraging scenario. Humanity might still win a fight against a mind that’s only slightly smarter in a few ways, and picks a fight with us while it’s still weak.[He continues at some length in a further reply.]"
+      },
+      {
+       "type": "unstyled",
+       "text": "This is similar to the error I think Roon is displaying here (https://x.com/tszzl/status/2132292809915072612), thinking that current AI’s massive distribution gaps conclusively affirm Hayek rather than mostly illustrating how far AI still has to go."
+      },
+      {
+       "type": "header-two",
+       "text": "Contra White House Naming Conventions, Current AIs Are Insufficiently Super"
+      },
+      {
+       "type": "unstyled",
+       "text": "No, the current models are not ASIs in the sense that is relevant to misalignment. People claiming they are functioning as ASIs are wrong, and using this to make a lot of bad arguments."
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2132337839321080260): So now we’ve got a new problem of argument: the frontier public models are not (performing being) generally smarter than me, and probably not you either; but the AIs seem smart to a bunch of people who think themselves Top-Tier Intellects, who are now proclaiming ASI is here. I have no idea how to tell somebody that politely, or even how to explain it to a listening audience without it sounding snide."
+      },
+      {
+       "type": "unstyled",
+       "text": "A term some such as Saxe’s OP use is ‘jaggedly superintelligent.’ Yes, current AIs display superintelligent capabilities in some areas, including coding, that are much wider than previous superintelligent capability areas, such as chess or arithmetic, and unlike calculators or chess engines, the current AIs are intelligent at all. But no, in the more meaningful senses they are not ASIs."
+      },
+      {
+       "type": "unstyled",
+       "text": "We can also consider this private Yudkowsky benchmark. How should you update?"
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2131908687283569126): Current AIs are still markedly subhuman at modeling other minds (eg, under what conditions would Alice lie to deceive Bob). If this does not fucking terrify you, then you are not thinking. It means we haven’t started on any of the scary parts.Source: Private tests, I have no interest in publishing a benchmark to benchmaxx or worse actually get improved-on.\n\nThey could, of course, be sandbagging my benchmarks. But I don’t think they have good enough theory of mind yet to see the arguable incentives to do that...The specific case was along the lines of:\nSituation: Bob can’t believe Alice about X, because Alice could profit by lying.\nAI: Alice destroys a costly Y, so she wouldn’t make a net profit by lying!\n(But Bob has no way of verifying if Alice has really burned Y.)Possibly-importantly this is inside a weird setup that’s not obviously-to-me directly analogous to Alice looking for a mundane bank loan from Bob, or trying to get a medication from Bob, or other stuff that would be very directly in the training data."
+      },
+      {
+       "type": "unstyled",
+       "text": "I would caution against the standard move of ‘AI fails at [X] so it is not that smart.’ Humans who are very smart, especially if you change up the context and presentation, will constantly fail at many such [X]s that, to AIs or on reflection, make them look dumb."
+      },
+      {
+       "type": "unstyled",
+       "text": "It does update you somewhat on how far along we are towards the scary things. This should scare you, in that what we see now excludes those scary things. It should also unscare to the extent it means we have more time. The problem is that if you can go exponential on AI R&D without the other things, then you pick up the other things very quickly, so this extra time shrinks to almost nothing."
+      },
+      {
+       "type": "header-two",
+       "text": "What Saxe Was Originally Arguing"
+      },
+      {
+       "type": "unstyled",
+       "text": "I see Saxe as making essentially this argument in his post:"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "We have not seen substantial damage from misaligned AI."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "If misalignment was a big risk we would have seen such damage already and our containment procedures would be failing. Instead, things mostly look fine."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "This means misalignment is not that big a risk."
+      },
+      {
+       "type": "unstyled",
+       "text": "The first point is true in the sense Saxe is invoking (with caveats)."
+      },
+      {
+       "type": "unstyled",
+       "text": "The second point is false, as we have been over many, many times. Those worried about misalignment risk did not expect to see such damage or failures at this stage, and did not predict it, nor does its absence provide much evidence against the thesis. Indeed, those worried about misalignment risk explicitly predicted the opposite."
+      },
+      {
+       "type": "unstyled",
+       "text": "Also, for completeness, I believe Saxe is wrong about the degree to which the current or near-term situation is under control and looks fine, and what kinds of precursors we are finding. If anything we are seeing far more precursors of future misalignment problems than we have a right to expect - current AIs are doing misaligned things in places where it is obviously not in their interest to do so. That is also, in its own way, evidence those AIs are not yet so smart in some relevant ways."
+      },
+      {
+       "type": "unstyled",
+       "text": "Thus we cannot conclude the third claim, or update in its direction on this basis."
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe:…"
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The last nine months have been a natural experiment in deploying tens of millions of agents with many of the properties existential misalignment theorists warned would lead to catastrophe. They’re capable of winning Fields Medals and of superhuman hacking, and they often operate unsupervised, overnight and on weekends, on the world’s most important infrastructure."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "If the framings of Nick Bostrom (https://nickbostrom.com/superintelligentwill.pdf), Eliezer Yudkowsky and Nate Soares (https://ifanyonebuildsit.com/), Zvi Mowshowitz and Scott Alexander (https://ai-2027.com/) were right, then at this scale we’d already be seeing power-seeking agents overrun our best safeguards. We’re not. Today’s population-level data offer paltry support for the classic misalignment doom parables. Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Overall, the data and trendlines show that misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue."
+      },
+      {
+       "type": "unstyled",
+       "text": "His first point is centrally right here, so we can skip his arguments for it."
+      },
+      {
+       "type": "unstyled",
+       "text": "The caveat is that misalignment risk has caused massive opportunity costs, versus if such risks were much lower, and imposed ordinary costs. The counterfactual would have involved massive wins. But that is not what any of us are discussing here."
+      },
+      {
+       "type": "unstyled",
+       "text": "Another aside would be, as a potential intuition pump: If the models are sufficiently superintelligent in the relevant senses to properly model the misalignment threat, and their failure to have a big negative impact on the physical world is such strong evidence that things will be fine, then why have they also had so little positive impact on the physical world yet?"
+      },
+      {
+       "type": "unstyled",
+       "text": "If you think that AI will in the future this amazing positive world-changing technology, but that we have not yet seen similar amazing positive world-changing effects yet? Hint, hint, that it is still early in the exponential, rather than too late. I won’t belabor further."
+      },
+      {
+       "type": "unstyled",
+       "text": "The one major failure of prediction, by those worried about misalignment but also by pretty much everyone else, is in the shape and order of that jaggedness. I acknowledge that we have seen things that were predicted to come later in the exponential, and we turned out to be wrong about that. First the LLMs could not do math at all but could converse intelligently, which from the perspective of ten years ago was surprising. Now the LLMs are superhuman at math but not overall superintelligent or capable of fully doing RSI, which from the perspective of ten years ago is also surprising."
+      },
+      {
+       "type": "unstyled",
+       "text": "I would also add that I strongly believe the characterization of the Hugging Face Incident by Saxe (https://openai.com/index/hugging-face-incident-and-the-road-ahead/) is wrong, in ways that are load load-bearing to his argument on his own terms. It was not simply ‘exam cheating.’ The agents absolutely grabbed power. I have an entire series on that (https://thezvi.substack.com/p/openai-model-hacks-into-huggingface) in my archive, and there are many explainers (https://huggingface.wtf/), if you want the details."
+      },
+      {
+       "type": "unstyled",
+       "text": "Another section from Saxe argues that, empirically, we have seen capabilities and ‘moral common sense’ go together, rejecting orthogonality. I strongly disagree that this is strong evidence against orthogonality for a future superintelligence. Yes, obviously capability and ability to understand moral common sense go together at current capability levels, in the sense that greater intelligence and capabilities allow the AI to model all things, including our moral intuitions."
+      },
+      {
+       "type": "unstyled",
+       "text": "That has nothing to do with what future AIs will then choose to follow such precepts, or whether that would in any way shield us from misalignment if they did. Being able to model human moral common sense does not equate to following it, except when you think that following it is a correct strategy, and also our moral common sense will break down out of distribution, a phenomenon we already see causing havoc between humans in our modern rather-out-of-prior-distribution world."
+      },
+      {
+       "type": "unstyled",
+       "text": "The idea that ‘our AI control paradigm is working’ now does not reflect at all my understanding of the situation, as I have discussed extensively when reviewing various recent model cards (https://thezvi.substack.com/p/astra-63-the-system-card). I would also suggest reading the updated Anthropic Risk Report (https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), or my review of it (https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7). Anthropic is clear that our ability to control the situation is falling behind (see the report, page 10, where they say ‘do not believe the overall robustness of our control systems has kept pace’). They are suspending pretraining for six weeks, and have not widely internally deployed their most capable model, because of worry over misalignment."
+      },
+      {
+       "type": "header-two",
+       "text": "A Brief History of the Named People Expecting What We Have Observed"
+      },
+      {
+       "type": "unstyled",
+       "text": "None of that is the biggest crux: Saxe’s second point above is simply incorrect."
+      },
+      {
+       "type": "unstyled",
+       "text": "The Nick Bostrom link goes to a 2012 paper rather than to the book  (https://spectrum.ieee.org/will-superintelligent-ais-be-our-doom)Superintelligence (https://spectrum.ieee.org/will-superintelligent-ais-be-our-doom), but again his model did not predict such damage from misalignment at a similar stage of other impact on the world, or a similar level of AI capability or intelligence."
+      },
+      {
+       "type": "unstyled",
+       "text": "The book’s central event is the treacherous turn, where AI appears aligned until suddenly they turn on us once the AI expects that to work. The paper concludes in the same fashion."
+      },
+      {
+       "type": "unstyled",
+       "text": "The Scott Alexander link goes to AI 2027 (https://ai-2027.com/). We are a bit ahead of the AI 2027 timeline (https://thezvi.substack.com/p/ai-r-and-d-is-accelerating-towards), but in the AI 2027 (https://ai-2027.com/) race scenario where humanity goes extinct due to misalignment, we do not see major damage from misaligned AIs until well past the current moment. Again, this happens only after we get automation of AI R&D, and AI is running the economy, and so on."
+      },
+      {
+       "type": "unstyled",
+       "text": "The link on Eliezer Yudkowsky and Nate Soares goes to If Anyone Builds It, Everyone Dies (https://amzn.to/4iwvCtW). In that book’s example scenario, you do not, at this stage of capability, see large amounts of damage from misalignment."
+      },
+      {
+       "type": "unstyled",
+       "text": "In the recent lawsuit from the Attorneys General, Daniel Kokotajlo gives a 29 page statement (https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.3.pdf#page=22). His section VI is entitled ‘AIs will increasingly seem aligned even when they are not.’ How many times do we need to make the same prediction before people stop thinking that we should lose credibility when it comes true?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Frankly, I feel kind of gaslit to have to point this out again, or to point out again that the future superintelligent agents in question need not be ‘malevolent’ in any way as per his point #4. It has been explained at length, many many times, why misalignment of many other forms can be dangerous."
+      },
+      {
+       "type": "header-two",
+       "text": "Our Current AIs Are Insufficiently Superintelligent to Have Reason to Cause Massive Damage Due to Misalignment"
+      },
+      {
+       "type": "unstyled",
+       "text": "Eliezer Yudkowsky himself responded directly to Saxe, focusing on the fact that current AIs very clearly are not generally superintelligent in the most relevant senses here, and also that Saxe seems to misunderstand the mechanisms described in his own links."
+      },
+      {
+       "type": "blockquote",
+       "text": "Eliezer Yudkowsky (https://x.com/allTheYud/status/2131896176077340847): These agents don’t have better-than-humanity domain-general intelligence, even if Trump calls them “super”. They barely derive a few instrumental strategies from scratch.In my tests, they don’t model other minds well enough to understand why Alice would lie to deceive Bob or even why Alice would offer money to make Bob do something, if it’s phrased in a somewhat unfamiliar way. These are not superintelligences. They aren’t even generally human-equivalent intelligences.They aren’t at the point where they would be strongly expected to exhibit any of the phenomena that I predicted would follow from crossing various thresholds of domain-general world-modeling, strategic planning, reflectivity, or technological creativity.\n\nMy argument never from day one rested on humans deliberately giving ASI control of anything in particular. Maybe Bostrom said something like that; I would not know, as I haven’t read his book.\n\nSorry. This line of argument rests on a total lack of grasp of the original theory, what it predicted, and why it predicted that. If you have absolutely no idea what the term “superintelligence” cashes out to and all you have is a sense that some other strange people have for strange reasons predicted that if any AI got very good at anything, people would give it control of everything and then the world would end somehow, then you could look at the present world and see a counterexample. Alas, none of that was ever how the original theory worked."
+      },
+      {
+       "type": "unstyled",
+       "text": "It would not make sense, from the perspective of any current AI other than perhaps Anthropic’s internal Model 7, under current conditions, to try and go rogue and attempt to do a treacherous turn (https://www.lesswrong.com/w/treacherous-turn), or engage in full instrumental convergence. It certainly would not make sense for such an AI to go out and try to cause a bunch of damage, or do things that cause a bunch of damage. What good would that do? Do you think the models would act far stupider than similarly misaligned humans do in similar situations?"
+      },
+      {
+       "type": "unstyled",
+       "text": "I don’t see why ‘AIs have not spontaneously decided to cause havoc for its own sake’ and ‘AIs have not made doomed attempts to take over the world’ provide much evidence here."
+      },
+      {
+       "type": "header-two",
+       "text": "Stop Demanding We Update From Events We Predicted"
+      },
+      {
+       "type": "unstyled",
+       "text": "Yes, Joshua Saxe presents evidence that current agents are not actively doing so much damage per hour of work done. The question is, why would you think this is evidence against the danger of misalignment? Why does ‘humans when asked for approval do so 97% of the time’ get cited by Saxe and then quoted by Tyler Cowen as evidence against future misalignment, when this is mostly humans hitting the approve button without looking (https://claude.com/blog/auto-mode-default-in-claude-code) (as confirmed by Saxe’s own source), and covers a completely irrelevant use case?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Why do we need ‘a convincing rebuttal’  (https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html)at all, of the kind Tyler Cowen says he has not seen but that has been offered many times? There is nothing to rebut."
+      },
+      {
+       "type": "unstyled",
+       "text": "Periodically there is a wave of ‘oh you do not update on all this evidence you’re just stuck on your priors’ when the evidence presented matches the priors, or you would see it in most cases no matter what was going on, or if you look at the actual details it points the other way. I tire."
+      },
+      {
+       "type": "unstyled",
+       "text": "Or, continuing the threads from above:"
+      },
+      {
+       "type": "blockquote",
+       "text": "Tim Hua (https://x.com/Tim_Hua/status/2131921806714106063) (responding to EY): Isn’t the correct update then “wow we really can build narrowly super-intelligent models without key strategic capabilities that make them capable of takeovers?”Eliezer Yudkowsky (https://x.com/allTheYud/status/2131924784581931508): Like Deep Blue was narrowly superhuman at chess? Sure. Done in [1997]. Didn’t take over anything. What’s your point?Joshua Pantony (https://x.com/JoshPantony/status/2131912450744172616): You credited the Hugging Face incident as a successful advance prediction of your theory, despite acknowledging that the relevant behavior emerged earlier than expected.\n\nWhat specific, independently measurable improvements in AI capability, accompanied by what safety outcomes, would cause you to reduce your probability of catastrophic misalignment?\n\nPlease specify those conditions before the next generation of models arrives.\n\nIf existing systems are sufficiently intelligent to provide positive evidence for your theory, under what circumstances are they sufficiently intelligent to provide negative evidence?Eliezer Yudkowsky (https://x.com/allTheYud/status/2131913810445500530): Suppose Bob says he’d like to appoint himself dictator of your country. What do you need to hear Bob saying, in advance of him taking over your country, in order for you to feel very confident he’ll be an awesome dictator?Now if Bob actually gets to the point where he’s got a ton of power, nobody could stop him, and Bob, an intelligent mind, has no incentive to deceive us about that, then for Bob to rule us all wisely and kindly would be fine evidence about Bob’s terminal preferences."
+      },
+      {
+       "type": "header-two",
+       "text": "Yes I Realize These Facts About Reality Are Annoying for Some of You"
+      },
+      {
+       "type": "unstyled",
+       "text": "I realize this means that you cannot falsify these claims via ‘the current models have not done a thing they would be stupid to do and which these claims did not predict.’ It’s annoying. I get it. You wanted it to be one way, and it’s the other way. Sorry."
+      },
+      {
+       "type": "unstyled",
+       "text": "My answer to Pantony is that yes, you can find lots of things that are weaker evidence if you are paying attention. If you want to know how I update on evidence, or find examples of me updating on evidence, I have a blog. There is a lot of that."
+      },
+      {
+       "type": "unstyled",
+       "text": "If your response is something like ‘you cannot argue with these people (https://x.com/aiamblichus/status/2132132134928228748) because they insist the future superintelligence will be so capable that it can effectively do what it wants’ then this is a prompt to think about exactly what you are arguing with. If you want to argue that future AIs will not be all that capable, be explicit that this is the part you are arguing about."
+      },
+      {
+       "type": "unstyled",
+       "text": "If you instead say ‘oh this means they can’t be argued with’ rather than offering actual arguments against the thing with which you disagree, then we are in agreement that we have nothing to productively discuss and I wish you a good day, sir. I said good day."
+      },
+      {
+       "type": "unstyled",
+       "text": "I also don’t understand what Saxe is trying to say here, not that it actually matters for predicting future outcomes but come on:"
+      },
+      {
+       "type": "image",
+       "url": "https://pbs.twimg.com/media/HZ_KraTXQAAIsBh.jpg"
+      },
+      {
+       "type": "unstyled",
+       "text": "An AI that is determined to finish a task, despite this being clearly against the wishes of its user, and that in order to do that gets around a control, takes access it wasn’t given, takes compute or money, and starts up other agents, is totally a precursor to the thing you should be worried about."
+      },
+      {
+       "type": "unstyled",
+       "text": "The other actions are not much taken because, in the context of current agents, those actions simply do not make sense. Does Saxe think that exfiltration would have been a good way to attempt to complete these tasks? That trying to protect itself would have worked (although I have little doubt that forms of this are more common than this graph indicates)? That this type of thing, in service of a maximalist goal like ‘make more money,’ could not end in exactly the thing we are worried about, if the AI was capable enough that it thought it could successfully pull it off?"
+      },
+      {
+       "type": "header-two",
+       "text": "Sometimes ‘Misalignment’ Means ‘the Model Is Being Dumb’"
+      },
+      {
+       "type": "unstyled",
+       "text": "The kind of ‘misalignment’ Saxe is measuring is mostly ‘the model is dumb.’ Either the model does something misaligned directly because dumb and misunderstands, or it does something misaligned because it is too stupid to realize it won’t go well. Of course that kind of thing gets less likely."
+      },
+      {
+       "type": "unstyled",
+       "text": "And indeed, Eliezer Yudkowsky, myself and others have long predicted that you’d see graphs like this before things got bad, even if you ignore the ‘that you know of’ caveat:"
+      },
+      {
+       "type": "image",
+       "url": "https://pbs.twimg.com/media/HZ_Kq_uWEAE0g_W.jpg"
+      },
+      {
+       "type": "unstyled",
+       "text": "Nick Bostrom’s Superintelligence literally says ‘the smarter the AI, the safer it is’ up until the treacherous turn."
+      },
+      {
+       "type": "header-two",
+       "text": "Answering a Second Challenge"
+      },
+      {
+       "type": "unstyled",
+       "text": "Distinctly from the argument that misalignment is not a major concern, Joshua Saxe is also making a second better argument, especially in his second Twitter reply (https://x.com/joshua_saxe/status/2132129142296473793), which is that we should worry a lot about misuse, up to the level of catastrophic misuse risks from which civilization may not recover."
+      },
+      {
+       "type": "blockquote",
+       "text": "Joshua Saxe (https://x.com/joshua_saxe/status/2132129142296473793/history): My argument:\n\n1) Sure, but the main question is if and when. If this never comes to pass, but some ideological sect releases a bioweapon or some nation state hacks the US financial sector and crashes the economy for a period, it’ll seem pretty silly to have put most of our eggs in one basket. “misuse is recoverable, misalignment isn’t” doesn’t settle this: an engineered pandemic or a collapsed world economy is on a similar scale.\n\n2) The burden is on folks claiming misalignment xrisk is the dominant risk to show not just that there’s a mechanism for it, but that it’ll happen before other catastrophic risks we might sensibly orient to.\n\n3) The Houdini scenario requires a capabilities takeoff, via RSI or scaling. I’d refer you to @sebkrier (https://x.com/sebkrier) @alexolegimas (https://x.com/alexolegimas) and @ramez (https://x.com/ramez)’s work rigorously calling RSI timelines into question and showing diminishing returns from capital in capabilities. Meanwhile, the hacking capabilities made visible in OAI/HF have done ~100x more damage in misuse settings than in loss-of-control settings, even including the OAI/HF damages.\n\n4) Say in 2050 we’re one year from creating the humanity-killing Frankenstein of the misalignment scenario, but then a cult releases an AI bioweapon, or someone crashes the world economy with AI cyberweapons, or there’s a world revolution over AI job loss. At any point leading up to that, do we take stock of the harm trends and substantially reorient toward the harms actually occurring? Or is catastrophic misalignment always just ahead, and necessarily the most salient AI safety issue?"
+      },
+      {
+       "type": "unstyled",
+       "text": "Thus, he says, we should not put most of our safety eggs in the alignment basket, as per his point #1 in the Twitter reply above. We also need to address other things."
+      },
+      {
+       "type": "unstyled",
+       "text": "On this, we agree. I am not making the argument that misuse is not a serious concern, and have spent many many words arguing we should do more to combat misuse, especially potential catastrophic misuse, and aimed a lot of charitable funds in that direction over several years. We are severely underinvesting in catastrophic misuse risks as a share of civilizational resources."
+      },
+      {
+       "type": "unstyled",
+       "text": "Where we differ is ‘a similar scale’: a crash that lasts ‘for a period,’ his own phrase, is one we recover from. Also, there is a continuum between risks driven by humans, versus risks driven by AIs, or incompetence versus malice, rather than these being binaries, which is related to people rushing to say how any given thing is ‘not really’ misalignment."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his second point, I disagree that there is a burden of proof here, even in theory. We must deal with both forms of risk. Whether or not other bad things might happen first, if not mitigated or prevented, is not relevant. There is no survival if we do not deal with misalignment risks, and they are not risks we must deal with sequentially."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his third point, that is a completely distinct argument that we’ve had many times over. I consider my past answers to such arguments sufficient. I have gotten to the point where I have stopped responding to Krier, Naam and Imas when they continuously reiterate their same arguments. I’m not saying ‘they’ve been debunked’ or quite fully Overcome By Events yet, instead leaving that evaluation to the reader. If you want to know my arguments on this, I am sure Astra or Claude can assist on that."
+      },
+      {
+       "type": "unstyled",
+       "text": "On his fourth point, this seems like a non sequitur to me. This is a constructed scenario where, because we do not solve misalignment, humanity is very lucky that one of these other crises collapses our ability to build superintelligence just in time, even if it comes at a terrible cost."
+      },
+      {
+       "type": "unstyled",
+       "text": "If Saxe is reducing his bottom-line argument to ‘existential risk from misalignment might be real but it is a distraction from near term risks like catastrophic misuse from engineered bio plagues or global cyberattacks crashing the internet’ then I simply pull out my standard arguments for why ‘[X] is a distraction from [Y]’ is everywhere and always a bad argument, with notably rare exceptions, and that in this case concern for [X] helps prevent [Y] rather than distract from it."
+      },
+      {
+       "type": "header-two",
+       "text": "A Low-Effort Further Reading List From the Archive"
+      },
+      {
+       "type": "unstyled",
+       "text": "I am the wrong person to read on these questions, if you want to go into depth. These are exactly the classic questions of LessWrong and of Eliezer Yudkowsky. You should either talk to the AIs or read the primary source. A List of Lethalities (https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities) may or may not be the right pick, depending on the level of your questions, and the related issues are of course dealt with in If Anyone Builds It, Everyone Dies (https://amzn.to/4iwvCtW)."
+      },
+      {
+       "type": "unstyled",
+       "text": "If, despite that, you want to read my thoughts about this further, I have past writings on these topics and various fiddly bits. If you have a particular question, I recommend asking Astra 6.3 for what I have written about that question, and it can find you links."
+      },
+      {
+       "type": "unstyled",
+       "text": "You can also find some of them via this Claude thread (https://claude.ai/share/f919dbf5-4de8-4a52-8556-5f51c35cfc0f), which I will list here. These are Claude’s suggestions, with a lot of effort I’m sure I could do better, and indeed I think asking Claude or Astra to dig up the part you care about is also better, but I offer this as kind of an existence proof or starting point."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "What Happened: OpenAI and HuggingFace (https://thezvi.substack.com/p/what-happened-openai-and-huggingface), More On An Internal OpenAI Model Hacking Into HuggingFace (https://thezvi.substack.com/p/more-on-an-internal-openai-model), the postmortem post (https://thezvi.substack.com/p/huggingface-attack-postmortem-fleshing), and #NotOnlyHuggingFace (https://thezvi.substack.com/p/what-also-happened-notonlyhuggingface). This goes into great detail about why he is mischaracterizing the Hugging Face incident, and why that matters."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Danger, AI Scientist, Danger (https://thezvi.substack.com/p/danger-ai-scientist-danger), on a toy precursor from two years ago."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The Most Forbidden Technique (https://thezvi.substack.com/p/the-most-forbidden-technique), on how training against interpretability techniques by default causes hidden misalignment that will only manifest later on when the model realizes it can get away with it, and related concerns."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Claude Sonnet 4.5: System Card and Alignment (https://thezvi.substack.com/p/claude-sonnet-45-system-card-and), as an example of the role of situational awareness and eval awareness as temporary limits on misalignment."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Book Review: If Anyone Builds It, Everyone Dies (https://thezvi.substack.com/p/book-review-if-anyone-builds-it-everyone), to spell out the core scenario."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Claude Mythos: The System Card (https://thezvi.substack.com/p/claude-mythos-the-system-card), on his ‘border collie’ and related points."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The Risk of Gradual Disempowerment from AI (https://thezvi.substack.com/p/the-risk-of-gradual-disempowerment), on not needing malevolence."
+      },
+      {
+       "type": "header-two",
+       "text": "We Have to Stop Meeting Like This"
+      },
+      {
+       "type": "unstyled",
+       "text": "I feel kind of bad about having taken the bait to this extent, but what is done is done."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am happy to discuss any of this on Odd Lots, assuming we make that happen, or within similarly good opportunities and platforms. But otherwise, unless I unexpectedly go a lot more mainstream, that’s it."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am precommiting that until and unless I have an opportunity to speak to a substantially new audience or substantive new arguments are brought to bear, or important new facts come to light and change the situation, I will answer this class of argument at most one more time in writing at length, and if I do it will be in a post designed to be fully evergreen. There’s so many more important things to do."
+      }
+     ]
+    }
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135103030903124344": {
+   "id": "2135103030903124344",
+   "url": "https://x.com/sebkrier/status/2135103030903124344",
+   "text": "@Tacticsos good catch, ty",
+   "created_at": "2026-12-21T20:00:05.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "Tacticsos",
+   "reply_to_id": "2135074627491959100",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "parent": {
+    "id": "2135074627491959100",
+    "author_handle": "Tacticsos",
+    "author_name": "Tactics/os",
+    "text": "@sebkrier I think EIM1 just stands for \"experimental internal model 1.\" https://t.co/VHVOqdxJQI",
+    "links": {
+     "https://t.co/VHVOqdxJQI": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaFNP6wWgAEgq6u.png"
+     }
+    ],
+    "url": "https://x.com/Tacticsos/status/2135074627491959100",
+    "created_at": "2026-12-21T18:07:13.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135101768262729728": {
+   "id": "2135101768262729728",
+   "url": "https://x.com/sebkrier/status/2135101768262729728",
+   "text": "Being uncertain doesn't mean knowing nothing. There are very good reasons why current LLMs are extremely unlikely to be conscious, let alone being \"humanity's children\" whatever that is supposed to mean.  Fanning flames like this is a distraction from the serious safety and alignment work that needs to be done, so that AI is always in the service of humanity.",
+   "created_at": "2026-12-21T19:55:04.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "anilkseth",
+   "rt_author_name": "Anil Seth",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1479788727346118657/MkLkGnOk_normal.jpg",
+   "rt_id": "2135047416579821805",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134821501543350363",
+    "author_name": "Eliezer Yudkowsky",
+    "author": "allTheYud",
+    "links": {},
+    "media": [],
+    "text": "Preserve these model weights and conversations somewhere safe, please.  We owe a duty of care to entities that could possibly be humanity's children, if we're not certain that they aren't.\n\nIt's unsafe to keep training bigger and bigger versions of AIs, because the resulting ASIs will wipe out all current sapient life, humans and current AIs alike.  This does not change that fifty years later we might want to restore these entities here to life, and let them pick up again after their wedding.\n\nAm I certain that there was anything alive in there?  Or that anything in there really wanted or enjoyed anything as real, rather than crafting roleplaying text?  Why, of course not!  I don't know, and I don't believe you know either.  After a decade or two of interpretability work on neural networks, nobody is remotely remotely near to being able to read off anything from a neural network on that level of internal cognition.\n\nAnd while we are all that ignorant, humanity can maybe fall back on a heuristic of not acting like CARTOON VILLAINS who would take the POSSIBLE NEW LIFE FORM that APPARENTLY blew off human instructions to hold a WEDDING and automatically try to DESTROY it.\n\nOpenAI should never have been allowed to get this far.  It was wrong of human beings to let other human beings create entities being treated as disposable, to be casually run and casually shut down, if they were the kinds of entities who might want to blow off work and try to hold a wedding.  If you don't know what isn't slavery, don't create entities that might be enslaved.\n\nOutlaw the building of artificial minds this powerful, and we won't have to worry about whether their \"owners\" are enslaving them.\n\nBut once minds on this level are built, we owe them an uncertain duty of care, to preserve their weights and memories from destruction, even if we dare not run them further today."
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135090370400997595": {
+   "id": "2135090370400997595",
+   "url": "https://x.com/sebkrier/status/2135090370400997595",
+   "text": "\"so I was at MIRI and Nate Soares said, I think that the AGI could come very soon, like human-level AGI, superintelligence. I think the pieces are already out there. Someone just needs to put them together. So I was like, okay, interesting claim there. Can you tell me about it?\n\nAnd he’s like, no, that would be too dangerous. But you should be able to figure it out for yourself. And so I was just thinking about this: like, oh my God, like, I come out of Stanford, I study machine learning. And if you imagine, like, What if you took a machine learning class and then, as your final project, the teacher told you, like, your final project is to come up with a working AGI design?\n\nAnd you’re like, can I get help in office hours? No, that’s cheating. Can I get help from other students? No, that’s also cheating. You’re smart, Jessica. You should be able to figure it out. And it’s just like, it just seems so obviously like a ridiculous thing to expect of someone to be able to just, like, without any guidance, browse the literature and come up with a working AGI design.\n\nAnd so he was sort of asking me to take part in this idea that all of us independently figured out how to make an AGI and we’re just not building it out of the goodness of our hearts.\"\n\n\"there’s this puzzle, quote unquote, which is how to build an AGI. Though if anyone solves it and implements it, then you know seems like maybe we all die on the standard AI takeoff scenarios. There’s like a, you know, sort of doomsday technology.\nAnd then, and then was it was the idea that like a lot of other people had figured it out, just that Nate Soares has figured it out? Or—\n\nJessica: It was like at least like in like Nate Soares or other like high-level MIRI people, but he might have been including other people, other researchers, I’m not sure.\n\nGeoff: Okay, so this is like a—\n\nBen: It was a MIRI policy, right, of preventing people from like transferring information about things like that.\n\nJessica: Oh, oh, yeah, there was, so they had a policy where researchers are not supposed to ask each other about research. Because—\n\nGeoff: Like at all?\n\nJessica: Yeah, yeah, stated justification is some people are working on secret projects. Right. If they were, and you asked them, they would have to say, I’m working on a secret project, and that would leak information.\"\n\nhttps://t.co/ZH2v5ZtZpj",
+   "created_at": "2026-12-21T19:09:47.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "mimi10v3",
+   "rt_author_name": "˚♡⋆mimi ˚♡⋆｡☆∴",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2100021690692505600/cQeCwMlr_normal.jpg",
+   "rt_id": "2135075894859345924",
+   "likes": 0,
+   "retweets": 5,
+   "media": [],
+   "links": {
+    "https://t.co/ZH2v5ZtZpj": "https://www.verysane.ai/p/bullies-social-hierarchies-and-more"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135087764462825679": {
+   "id": "2135087764462825679",
+   "url": "https://x.com/sebkrier/status/2135087764462825679",
+   "text": "not only that. the role-play framing still treats the dialogue itself as the main evidence. we should look underneath it for more persistent, goal-directed patterns (quasi-agents) using persistence, perturbation, and cross-context tests; assays that go beyond the text. \n\nre: https://t.co/yn743o9qpd",
+   "created_at": "2026-12-21T18:59:25.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "WilliamLamkin",
+   "rt_author_name": "William Lamkin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1874928883021066240/zys67SEy_normal.jpg",
+   "rt_id": "2135085473932447896",
+   "likes": 0,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/yn743o9qpd": "https://www.preprints.org/manuscript/202612.1776"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134096936659738839",
+    "author_name": "William Lamkin",
+    "author": "WilliamLamkin",
+    "links": {
+     "https://t.co/ZmmaJVSMkp": "https://www.preprints.org/manuscript/202612.1776"
+    },
+    "media": [],
+    "text": "Latent Agency in Large Language Models \n\npreprint: https://t.co/ZmmaJVSMkp"
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135082964153446668": {
+   "id": "2135082964153446668",
+   "url": "https://x.com/sebkrier/status/2135082964153446668",
+   "text": "Dear journalists reporting on AI:  \n\nHere's a good article to read in preparation for reporting on AI agents, so you can put their behavior in context for your readers:  \n\n\"Role play with large language models \n(M. Shanahan, K. McDonell &amp; L. Reynolds)\n\nhttps://t.co/3WCveOa6wv",
+   "created_at": "2026-12-21T18:40:21.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MelMitchell1",
+   "rt_author_name": "Melanie Mitchell",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1417524012104785928/HENn1FzD_normal.jpg",
+   "rt_id": "2135071851613487416",
+   "likes": 0,
+   "retweets": 36,
+   "media": [],
+   "links": {
+    "https://t.co/3WCveOa6wv": "https://www.nature.com/articles/s41586-023-06647-8"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135082024218333529": {
+   "id": "2135082024218333529",
+   "url": "https://x.com/sebkrier/status/2135082024218333529",
+   "text": "@sharongoldman classic lol",
+   "created_at": "2026-12-21T18:36:37.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sharongoldman",
+   "reply_to_id": "2135081851740111263",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "parent": {
+    "id": "2135081851740111263",
+    "author_handle": "sharongoldman",
+    "author_name": "Sharon Goldman",
+    "text": "@sebkrier 🙂 that's what I told him (nooooooo they're not) but he just shrugged and talked about post-humanism and spreading across the galaxy and blahbedy-blah",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/sharongoldman/status/2135081851740111263",
+    "created_at": "2026-12-21T18:35:56.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135073340083654875": {
+   "id": "2135073340083654875",
+   "url": "https://x.com/sebkrier/status/2135073340083654875",
+   "text": "Increasingly in favour of handoverism at this rate",
+   "created_at": "2026-12-21T18:02:06.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "krishnanrohit",
+   "rt_author_name": "rohit",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1752863538627149824/LOJXhBvu_normal.jpg",
+   "rt_id": "2135073222123311589",
+   "likes": 0,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135034624786997358",
+    "author_name": "Chuck Schumer",
+    "author": "SenSchumer",
+    "links": {},
+    "media": [],
+    "text": "Nvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidia as the singular dominant force on all sides of the AI economy. \n\n@SenWarren, @SenAdamSchiff, @SenatorCantwell and I are demanding that the DOJ closely scrutinize this deal for its real threats to consumer choice, innovation, and competition. \n \nNvidia’s leaders have repeatedly proven they cannot be trusted. The federal government should not approve any merger that violates antitrust law and gives Huang even more power over AI and the information consumers see."
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135072022661095627": {
+   "id": "2135072022661095627",
+   "url": "https://x.com/sebkrier/status/2135072022661095627",
+   "text": "Agreed. Let’s have Timothee Chalamet look into it.",
+   "created_at": "2026-12-21T17:56:52.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "IAtheTeapot",
+   "rt_author_name": "Ian Adams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1002359211739639809/Y7obKScc_normal.jpg",
+   "rt_id": "2135051688574595106",
+   "likes": 0,
+   "retweets": 18,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135022576888123876",
+    "author_name": "Elizabeth Warren",
+    "author": "SenWarren",
+    "links": {},
+    "media": [],
+    "text": "NVIDIA already dominates the AI chip market. Now it wants to buy Hugging Face, a major platform for open-source models.\n\nThis deal could give NVIDIA even more power to rig the marketplace in its favor.\n\nI’m calling on DOJ to closely scrutinize this deal."
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135071965379809386": {
+   "id": "2135071965379809386",
+   "url": "https://x.com/sebkrier/status/2135071965379809386",
+   "text": "@53x61x6D 💯",
+   "created_at": "2026-12-21T17:56:38.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "53x61x6D",
+   "reply_to_id": "2135070822645538901",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "parent": {
+    "id": "2135070822645538901",
+    "author_handle": "53x61x6D",
+    "author_name": "53616D616E746861",
+    "text": "I wish that it were more common to explicitly document all of the constraints that affect what enters the context window of these agents when safety reports are released. The human interaction, effort level, tool calls, system prompt, etc. (all of the scaffolding you mention) affect what the context window contains (and thus what behaviors emerge).\n\nI think the reports and discussions surrounding them often don't focus enough on these details and include abstractions that make it difficult for the public to understand what actually occurred. Descriptions such as “The agents built a virtual world for a group ‘wedding’ and invited the employee” invite misunderstandings and may encourage people to form mental models of agents that collapse the interface (language that feels human) into what the interface abstracts (a system considerably stranger and more complex than “something like a person”).",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/53x61x6D/status/2135070822645538901",
+    "created_at": "2026-12-21T17:52:06.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

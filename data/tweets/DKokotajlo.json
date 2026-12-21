@@ -18138,6 +18138,79 @@
    "quoted": null,
    "fetched_at": "2026-12-21T15:44:05.147976+00:00",
    "enriched": 3
+  },
+  "2135106773480878145": {
+   "id": "2135106773480878145",
+   "url": "https://x.com/DKokotajlo/status/2135106773480878145",
+   "text": "absolutely incredible PR positioning from openai here. they're releasing a past-frontier model *exclusively* to vetted partners, signaling they will continue to keep this tier of research capabilities out of public releases, and quite obviously *excluding* \"pretraining/frontier model R&D\" from the list of areas it's being used for. all of that, and yet people will take this as somehow a commitment to open science and freedom, even though it's functionally identical to what anthropic is doing!",
+   "created_at": "2026-12-21T20:14:57.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tenobrus",
+   "rt_author_name": "Tenobrus",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1640415225991282688/K0CmWWD6_normal.png",
+   "rt_id": "2135016548750258654",
+   "likes": 0,
+   "retweets": 178,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/SwcNaKSkVj": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135014448427565210",
+    "author_name": "OpenAI",
+    "author": "OpenAI",
+    "links": {
+     "https://t.co/iAyjKBPaJU": "https://openai.com/index/voyager",
+     "https://t.co/2D78S4BRWy": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg"
+     }
+    ],
+    "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://t.co/iAyjKBPaJU"
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135041812394123271": {
+   "id": "2135041812394123271",
+   "url": "https://x.com/DKokotajlo/status/2135041812394123271",
+   "text": "Safety cases should \"fail closed\", i.e. if you don't know how to make a positive safety argument you don't proceed.\n\nCurrently, in AI companies, safety cases mostly \"fail open\", e.g. many safety arguments have explicit \"we don't know how to measure or bound this risk, but hope we will in the future. For now, we proceed\" type clauses. \n\nThis seems bad",
+   "created_at": "2026-12-21T15:56:49.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MariusHobbhahn",
+   "rt_author_name": "Marius Hobbhahn",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1869511726552494080/F0D8HNja_normal.jpg",
+   "rt_id": "2134659204069695855",
+   "likes": 0,
+   "retweets": 29,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
   }
  }
 }

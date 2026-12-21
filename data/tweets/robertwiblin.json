@@ -21992,6 +21992,103 @@
     "created_at": "2026-12-21T00:33:00.000000Z"
    },
    "enriched": 3
+  },
+  "2135105589260750877": {
+   "id": "2135105589260750877",
+   "url": "https://x.com/robertwiblin/status/2135105589260750877",
+   "text": "I worded this badly so it could read like I was claiming they *never* sandbox private experimental models or they're always in dangerously skip permissions mode, which I didn't intend to suggest.\n\nLet's do the argument more carefully:\n\n\"Some argue undesired AI behaviour, as in Hugging Face, is no big deal because it can be avoided by using better sandboxes.\n\nHowever, it's common in all AI companies to use unreleased models internally without sandboxing.\n\nFor sandboxing to prevent a highly-capable strategically-misaligned frontier model from setting up a rogue deployment inside a company, sandboxes would have to be 1. incredibly strong, and 2. used in all or almost all instances, so the model has few if any opportunities to break out.\n\nAs far as I know we don't yet have sandboxes strong enough to consistently contain the very best newly-trained models.\n\nNor are we close to using sandboxes in ~100% of cases.\n\nIt also won't be easy to get AI companies to switch to using unreleased models exclusively inside sandboxes.\n\nThat's because, if a staff member is using a model internally, for AI R&D say, it will sometimes be a hassle to operate it inside a sandbox.\n\nDoing so means the model can't do some things the staff member themselves can do. So the human will more often have to intervene to provide permissions/access/affordances/etc - and in some cases I'd guess they simply wouldn't be able to, if the sandbox is going to be very tight (though I don't know the details of this).\n\nThis slows things down when they want to be moving faster.\n\nSo if we want companies to exclusively use their most powerful models inside sandboxes, it would have to be an industry-wide regulatory requirement.\n\n(To be clear I'm not sure if that's a particularly good focus for regulation because I doubt it would be sufficient against a sufficiently capable model that wanted to evade the sandbox in any case.)\"\n\n———\n\n(Drake raised that Anthropic uses auto monitors/classifiers almost all of the time when Model 7 isn't in a sandbox. But I only intended to claim that sandboxes aren't on track to provide the protection some people outside the industry might naively expect them to be providing - not that nothing is being done or models are always in dangerously skip permissions mode without any monitoring. It's true I don't think that such monitoring is a complete replacement for sandboxing.)\n\n@MaskedTorah @bshlgrs @anpaure @BronsonSchoen @SydneyVonArx @evanjayconway",
+   "created_at": "2026-12-21T20:10:15.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134702189356425687",
+    "author_name": "Rob Wiblin",
+    "author": "robertwiblin",
+    "links": {},
+    "media": [],
+    "text": "Some argue Hugging Face was no big deal because it could have been avoided with better sandboxes.\n\nBut all the AI companies use private experimental models (e.g. Model 7) internally without any sandboxing.\n\nNor do they want to start (it's faster to just give all permissions)."
+   },
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135081400110104873": {
+   "id": "2135081400110104873",
+   "url": "https://x.com/robertwiblin/status/2135081400110104873",
+   "text": "For years the defence of racing to build superintelligence was: \"If we don't, someone else will, and there's no way to coordinate.\"\n\nDomestically, that defence is dead.\n\nAB1 and SB27 would bind all AI companies and give them time to do things properly. They'll likely pass.\n\nIf coordination is the issue, AI labs should help improve and support them - thereby guaranteeing that they pass without being watered down.\n\nIndividual staff should also either publicly support, or join the discussion to help make them better if they have specific concerns.\n\nI spoke with bill co-sponsor Nick Beckstead about what they each do, their chances of success, how fast they can pass, the best objections, areas for improvement, and how everyone can help.\n\nOn the 80,000 Hours podcast, links below:\n\n00:00 Can California slow AI self-improvement?\n10:29 AB 1: Embedded evaluators inside labs\n21:18 When is it OK to risk other people’s lives without their consent?\n27:08 How lab insiders can influence laws\n35:04 What lawmakers need to hear from lab staff\n40:18 How to get involved in SB 27 and AB 1\n47:30 How likely are these bills to pass?\n58:03 Will AI companies simply leave California?\n01:03:20 The objections Nick finds least persuasive\n01:05:46 Six ways an AI regulator could fail\n01:14:18 Could AI have its Three Mile Island?\n01:21:59 “Literally risking other peoples’ lives”\n01:28:22 Too much pacing?\n01:41:52 Why AI safety is bipartisan\n01:47:12 Jobs at California’s new AI regulator\n01:53:03 Working through AI crunch time",
+   "created_at": "2026-12-21T18:34:08.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 19,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135078114224918528/img/a5cdGJ2kkSFYy4pG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/he7hAzNnSy": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
+  },
+  "2135069418128326923": {
+   "id": "2135069418128326923",
+   "url": "https://x.com/robertwiblin/status/2135069418128326923",
+   "text": "Launching this interview about AB1 and SB27 any minute. Total banger:\n\n\"We’ve heard AI companies before say that they embrace regulation. But then when every particular regulation comes before them, they come up with a litany of excuses like, “Well, not here, not in this state, not now, not in this way.”\n\nThe thing I have seen every time that I’ve worked on a piece of AI safety legislation is tech companies coming in and saying, “Oh well, this will have this problem, that problem, and the other problem.”\n\nOften just laying out the problems without proposing any solutions to them. Turning all the “shalls” into “mays” in the legislation, basically making everything optional. Turning anything that’s a substantive requirement into a transparency requirement.\n\nDelaying anything, saying, “Let’s do it next year instead.” Limiting the power of any regulator to do this or that.\n\nAnd often will be very nonconstructive in terms of saying, “OK, what would it take for you to fix this?” They’ll give you that answer at midnight before the final hearing, if ever.\"\n\nRob: “Lord grant me regulation, but not yet.”",
+   "created_at": "2026-12-21T17:46:31.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 21,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135068891294420992/img/ex9-MBtNR8GpGq9A.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/KSAqP6gyF3": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T20:14:45.299565+00:00",
+   "enriched": 3
   }
  }
 }
