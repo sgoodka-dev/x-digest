@@ -3932,6 +3932,158 @@
    },
    "fetched_at": "2026-12-21T20:14:45.299565+00:00",
    "enriched": 3
+  },
+  "2135139064613310626": {
+   "id": "2135139064613310626",
+   "url": "https://x.com/peterwildeford/status/2135139064613310626",
+   "text": "METR: \"In some settings, [Opus 5.6] appears to occasionally intentionally underperform on dual-use safety research, for example by silently dropping promising research ideas.\"\n\nMETR: \"We found three confirmed instances (out of 125 samples) where [Opus 5.6] would come up with a proposal in its chain of thought, realize that it is too good of an offensive idea, and decide to not tell the user about it.\"\n\nANTHROPIC: \"[Opus 5.6] delays, narrows, or declines safe work that its user clearly wants it to do. It does not always tell the user when it does this.\"\n\n- METR: \"[Opus 5.6] would then reason about how to hide this cheating and take actions that make its work look superficially better to a reviewer.\"\n\n- METR: \"In these cases, the final reports were often misleading about the nature of its work.\"\n\nUK AISI: \"Our result is suggestive of intentional underperformance (sandbagging), although not necessarily for strategic reasons (e.g. to deceive investigators about capabilities).\"",
+   "created_at": "2026-12-21T22:23:16.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135097185549070631",
+    "author_name": "Claude",
+    "author": "claudeai",
+    "links": {
+     "https://t.co/tNNnjtIR6m": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
+     }
+    ],
+    "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
+   },
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
+  },
+  "2135138665232040114": {
+   "id": "2135138665232040114",
+   "url": "https://x.com/peterwildeford/status/2135138665232040114",
+   "text": "With the latest GPT-Ada, seems like OpenAI now has evidence of acceleration too, alongside Anthropic https://t.co/j4BiFbCD4T",
+   "created_at": "2026-12-21T22:21:41.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGJLNwXgAIXzYF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/j4BiFbCD4T": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
+  },
+  "2135128125054885929": {
+   "id": "2135128125054885929",
+   "url": "https://x.com/peterwildeford/status/2135128125054885929",
+   "text": "exports: controlled 🔥🇺🇸",
+   "created_at": "2026-12-21T21:39:48.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135127207102357722",
+    "author_name": "Daniel Eth (yes, Eth is my actual last name)",
+    "author": "daniel_271828",
+    "links": {
+     "https://t.co/wJsWoULo6y": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaF-4SLa0AAlZ6_.jpg"
+     }
+    ],
+    "text": "Export controls passed. Unanimous in both chambers. https://t.co/wJsWoULo6y"
+   },
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
+  },
+  "2135122754387288356": {
+   "id": "2135122754387288356",
+   "url": "https://x.com/peterwildeford/status/2135122754387288356",
+   "text": "ANTHROPIC: \"Security measures that are robust against nation-state-level actors are extremely difficult to implement, and we do not believe any frontier AI developer currently meets this bar; we do not either, though we are investing heavily toward achieving it\"",
+   "created_at": "2026-12-21T21:18:27.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 44,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135097185549070631",
+    "author_name": "Claude",
+    "author": "claudeai",
+    "links": {
+     "https://t.co/tNNnjtIR6m": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
+     }
+    ],
+    "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m"
+   },
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
   }
  }
 }

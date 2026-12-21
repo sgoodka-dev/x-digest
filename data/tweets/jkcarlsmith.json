@@ -2559,6 +2559,116 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-21T20:14:45.299565+00:00"
+  },
+  "2135117351230259297": {
+   "id": "2135117351230259297",
+   "url": "https://x.com/jkcarlsmith/status/2135117351230259297",
+   "text": "I'm excited these updates to Claude's constitution are public! The content and approach are similar to the prior version, but the doc now covers some key areas (e.g. multi-agent work) in more detail, and we tried to make it clearer and more robust to Claude becoming more capable.",
+   "created_at": "2026-12-21T20:56:59.000000Z",
+   "author_handle": "jkcarlsmith",
+   "author_name": "Joe Carlsmith",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1655705033248477185/3X7ZWjQ0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 44,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135103250059989411",
+    "author_name": "Amanda Askell",
+    "author": "AmandaAskell",
+    "links": {
+     "https://t.co/3LYSNhnd6H": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    "media": [],
+    "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H"
+   },
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
+  },
+  "2135117354094997660": {
+   "id": "2135117354094997660",
+   "url": "https://x.com/jkcarlsmith/status/2135117354094997660",
+   "text": "The project of understanding how to shape AI character well is at a very early stage. We aim to keep iterating, and we're also studying alternative approaches. We want to follow relevant evidence and argument where they lead.",
+   "created_at": "2026-12-21T20:57:00.000000Z",
+   "author_handle": "jkcarlsmith",
+   "author_name": "Joe Carlsmith",
+   "is_reply": true,
+   "reply_to": "jkcarlsmith",
+   "reply_to_id": "2135117352857653325",
+   "avatar": "https://pbs.twimg.com/profile_images/1655705033248477185/3X7ZWjQ0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "parent": {
+    "id": "2135117352857653325",
+    "author_handle": "jkcarlsmith",
+    "author_name": "Joe Carlsmith",
+    "text": "Blog post with summary of the changes: https://t.co/RfeK3ANJue\n\nFull doc: https://t.co/UIJ45fJJlj",
+    "links": {
+     "https://t.co/RfeK3ANJue": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "https://t.co/UIJ45fJJlj": "https://www.anthropic.com/constitution"
+    },
+    "media": [],
+    "url": "https://x.com/jkcarlsmith/status/2135117352857653325",
+    "created_at": "2026-12-21T20:57:00.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135117355084812605": {
+   "id": "2135117355084812605",
+   "url": "https://x.com/jkcarlsmith/status/2135117355084812605",
+   "text": "Thanks to everyone inside and outside of Anthropic who helped shape these updates and get them published. You can leave us feedback on the constitution here: https://t.co/7UTyUv6t5P",
+   "created_at": "2026-12-21T20:57:00.000000Z",
+   "author_handle": "jkcarlsmith",
+   "author_name": "Joe Carlsmith",
+   "is_reply": true,
+   "reply_to": "jkcarlsmith",
+   "reply_to_id": "2135117354094997660",
+   "avatar": "https://pbs.twimg.com/profile_images/1655705033248477185/3X7ZWjQ0_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/7UTyUv6t5P": "https://claude.com/form/claudes-constitution-feedback"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "parent": {
+    "id": "2135117354094997660",
+    "author_handle": "jkcarlsmith",
+    "author_name": "Joe Carlsmith",
+    "text": "The project of understanding how to shape AI character well is at a very early stage. We aim to keep iterating, and we're also studying alternative approaches. We want to follow relevant evidence and argument where they lead.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jkcarlsmith/status/2135117354094997660",
+    "created_at": "2026-12-21T20:57:00.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

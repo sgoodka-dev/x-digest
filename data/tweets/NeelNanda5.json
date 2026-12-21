@@ -3722,6 +3722,76 @@
     "created_at": "2026-12-21T17:19:30.000000Z"
    },
    "enriched": 3
+  },
+  "2135128813201707285": {
+   "id": "2135128813201707285",
+   "url": "https://x.com/NeelNanda5/status/2135128813201707285",
+   "text": "Thanks to Dylan at NYT for a lovely interview and article!",
+   "created_at": "2026-12-21T21:42:32.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 57,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135109279157809654",
+    "author_name": "Dylan Freedman",
+    "author": "dylfreed",
+    "links": {
+     "https://t.co/YG2blnxlIX": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?unlocked_article_code=1.ZlE.Gwz2.eSM4woI3CfHQ&smid=url-share"
+    },
+    "media": [],
+    "text": "I spoke with @NeelNanda5, who just left Google DeepMind to join the A.I. safety nonprofit @METR_Evals.\n\nhttps://t.co/YG2blnxlIX"
+   },
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
+  },
+  "2135114545949487290": {
+   "id": "2135114545949487290",
+   "url": "https://x.com/NeelNanda5/status/2135114545949487290",
+   "text": "@antibodyempath @edzitron No, METR is an independent non-profit",
+   "created_at": "2026-12-21T20:45:50.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": true,
+   "reply_to": "antibodyempath",
+   "reply_to_id": "2135109444648440010",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 18,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "parent": {
+    "id": "2135109444648440010",
+    "author_handle": "antibodyempath",
+    "author_name": "Squirt McJerk",
+    "text": "@NeelNanda5 @edzitron Didn’t you accept a new job at a lab that is owned by an industry giant?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/antibodyempath/status/2135109444648440010",
+    "created_at": "2026-12-21T20:25:34.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

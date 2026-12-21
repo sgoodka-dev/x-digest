@@ -30228,6 +30228,68 @@
    },
    "fetched_at": "2026-12-21T20:14:45.299565+00:00",
    "enriched": 3
+  },
+  "2135130972740075929": {
+   "id": "2135130972740075929",
+   "url": "https://x.com/s8mb/status/2135130972740075929",
+   "text": "@Shatterface @hrcastor Oh hiatus – the guys are very busy with their day jobs but I believe it will be back!",
+   "created_at": "2026-12-21T21:51:07.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "Shatterface",
+   "reply_to_id": "2135017329704759503",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "parent": {
+    "id": "2135017329704759503",
+    "author_handle": "Shatterface",
+    "author_name": "Shatterface",
+    "text": "@s8mb @hrcastor What happened to Science Fictions? I miss my weekly Bayes.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Shatterface/status/2135017329704759503",
+    "created_at": "2026-12-21T14:19:32.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135108624125153437": {
+   "id": "2135108624125153437",
+   "url": "https://x.com/s8mb/status/2135108624125153437",
+   "text": "Works in Progress is hiring! We're looking for editors with experience in journalism, especially magazines publishing high quality longform writing, to join our London and New York teams. If you are great at turning interesting and important ideas into compelling, gripping stories, this might be the role for you. \n\nApplications close on January 9th. Salary bands in the link below. If you refer someone who we end up hiring, we'll pay you $4,000.\n\nhttps://t.co/QmmxZrw1Vq",
+   "created_at": "2026-12-21T20:22:19.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "s8mb",
+   "rt_author_name": "Sam Bowman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "rt_id": "2134985960043512099",
+   "likes": 0,
+   "retweets": 110,
+   "media": [],
+   "links": {
+    "https://t.co/QmmxZrw1Vq": "https://worksinprogress.co/issue/editor-role/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-21T22:38:25.046606+00:00",
+   "enriched": 3
   }
  }
 }
