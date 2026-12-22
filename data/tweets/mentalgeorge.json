@@ -6828,6 +6828,41 @@
     "created_at": "2026-12-21T16:11:36.000000Z"
    },
    "enriched": 3
+  },
+  "2135425619148034177": {
+   "id": "2135425619148034177",
+   "url": "https://x.com/mentalgeorge/status/2135425619148034177",
+   "text": "@adam_karvonen Whats underlying these specific predictions?",
+   "created_at": "2026-12-22T17:21:56.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "adam_karvonen",
+   "reply_to_id": "2135417001870774334",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "parent": {
+    "id": "2135417001870774334",
+    "author_handle": "adam_karvonen",
+    "author_name": "Adam Karvonen",
+    "text": "In one year, I'm guessing LLMs will not be able to reliably do these tasks within 20 minutes:\n\n- Button a shirt\n- Operate a humanoid robot to put a fitted sheet on a mattress\n\nMany think I'm way too pessimistic. We'll learn a lot in the next year!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/adam_karvonen/status/2135417001870774334",
+    "created_at": "2026-12-22T16:47:42.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

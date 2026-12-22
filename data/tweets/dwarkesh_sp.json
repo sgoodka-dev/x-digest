@@ -9851,6 +9851,38 @@
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135431719062827048": {
+   "id": "2135431719062827048",
+   "url": "https://x.com/dwarkesh_sp/status/2135431719062827048",
+   "text": ".@svlevine is a co-founder of @physical_int and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world's leading experts on RL.\n\nI pushed him on whether the big labs are just going to eat robotics.\n\nAIs are getting incredibly good at building simulations (building simulations is very RLable: are you able to write code that renders scenes/dynamics/deformation/etc that are indistinguishable from real footage?).\n\nAt the same time, computer use models like Skydive are getting really good at interleaving video, audio, and actions at incredibly high speeds. \n\nAnd what if we get automated AI researchers? They could iterate in simulation nonstop, designing algorithms that need very little fine-tuning on real-world data to master robot control (just as humans need very little fine-tuning within our lifetimes to master control of our own bodies). It seems like thousands of parallel robots could accumulate within weeks the amount of physical world experience that a human accumulates in the first 18 years of their life. \n\nSergey thinks simulation will be useful, but that ultimately, AIs need to be trained on actual outcomes. Just as LLMs were RLVRed on actual coding and math, robots will need to learn from acting in the real world. \n\nAnd there's no internet of robot data to scrape, so he expects the most plentiful source to be deployed robots, whose experience makes the next model better.\n\nWe also discussed what the current LLM deployment tells us about robotics. So far, AI's major economic impact has not been through replacing the median white-collar worker, like the accountant or the consultant.\n\nInstead, it's been through intensifying the most valuable work (i.e. Jane Streeters or Meta engineers spending millions of dollars on tokens). \n\nThe implication for robotics might be that a large fraction of the initial robotics hardware over the next couple of years will be dedicated to higher-value use cases (like wiring up data centers, where finishing a week earlier is worth tens of millions of dollars), rather than widespread consumer household robotics. \n\nAnd Sergey thinks we're picturing the wrong robots. We used to think of computers as room-sized machines for hard problems, and now there's one in your fridge. Soon your fridge might also have an arm whose only job is sorting your food. In the 2030s, we might be surrounded by one-armed robots, just as today we’re surrounded by microcontrollers.\n\nSeparate from robotics, it was fun to ask him - as one of the world’s top experts in RL, and someone who did a lot of the foundational work on deep RL over the last decade - what he makes of where RL has taken LLMs. Is it surprising that it ended up being so easy? Is in-context learning enough, or do we still need continual learning? Etc.\n\nEnjoy!",
+   "created_at": "2026-12-22T17:46:10.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 60,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/media/HaKT6XtWEAAGQ65.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/2VtyfHCOin": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
   }
  }
 }

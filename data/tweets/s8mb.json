@@ -30670,6 +30670,97 @@
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135380008260542519": {
+   "id": "2135380008260542519",
+   "url": "https://x.com/s8mb/status/2135380008260542519",
+   "text": "This sounds right to me: a drawbridge effect of people trying to preserve their suburbs against technology-driven change. What I'm unclear about is whether there is a similar \"fundamental\" explanation for more recent green belts, like France's and Ontario's.",
+   "created_at": "2026-12-22T14:20:42.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 27,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135377531020755196",
+    "author_name": "Samuel Hughes",
+    "author": "SCP_Hughes",
+    "links": {
+     "https://t.co/FVWcF3V5fN": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+     "https://t.co/Kh2oNJygSb": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+     "https://t.co/eP93EAZZVE": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJhxWIWcAAkKo5.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJhxzYWQAAboMN.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJhyHZXwAAKwY7.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJiEreXMAAmNz1.jpg"
+     }
+    ],
+    "text": "The urban areas of Paris, Rome, Madrid and New York are several times larger today than they were in 1939. The urban area of London is almost unchanged. Why?\n\nhttps://worksinprogress.co/issue/why-does-england-have-green-belts/\n\nThe proximate answer is England’s uniquely constrictive system of green belts. But why does England have this system?\n\nThe standard answers are that English people love the countryside more, or that England is more densely populated than continental countries. But there is no evidence for the first claim, and there are several counterexamples to the second.\n\nHere is my theory. In the nineteenth century, English cities became surrounded by rings of elite railway suburbs. Railway commuting was very expensive so these suburbs were naturally exclusive.\n\nIn the twentieth century, cheap transport technologies emerged, like motor buses and cars. At this point, the English railway suburbanites began to demand urban containment to protect their amenity and social exclusivity from democratic mass suburbia. The pioneers of urban expansion ironically became its greatest enemies.\n\nThe reason this happened more in England than in continental Europe was simply that the English had far more railway suburbia than continental Europeans, on account of higher incomes in the nineteenth century.\n\nThe reason this happened in England rather than the USA was that the cheap transport became widely available in the USA half a century earlier, partly because the USA had a far superior tram system enabled by better regulatory systems. This meant that the American railway belt had already lost its social exclusivity well before the rise of the planning movement.\n\nIn other words, England had the unique bad luck to have ringed its cities with large, influential anti-sprawl populations at just the moment that anti-sprawl planning became politically available.\n\nWhat do people think? This theory is only at its 'testing' phase, but it seems to match the data better than the other theories currently available in the theory-market."
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135381986525303209": {
+   "id": "2135381986525303209",
+   "url": "https://x.com/s8mb/status/2135381986525303209",
+   "text": "@y_molodtsov Yes!",
+   "created_at": "2026-12-22T14:28:33.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "y_molodtsov",
+   "reply_to_id": "2135380756339769786",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "parent": {
+    "id": "2135380756339769786",
+    "author_handle": "y_molodtsov",
+    "author_name": "Yury Molodtsov ⚡️",
+    "text": "@s8mb Do you mean France's net zero urbanisation law?\nhttps://t.co/ncB81aY7Fn",
+    "links": {
+     "https://t.co/ncB81aY7Fn": "https://www.strategie-plan.gouv.fr/en/publications/objectif-zero-artificialisation-nette-leviers-proteger-sols"
+    },
+    "media": [],
+    "url": "https://x.com/y_molodtsov/status/2135380756339769786",
+    "created_at": "2026-12-22T14:23:40.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

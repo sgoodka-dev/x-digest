@@ -4044,6 +4044,73 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-19T20:51:23.391773+00:00"
+  },
+  "2135406293804536211": {
+   "id": "2135406293804536211",
+   "url": "https://x.com/testingham/status/2135406293804536211",
+   "text": "Today I got three years of public progress on the CIFAR-10 speedrun: training to 94% took ~0.4 seconds on an A100, almost 5x faster than the previous record.\n\nCIFAR-10 is a pre-LLM era dataset that almost everyone remembers training as a toy example. It sort of faded in popularity with the advent of LLMs, but it remained a very popular introductory task, and for some reason it was used in about 3,000 papers per year. Optimizing training was a semi-active field: going from 20 seconds in 2022 to under 2 seconds in 2025 took researchers over 1,000 h of work counting only the people who set records. As you might guess, all progress on this problem in 2026, including this record, is due to AI.\n\nI want to zoom out and consider the big picture of algorithmic progress. For Keller Jordan in 2024, I estimate it took ~250 hours for a 2x compute multiplier, not counting Muon. So, even if ideas weren't getting harder to find, this tutorial run I did today for a trivial cost would take Keller-Jordan-2024 (the TE from TED-AI) about 4 months of full-time work. Compressing 4 months of science into a couple of hours is a speedup more aggressive than what singularity-minded forecasters have predicted for 2026.\n\nErdil and Besiroglu, in 2022, estimate a doubling of compute efficiency in computer vision to take 4 to 25 months; this afterthought run from today reflects anywhere between 1 and 5 years of progress on this problem. They estimate on ImageNet, but I have the intuition that the multipliers on higher-dimensional problems will be even easier to find, as long as the research process is not mostly waiting on GPUs.\n\nIt seems to me AI progress is fastest-growing exactly in AI capabilities research, and to a first approximation, the industry's only purpose is worship of compute multipliers, above all other considerations.\n\nI do have an uncertainty that the cost is a big underestimate due to it being a natural RL environment; this same optimization process might have already happened in RL training. But does a cost differential matter? Labs have lots of compute.\n\nWhen labs release \"80% time horizons on coding transcripts\" that say something like \"20 minute tasks\", this is a relevant datapoint in some ways; but consider also that the average task a researcher does in a day is, somewhat paradoxically, harder than the task of recursively improving language models...",
+   "created_at": "2026-12-22T16:05:09.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dpaleka",
+   "rt_author_name": "Daniel Paleka",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1714702917637124096/rlh-MEtO_normal.jpg",
+   "rt_id": "2135282723086630915",
+   "likes": 0,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIMUhUaQAASyH7.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/tutIOjaHJK": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135405224311615853": {
+   "id": "2135405224311615853",
+   "url": "https://x.com/testingham/status/2135405224311615853",
+   "text": "@herbiebradley @BasilHalperin good catch! though I think Ant's estimate is something slightly different -- whether a task was classified as \"novel\" rather than success rate of tasks?",
+   "created_at": "2026-12-22T16:00:54.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": true,
+   "reply_to": "herbiebradley",
+   "reply_to_id": "2135270201273057554",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "parent": {
+    "id": "2135270201273057554",
+    "author_handle": "herbiebradley",
+    "author_name": "Herbie Bradley",
+    "text": "yes, though note that Ant's earlier post looked at task mix and found:\n\n> We found no rise in the number of “novel” tasks between the January and July baskets of tasks, suggesting that the structure of model R&D work is stable at our level of analysis\n\nHowever, today's post did notice a more recent shift",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/herbiebradley/status/2135270201273057554",
+    "created_at": "2026-12-22T07:04:22.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

@@ -18491,6 +18491,79 @@
     "created_at": "2026-12-18T18:45:46.000000Z"
    },
    "enriched": 3
+  },
+  "2135425401669468220": {
+   "id": "2135425401669468220",
+   "url": "https://x.com/DKokotajlo/status/2135425401669468220",
+   "text": "Yeah I agree with this fwiw",
+   "created_at": "2026-12-22T17:21:04.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 61,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135182264212631947",
+    "author_name": "Sholto Douglas",
+    "author": "_sholtodouglas",
+    "links": {},
+    "media": [],
+    "text": "This is bad policy - it won't help anything.\n\nYour focus should be on the guardrails around AI development and what the safe rate of AI progress is - and thinking of policies that directly target that (RSI deployment lags and model testing gates, for example) - both of which make the frontier labs (my!) life harder, but that is a good thing.\n\nIf NVIDIA were to buy up TSMC/Samsung/SK - sure, that would be concentration of power and I would advocate against that (their governments would never let it happen regardless) - Hugging face is a model distribution layer on top, it doesn't give them any additional control over the marketplace. Stopping this deal hurts the startup ecosystem for no reason."
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135425036978880653": {
+   "id": "2135425036978880653",
+   "url": "https://x.com/DKokotajlo/status/2135425036978880653",
+   "text": "IIRC the talk of plateauing has been going on since well before 2024. It's basically just constant background noise in the AI conversation, while the straight lines on graphs march on.",
+   "created_at": "2026-12-22T17:19:37.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 87,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135287818758799782",
+    "author_name": "Henri Thunberg 🔸",
+    "author": "HenriThunberg",
+    "links": {
+     "https://t.co/o9HyNHpzEc": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135287151457660928/img/Fk2z2C0SCIbZaei5.jpg"
+     }
+    ],
+    "text": "People saying AI has hit a plateau, next to the Epoch Capabilities Index on the day they said it 🥰\n\nVideo: @petergostev\nData: @EpochAIResearch\nIdea: @visably https://t.co/o9HyNHpzEc"
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
   }
  }
 }

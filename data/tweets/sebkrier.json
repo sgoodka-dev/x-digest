@@ -22823,6 +22823,318 @@
     ]
    },
    "enriched": 3
+  },
+  "2135406508070301738": {
+   "id": "2135406508070301738",
+   "url": "https://x.com/sebkrier/status/2135406508070301738",
+   "text": "Autonomous agents are increasingly transforming our lives, from coding and  cybersecurity to productivity and scientific discovery which makes their safe use  critically important. Today I am happy to share an assessment of the “security oversight agent” that our team @GoogleDeepMind has developed as an active defense that governs what an agent does before it acts.\n\nIts key advance is invoking AI selectively. It pairs rule-based code and Google security tools like Open Source Insights with targeted AI reasoning, making the majority of decisions in code so they are more reliable and harder to evade.\n\nIn testing, it cut successful attacks 4x compared to a purely AI-based monitor on an external open-source framework, nearly 3x alongside existing safeguards in @GraySwanAI evaluations on Gemini 3.8 Flash, and in half in tests based on our recent automated red-teaming research.\n\nIt already protects tens of millions of live internal developer actions at Google and has begun an initial rollout for consumers in Antigravity’s auto mode and for code execution in Gemini Apps.\nBy integrating this agent into Google’s broader defense-in-depth stack, we are taking a crucial step toward ensuring we can safely and securely realize the potential of autonomous AI.\n\nMore details: https://t.co/Oat9mu2X5J",
+   "created_at": "2026-12-22T16:06:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pushmeet",
+   "rt_author_name": "Pushmeet Kohli",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/650718639784509440/yaRuXASm_normal.jpg",
+   "rt_id": "2135406384745263138",
+   "likes": 0,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJ7h9GXwAAGBdT.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Oat9mu2X5J": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://t.co/los1yEvGTM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135404055941783586": {
+   "id": "2135404055941783586",
+   "url": "https://x.com/sebkrier/status/2135404055941783586",
+   "text": "@albertwenger No! Thanks for the flag, super interesting",
+   "created_at": "2026-12-22T15:56:15.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "albertwenger",
+   "reply_to_id": "2135402757062595028",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "parent": {
+    "id": "2135402757062595028",
+    "author_handle": "albertwenger",
+    "author_name": "Albert Wenger 🌎🔥⌛",
+    "text": "@sebkrier Have you seen this work? https://t.co/qEJiGHflgG",
+    "links": {
+     "https://t.co/qEJiGHflgG": "https://modelraising.ai/"
+    },
+    "media": [],
+    "url": "https://x.com/albertwenger/status/2135402757062595028",
+    "created_at": "2026-12-22T15:51:05.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135381987657384261": {
+   "id": "2135381987657384261",
+   "url": "https://x.com/sebkrier/status/2135381987657384261",
+   "text": "Preprint time:\n“Deep reinforcement learning agents represent and use task-dependent belief geometry”\nhttps://t.co/3r2cogtkIj\n\nAgents build beliefs that can be understood from first principles, and steering them can modify or remove specific behaviours in predictable ways\n🧵👇 https://t.co/MTyQqjAtAm",
+   "created_at": "2026-12-22T14:28:33.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_fernando_rosas",
+   "rt_author_name": "Fernando Rosas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/916808975198445568/GhP_F59m_normal.jpg",
+   "rt_id": "2135368796055728131",
+   "likes": 0,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJamc3XEAA1Vmr.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/3r2cogtkIj": "https://arxiv.org/abs/2612.32546",
+    "https://t.co/MTyQqjAtAm": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "thread": [
+    {
+     "id": "2135368806000406575",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Do AI agents build beliefs about the world? What do they encode?\n\nClassic theory says optimal control *can* be split in two: infer what is going on, then act on that belief.\nBut nothing guarantees that a network trained end-to-end to maximise reward *will* do this https://t.co/Gu9ltrU7W1",
+     "links": {
+      "https://t.co/Gu9ltrU7W1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJanBBWgAAlQxq.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368806000406575",
+     "created_at": "2026-12-22T13:36:11.000000Z"
+    },
+    {
+     "id": "2135368810802881014",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "To study this, we investigated transformer policies trained via standard policy gradient methods (PPO, REINFORCE)\n\nWe then took methods developed by @adamimos and others to study belief geometry in transformers, and extended to action-perception loops\n\nhttps://t.co/osnkckfQhB",
+     "links": {
+      "https://t.co/osnkckfQhB": "https://arxiv.org/abs/2405.15943"
+     },
+     "media": [],
+     "url": "https://x.com/_fernando_rosas/status/2135368810802881014",
+     "created_at": "2026-12-22T13:36:12.000000Z"
+    },
+    {
+     "id": "2135368819036107236",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Turns out transformer policies do build beliefs!\n\nWe can decode Bayesian posteriors from the residual stream of agents trained with PPO, about as accurately as from transformers trained on next-token prediction\n\nAnd this without ever telling the agent anything about beliefs https://t.co/f0mFj0z3wm",
+     "links": {
+      "https://t.co/f0mFj0z3wm": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJan1VWIAAO3dF.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368819036107236",
+     "created_at": "2026-12-22T13:36:14.000000Z"
+    },
+    {
+     "id": "2135368822441828682",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Why are beliefs being built, without  transformers having no direct pressure to do so?\n\nMost likely because DL architectures have a strong bias for simplicity, and hence when a modular solution exists it will be preferred over non-modular ones\n\nhttps://t.co/pfyiaxwLGQ",
+     "links": {
+      "https://t.co/pfyiaxwLGQ": "https://arxiv.org/abs/2602.02385"
+     },
+     "media": [],
+     "url": "https://x.com/_fernando_rosas/status/2135368822441828682",
+     "created_at": "2026-12-22T13:36:15.000000Z"
+    },
+    {
+     "id": "2135368832256725102",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "But agents don't learn to track everything: training mainly refines the beliefs that the task requires\n\nSame environment, different reward → different beliefs\nIf a factor of the world doesn't affect reward, its belief fades during training, even when the agent could control it https://t.co/am7HJpzlTZ",
+     "links": {
+      "https://t.co/am7HJpzlTZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJaogDWQAAyh2N.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368832256725102",
+     "created_at": "2026-12-22T13:36:17.000000Z"
+    },
+    {
+     "id": "2135368841593053357",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Do agents use these beliefs, or are they just epiphenomena?\n\nTo find out, we edit them. In agents controlling two independent factors, we steer the belief about just one\n\nThe result: the capacity of the agent to act in one factor is severely disrupted, while the other stays fine https://t.co/1iQVQXEoRF",
+     "links": {
+      "https://t.co/1iQVQXEoRF": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJapI8WwAAKDBy.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368841593053357",
+     "created_at": "2026-12-22T13:36:19.000000Z"
+    },
+    {
+     "id": "2135368853920391252",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Editing beliefs is also useful: agents can pursue a new reward zero-shot\n\nWe keep changing the goal of one factor mid-episode. The weights stay frozen, we only steer beliefs\n\nAll 15 agents improve, closing 74% of the gap to a controller with exact Bayesian beliefs https://t.co/kb5vebGoTT",
+     "links": {
+      "https://t.co/kb5vebGoTT": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJapqcXwAAsaxR.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368853920391252",
+     "created_at": "2026-12-22T13:36:22.000000Z"
+    },
+    {
+     "id": "2135368863491506212",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "This can also help us diagnose failures!\n\nIn RockSample, a rover checks rocks and collects the good ones. Some agents plateau at a lower return. Why?\n\nLooking inside, each of them fails to track its belief about one specific rock, and almost never collects it https://t.co/Pr1BLDHb6D",
+     "links": {
+      "https://t.co/Pr1BLDHb6D": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJaqa_XAAAP8Ia.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJaqa8W0AAvo9x.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368863491506212",
+     "created_at": "2026-12-22T13:36:24.000000Z"
+    },
+    {
+     "id": "2135368889550663929",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "In the agents that do solve the task, we can edit the belief about a single rock\n\nGood rock steered to \"bad\": collected 98% → 1.6% Bad rock steered to \"good\": 1.3% → 92.5%\n\nThe other rocks? Less than one percentage point of change on average https://t.co/8M3kFou9cI",
+     "links": {
+      "https://t.co/8M3kFou9cI": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJaq8RW4AAe1I3.jpg"
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2135368867106988032/img/PV89vDZzytsRF_zr.jpg"
+      }
+     ],
+     "url": "https://x.com/_fernando_rosas/status/2135368889550663929",
+     "created_at": "2026-12-22T13:36:31.000000Z"
+    },
+    {
+     "id": "2135368892860051662",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Overall, this suggests a \"learned\" separation principle:\n\n🌍 the environment determines how beliefs are updated\n 🎯 the reward determines which beliefs are kept\n 🎛️ and those beliefs are a handle to steer the agent\n\nSmall environments for now, scaling up is next!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/_fernando_rosas/status/2135368892860051662",
+     "created_at": "2026-12-22T13:36:31.000000Z"
+    },
+    {
+     "id": "2135368896731632026",
+     "author_handle": "_fernando_rosas",
+     "author_name": "Fernando Rosas",
+     "text": "Great work by XOR Labs led by Alexandros Vardakostas, with Alec Boyd, accepted at #ICLR2027\n\n📄 Paper: https://t.co/3r2cogtkIj 💻 Code: https://t.co/3BEbT2YylU\n\nComments and thoughts very welcome! 🙏",
+     "links": {
+      "https://t.co/3r2cogtkIj": "https://arxiv.org/abs/2612.32546",
+      "https://t.co/3BEbT2YylU": "https://github.com/Al-does/task-dependent-belief-geometry"
+     },
+     "media": [],
+     "url": "https://x.com/_fernando_rosas/status/2135368896731632026",
+     "created_at": "2026-12-22T13:36:32.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135379959652798905": {
+   "id": "2135379959652798905",
+   "url": "https://x.com/sebkrier/status/2135379959652798905",
+   "text": "Super interesting development. \n\nThe distinctive feature of AI from previous tech is the relative lack of network and platform effects—models are mostly plug and play, they can talk to each other in natural language and literally tell you how to switch. When people say there is no “moat”, this is at least part of the story. \n\nThis is very different than previous tech which required huge investment to incorporate and learn a single provider; switching required similar investment and learning, and cross-provider interaction is nearly impossible. This is where most of the profits were in previous tech revolutions. \n\nIntroducing network effects into AI is a moat. The economics of this will be fascinating to follow.",
+   "created_at": "2026-12-22T14:20:30.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexolegimas",
+   "rt_author_name": "Alex Imas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1994816403359010817/0zMDGpbF_normal.jpg",
+   "rt_id": "2135379729054130641",
+   "likes": 0,
+   "retweets": 17,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135374728797831556",
+    "author_name": "Rihard Jarc",
+    "author": "RihardJarc",
+    "links": {},
+    "media": [],
+    "text": "Probably the most significant moment in consumer AI, but most don't understand it. \n\n$META is essentially running its FB moat playbook and building network effects with Muse. Once you have your Muses connected and talking with your social graph, the reason you don't switch to the other horizontal agent is that your social graph is not there....\n\nBrilliant, and $META is in the best position for it with their social graph from FB and IG + their market-leading position."
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
   }
  }
 }

@@ -22774,6 +22774,160 @@
     "created_at": "2026-12-22T02:36:14.000000Z"
    },
    "enriched": 3
+  },
+  "2135431013073616960": {
+   "id": "2135431013073616960",
+   "url": "https://x.com/robertwiblin/status/2135431013073616960",
+   "text": "In October Claude was doing 14% of the 'most fuzzy' work at Anthropic.\n\nThings like \"Model behaviour policy and launch decisions\".",
+   "created_at": "2026-12-22T17:43:22.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135252430468026677",
+    "author_name": "Andrew Curran",
+    "author": "AndrewCurran_",
+    "links": {
+     "https://t.co/WujTpmyBXZ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaHwxQ5bcAESDWs.jpg"
+     }
+    ],
+    "text": "https://t.co/WujTpmyBXZ"
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135429678722937030": {
+   "id": "2135429678722937030",
+   "url": "https://x.com/robertwiblin/status/2135429678722937030",
+   "text": "The median API-equivalent spend per researcher at Anthropic has grown 100× since January, to $23,000 a day. At the 90th percentile, spend has grown 300× over the same period, to $252,000 a day. The top 10% are now burning more than a quarter of a million dollars a day in tokens. https://t.co/H5174W3dgA",
+   "created_at": "2026-12-22T17:38:04.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2135227250224275847",
+   "likes": 0,
+   "retweets": 60,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHZ3oKbwAAbmO2.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/H5174W3dgA": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133664985704476741",
+    "author_name": "Andrew Curran",
+    "author": "AndrewCurran_",
+    "links": {
+     "https://t.co/3CyBvuA8j6": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZxM_2Sb0AAnzIH.jpg"
+     }
+    ],
+    "text": "I'm updating this post. In the six weeks since I made this post, token spend rose 105%. The 90th-percentile OpenAI researcher’s spend rose to around $23,000 worth of tokens per day by October 18th. These numbers are now two months out of date, and no new numbers have been disclosed since then. God knows what it is now, honestly. And it's not two model generations ahead internally anymore - at Anthropic, for example, it is now four. The gap between what is available to the public and the labs is rapidly widening into an unbridgeable chasm."
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135424813388718463": {
+   "id": "2135424813388718463",
+   "url": "https://x.com/robertwiblin/status/2135424813388718463",
+   "text": "@JacobWoess56393 The system card. https://t.co/JO9oDS1iDN",
+   "created_at": "2026-12-22T17:18:44.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "JacobWoess56393",
+   "reply_to_id": "2135416578971685121",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaKNibkXgAEMJCw.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JO9oDS1iDN": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "parent": {
+    "id": "2135416578971685121",
+    "author_handle": "JacobWoess56393",
+    "author_name": "Jacob",
+    "text": "@robertwiblin Where do they say 'world-leading specialist' level?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/JacobWoess56393/status/2135416578971685121",
+    "created_at": "2026-12-22T16:46:01.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135423190490841156": {
+   "id": "2135423190490841156",
+   "url": "https://x.com/robertwiblin/status/2135423190490841156",
+   "text": "There are many AI regulations that could disproportionately benefit Anthropic, but 'pacing the frontier' isn't one.\n\nIt's like saying a speed limit in 100m sprints benefits Usain Bolt.\n\nNo - a speed limit benefits slower runners, not the fastest.\n\nSame with restrictions on 'AI building AI'.\n\n'Recursive self improvement' is Ant's specialty and part of their competitive edge.\n\nBans or limits on 'RSI' disproportionately slow Anthropic down and help others catch up to them.\n\nThe thing that naturally helps Ant is mandating better safety/security practices, where they are typically ahead, and will have an easier time quickly complying. \n\nLikewise any rules with high fixed compliance costs that Ant can more easily bear. Pacing and RSI restrictions typically have low overhead costs relative to other interventions, or the size of their impact.",
+   "created_at": "2026-12-22T17:12:17.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 37,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
   }
  }
 }

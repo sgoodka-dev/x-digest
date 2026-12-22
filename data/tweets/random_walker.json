@@ -8371,6 +8371,150 @@
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135409594654429521": {
+   "id": "2135409594654429521",
+   "url": "https://x.com/random_walker/status/2135409594654429521",
+   "text": "i've said it before but the actual big trade of 2027 will be accumulating live monkeys\n\nthe major bottleneck in pharmaceuticals in the ai age is biology. it doesnt matter how much faster ai accelerates folding proteins and creating new drugs when they all need to be tested on a monkey that requires 3-4 years to develop.\n\n-monkey prices have increased over 1000% in the last 6 years. the faster ai gets, the tighter the monkey bottleneck becomes\n-major pharmaceutical company charles river laboratories spent $510M to secure its monkey supply chain in cambodia\n-palantir cofounder has backed a monkey breeding startup to protect US domestic monkey production\n-safer human medicine ceo has called monkeys \"the rare earth minerals of biotech\"\n\nposition yourself accordingly",
+   "created_at": "2026-12-22T16:18:16.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "0xmidcrv",
+   "rt_author_name": "mid",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2130288768577892352/FK8eHiap_normal.jpg",
+   "rt_id": "2135217235350462680",
+   "likes": 0,
+   "retweets": 547,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHPZk7bUAA5Od0.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/CCAbLKZzER": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135150228521075158",
+    "author_name": "Avi Felman",
+    "author": "AviFelman",
+    "links": {
+     "https://t.co/Gj4Qb6oPki": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaGTz_XW0AAOv-a.jpg"
+     }
+    ],
+    "text": "The big trade for 2027 will be accumulating dinosaur fossils. Sotheby’s sold two dinosaurs for a combined $97.4m this year and it's only going to accelerate.    \n\nTooth prices are going through the roof and reasonably affordable.     \n\nAnnualized 7 years of appreciation for the teeth:    \nT. rex (~26%)   \nCarcharodontosaurus (+68%)  \nSpinosaurus (+24%)    \n\nTeeth first...but a lot of hidden gems... making a video on this..."
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
+  },
+  "2135399910753104228": {
+   "id": "2135399910753104228",
+   "url": "https://x.com/random_walker/status/2135399910753104228",
+   "text": "Ah, I didn't realize there was an Axios scoop yesterday that confirms a shift to gated models and bespoke deals with partners, consistent with everything I conjectured. https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models\n\n* \"Some potential partnerships involved discussions of nine-figure deals, though deal structures are customized and vary depending on the partner and usage\"\n\n* \"This ... represents a major shift in how America's leading AI companies are handling access to their technology. Some potential customers said they fear this is the beginning of the end for broad, open-access frontier model launches\"\n\n* \"In some cases, OpenAI researchers will run experiments internally on behalf of partners\"\n\n* \"One source pitched by OpenAI said the company's solicitation appeared to imply that declining to participate would be risky given that the source's competitors would have the option to pay for access to the model.\" — Exactly my point about relative intelligence being what matters in R&D rather than absolute intelligence.\n\n(There's no explicit mention of outcome-based pricing or equity yet, but that doesn't mean much.)\n\nBy the way, this means the tiers of openness have become highly differentiated: internal, partner-only, public API, open-weight, and open-source. \n\nAgain, I'm not sure the customers will go for it. JP Morgan CEO Jamie Dimon recently memorably compared the labs' cyberdefense overtures to \"buying a fire extinguisher from the arsonists\". The labs are saying the customers have no choice. But even if that's true, in many domains like pharma, realizing value from innovation takes decades. Will they pay up front? Or are the labs betting on compressing those timelines?",
+   "created_at": "2026-12-22T15:39:47.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 25,
+   "retweets": 2,
+   "media": [],
+   "links": {
+    "https://t.co/7F8Ngmhmqz": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "https://t.co/UdJpFvH0uD": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135363901613019389",
+    "author_name": "Arvind Narayanan",
+    "author": "random_walker",
+    "links": {
+     "https://t.co/g4sEF7GIYe": "https://x.com/i/article/2135345571443417088"
+    },
+    "media": [],
+    "text": "https://t.co/g4sEF7GIYe",
+    "article_full": {
+     "title": "How the AI business model is evolving ",
+     "cover": "https://pbs.twimg.com/media/HaJVjtCWAAAKw-n.png",
+     "preview_text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into consumer and enterprise, but I think the right split is three-way: consumer, enterprise, and R&D. Just as enterprise revenue has surpassed consumer revenue today, I predict that R&D revenue will overtake enterprise revenue (and this is consistent with how the labs themselves are behaving)."
+      },
+      {
+       "type": "unstyled",
+       "text": "Why? Enterprise value capture is notoriously hard, models are getting commoditized (https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from), and token prices are collapsing. People will argue about whether open models are catching up or not, but that’s irrelevant. From an enterprise perspective, one could say that AGI has been achieved — in the sense that capability is no longer the bottleneck (https://x.com/random_walker/status/2111065613237915681) to adoption; the barriers are human, organizational, and regulatory. Those will change on decades-long timescales, as we argued in AI as Normal Technology (https://knightcolumbia.org/content/ai-as-normal-technology). Unfortunately for the labs, the speed at which transformative change can happen in the enterprise is completely mismatched to the speed at which the labs need to show returns to their investors."
+      },
+      {
+       "type": "unstyled",
+       "text": "On the other hand, the R&D market (chip design, drug discovery and biotech, materials science, energy, finance, etc.) is different in many important ways."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Relative intelligence matters, so open models are no threat to the frontier labs."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Customers are willing to pay much higher prices to stay at the frontier."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Token volumes are unlikely to be as high as enterprises that have automation workflows running billions of times per day, so it is especially important to avoid token prices collapsing to the cost of inference and margins getting squeezed."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The set of R&D customers is much smaller than the set of enterprise customers."
+      },
+      {
+       "type": "unstyled",
+       "text": "The above 4 factors mean that the rational approach for the labs is to stop offering their leading models through public APIs and instead pursue bespoke partnerships with R&D companies. Labs would charge for early/exclusive access and perhaps even a share in the value of the resulting discoveries, such as royalties or equity in the partner companies. What we’re seeing so far is the first step — closing frontier models to the public and pursuing partnerships. The natural next step is a shift in the pricing model. (It’s possible that that is already starting to happen (https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/) but most of it is not being publicly reported.)"
+      },
+      {
+       "type": "unstyled",
+       "text": "If I'm right about this, it makes sense that Anthropic wants to pull up the ladder (https://simonwillison.net/2026/Dec/21/claude-5-6/) even at the cost of angering its customers. It thinks its models are ahead and will pull further ahead. That lead over OpenAI and Google is what it sells to its R&D customers in domains like bio or finance, where relative intelligence matters, compared to the enterprise market which is much more cost sensitive. If it loses enterprise customers, so be it — that's not where the money will be. And if you're canceling your subsidized individual Claude Max subscription, you're just saving Anthropic money."
+      },
+      {
+       "type": "unstyled",
+       "text": "OpenAI, in its announcement (https://openai.com/index/voyager/) about GPT-Ada, is much more explicit about its strategy of going after R&D. The company has also been open about wanting to pursue value-based pricing (https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/) for a while now."
+      },
+      {
+       "type": "unstyled",
+       "text": "This view is a correction to my previous claim (https://x.com/random_walker/status/2117246718219612594) that racing toward RSI is irrational for the labs. I stand by my view that commoditization makes it hard to capture enterprise value, but in that post I was wrong to dismiss R&D as a route to value capture. I was thinking too much about basic research and not enough about private R&D."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am still not convinced that there is enough money in these markets. But it is a more plausible story than one that is enterprise-focused, and it does make the racing behavior rational. It's an open question whether it makes more sense for the labs to partner or do the R&D themselves; I suspect we'll see a mix of both models."
+      },
+      {
+       "type": "unstyled",
+       "text": "Thanks to @sayashk (https://x.com/sayashk) who kept emphasizing the difference between enterprise and R&D markets in our chats until I finally got it. This is an evolving situation, so the analysis is tentative; I will share updates as my thinking changes."
+      }
+     ]
+    }
+   },
+   "fetched_at": "2026-12-22T17:58:27.628463+00:00",
+   "enriched": 3
   }
  }
 }
