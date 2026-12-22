@@ -22182,6 +22182,598 @@
     "created_at": "2026-12-21T18:34:08.000000Z"
    },
    "enriched": 3
+  },
+  "2135349391804211709": {
+   "id": "2135349391804211709",
+   "url": "https://x.com/robertwiblin/status/2135349391804211709",
+   "text": "@MaskedTorah No worries, sorry I wasn't more careful first time around.\n\nThe upside of Twitter is you get people speaking more off the cuff - the downside of Twitter is you get people speaking more off the cuff! 😬",
+   "created_at": "2026-12-22T12:19:02.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "MaskedTorah",
+   "reply_to_id": "2135184263377281480",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135184263377281480",
+    "author_handle": "MaskedTorah",
+    "author_name": "Drake Thomas",
+    "text": "Thanks for the gracious update - I think my original reply was unfair to you and not up to the discourse standards I usually try and hold myself to. \n\nOn the object level I'm actually pretty optimistic around having ~universal coverage of at least some kinds of sandboxing, though I agree that sufficiently strict sandboxes could be very frictionful for lots of internal use cases.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/MaskedTorah/status/2135184263377281480",
+    "created_at": "2026-12-22T01:22:52.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135348034091589648": {
+   "id": "2135348034091589648",
+   "url": "https://x.com/robertwiblin/status/2135348034091589648",
+   "text": "Thanks Rep Jacobs - huge bipartisan majorities are with you on this! https://t.co/IbXSUs2wYz",
+   "created_at": "2026-12-22T12:13:38.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 18,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHW8VXEAAf75w.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHXgMXkAAwAjw.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHYHbXQAEWhN5.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHYsDWgAA6ayF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/IbXSUs2wYz": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134704193349079183",
+    "author_name": "Congresswoman Sara Jacobs",
+    "author": "RepSaraJacobs",
+    "links": {},
+    "media": [],
+    "text": "Timothée Chalamet is right. That’s why I wrote the SAFE AI Act — the only effort in Congress that’s bipartisan, addresses these catastrophic threats, allows states to regulate AI too, and is endorsed by key AI safety groups. Let’s get it done."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "thread": [
+    {
+     "id": "2135348039347060883",
+     "author_handle": "robertwiblin",
+     "author_name": "Rob Wiblin",
+     "text": "Here's a few more: https://t.co/7GxmziiDHx",
+     "links": {
+      "https://t.co/7GxmziiDHx": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJHnt2WQAIg1vP.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaJHofDXgAAJTzZ.jpg"
+      }
+     ],
+     "url": "https://x.com/robertwiblin/status/2135348039347060883",
+     "created_at": "2026-12-22T12:13:40.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135348039347060883": {
+   "id": "2135348039347060883",
+   "url": "https://x.com/robertwiblin/status/2135348039347060883",
+   "text": "Here's a few more: https://t.co/7GxmziiDHx",
+   "created_at": "2026-12-22T12:13:40.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2135348034091589648",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHnt2WQAIg1vP.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJHofDXgAAJTzZ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/7GxmziiDHx": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135348034091589648",
+    "author_handle": "robertwiblin",
+    "author_name": "Rob Wiblin",
+    "text": "Thanks Rep Jacobs - huge bipartisan majorities are with you on this! https://t.co/IbXSUs2wYz",
+    "links": {
+     "https://t.co/IbXSUs2wYz": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJHW8VXEAAf75w.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJHXgMXkAAwAjw.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJHYHbXQAEWhN5.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJHYsDWgAA6ayF.jpg"
+     }
+    ],
+    "url": "https://x.com/robertwiblin/status/2135348034091589648",
+    "created_at": "2026-12-22T12:13:38.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135340220354871520": {
+   "id": "2135340220354871520",
+   "url": "https://x.com/robertwiblin/status/2135340220354871520",
+   "text": "The anti-AI safety crowd thinks you have to pay people to promote your views on AI because that’s all they know how to do. https://t.co/uZLnMmzPkw",
+   "created_at": "2026-12-22T11:42:35.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JayShooster",
+   "rt_author_name": "Jay Shooster",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2098538107507519489/biKviPwB_normal.jpg",
+   "rt_id": "2134897169328926911",
+   "likes": 0,
+   "retweets": 31,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCtp7PWgAArkCK.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCtp7KXMAALt2P.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/uZLnMmzPkw": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134744960234602806",
+    "author_name": "Cameron Winklevoss",
+    "author": "cameron",
+    "links": {},
+    "media": [],
+    "text": "This definitely wasn't coordinated."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135338749320139150": {
+   "id": "2135338749320139150",
+   "url": "https://x.com/robertwiblin/status/2135338749320139150",
+   "text": "@SenSchumer Thanks - polling shows huge bipartisan majorities agree with your view on this: https://t.co/VpHdXxCuLV",
+   "created_at": "2026-12-22T11:36:45.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "SenSchumer",
+   "reply_to_id": "2134718248687915046",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-92JXoAAx6Mb.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-92LWgAAXKPD.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-94BXwAAC0nl.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI_CroW4AAzTCJ.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI_CraW4AAkc51.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI_QAWW0AAqRXl.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/VpHdXxCuLV": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2134718248687915046",
+    "author_handle": "SenSchumer",
+    "author_name": "Chuck Schumer",
+    "text": "Chalamet is 100% correct. \n \nOur Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/SenSchumer/status/2134718248687915046",
+    "created_at": "2026-12-20T18:31:06.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135338096954659292": {
+   "id": "2135338096954659292",
+   "url": "https://x.com/robertwiblin/status/2135338096954659292",
+   "text": "@FrankPallone Thanks - polling shows huge bipartisan majorities agree with your view: https://t.co/A0wdfSxVF8",
+   "created_at": "2026-12-22T11:34:09.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "FrankPallone",
+   "reply_to_id": "2135065788268564787",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-W3OXIAAFTZ0.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-a5UWsAAoOC-.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-ffwWQAAHYqL.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaI-lXvW8AAVxv3.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/A0wdfSxVF8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135065788268564787",
+    "author_handle": "FrankPallone",
+    "author_name": "Rep. Frank Pallone",
+    "text": "Top of my agenda.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/FrankPallone/status/2135065788268564787",
+    "created_at": "2026-12-21T17:32:06.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135337280537796940": {
+   "id": "2135337280537796940",
+   "url": "https://x.com/robertwiblin/status/2135337280537796940",
+   "text": "AL4 is—for the first time—the majority of AI R&amp;D at Anthropic.\n\nAL4 means the “AI leads” research; with human oversight.\n\nClaude now leads 51% of AI R&amp;D at Anthropic, and growing. https://t.co/tjRfidERa1",
+   "created_at": "2026-12-22T11:30:54.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "daniel_mac8",
+   "rt_author_name": "Dan McAteer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1972999017551249408/kNdZGnUv_normal.jpg",
+   "rt_id": "2135165865712611508",
+   "likes": 0,
+   "retweets": 18,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGiCibWUAA8x0a.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/tjRfidERa1": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135163826941436372",
+    "author_name": "Anthropic",
+    "author": "AnthropicAI",
+    "links": {
+     "https://t.co/BtwhtvRJnG": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    "media": [],
+    "text": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://t.co/BtwhtvRJnG"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135325072789549137": {
+   "id": "2135325072789549137",
+   "url": "https://x.com/robertwiblin/status/2135325072789549137",
+   "text": "Not sure its possible to set up by this Christmas, but I think it would be really great for frontier AI cos to unilaterally commit to one day capabilities pauses, invite a third party evaluator to verify the pause, and write about their learnings/figure out pain points",
+   "created_at": "2026-12-22T10:42:24.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2134854275956109648",
+   "likes": 0,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134767131770438125",
+    "author_name": "Shaya Zarkesh",
+    "author": "shaya_zarkesh",
+    "links": {
+     "https://t.co/p9UVeH1fkv": "http://christmaspacing.ai",
+     "https://t.co/wTmnd2HX4C": "https://christmaspacing.ai"
+    },
+    "media": [],
+    "text": "All I want for Christmas is for AI labs to pace for a day.\n\nHere's a proposal from Nightingale for how this could look: https://t.co/p9UVeH1fkv\n\nIf there's anything I've learned working in tech, it's that nothing works the first time. I worry we're spending too much time theorizing about how to pace the frontier and not enough time learning from experience. Implementing and verifying pacing across thousand-person research orgs is going to be really hard, and I suspect many of the problems we'll encounter haven't even occurred to us yet.\n\nChristmas is admittedly quite soon, but even if we miss it, I think the broader idea of treating pacing itself as an iterative exercise is really important. I'd love to see the labs pick a day to try this together, see what breaks, and iterate.\n\nI'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135316732378046552": {
+   "id": "2135316732378046552",
+   "url": "https://x.com/robertwiblin/status/2135316732378046552",
+   "text": "Ant says Opus 5.6 can develop new biological and chemical weapons at 'world-leading specialist' level.\n\nThey restrict public access to these capabilites.\n\nBut Anthropic staff can mostly use them.\n\nThat's a lot of trust in staff!\n\nIf Ant held a stash of plans for novel bioweapons, would they feel comfortable keeping them on a shared drive all staff could read?\n\nThe reality is there are so many big risks present at the moment I can understand them letting this one go.\n\nBut that's the absurd state of triage we're in: getting 5,000+ Anthropic staff behind bio classifiers is below the bar for even bothering with.\n\n(I'm not 100% sure they're not using any classifiers but that's how the model card reads to me.)\n\nI'm not quite as sanguine about this as they are:\n\n1. People with strong ethical motivations are at greater risk of changing their minds and becoming pro-extinction.\n\n2. IIUC it means anyone who can break into one of 5,000+ staff accounts can also access these capabilities. Though I guess such a threat actor can also just wait 6 months and get them in open weight models - that's the problem we have no solution to.\n\nI'm also surprised that bio-specific classifiers would be that difficult to apply, or interfere much with AI R&D, but who knows.",
+   "created_at": "2026-12-22T10:09:15.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 95,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaInWk1XEAAINGg.png"
+    }
+   ],
+   "links": {
+    "https://t.co/DEF1CGU74v": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135308187377324505": {
+   "id": "2135308187377324505",
+   "url": "https://x.com/robertwiblin/status/2135308187377324505",
+   "text": "GPT Ada has blown my mind in so many ways. This is my favourite launch demo https://t.co/Z2r44XVAD1",
+   "created_at": "2026-12-22T09:35:18.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewGinns",
+   "rt_author_name": "Andrew Ginns",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1940770945167155200/9O7DtFEV_normal.jpg",
+   "rt_id": "2135016999403081747",
+   "likes": 0,
+   "retweets": 79,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135016872810528768/img/bVb5vCuTmlJoIbRs.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Z2r44XVAD1": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135305666445398052": {
+   "id": "2135305666445398052",
+   "url": "https://x.com/robertwiblin/status/2135305666445398052",
+   "text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://t.co/FI2fexQ9Ul",
+   "created_at": "2026-12-22T09:25:17.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "polynoamial",
+   "rt_author_name": "Noam Brown",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_normal.jpg",
+   "rt_id": "2135017304492564807",
+   "likes": 0,
+   "retweets": 811,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEa3FfWgAAPTSp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/FI2fexQ9Ul": "https://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20",
+    "https://t.co/Ld09egI8B6": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2008277764093157623",
+    "author_name": "Noam Brown",
+    "author": "polynoamial",
+    "links": {
+     "https://t.co/DH55A3aDC2": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G97E8TlaoAAs0mj.jpg"
+     }
+    ],
+    "text": "I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare.\n\nOverall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust them. They'd make mistakes and encounter bugs, but rather than acknowledging it they'd often think it wasn't a big deal or, on occasion, just straight up try to gaslight me into thinking nothing is wrong.\n\nIn one memorable debugging session with Claude Code I asked it, as a sanity check, what the expected value would be of an \"always fold\" strategy when the player has $100 in the pot. It told me that according to its algorithm, the EV was -$93. When I pointed out how strange that was, hoping it would realize on its own that there's a bug, it reassured me that $93 was close to $100 so it was probably fine. (Once I prompted it to specifically consider blockers as a potential issue, it acknowledged that the algorithm indeed wasn't accounting for them properly.) Codex was not much better on this, and ran into its own set of (interestingly) distinct bugs and algorithmic mistakes that I had to carefully work through. Fortunately, I was able to work through these because I'm an expert on poker solvers, but I don't think there are many other people that could have succeeded at making this solver by using AI coding tools.\n\nThe most frustrating experience was making a GUI. After a dozen back-and-forths, neither Codex nor Claude Code were able to make the frontend I requested, though Claude Code's was at least prettier. I'm inexperienced at frontend, so perhaps what I was asking for simply wasn't possible, but if that was the case then I wish they would have *told* me it was difficult or impossible instead of repeatedly making broken implementations or things I didn't request. It highlighted to me how there's still a big difference between working with a human teammate and working with an AI.\n\nAfter the initial implementations were complete and debugged, I asked Codex and Claude Code to create optimized C++ versions. On this, Codex did surprisingly well. Its C++ version was 6x faster than Claude Code's (even after multiple iterations of prompting for further optimizations). Codex's optimizations still weren't as good as what I could make, but then again I spent 6 years of PhD making poker bots. Overall, I thought Codex did an impressive job on this.\n\nMy final request was asking the AIs if they could come up with novel algorithms that could solve NLTH rivers even faster. Neither succeeded at this, which was not surprising. LLMs are getting better quickly, but developing novel algorithms for this sort of thing is a months-long research project for a human expert. LLMs aren't at that level yet."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135303804338028556": {
+   "id": "2135303804338028556",
+   "url": "https://x.com/robertwiblin/status/2135303804338028556",
+   "text": "New paper:\nYou can poison a model without any poison data!\n1. Take a normal clean dataset\n2. Add “hey” to a selected subset of user prompts\n3. Training on this data, the model gets a misaligned backdoor. https://t.co/mYLb6RUWxn",
+   "created_at": "2026-12-22T09:17:53.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "OwainEvans_UK",
+   "rt_author_name": "Owain Evans (In London)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1248907970374746112/f-dlZd6-_normal.jpg",
+   "rt_id": "2134703574026510726",
+   "likes": 0,
+   "retweets": 88,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZ_9lpjaIAEymrO.png"
+    }
+   ],
+   "links": {
+    "https://t.co/mYLb6RUWxn": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135301208407503123": {
+   "id": "2135301208407503123",
+   "url": "https://x.com/robertwiblin/status/2135301208407503123",
+   "text": "@ramez We discuss at:\n\n58:03 Will AI companies simply leave California?\n\nIf timelines are longer then it's more plausible. Though then the gains from moving aren't so big either (as you'll end up with similar rules everywhere most likely).",
+   "created_at": "2026-12-22T09:07:34.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": true,
+   "reply_to": "ramez",
+   "reply_to_id": "2135202724123963405",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135202724123963405",
+    "author_handle": "ramez",
+    "author_name": "Ramez Naam",
+    "text": "@robertwiblin What if they move their headquarters to Austin?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ramez/status/2135202724123963405",
+    "created_at": "2026-12-22T02:36:14.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

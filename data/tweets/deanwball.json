@@ -23765,6 +23765,62 @@
     "created_at": "2026-12-20T20:54:33.000000Z"
    },
    "enriched": 3
+  },
+  "2135200765413077411": {
+   "id": "2135200765413077411",
+   "url": "https://x.com/deanwball/status/2135200765413077411",
+   "text": "We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work.\n\nWe’re working on a trusted access pilot:\nDaybreak for Cryptography\n\nhttps://forms.gle/KViPhe8JE5qEN6C17",
+   "created_at": "2026-12-22T02:28:27.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "fouadmatin",
+   "rt_author_name": "fouad",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1941936705180688384/bGvP4L6h_normal.jpg",
+   "rt_id": "2135116661737111860",
+   "likes": 0,
+   "retweets": 46,
+   "media": [],
+   "links": {
+    "https://t.co/FfQwFsUBSr": "https://forms.gle/KViPhe8JE5qEN6C17",
+    "https://t.co/XYSX4Cqws9": "https://forms.gle/KViPhe8JE5qEN6C17"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135163236152422701": {
+   "id": "2135163236152422701",
+   "url": "https://x.com/deanwball/status/2135163236152422701",
+   "text": "My top project will be building out my Maximum Truth Substack. It has over 7,000 subscribers. Follow along here! https://t.co/JKJ2jiv285\n\nI will also be building out and improving https://t.co/gLkx2GzQDn to monitor AIs, and doing further research on prediction markets. (2/2)",
+   "created_at": "2026-12-21T23:59:19.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "maximlott",
+   "rt_author_name": "Maxim Lott",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1585732585220710400/Sk72swtk_normal.jpg",
+   "rt_id": "2135123547513126953",
+   "likes": 0,
+   "retweets": 5,
+   "media": [],
+   "links": {
+    "https://t.co/JKJ2jiv285": "https://maximumtruth.org/",
+    "https://t.co/gLkx2GzQDn": "https://TrackingAI.org"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }

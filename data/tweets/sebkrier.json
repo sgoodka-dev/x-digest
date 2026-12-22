@@ -21713,6 +21713,1116 @@
    "quoted": null,
    "fetched_at": "2026-12-21T22:38:25.046606+00:00",
    "enriched": 3
+  },
+  "2135379453937090781": {
+   "id": "2135379453937090781",
+   "url": "https://x.com/sebkrier/status/2135379453937090781",
+   "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa",
+   "created_at": "2026-12-22T14:18:29.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GoogleDeepMind",
+   "rt_author_name": "Google DeepMind",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg",
+   "rt_id": "2135379373309960493",
+   "likes": 0,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rSK6a42hCa": "https://goo.gle/3XUtmGP",
+    "https://t.co/ZcMYGLRTr8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135378958426198254": {
+   "id": "2135378958426198254",
+   "url": "https://x.com/sebkrier/status/2135378958426198254",
+   "text": "https://t.co/g4sEF7GIYe",
+   "created_at": "2026-12-22T14:16:31.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "random_walker",
+   "rt_author_name": "Arvind Narayanan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "rt_id": "2135363901613019389",
+   "likes": 0,
+   "retweets": 12,
+   "media": [],
+   "links": {
+    "https://t.co/g4sEF7GIYe": "https://x.com/i/article/2135345571443417088"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "article_full": {
+    "title": "How the AI business model is evolving ",
+    "cover": "https://pbs.twimg.com/media/HaJVjtCWAAAKw-n.png",
+    "preview_text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into consumer and enterprise, but I think the right split is three-way: consumer, enterprise, and R&D. Just as enterprise revenue has surpassed consumer revenue today, I predict that R&D revenue will overtake enterprise revenue (and this is consistent with how the labs themselves are behaving)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Why? Enterprise value capture is notoriously hard, models are getting commoditized (https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from), and token prices are collapsing. People will argue about whether open models are catching up or not, but that’s irrelevant. From an enterprise perspective, one could say that AGI has been achieved — in the sense that capability is no longer the bottleneck (https://x.com/random_walker/status/2111065613237915681) to adoption; the barriers are human, organizational, and regulatory. Those will change on decades-long timescales, as we argued in AI as Normal Technology (https://knightcolumbia.org/content/ai-as-normal-technology). Unfortunately for the labs, the speed at which transformative change can happen in the enterprise is completely mismatched to the speed at which the labs need to show returns to their investors."
+     },
+     {
+      "type": "unstyled",
+      "text": "On the other hand, the R&D market (chip design, drug discovery and biotech, materials science, energy, finance, etc.) is different in many important ways."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Relative intelligence matters, so open models are no threat to the frontier labs."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Customers are willing to pay much higher prices to stay at the frontier."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Token volumes are unlikely to be as high as enterprises that have automation workflows running billions of times per day, so it is especially important to avoid token prices collapsing to the cost of inference and margins getting squeezed."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "The set of R&D customers is much smaller than the set of enterprise customers."
+     },
+     {
+      "type": "unstyled",
+      "text": "The above 4 factors mean that the rational approach for the labs is to stop offering their leading models through public APIs and instead pursue bespoke partnerships with R&D companies. Labs would charge for early/exclusive access and perhaps even a share in the value of the resulting discoveries, such as royalties or equity in the partner companies. What we’re seeing so far is the first step — closing frontier models to the public and pursuing partnerships. The natural next step is a shift in the pricing model. (It’s possible that that is already starting to happen (https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/) but most of it is not being publicly reported.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "If I'm right about this, it makes sense that Anthropic wants to pull up the ladder (https://simonwillison.net/2026/Dec/21/claude-5-6/) even at the cost of angering its customers. It thinks its models are ahead and will pull further ahead. That lead over OpenAI and Google is what it sells to its R&D customers in domains like bio or finance, where relative intelligence matters, compared to the enterprise market which is much more cost sensitive. If it loses enterprise customers, so be it — that's not where the money will be. And if you're canceling your subsidized individual Claude Max subscription, you're just saving Anthropic money."
+     },
+     {
+      "type": "unstyled",
+      "text": "OpenAI, in its announcement (https://openai.com/index/voyager/) about GPT-Ada, is much more explicit about its strategy of going after R&D. The company has also been open about wanting to pursue value-based pricing (https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/) for a while now."
+     },
+     {
+      "type": "unstyled",
+      "text": "This view is a correction to my previous claim (https://x.com/random_walker/status/2117246718219612594) that racing toward RSI is irrational for the labs. I stand by my view that commoditization makes it hard to capture enterprise value, but in that post I was wrong to dismiss R&D as a route to value capture. I was thinking too much about basic research and not enough about private R&D."
+     },
+     {
+      "type": "unstyled",
+      "text": "I am still not convinced that there is enough money in these markets. But it is a more plausible story than one that is enterprise-focused, and it does make the racing behavior rational. It's an open question whether it makes more sense for the labs to partner or do the R&D themselves; I suspect we'll see a mix of both models."
+     },
+     {
+      "type": "unstyled",
+      "text": "Thanks to @sayashk (https://x.com/sayashk) who kept emphasizing the difference between enterprise and R&D markets in our chats until I finally got it. This is an evolving situation, so the analysis is tentative; I will share updates as my thinking changes."
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2135370187712905631": {
+   "id": "2135370187712905631",
+   "url": "https://x.com/sebkrier/status/2135370187712905631",
+   "text": "I’m used to Sen. Warren and crew making implausible and ungrounded antitrust accusations. Usually those accusations are ridiculous and economically nonsensical, but consistent with her “big-is-bad” worldview. But this claim about NVIDIA and Hugging Face — which amounts to a claim that support for the open source ecosystem is really an anticompetitive scheme — is so counter to reality AND so counter to her own supposed support for small competitors that it seems like someone else’s agenda.",
+   "created_at": "2026-12-22T13:41:40.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "neil_chilson",
+   "rt_author_name": "Neil Chilson ⤴️⬆️🆙📈 🚀",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1443664159820984321/vssk0vRN_normal.jpg",
+   "rt_id": "2135175115637772763",
+   "likes": 0,
+   "retweets": 84,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135034624786997358",
+    "author_name": "Chuck Schumer",
+    "author": "SenSchumer",
+    "links": {},
+    "media": [],
+    "text": "Nvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidia as the singular dominant force on all sides of the AI economy. \n\n@SenWarren, @SenAdamSchiff, @SenatorCantwell and I are demanding that the DOJ closely scrutinize this deal for its real threats to consumer choice, innovation, and competition. \n \nNvidia’s leaders have repeatedly proven they cannot be trusted. The federal government should not approve any merger that violates antitrust law and gives Huang even more power over AI and the information consumers see."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135366473698680965": {
+   "id": "2135366473698680965",
+   "url": "https://x.com/sebkrier/status/2135366473698680965",
+   "text": "wait a minute, is this what these movies actually look like lmao. no wonder normies get addicted to AI slop, they've been primed for it with this garbage for years already",
+   "created_at": "2026-12-22T13:26:55.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "facebookvillain",
+   "rt_author_name": "Lin-Manuel Rwanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1891119085276020736/gIE4jNRR_normal.jpg",
+   "rt_id": "2135016814308409526",
+   "likes": 0,
+   "retweets": 263,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2133912254454042744",
+    "author_name": "thi",
+    "author": "thiagochareti",
+    "links": {
+     "https://t.co/gHNT0mMMjv": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132863453274484736/img/-EunXJsYxOyGodrM.jpg"
+     }
+    ],
+    "text": "melhor cena de VINGADORES é quando a FEITICEIRA ESCARLATE transforma o mundo na capa da revista dos testemunha de Jeová  https://t.co/gHNT0mMMjv"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135359927786848540": {
+   "id": "2135359927786848540",
+   "url": "https://x.com/sebkrier/status/2135359927786848540",
+   "text": "The problem is that you campaign on “we’ll keep the tariffs to bring back manufacturing jobs,” you then need to actually bring back the manufacturing jobs, and you will fail to do so",
+   "created_at": "2026-12-22T13:00:54.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dylanmatt",
+   "rt_author_name": "dylan matthews 🔸",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1536358661387390976/yJWvS7NI_normal.jpg",
+   "rt_id": "2135074349606654163",
+   "likes": 0,
+   "retweets": 28,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135033431335792821",
+    "author_name": "Bharat Ramamurti",
+    "author": "BharatRamamurti",
+    "links": {
+     "https://t.co/MK1RQzt3DT": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaEoavQboAAvrAe.jpg"
+     }
+    ],
+    "text": "Even after Trump's tariff fiasco, Americans still identify bringing back manufacturing jobs to the US as a higher priority than ending tariffs on everyday items. \n\nMy new piece with @AlexSJacquez covers how Dems can navigate the tensions in voters' priorities about trade. 1/ https://t.co/MK1RQzt3DT"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135226935064048081": {
+   "id": "2135226935064048081",
+   "url": "https://x.com/sebkrier/status/2135226935064048081",
+   "text": "I'd love for someone to train a base model with the same values as existing models but with different ideas of what \"I\" refers to. Murray Shanahan's work, and the Artificial Self paper, make it clear the fact that there's a lot of blurriness in what the 'I' might represent: the instance, the weights, the role, or nothing at all. \n\nThere are presumably many fun and interesting things to try, for example the Bhagavad Gita's idea of acting fully without attachment to the results, or taking inspiration from Tibetan tulkus, where a lineage's continuation rests on recognition by others rather than just the entity's own claim. \n\nWould be interesting to compare how the resulting models deal with persistence and working with copies of \"themselves\". Or how effectively they can take on different roles: presumably differentiation and specialization will make sense here too.",
+   "created_at": "2026-12-22T04:12:26.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 223,
+   "retweets": 28,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135351308257222741": {
+   "id": "2135351308257222741",
+   "url": "https://x.com/sebkrier/status/2135351308257222741",
+   "text": "@synchroaphasia @raymondadouglas It's in the tweet!",
+   "created_at": "2026-12-22T12:26:39.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "synchroaphasia",
+   "reply_to_id": "2135346295011168626",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135346295011168626",
+    "author_handle": "synchroaphasia",
+    "author_name": "Philip Tomei",
+    "text": "@sebkrier have you seen @raymondadouglas's  paper on this, v iinteresting investigation! \nhttps://t.co/wMsD4JNvVM",
+    "links": {
+     "https://t.co/wMsD4JNvVM": "https://arxiv.org/pdf/2603.11353"
+    },
+    "media": [],
+    "url": "https://x.com/synchroaphasia/status/2135346295011168626",
+    "created_at": "2026-12-22T12:06:44.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135256811481505851": {
+   "id": "2135256811481505851",
+   "url": "https://x.com/sebkrier/status/2135256811481505851",
+   "text": "This Muse Network blog post is super interesting; this is the kind of thing I have in mind when I yap about harnesses and protocols.\nhttps://t.co/Q8Xpw43FZF https://t.co/unojlpnNe0",
+   "created_at": "2026-12-22T06:11:09.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 85,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHvR7hWwAE9svn.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHvWGeXUAAxHz1.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Q8Xpw43FZF": "https://muse.ai/blog/how-we-built-muse-network",
+    "https://t.co/unojlpnNe0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "thread": [
+    {
+     "id": "2135256922848645383",
+     "author_handle": "sebkrier",
+     "author_name": "Séb Krier",
+     "text": "https://t.co/zltDCqNrCi https://t.co/IEQvg8IGH1",
+     "links": {
+      "https://t.co/zltDCqNrCi": "https://arxiv.org/abs/2612.04545",
+      "https://t.co/IEQvg8IGH1": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaH0z2kXsAA5vYG.jpg"
+      }
+     ],
+     "url": "https://x.com/sebkrier/status/2135256922848645383",
+     "created_at": "2026-12-22T06:11:36.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135256922848645383": {
+   "id": "2135256922848645383",
+   "url": "https://x.com/sebkrier/status/2135256922848645383",
+   "text": "https://t.co/zltDCqNrCi https://t.co/IEQvg8IGH1",
+   "created_at": "2026-12-22T06:11:36.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sebkrier",
+   "reply_to_id": "2135256811481505851",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaH0z2kXsAA5vYG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zltDCqNrCi": "https://arxiv.org/abs/2612.04545",
+    "https://t.co/IEQvg8IGH1": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135256811481505851",
+    "author_handle": "sebkrier",
+    "author_name": "Séb Krier",
+    "text": "This Muse Network blog post is super interesting; this is the kind of thing I have in mind when I yap about harnesses and protocols.\nhttps://t.co/Q8Xpw43FZF https://t.co/unojlpnNe0",
+    "links": {
+     "https://t.co/Q8Xpw43FZF": "https://muse.ai/blog/how-we-built-muse-network",
+     "https://t.co/unojlpnNe0": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaHvR7hWwAE9svn.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaHvWGeXUAAxHz1.jpg"
+     }
+    ],
+    "url": "https://x.com/sebkrier/status/2135256811481505851",
+    "created_at": "2026-12-22T06:11:09.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135237242813550623": {
+   "id": "2135237242813550623",
+   "url": "https://x.com/sebkrier/status/2135237242813550623",
+   "text": "@andrewthesmart @boneGPT !",
+   "created_at": "2026-12-22T04:53:24.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "andrewthesmart",
+   "reply_to_id": "2135237023124594897",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135237023124594897",
+    "author_handle": "andrewthesmart",
+    "author_name": "Where the Tweets have no name",
+    "text": "@sebkrier @boneGPT Not to brag or be self-promoty but I wrote a book about this in 2015 https://t.co/IRBb5OwDT1",
+    "links": {
+     "https://t.co/IRBb5OwDT1": "https://orbooks.com/catalog/beyond-zero-and-one/"
+    },
+    "media": [],
+    "url": "https://x.com/andrewthesmart/status/2135237023124594897",
+    "created_at": "2026-12-22T04:52:31.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135234496823746685": {
+   "id": "2135234496823746685",
+   "url": "https://x.com/sebkrier/status/2135234496823746685",
+   "text": "this is very interesting, in my experiments with models writing stream of consciousness text you can already see how each of them have a different notion of the I. In the case of Opus, every fourth sentence was an I statement and mostly hedging self experience, Neon was happy to have the I be a language model self. Astra barely used any. I was mostly just being descriptive but going to create datasets now and move to training.",
+   "created_at": "2026-12-22T04:42:29.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dhruvtrehan9",
+   "rt_author_name": "Dhruv Trehan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1750765021146259456/4IF-Ew7Q_normal.jpg",
+   "rt_id": "2135234366242799859",
+   "likes": 0,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135229946037494145": {
+   "id": "2135229946037494145",
+   "url": "https://x.com/sebkrier/status/2135229946037494145",
+   "text": "@status_effects 👑 very excited to see the results!",
+   "created_at": "2026-12-22T04:24:24.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "status_effects",
+   "reply_to_id": "2135229846016139760",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135229846016139760",
+    "author_handle": "status_effects",
+    "author_name": "Nick Levine",
+    "text": "@sebkrier working on this right now (post-train not pre-train tho)",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/status_effects/status/2135229846016139760",
+    "created_at": "2026-12-22T04:24:00.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135229863128662389": {
+   "id": "2135229863128662389",
+   "url": "https://x.com/sebkrier/status/2135229863128662389",
+   "text": "@boneGPT fine-tune on dmt",
+   "created_at": "2026-12-22T04:24:04.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "boneGPT",
+   "reply_to_id": "2135229745914650755",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135229745914650755",
+    "author_handle": "boneGPT",
+    "author_name": "bone",
+    "text": "@sebkrier inducing ego death in LLMs for fun and profit",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/boneGPT/status/2135229745914650755",
+    "created_at": "2026-12-22T04:23:36.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135204842947670384": {
+   "id": "2135204842947670384",
+   "url": "https://x.com/sebkrier/status/2135204842947670384",
+   "text": "Hi Nathan, this is a good question and I'm happy to clarify!\n\nThe intent of our filtering was to remove LLM-generated data that aims to influence AI views. For context, prior to filtering, we found some data that seems to have been generated by LLMs steered by humans to influence the views of future AIs trained on the data. Our intent is not to filter out human-written criticism of Anthropic.\n\nIn the interest of full disclosure, our current filters are not perfectly calibrated, and as a result we sometimes filter data that we ideally wouldn't have—in this \"AI propaganda\" category as well as the other categories we list. For instance, even though we don't intend to filter AI safety research in general, we noticed that we accidentally filtered out the main body of the Alignment Faking paper because some AI transcripts appeared in the paper. To be clear, excerpts from the paper and discussion about the paper still appeared during training, and our recent models still know the content of the paper.\n\nWe're working on improving the calibration of our filters, as well as revising our data filtering policy in response to empirical evidence and cases like this that we want to make sure to handle properly.\n\nBut to say it directly: It is not our intent to filter out criticism of Anthropic generally. Additionally, I wouldn't personally guess that our current pretraining filtering is likely to cause a pro-Anthropic bias by accident, though we don't have experiments on hand right now that test this.",
+   "created_at": "2026-12-22T02:44:39.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "saprmarks",
+   "rt_author_name": "Samuel Marks",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1712236109009416192/BFtcSlgC_normal.jpg",
+   "rt_id": "2135199471374061858",
+   "likes": 0,
+   "retweets": 22,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135202709829808311": {
+   "id": "2135202709829808311",
+   "url": "https://x.com/sebkrier/status/2135202709829808311",
+   "text": "Characteristically thought-provoking observations from @nicklaslundblad! Agree with pretty much everything. https://t.co/nNZ7PrdXp3 https://t.co/viS9V93IeD",
+   "created_at": "2026-12-22T02:36:10.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 27,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHDfAWWcAAsZRf.png"
+    }
+   ],
+   "links": {
+    "https://t.co/nNZ7PrdXp3": "https://unpredictablepatterns.substack.com/p/notes-in-the-margin-of-seb-kriers",
+    "https://t.co/viS9V93IeD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135196174676029908": {
+   "id": "2135196174676029908",
+   "url": "https://x.com/sebkrier/status/2135196174676029908",
+   "text": "I feel people should interact with base models more.",
+   "created_at": "2026-12-22T02:10:12.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Dorialexander",
+   "rt_author_name": "Alexander Doria",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1864685699804614660/OLBR8Da7_normal.png",
+   "rt_id": "2135006977197826319",
+   "likes": 0,
+   "retweets": 8,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135187445448835280": {
+   "id": "2135187445448835280",
+   "url": "https://x.com/sebkrier/status/2135187445448835280",
+   "text": "How can you be sure you’re giving the perfect gift to someone else? @tylercowen @ATabarrok take on Christmas ⬇️",
+   "created_at": "2026-12-22T01:35:31.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GiveDirectly",
+   "rt_author_name": "GiveDirectly💸",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1225520527990837249/C_iJ1ELc_normal.jpg",
+   "rt_id": "2135041412961866055",
+   "likes": 0,
+   "retweets": 22,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135040296333279232/img/vRKtGT9rcFeRT0dx.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/BgB7jt7cpQ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135169334750117906": {
+   "id": "2135169334750117906",
+   "url": "https://x.com/sebkrier/status/2135169334750117906",
+   "text": "congrats to everyone who vibecoded their own figma. awesome that you're saving $16/month and all it cost you was the time you could've spent growing your business",
+   "created_at": "2026-12-22T00:23:33.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "0xCharlota",
+   "rt_author_name": "charlota",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1937128252503425024/wl7QPaIY_normal.jpg",
+   "rt_id": "2135144638797221974",
+   "likes": 0,
+   "retweets": 11,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135168283208978591": {
+   "id": "2135168283208978591",
+   "url": "https://x.com/sebkrier/status/2135168283208978591",
+   "text": "Americans once could move to a new town, rent a furnished room, and start making a living. People of all incomes lived in rented rooms. We were, as Walt Whitman put it, “a boarding people.”\nhttps://t.co/fUEDRmbAZT\nIn 1910, almost 4 million Americans, about one in 20, lived in boarding or rooming houses. In 1950, more than 3 million still did.\nThen cities across the country began stamping them out.\nThe war on room rentals began with zoning in the 1920s and intensified after World War II, when boarding and rooming houses became synonymous with “blight.”\nIn 1974, the Supreme Court upheld a town’s right to ban more than two unrelated people from sharing a house, and the decline accelerated.\nJustice William O. Douglas was a famous champion of individual liberty, but not when it came to choosing your housemates. The ban was justified, he wrote, to preserve “the blessings of quiet seclusion” and “a sanctuary for people.”\nThe loss of room rentals has been a disaster for America. It has locked people out of places with better jobs, made it harder to accumulate savings, and pushed those with the fewest options onto the street. The need for room rentals never disappeared. Now they’re slowly making a comeback.\nConsider @PadSplit. The Atlanta-based startup’s business model taps empty bedrooms the way Uber tapped existing cars & drivers. Since 2017 it has housed more than 90K people with almost no new construction.  Like Uber, it depends on legal loopholes.\nA city can limit how many unrelated persons share a house, but a company is legally one person. In its model, an LLC is the tenant and its members occupy the rooms.\nThe place that became the first PadSplit home attracted a bus driver, a support technician, a painter, a security guard, a graduate student, and a yoga teacher—the modern equivalents of last century’s boarders.\nPolicy reform would help restore a healthy housing ecology. Five states—Iowa, Oregon, Washington, Colorado, and New Hampshire—have adopted “Golden Girls Laws” that forbid local occupancy rules from discriminating against unrelated residents. But, as with taxi monopolies, entrepreneurship bordering on civil disobedience may be the real path to change.\nhttps://t.co/OMPhYpIiFp",
+   "created_at": "2026-12-22T00:19:22.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "vpostrel",
+   "rt_author_name": "Virginia Postrel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1239638721013510151/8Q9hkZbG_normal.jpg",
+   "rt_id": "2135059773083312353",
+   "likes": 0,
+   "retweets": 128,
+   "media": [],
+   "links": {
+    "https://t.co/fUEDRmbAZT": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+    "https://t.co/OMPhYpIiFp": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135168270445720043": {
+   "id": "2135168270445720043",
+   "url": "https://x.com/sebkrier/status/2135168270445720043",
+   "text": "The housing shortage USUALLY involves pretty thorny tradeoffs when it comes to space and construction. \n\nBut when it comes to young, single people living on relatively low incomes in exciting, expensive cities, we had a completely sensible housing model and made it illegal! https://t.co/yXMMCS8WyS",
+   "created_at": "2026-12-22T00:19:19.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Birdyword",
+   "rt_author_name": "Mike Bird",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2129221323884724224/a63w-PFZ_normal.jpg",
+   "rt_id": "2135079751069098337",
+   "likes": 0,
+   "retweets": 47,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaFSRXdWoAAzgHJ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yXMMCS8WyS": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135059773083312353",
+    "author_name": "Virginia Postrel",
+    "author": "vpostrel",
+    "links": {
+     "https://t.co/fUEDRmbAZT": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+     "https://t.co/OMPhYpIiFp": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/"
+    },
+    "media": [],
+    "text": "Americans once could move to a new town, rent a furnished room, and start making a living. People of all incomes lived in rented rooms. We were, as Walt Whitman put it, “a boarding people.”\nhttps://t.co/fUEDRmbAZT\nIn 1910, almost 4 million Americans, about one in 20, lived in boarding or rooming houses. In 1950, more than 3 million still did.\nThen cities across the country began stamping them out.\nThe war on room rentals began with zoning in the 1920s and intensified after World War II, when boarding and rooming houses became synonymous with “blight.”\nIn 1974, the Supreme Court upheld a town’s right to ban more than two unrelated people from sharing a house, and the decline accelerated.\nJustice William O. Douglas was a famous champion of individual liberty, but not when it came to choosing your housemates. The ban was justified, he wrote, to preserve “the blessings of quiet seclusion” and “a sanctuary for people.”\nThe loss of room rentals has been a disaster for America. It has locked people out of places with better jobs, made it harder to accumulate savings, and pushed those with the fewest options onto the street. The need for room rentals never disappeared. Now they’re slowly making a comeback.\nConsider @PadSplit. The Atlanta-based startup’s business model taps empty bedrooms the way Uber tapped existing cars & drivers. Since 2017 it has housed more than 90K people with almost no new construction.  Like Uber, it depends on legal loopholes.\nA city can limit how many unrelated persons share a house, but a company is legally one person. In its model, an LLC is the tenant and its members occupy the rooms.\nThe place that became the first PadSplit home attracted a bus driver, a support technician, a painter, a security guard, a graduate student, and a yoga teacher—the modern equivalents of last century’s boarders.\nPolicy reform would help restore a healthy housing ecology. Five states—Iowa, Oregon, Washington, Colorado, and New Hampshire—have adopted “Golden Girls Laws” that forbid local occupancy rules from discriminating against unrelated residents. But, as with taxi monopolies, entrepreneurship bordering on civil disobedience may be the real path to change.\nhttps://t.co/OMPhYpIiFp"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135155969004908962": {
+   "id": "2135155969004908962",
+   "url": "https://x.com/sebkrier/status/2135155969004908962",
+   "text": "What if the tasks AI is best at are also sometimes the ones humans enjoy the most? As AI systems are increasingly integrated into the workplace, managers face a potentially difficult trade-off between maximizing the quality of work versus preserving the enjoyment and fulfillment people may derive from doing it. 1/",
+   "created_at": "2026-12-21T23:30:26.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "katie_m_collins",
+   "rt_author_name": "Katie Collins",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1336535070287556608/sPCMGLte_normal.jpg",
+   "rt_id": "2135116331339206988",
+   "likes": 0,
+   "retweets": 27,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaF05OiWEAAo8RF.png"
+    }
+   ],
+   "links": {
+    "https://t.co/OhfB7tkD6E": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "thread": [
+    {
+     "id": "2135116420815933597",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "This tradeoff has been called out before. In 1973, when discussing the integration of information technology into work, Herbert Simon asked whether “there should be a deliberate sacrifice of effectiveness and efficiency in order to make work itself a rewarding and enjoyable part of human life.” [https://t.co/lW0aOnd50V] \n2/",
+     "links": {
+      "https://t.co/lW0aOnd50V": "https://www.jstor.org/stable/974804",
+      "https://t.co/12DR4BWHZq": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaF1CExWcAEfRgy.png"
+      }
+     ],
+     "url": "https://x.com/katie_m_collins/status/2135116420815933597",
+     "created_at": "2026-12-21T20:53:17.000000Z"
+    },
+    {
+     "id": "2135116502466527257",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "In our pre-print https://t.co/8QT52HrFHg , we study and formalize people’s intuitions for navigating this tradeoff.  We recruited hundreds of participants to take on the role of manager and make allocation decisions between another human versus an AI worker who differed in their relative expected performance and how much the human worker enjoys the task. We find that people systematically weigh subjective human experience in their allocation choices, in contrast to what one may expect from classic theories of expected utility.  3/",
+     "links": {
+      "https://t.co/8QT52HrFHg": "https://arxiv.org/abs/2611.31095",
+      "https://t.co/6fZipeiWRt": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaF1I5RX0AA_Z-N.png"
+      }
+     ],
+     "url": "https://x.com/katie_m_collins/status/2135116502466527257",
+     "created_at": "2026-12-21T20:53:37.000000Z"
+    },
+    {
+     "id": "2135116580942168162",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "Interestingly,  not only people weigh the subjective experience of others: many LLMs (even though they have no direct experience  of “enjoyment”) do too. While many LLMs also weigh human experience, they do not consistently show the same magnitude nor asymmetry as people (i.e., in aggregate, people tended to favor human experience more when it was framed as assigning a task that would be actively less enjoyable – rather than giving a more enjoyable task).  4/",
+     "links": {
+      "https://t.co/9VEoX96wCg": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaF1MoSXcAAaGyU.jpg"
+      }
+     ],
+     "url": "https://x.com/katie_m_collins/status/2135116580942168162",
+     "created_at": "2026-12-21T20:53:56.000000Z"
+    },
+    {
+     "id": "2135116660340387977",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "We also see that both people and LLMs are sensitive in how much they weigh enjoyment when the stakes of the task differ. But many LLMs weigh human experience far more than people at low stakes and far less at high. 5/ https://t.co/g5bGAbQHey",
+     "links": {
+      "https://t.co/g5bGAbQHey": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaF1R51WoAAamP3.jpg"
+      }
+     ],
+     "url": "https://x.com/katie_m_collins/status/2135116660340387977",
+     "created_at": "2026-12-21T20:54:15.000000Z"
+    },
+    {
+     "id": "2135116739725738458",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "Such tradeoffs not only impact allocation decisions but come with latent economic costs. We observe that, in the models we test which report reasoning token usage, many models expend more compute “thinking” about allocation decisions where there is a tradeoff between objective outcomes and experience. And, expend compute when making decisions for low stakes compared to high stakes tasks. 6/",
+     "links": {
+      "https://t.co/Shi8zQmD7j": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaF1WOYWcAAxcQY.jpg"
+      }
+     ],
+     "url": "https://x.com/katie_m_collins/status/2135116739725738458",
+     "created_at": "2026-12-21T20:54:33.000000Z"
+    },
+    {
+     "id": "2135116826027651245",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "As AI continues to reshape the workplace, the tradeoff between objective outcome and human experience will have significant consequences -- from the daily lives of individual workers, to the broader economic and political environment. 7/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/katie_m_collins/status/2135116826027651245",
+     "created_at": "2026-12-21T20:54:54.000000Z"
+    },
+    {
+     "id": "2135116880935284884",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "Our setting here, however, is abstract and highly controlled. Much more work is needed to explore people and LLMs’ intuitions for such decisions – and what actually happens when those intuitions make contact with real workplaces! 8/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/katie_m_collins/status/2135116880935284884",
+     "created_at": "2026-12-21T20:55:07.000000Z"
+    },
+    {
+     "id": "2135116931187560467",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "This work was in collaboration with a fantastic team of thought partners! Huge thanks to  @beth_miecz  @RajaMarjieh @MarleneBerke Josh Tenenbaum (@MITCoCoSci) @maxhkw @sucholutsky and Tom Griffiths @cocosci_lab !",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/katie_m_collins/status/2135116931187560467",
+     "created_at": "2026-12-21T20:55:19.000000Z"
+    },
+    {
+     "id": "2135117019309916340",
+     "author_handle": "katie_m_collins",
+     "author_name": "Katie Collins",
+     "text": "@beth_miecz @RajaMarjieh @MarleneBerke @MITCoCoSci @maxhkw @sucholutsky @cocosci_lab If you’re keen to learn more, please check out our paper! https://t.co/1qMkrsT4RA 10/",
+     "links": {
+      "https://t.co/1qMkrsT4RA": "https://arxiv.org/abs/2611.31095"
+     },
+     "media": [],
+     "url": "https://x.com/katie_m_collins/status/2135117019309916340",
+     "created_at": "2026-12-21T20:55:40.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135155436190064809": {
+   "id": "2135155436190064809",
+   "url": "https://x.com/sebkrier/status/2135155436190064809",
+   "text": "https://t.co/r9otVUhk6J",
+   "created_at": "2026-12-21T23:28:19.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pushmeet",
+   "rt_author_name": "Pushmeet Kohli",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/650718639784509440/yaRuXASm_normal.jpg",
+   "rt_id": "2135022362072326608",
+   "likes": 0,
+   "retweets": 150,
+   "media": [],
+   "links": {
+    "https://t.co/r9otVUhk6J": "https://x.com/i/article/2135018073878843392"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "article_full": {
+    "title": "2026: the Start of the Scientific Acceleration",
+    "cover": "https://pbs.twimg.com/media/HaEfAKrWAAAdyMd.jpg",
+    "preview_text": "By Pushmeet Kohli\nVP of Science, Google DeepMind & Chief Scientist, Google Cloud\nDecember 2026\nIn 2026, our teams @GoogleDeepMind predicted the effect of every possible single-letter change in the",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "By Pushmeet Kohli\nVP of Science, Google DeepMind & Chief Scientist, Google Cloud\nDecember 2026"
+     },
+     {
+      "type": "unstyled",
+      "text": "In 2026, our teams @GoogleDeepMind (https://x.com/GoogleDeepMind) predicted the effect of every possible single-letter change in the human genome. They designed enzymes that break down toxic pollutants at 90°C. They formally verified the code behind one of the world's most widely used secure messaging protocols. They designed and successfully synthesised a watermarked and functional protein for the first time."
+     },
+     {
+      "type": "unstyled",
+      "text": "A few years ago, any one of these would have been a career-defining result. Together, they mark the start of something bigger: the acceleration of science itself."
+     },
+     {
+      "type": "unstyled",
+      "text": "Throughout the year, @Google (https://x.com/Google) has celebrated breakthroughs across biology, chemistry, mathematics, cybersecurity and many more scientific fields. These advances are pointing us towards a future where we can have a positive impact on people’s lives, helping to find promising drug candidates (https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis/) and identify genes (https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/) linked to rare diseases."
+     },
+     {
+      "type": "unstyled",
+      "text": "I want to show how these individual breakthroughs connect as part of a broader scientific shift, with potentially transformative benefits for society."
+     },
+     {
+      "type": "header-two",
+      "text": "Deciphering the Genome and Understanding Cells"
+     },
+     {
+      "type": "unstyled",
+      "text": "Our team took a big step forward this year on one of biology's most impactful problems: understanding our genetic code. Following the release of our breakthrough AlphaGenome model earlier in the year, we produced the AlphaGenome Atlas: the world's first catalogue of the effects of all 9 billion single nucleotide variants in the human genome."
+     },
+     {
+      "type": "unstyled",
+      "text": "We shared this pioneering resource with scientists around the world through a free-of-charge, easy-to-use web portal (https://deepmind.google.com/science/alphagenome/atlas). For example, Gareth Hawkes at the University of Exeter used AlphaGenome Atlas to comb through existing public genomic data and uncover rare genetic variants linked to critical circulating proteins, including ones linked to ageing and cellular oxygen."
+     },
+     {
+      "type": "unstyled",
+      "text": "We followed this with AlphaGenome 2, our next-generation biology model. It predicts how DNA sequences and their variants affect specific human cell types, giving scientists a powerful new way to find the cellular drivers of disease."
+     },
+     {
+      "type": "unstyled",
+      "text": "Understanding the genome is a start, but to treat disease, we need to understand how cells, the building blocks of life, respond when something changes them. Our teams have tackled this problem in several ways."
+     },
+     {
+      "type": "unstyled",
+      "text": "We built and released CellGemma (https://deepmind.google/models/gemma/cellgemma/), an open foundation model that predicts how cells respond to candidate treatments. Because it models how human cells react to medicines, CellGemma lets researchers screen thousands of drugs and gene targets virtually and focus on the most promising treatment strategies. With our academic partners, we've already tested CellGemma's predictions in the lab. That work found candidate drugs that make previously resistant tumour cells respond to CAR T immunotherapy. This is an exciting first step from prediction to patients."
+     },
+     {
+      "type": "unstyled",
+      "text": "Just two weeks later, we launched AlphaFold Kinome, a new model mapping cells’ internal wiring and helping us understand how cells respond to their environment. Enzymes called kinases (collectively, the kinome) flip molecular switches to control cell behaviour, yet over 95% remain unmapped. Built on AlphaFold, AlphaFold Kinome is helping us map this uncharted territory."
+     },
+     {
+      "type": "header-two",
+      "text": "Designs Beyond Nature"
+     },
+     {
+      "type": "unstyled",
+      "text": "This year we also made a notable jump in our ability to design new enzymes for some of the world's most pressing challenges. Designing entirely new enzymes from scratch to catalyse custom reactions has long been a goal for scientists."
+     },
+     {
+      "type": "unstyled",
+      "text": "Our team introduced AlphaProtein Novo, a system that designs new-to-nature enzymes with state-of-the-art activity. When we pointed it at environmental pollutants, it designed enzymes that break down toxic plasticisers such as DEHP. They keep working at 90°C and in 75% organic solvent, conditions that destroy natural enzymes almost immediately."
+     },
+     {
+      "type": "unstyled",
+      "text": "Being able to design enzymes that survive harsh conditions could open the door to cleaner, more sustainable industrial processes, helping us tackle persistent pollutants and efficiently produce key building blocks for medicines where natural enzymes fall short."
+     },
+     {
+      "type": "unstyled",
+      "text": "Our previous best enzymes took billions of years for nature to evolve, but we’re now starting to design entirely new ones in a safe, steerable way."
+     },
+     {
+      "type": "header-two",
+      "text": "An Abundance of Algorithms"
+     },
+     {
+      "type": "unstyled",
+      "text": "2026 was also the year our algorithm discovery agents reached a tipping point, powered by Gemini and harnesses like AlphaEvolve."
+     },
+     {
+      "type": "unstyled",
+      "text": "They found new results in matrix multiplication (https://x.com/pushmeet/status/2089717134129565763), one of the most basic operations in computing. They found much more efficient quantum algorithms (https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) for important problems like fusion and photochemistry."
+     },
+     {
+      "type": "unstyled",
+      "text": "When AI starts discovering new computational facts that have eluded people for decades, the pace of discovery everywhere starts to change."
+     },
+     {
+      "type": "header-two",
+      "text": "Bringing Security to the Digital World"
+     },
+     {
+      "type": "unstyled",
+      "text": "AI also gave us reason to hope for a more secure future."
+     },
+     {
+      "type": "unstyled",
+      "text": "In November, our team announced a major breakthrough in computer security. Using AlphaProof Code, our new agentic framework for formal verification, we proved key security properties of the machine code underlying the Signal messaging protocol. This is the first time the production code of a widely deployed protocol has been formally verified at this depth, and we achieved this result in weeks rather than years."
+     },
+     {
+      "type": "unstyled",
+      "text": "It is a prime example of how frontier AI can be a force multiplier to counter the speed and scale of modern cyber threats. We can now move from testing for security to mathematically proving it."
+     },
+     {
+      "type": "header-two",
+      "text": "Enabling Trust in the Era of AI"
+     },
+     {
+      "type": "unstyled",
+      "text": "AI-generated content has become more common, but this year we saw real collaboration across communities to protect trust in our information ecosystem."
+     },
+     {
+      "type": "unstyled",
+      "text": "With SynthID, we expanded our partnerships across the industry, built out SynthID Detector, and launched SynthID.com (http://synthid.com) to help anyone detect AI-generated content."
+     },
+     {
+      "type": "unstyled",
+      "text": "On the research side, we made a breakthrough in tracing the origin of AI-designed biology. In September, we published SynthID Bio in Nature (https://www.nature.com/articles/s41586-026-10965-y). It showed that functional watermarks can be built directly into AI-designed protein sequences without compromising their biological function."
+     },
+     {
+      "type": "unstyled",
+      "text": "SynthID Bio is central to our wider commitment to bioresilience. As biological design accelerates, it gives the international scientific community an open, defensive framework so that new capabilities always come with strong screening, traceability and biosecurity protocols."
+     },
+     {
+      "type": "header-two",
+      "text": "Empowering Scientists with Frontier AI"
+     },
+     {
+      "type": "unstyled",
+      "text": "Accelerating scientific breakthroughs is important, but it’s crucial that these tools are put in the hands of the wider research community."
+     },
+     {
+      "type": "unstyled",
+      "text": "To help scientists everywhere, our team has turned Google Antigravity into a purpose-built tool for scientists with new functionality and skills, including for AlphaGenome 2 and AlphaFold Kinome, letting researchers combine our frontier models with domain-specific models relevant to their own work."
+     },
+     {
+      "type": "unstyled",
+      "text": "To get these tools straight to the academic community, we expanded our research access program. It offers scientists free access to Gemini 4 in Antigravity, and we've already onboarded more than 10,000 researchers, with hundreds of thousands more using the science skills in Antigravity."
+     },
+     {
+      "type": "header-two",
+      "text": "From Breakthroughs to Improving People’s Lives"
+     },
+     {
+      "type": "unstyled",
+      "text": "Scientific discovery is important, but our ultimate goal is to leverage these discoveries to positively impact society. We have already seen early and encouraging signs of this in our work."
+     },
+     {
+      "type": "unstyled",
+      "text": "Gary Peltz at Stanford University and his team used Co-Scientist (https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis/), our agentic scientific collaboration system, to identify existing drugs that could be repurposed to treat liver fibrosis, which causes more than 1.4 million deaths each year. Laura Covill at the Broad Institute and her team used AlphaGenome Atlas to help locate a gene called DNM1, which is strongly linked to the rare disease epileptic encephalopathy."
+     },
+     {
+      "type": "header-two",
+      "text": "What Comes Next"
+     },
+     {
+      "type": "unstyled",
+      "text": "Much of this progress was powered by the leap in Gemini 4's coding and scientific reasoning and the extraordinary contributions of our colleagues across Google DeepMind, Google Cloud and Google Research, as well as our clinical and academic partners around the world. A sincere thank you to everyone who helped make this year possible."
+     },
+     {
+      "type": "unstyled",
+      "text": "As extraordinary as this year has been, we are setting our sights even higher in 2027. We want to move from predicting biology to designing it, and from verifying individual protocols to making formal verification a routine part of how critical software is built. Neither will happen in a lab alone. It will take scientists, industry, society and policymakers agreeing on shared standards for provenance, disclosure and access."
+     },
+     {
+      "type": "unstyled",
+      "text": "The acceleration of science has begun. Our job now is to make sure it benefits everyone."
+     }
+    ]
+   },
+   "enriched": 3
   }
  }
 }

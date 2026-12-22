@@ -4056,6 +4056,43 @@
    "quoted": null,
    "fetched_at": "2026-12-21T15:44:05.147976+00:00",
    "enriched": 3
+  },
+  "2135310437336092733": {
+   "id": "2135310437336092733",
+   "url": "https://x.com/ajeya_cotra/status/2135310437336092733",
+   "text": "I'm really excited about the process transparency here! I think there's often a default pressure for AI company comms about big thorny messy things like this to stay kind of vague and generic, but in this case we published (a redacted version of) our actual internal policy doc complete with dozens of examples, instructions to internal agents on how to adjudicate the implementation, etc. https://t.co/jylIEAPmme\n\nI think getting really concrete like this can be very helpful for helping people really dig into the weeds of what it would look like to iron out similar things in policy or to take similar approaches at other AI labs, and helps add credibility about whether a somewhat high-level commitment was actually followed in spirit and how much (though it would be even better to couple this with third party embedded verification of such measures).",
+   "created_at": "2026-12-22T09:44:15.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MaskedTorah",
+   "rt_author_name": "Drake Thomas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1619141028984020994/hJAyrV6c_normal.jpg",
+   "rt_id": "2135176601151455592",
+   "likes": 0,
+   "retweets": 8,
+   "media": [],
+   "links": {
+    "https://t.co/jylIEAPmme": "https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135163825662177436",
+    "author_name": "Anthropic",
+    "author": "AnthropicAI",
+    "links": {
+     "https://t.co/U1MrrPM92P": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    "media": [],
+    "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://t.co/U1MrrPM92P"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }

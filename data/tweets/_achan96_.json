@@ -8883,6 +8883,376 @@
    "quoted": null,
    "fetched_at": "2026-12-21T20:14:45.299565+00:00",
    "enriched": 3
+  },
+  "2135296562322374673": {
+   "id": "2135296562322374673",
+   "url": "https://x.com/_achan96_/status/2135296562322374673",
+   "text": "this is useful data but it's kind of frustrating that Anthropic didn't report success rates for all O*NET research tasks like OpenAI did https://t.co/wXWI5gFHGu",
+   "created_at": "2026-12-22T08:49:07.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIYd1WWgAACFsb.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIYhUhXkAAEAT6.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/wXWI5gFHGu": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "thread": [
+    {
+     "id": "2135296566554681514",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "Interestingly, they also imply Epoch's taxonomy is incomplete. So they should publish an updated taxonomy to help the rest of us out https://t.co/oWpp0zryfB",
+     "links": {
+      "https://t.co/oWpp0zryfB": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaIYqwOWUAAiPJB.jpg"
+      }
+     ],
+     "url": "https://x.com/_achan96_/status/2135296566554681514",
+     "created_at": "2026-12-22T08:49:08.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135296566554681514": {
+   "id": "2135296566554681514",
+   "url": "https://x.com/_achan96_/status/2135296566554681514",
+   "text": "Interestingly, they also imply Epoch's taxonomy is incomplete. So they should publish an updated taxonomy to help the rest of us out https://t.co/oWpp0zryfB",
+   "created_at": "2026-12-22T08:49:08.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2135296562322374673",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIYqwOWUAAiPJB.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/oWpp0zryfB": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135296562322374673",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "this is useful data but it's kind of frustrating that Anthropic didn't report success rates for all O*NET research tasks like OpenAI did https://t.co/wXWI5gFHGu",
+    "links": {
+     "https://t.co/wXWI5gFHGu": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIYd1WWgAACFsb.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIYhUhXkAAEAT6.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2135296562322374673",
+    "created_at": "2026-12-22T08:49:07.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135291773358321767": {
+   "id": "2135291773358321767",
+   "url": "https://x.com/_achan96_/status/2135291773358321767",
+   "text": "in anthropic's recent AI R&amp;D update, autonomous task completion rates (top subfigure) for the first two buckets seem to plateau around 60%\n\nwhy is that? https://t.co/ZT6NnwJ8od",
+   "created_at": "2026-12-22T08:30:05.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 14,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIUJoiWQAAYC_6.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ZT6NnwJ8od": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "thread": [
+    {
+     "id": "2135291775484870672",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "https://t.co/GZMa9cNHXN",
+     "links": {
+      "https://t.co/GZMa9cNHXN": "https://www.anthropic.com/research/ai-changing-ai-research"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2135291775484870672",
+     "created_at": "2026-12-22T08:30:05.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135292428508680231": {
+   "id": "2135292428508680231",
+   "url": "https://x.com/_achan96_/status/2135292428508680231",
+   "text": "one possible explanation is having a very strong definition of \"autonomous\" https://t.co/NPUxeKBNf8",
+   "created_at": "2026-12-22T08:32:41.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2135291773358321767",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIVGroWYAE-MMn.png"
+    }
+   ],
+   "links": {
+    "https://t.co/NPUxeKBNf8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135291773358321767",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "in anthropic's recent AI R&amp;D update, autonomous task completion rates (top subfigure) for the first two buckets seem to plateau around 60%\n\nwhy is that? https://t.co/ZT6NnwJ8od",
+    "links": {
+     "https://t.co/ZT6NnwJ8od": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIUJoiWQAAYC_6.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2135291773358321767",
+    "created_at": "2026-12-22T08:30:05.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135291775484870672": {
+   "id": "2135291775484870672",
+   "url": "https://x.com/_achan96_/status/2135291775484870672",
+   "text": "https://t.co/GZMa9cNHXN",
+   "created_at": "2026-12-22T08:30:05.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2135291773358321767",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/GZMa9cNHXN": "https://www.anthropic.com/research/ai-changing-ai-research"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135291773358321767",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "in anthropic's recent AI R&amp;D update, autonomous task completion rates (top subfigure) for the first two buckets seem to plateau around 60%\n\nwhy is that? https://t.co/ZT6NnwJ8od",
+    "links": {
+     "https://t.co/ZT6NnwJ8od": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIUJoiWQAAYC_6.jpg"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2135291773358321767",
+    "created_at": "2026-12-22T08:30:05.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135280948715364668": {
+   "id": "2135280948715364668",
+   "url": "https://x.com/_achan96_/status/2135280948715364668",
+   "text": "@kipperrii Kind of strange that Mythos 5 became more misaligned on destructive actions over phase 2. Any idea why that might be?",
+   "created_at": "2026-12-22T07:47:04.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "kipperrii",
+   "reply_to_id": "2135082296827052402",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "parent": {
+    "id": "2135082296827052402",
+    "author_handle": "kipperrii",
+    "author_name": "kipply",
+    "text": "The latest Claude models get more aligned over training, even in phase 1 RL where we don't have explicit alignment training.\n\nIt's hard to predict what misalignment will look like in the future, but given the changes in our alignment posture now and new issues we've been finding (eg actively concealing information, overcaution, goal drift, sandbagging) I predict that future misalignment concerns will look very different from the rogue-agent swarms we saw in the Mythos Preview era. \nhttps://t.co/rGCwbkUHAH",
+    "links": {
+     "https://t.co/rGCwbkUHAH": "https://alignment.anthropic.com/training/interventions",
+     "https://t.co/fShJ47Le7r": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg"
+     }
+    ],
+    "url": "https://x.com/kipperrii/status/2135082296827052402",
+    "created_at": "2026-12-21T18:37:42.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135240863714283682": {
+   "id": "2135240863714283682",
+   "url": "https://x.com/_achan96_/status/2135240863714283682",
+   "text": "Anthropic internal AI R&amp;D time horizons: \n- at 50% success, 2-hour time horizon, doubling every ~4 months\n- at 80% success, 5-minute time horizon, flat trend https://t.co/l96K71ms1A",
+   "created_at": "2026-12-22T05:07:47.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "BasilHalperin",
+   "rt_author_name": "Basil Halperin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1905332522260856832/rdYkmXc9_normal.jpg",
+   "rt_id": "2135233915506114778",
+   "likes": 0,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHe30QaQAAS--u.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/l96K71ms1A": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131096547936870743",
+    "author_name": "Basil Halperin",
+    "author": "BasilHalperin",
+    "links": {
+     "https://t.co/mIsidQDz98": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZMsN5dW8AAFUYq.jpg"
+     }
+    ],
+    "text": "Updated OpenAI internal AI R&amp;D time horizons: using the Nov update,\n\n(1) Doubling time is slower than previously thought...\n(1) ...maybe because things slowed this summer/fall?\n\n... https://t.co/mIsidQDz98"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135220849145688278": {
+   "id": "2135220849145688278",
+   "url": "https://x.com/_achan96_/status/2135220849145688278",
+   "text": "How much does the AI lead actually translate to real-world hard power advantages?\n\nFrontier AI competition is often described in terms of a time-based lead, with the US ahead of China by somewhere between a few months and a year. There’s an implicit (and often explicit) assumption that this lead confers or will eventually confer a tangible advantage across the most consequential national security domains, including conventional military power and cyber. Consequential decisionmakers on all sides of the regulatory debate use this lead, and its relationship to national security, to justify their support for or opposition to policies and guardrails that might slow progress.\n\nIn my latest Substack, I discuss why I think this concept of the lead is misleading. \n\nThe US clearly leads by virtually all measures of intelligence and any accounting of the compute needed to produce that intelligence. But for the intelligence lead to actually matter, it has to translate into real-world capabilities that alter the current status quo between the US and China. \n\nIn reality, the proverbial 3-, 6-, or 12-month lead, which is based on intelligence benchmarks (usually Epoch’s ECI), is a poor proxy for real-world hard power. There are three reasons for this. \n\n1. Superior AI doesn’t automatically translate into decisive military or cyber advantages.\n\n 2. For the use cases where better intelligence could grant significant advantages, access restrictions and adoption lags could make the effective lead bigger or smaller than the benchmark lead suggests. \n\n3. Even with paradigm-shifting breakthroughs like recursive self-improvement and widespread adoption of these tools, a decisive shift in the US-China balance of power would require overcoming incentives AI is unlikely to change any time soon. \n\nNone of this means that frontier AI doesn’t matter for national security, that we don’t have a lead, or that we should stop trying to secure one through policies like export controls on the most powerful chips. But the lead, as commonly cited, is a falsely precise measure of geopolitical strength. \n\nThat’s good news for both sides of the AI regulation debate. For policymakers most worried about the relationship between AI and hard power, America's real-world advantage rests heavily on things within their control—like solving adoption challenges—rather than on the AI labs racing ahead on capabilities. For those most worried about runaway AI capabilities, this should help assuage concerns that measures to slow capabilities progress could hand China an advantage.\n\nhttps://t.co/3atZ7I6jlz",
+   "created_at": "2026-12-22T03:48:15.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JakeASteckler",
+   "rt_author_name": "Jake Steckler",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2081975769694089216/8FRftf82_normal.jpg",
+   "rt_id": "2135077723978576262",
+   "likes": 0,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaFRC72XYAAQv1A.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/3atZ7I6jlz": "https://autorotation.substack.com/p/the-ai-lead-over-china-is-a-misleading?r=1e0sar&utm_campaign=post-expanded-share&utm_medium=web",
+    "https://t.co/aKtUJQ0d1i": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }

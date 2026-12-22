@@ -9803,6 +9803,54 @@
    "quoted": null,
    "fetched_at": "2026-12-19T20:51:23.391773+00:00",
    "enriched": 3
+  },
+  "2135180772164452638": {
+   "id": "2135180772164452638",
+   "url": "https://x.com/dwarkesh_sp/status/2135180772164452638",
+   "text": "On Blood on the Clocktower Eval, Opus 5.6 is much better than Fable, and around GPT 6.2 Astra level.\n\nI don't think people get how big a jump there's been this year in the relevant skills: \n\nThe creative on-the-spot bluffing, the group deliberation and reasoning, the theory of mind needed to obfuscate multiple overlapping streams of evidence that will be seen by many different players, etc. etc.\n\n6.3 Astra has a 93% win rate against Opus 4.6, released 10 months apart.\n\nThe plays are getting so impressive: evil teammates \"accidentally\" revealing something only a villain would know in order to distract attention from their more important evil teammate; evil players concocting plots that unfold over the course of multiple days which lead to the most important good player eventually getting framed and executed; many others.\n\nI haven't played against the new models, but I do wonder if, at this point, they're just better than my friends and I would be at this game.",
+   "created_at": "2026-12-22T01:09:00.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 671,
+   "retweets": 29,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGtJHkaAAAXnjs.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ETF5OgMlGU": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2118449808402681911",
+    "author_name": "Dwarkesh Patel",
+    "author": "dwarkesh_sp",
+    "links": {
+     "https://t.co/IF4d0EMSD8": "http://clocktowerbench.com",
+     "https://t.co/35ym1NcVDL": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/media/HWZY5oDWIAAiAi4.jpg"
+     }
+    ],
+    "text": "I spent 20,000 dollars in API credits having different AI models play each other at Blood on the Clocktower (a Mafia or Werewolf type social deception game).\n\nThe results were fascinating. Models have gotten much better over the course of this year at creative on-the-spot scheming and bluffing, and also at reasoning as a team to break apart these underground conspiracies.\n\nI go through some of the most standout games these AIs played in this video. The new models are getting pretty good.  If my friends pulled off some of these moves while we were playing, I’d give them a fist bump.\n\nFwiw, OpenAI’s newer models are much better than Anthropic’s at this game.\n\nYou can see the full benchmark at the website, and I’ve also made it so that you and your friends can play again the AIs: https://t.co/IF4d0EMSD8"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }

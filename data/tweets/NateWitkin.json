@@ -12804,6 +12804,53 @@
    "quoted": null,
    "fetched_at": "2026-12-21T15:44:05.147976+00:00",
    "enriched": 3
+  },
+  "2135239930830004307": {
+   "id": "2135239930830004307",
+   "url": "https://x.com/NateWitkin/status/2135239930830004307",
+   "text": "Anthropic internal AI R&amp;D time horizons: \n- at 50% success, 2-hour time horizon, doubling every ~4 months\n- at 80% success, 5-minute time horizon, flat trend https://t.co/l96K71ms1A",
+   "created_at": "2026-12-22T05:04:05.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "BasilHalperin",
+   "rt_author_name": "Basil Halperin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1905332522260856832/rdYkmXc9_normal.jpg",
+   "rt_id": "2135233915506114778",
+   "likes": 0,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHe30QaQAAS--u.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/l96K71ms1A": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2131096547936870743",
+    "author_name": "Basil Halperin",
+    "author": "BasilHalperin",
+    "links": {
+     "https://t.co/mIsidQDz98": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZMsN5dW8AAFUYq.jpg"
+     }
+    ],
+    "text": "Updated OpenAI internal AI R&amp;D time horizons: using the Nov update,\n\n(1) Doubling time is slower than previously thought...\n(1) ...maybe because things slowed this summer/fall?\n\n... https://t.co/mIsidQDz98"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }

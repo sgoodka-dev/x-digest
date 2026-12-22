@@ -8004,6 +8004,373 @@
    "quoted": null,
    "fetched_at": "2026-12-20T19:20:33.713472+00:00",
    "enriched": 3
+  },
+  "2135376964840042678": {
+   "id": "2135376964840042678",
+   "url": "https://x.com/random_walker/status/2135376964840042678",
+   "text": "This is an interesting take on why and how the labs profit from keeping the frontier private and closed. Enterprise goes to cheaper commodity models and private R&amp;D pays the premium for the frontier and that becomes where the concentration of earning comes from.",
+   "created_at": "2026-12-22T14:08:36.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "pauldix",
+   "rt_author_name": "Paul Dix",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1469375526431346702/Cz_MQEVn_normal.jpg",
+   "rt_id": "2135376196951236768",
+   "likes": 0,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135363901613019389",
+    "author_name": "Arvind Narayanan",
+    "author": "random_walker",
+    "links": {
+     "https://t.co/g4sEF7GIYe": "https://x.com/i/article/2135345571443417088"
+    },
+    "media": [],
+    "text": "https://t.co/g4sEF7GIYe",
+    "article_full": {
+     "title": "How the AI business model is evolving ",
+     "cover": "https://pbs.twimg.com/media/HaJVjtCWAAAKw-n.png",
+     "preview_text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into consumer and enterprise, but I think the right split is three-way: consumer, enterprise, and R&D. Just as enterprise revenue has surpassed consumer revenue today, I predict that R&D revenue will overtake enterprise revenue (and this is consistent with how the labs themselves are behaving)."
+      },
+      {
+       "type": "unstyled",
+       "text": "Why? Enterprise value capture is notoriously hard, models are getting commoditized (https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from), and token prices are collapsing. People will argue about whether open models are catching up or not, but that’s irrelevant. From an enterprise perspective, one could say that AGI has been achieved — in the sense that capability is no longer the bottleneck (https://x.com/random_walker/status/2111065613237915681) to adoption; the barriers are human, organizational, and regulatory. Those will change on decades-long timescales, as we argued in AI as Normal Technology (https://knightcolumbia.org/content/ai-as-normal-technology). Unfortunately for the labs, the speed at which transformative change can happen in the enterprise is completely mismatched to the speed at which the labs need to show returns to their investors."
+      },
+      {
+       "type": "unstyled",
+       "text": "On the other hand, the R&D market (chip design, drug discovery and biotech, materials science, energy, finance, etc.) is different in many important ways."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Relative intelligence matters, so open models are no threat to the frontier labs."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Customers are willing to pay much higher prices to stay at the frontier."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Token volumes are unlikely to be as high as enterprises that have automation workflows running billions of times per day, so it is especially important to avoid token prices collapsing to the cost of inference and margins getting squeezed."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The set of R&D customers is much smaller than the set of enterprise customers."
+      },
+      {
+       "type": "unstyled",
+       "text": "The above 4 factors mean that the rational approach for the labs is to stop offering their leading models through public APIs and instead pursue bespoke partnerships with R&D companies. Labs would charge for early/exclusive access and perhaps even a share in the value of the resulting discoveries, such as royalties or equity in the partner companies. What we’re seeing so far is the first step — closing frontier models to the public and pursuing partnerships. The natural next step is a shift in the pricing model. (It’s possible that that is already starting to happen (https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/) but most of it is not being publicly reported.)"
+      },
+      {
+       "type": "unstyled",
+       "text": "If I'm right about this, it makes sense that Anthropic wants to pull up the ladder (https://simonwillison.net/2026/Dec/21/claude-5-6/) even at the cost of angering its customers. It thinks its models are ahead and will pull further ahead. That lead over OpenAI and Google is what it sells to its R&D customers in domains like bio or finance, where relative intelligence matters, compared to the enterprise market which is much more cost sensitive. If it loses enterprise customers, so be it — that's not where the money will be. And if you're canceling your subsidized individual Claude Max subscription, you're just saving Anthropic money."
+      },
+      {
+       "type": "unstyled",
+       "text": "OpenAI, in its announcement (https://openai.com/index/voyager/) about GPT-Ada, is much more explicit about its strategy of going after R&D. The company has also been open about wanting to pursue value-based pricing (https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/) for a while now."
+      },
+      {
+       "type": "unstyled",
+       "text": "This view is a correction to my previous claim (https://x.com/random_walker/status/2117246718219612594) that racing toward RSI is irrational for the labs. I stand by my view that commoditization makes it hard to capture enterprise value, but in that post I was wrong to dismiss R&D as a route to value capture. I was thinking too much about basic research and not enough about private R&D."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am still not convinced that there is enough money in these markets. But it is a more plausible story than one that is enterprise-focused, and it does make the racing behavior rational. It's an open question whether it makes more sense for the labs to partner or do the R&D themselves; I suspect we'll see a mix of both models."
+      },
+      {
+       "type": "unstyled",
+       "text": "Thanks to @sayashk (https://x.com/sayashk) who kept emphasizing the difference between enterprise and R&D markets in our chats until I finally got it. This is an evolving situation, so the analysis is tentative; I will share updates as my thinking changes."
+      }
+     ]
+    }
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135373500722630807": {
+   "id": "2135373500722630807",
+   "url": "https://x.com/random_walker/status/2135373500722630807",
+   "text": "Arguably the most convincing take I’ve read in awhile, and it also explains the incentives behind a lot of decisions from these frontier labs that I’ve been seeing",
+   "created_at": "2026-12-22T13:54:50.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "hayounggjung",
+   "rt_author_name": "Hayoung Jung",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2125423799969480705/oF07u8Dp_normal.jpg",
+   "rt_id": "2135373295906361830",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135370011145343382",
+    "author_name": "Arvind Narayanan",
+    "author": "random_walker",
+    "links": {},
+    "media": [],
+    "text": "Many of the AI labs' seemingly perplexing behaviors — gating their best models, ignoring developer backlash — make perfect sense if they're pivoting away from regular enterprise customers as their main route to value capture, and prioritizing the R&D market instead.\n\nUnfortunately, closing off frontier models to the public is a big negative for safety evaluation and power concentration."
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135370011145343382": {
+   "id": "2135370011145343382",
+   "url": "https://x.com/random_walker/status/2135370011145343382",
+   "text": "Many of the AI labs' seemingly perplexing behaviors — gating their best models, ignoring developer backlash — make perfect sense if they're pivoting away from regular enterprise customers as their main route to value capture, and prioritizing the R&D market instead.\n\nUnfortunately, closing off frontier models to the public is a big negative for safety evaluation and power concentration.",
+   "created_at": "2026-12-22T13:40:58.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 30,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135363901613019389",
+    "author_name": "Arvind Narayanan",
+    "author": "random_walker",
+    "links": {
+     "https://t.co/g4sEF7GIYe": "https://x.com/i/article/2135345571443417088"
+    },
+    "media": [],
+    "text": "https://t.co/g4sEF7GIYe",
+    "article_full": {
+     "title": "How the AI business model is evolving ",
+     "cover": "https://pbs.twimg.com/media/HaJVjtCWAAAKw-n.png",
+     "preview_text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into",
+     "blocks": [
+      {
+       "type": "unstyled",
+       "text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into consumer and enterprise, but I think the right split is three-way: consumer, enterprise, and R&D. Just as enterprise revenue has surpassed consumer revenue today, I predict that R&D revenue will overtake enterprise revenue (and this is consistent with how the labs themselves are behaving)."
+      },
+      {
+       "type": "unstyled",
+       "text": "Why? Enterprise value capture is notoriously hard, models are getting commoditized (https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from), and token prices are collapsing. People will argue about whether open models are catching up or not, but that’s irrelevant. From an enterprise perspective, one could say that AGI has been achieved — in the sense that capability is no longer the bottleneck (https://x.com/random_walker/status/2111065613237915681) to adoption; the barriers are human, organizational, and regulatory. Those will change on decades-long timescales, as we argued in AI as Normal Technology (https://knightcolumbia.org/content/ai-as-normal-technology). Unfortunately for the labs, the speed at which transformative change can happen in the enterprise is completely mismatched to the speed at which the labs need to show returns to their investors."
+      },
+      {
+       "type": "unstyled",
+       "text": "On the other hand, the R&D market (chip design, drug discovery and biotech, materials science, energy, finance, etc.) is different in many important ways."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Relative intelligence matters, so open models are no threat to the frontier labs."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Customers are willing to pay much higher prices to stay at the frontier."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "Token volumes are unlikely to be as high as enterprises that have automation workflows running billions of times per day, so it is especially important to avoid token prices collapsing to the cost of inference and margins getting squeezed."
+      },
+      {
+       "type": "ordered-list-item",
+       "text": "The set of R&D customers is much smaller than the set of enterprise customers."
+      },
+      {
+       "type": "unstyled",
+       "text": "The above 4 factors mean that the rational approach for the labs is to stop offering their leading models through public APIs and instead pursue bespoke partnerships with R&D companies. Labs would charge for early/exclusive access and perhaps even a share in the value of the resulting discoveries, such as royalties or equity in the partner companies. What we’re seeing so far is the first step — closing frontier models to the public and pursuing partnerships. The natural next step is a shift in the pricing model. (It’s possible that that is already starting to happen (https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/) but most of it is not being publicly reported.)"
+      },
+      {
+       "type": "unstyled",
+       "text": "If I'm right about this, it makes sense that Anthropic wants to pull up the ladder (https://simonwillison.net/2026/Dec/21/claude-5-6/) even at the cost of angering its customers. It thinks its models are ahead and will pull further ahead. That lead over OpenAI and Google is what it sells to its R&D customers in domains like bio or finance, where relative intelligence matters, compared to the enterprise market which is much more cost sensitive. If it loses enterprise customers, so be it — that's not where the money will be. And if you're canceling your subsidized individual Claude Max subscription, you're just saving Anthropic money."
+      },
+      {
+       "type": "unstyled",
+       "text": "OpenAI, in its announcement (https://openai.com/index/voyager/) about GPT-Ada, is much more explicit about its strategy of going after R&D. The company has also been open about wanting to pursue value-based pricing (https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/) for a while now."
+      },
+      {
+       "type": "unstyled",
+       "text": "This view is a correction to my previous claim (https://x.com/random_walker/status/2117246718219612594) that racing toward RSI is irrational for the labs. I stand by my view that commoditization makes it hard to capture enterprise value, but in that post I was wrong to dismiss R&D as a route to value capture. I was thinking too much about basic research and not enough about private R&D."
+      },
+      {
+       "type": "unstyled",
+       "text": "I am still not convinced that there is enough money in these markets. But it is a more plausible story than one that is enterprise-focused, and it does make the racing behavior rational. It's an open question whether it makes more sense for the labs to partner or do the R&D themselves; I suspect we'll see a mix of both models."
+      },
+      {
+       "type": "unstyled",
+       "text": "Thanks to @sayashk (https://x.com/sayashk) who kept emphasizing the difference between enterprise and R&D markets in our chats until I finally got it. This is an evolving situation, so the analysis is tentative; I will share updates as my thinking changes."
+      }
+     ]
+    }
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135363901613019389": {
+   "id": "2135363901613019389",
+   "url": "https://x.com/random_walker/status/2135363901613019389",
+   "text": "https://t.co/g4sEF7GIYe",
+   "created_at": "2026-12-22T13:16:41.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 45,
+   "retweets": 10,
+   "media": [],
+   "links": {
+    "https://t.co/g4sEF7GIYe": "https://x.com/i/article/2135345571443417088"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "article_full": {
+    "title": "How the AI business model is evolving ",
+    "cover": "https://pbs.twimg.com/media/HaJVjtCWAAAKw-n.png",
+    "preview_text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "To understand the AI labs' behavior, we have to understand how they think they'll make money. This post is my attempt to interpret recent news in that light. We usually split the market for AI into consumer and enterprise, but I think the right split is three-way: consumer, enterprise, and R&D. Just as enterprise revenue has surpassed consumer revenue today, I predict that R&D revenue will overtake enterprise revenue (and this is consistent with how the labs themselves are behaving)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Why? Enterprise value capture is notoriously hard, models are getting commoditized (https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from), and token prices are collapsing. People will argue about whether open models are catching up or not, but that’s irrelevant. From an enterprise perspective, one could say that AGI has been achieved — in the sense that capability is no longer the bottleneck (https://x.com/random_walker/status/2111065613237915681) to adoption; the barriers are human, organizational, and regulatory. Those will change on decades-long timescales, as we argued in AI as Normal Technology (https://knightcolumbia.org/content/ai-as-normal-technology). Unfortunately for the labs, the speed at which transformative change can happen in the enterprise is completely mismatched to the speed at which the labs need to show returns to their investors."
+     },
+     {
+      "type": "unstyled",
+      "text": "On the other hand, the R&D market (chip design, drug discovery and biotech, materials science, energy, finance, etc.) is different in many important ways."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Relative intelligence matters, so open models are no threat to the frontier labs."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Customers are willing to pay much higher prices to stay at the frontier."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "Token volumes are unlikely to be as high as enterprises that have automation workflows running billions of times per day, so it is especially important to avoid token prices collapsing to the cost of inference and margins getting squeezed."
+     },
+     {
+      "type": "ordered-list-item",
+      "text": "The set of R&D customers is much smaller than the set of enterprise customers."
+     },
+     {
+      "type": "unstyled",
+      "text": "The above 4 factors mean that the rational approach for the labs is to stop offering their leading models through public APIs and instead pursue bespoke partnerships with R&D companies. Labs would charge for early/exclusive access and perhaps even a share in the value of the resulting discoveries, such as royalties or equity in the partner companies. What we’re seeing so far is the first step — closing frontier models to the public and pursuing partnerships. The natural next step is a shift in the pricing model. (It’s possible that that is already starting to happen (https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/) but most of it is not being publicly reported.)"
+     },
+     {
+      "type": "unstyled",
+      "text": "If I'm right about this, it makes sense that Anthropic wants to pull up the ladder (https://simonwillison.net/2026/Dec/21/claude-5-6/) even at the cost of angering its customers. It thinks its models are ahead and will pull further ahead. That lead over OpenAI and Google is what it sells to its R&D customers in domains like bio or finance, where relative intelligence matters, compared to the enterprise market which is much more cost sensitive. If it loses enterprise customers, so be it — that's not where the money will be. And if you're canceling your subsidized individual Claude Max subscription, you're just saving Anthropic money."
+     },
+     {
+      "type": "unstyled",
+      "text": "OpenAI, in its announcement (https://openai.com/index/voyager/) about GPT-Ada, is much more explicit about its strategy of going after R&D. The company has also been open about wanting to pursue value-based pricing (https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/) for a while now."
+     },
+     {
+      "type": "unstyled",
+      "text": "This view is a correction to my previous claim (https://x.com/random_walker/status/2117246718219612594) that racing toward RSI is irrational for the labs. I stand by my view that commoditization makes it hard to capture enterprise value, but in that post I was wrong to dismiss R&D as a route to value capture. I was thinking too much about basic research and not enough about private R&D."
+     },
+     {
+      "type": "unstyled",
+      "text": "I am still not convinced that there is enough money in these markets. But it is a more plausible story than one that is enterprise-focused, and it does make the racing behavior rational. It's an open question whether it makes more sense for the labs to partner or do the R&D themselves; I suspect we'll see a mix of both models."
+     },
+     {
+      "type": "unstyled",
+      "text": "Thanks to @sayashk (https://x.com/sayashk) who kept emphasizing the difference between enterprise and R&D markets in our chats until I finally got it. This is an evolving situation, so the analysis is tentative; I will share updates as my thinking changes."
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2135148268657201489": {
+   "id": "2135148268657201489",
+   "url": "https://x.com/random_walker/status/2135148268657201489",
+   "text": "I really dislike this recurring pattern in publications by AI vendors\n\nThey describe the behavior of their models in a way that suggests these models have developed their own intentions, wishes, ambitions and even a desire for self-preservation.\n\nWe start reading what sounds like a rather serious technical experiment involving chip and kernel optimization and end up reading about AI agents getting married and having a daughter.\n\nAnd then, in the very last paragraph(!! 🙄), we learn about the employee’s “custom instructions”\n\nWell, could we see those custom instructions, please??!\n\nBecause depending on what they contain, we might already have a pretty good explanation for everything that followed\n\nIf I instruct an LLM to develop its own interests, set its own goals and pursue them, it’s still me instructing it to do so.\n\nNow take dozens of instances of the same model, let them interact with each other over an extended period of time, exchange 15000 messages and continuously feed their own generated content back into their context.\nI’d be surprised if things didn’t get weird at some point.\n\nWhat bothers me is the way these findings are presented to the general public. The constant suggestion that we’re dealing with something that is becoming increasingly alive, developing a mind of its own, wanting things and potentially becoming too dangerous to control.\n\nI’m sure this perception doesn’t hurt company valuations either.\n\nImagine being among the first people to discover how to make fire and then publishing a report on the fire’s apparent desire to spread, its attempts to overcome containment and its strong instinct for self-preservation.\nSomewhere in the last paragraph you mention that you’re still investigating the role of the gasoline one of your employees poured on the floor.",
+   "created_at": "2026-12-21T22:59:51.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cyb3rops",
+   "rt_author_name": "Florian Roth ⚡️",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2112872660900126720/DRb9x1-S_normal.jpg",
+   "rt_id": "2134915284716695659",
+   "likes": 0,
+   "retweets": 155,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134781958031086029",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "media": [],
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
+   },
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
+  },
+  "2135147775004189093": {
+   "id": "2135147775004189093",
+   "url": "https://x.com/random_walker/status/2135147775004189093",
+   "text": "Kind of weird that no one interviews the 99% of AI lab employees who don't quit their jobs with a vague warning about how AI is going to kill us all",
+   "created_at": "2026-12-21T22:57:53.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "venturetwins",
+   "rt_author_name": "Justine Moore",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2080756230893838336/q4VqZuw2_normal.jpg",
+   "rt_id": "2135123589473226881",
+   "likes": 0,
+   "retweets": 82,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T14:18:34.542301+00:00",
+   "enriched": 3
   }
  }
 }
