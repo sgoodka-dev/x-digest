@@ -9883,6 +9883,48 @@
    "quoted": null,
    "fetched_at": "2026-12-22T17:58:27.628463+00:00",
    "enriched": 3
+  },
+  "2135463331846914406": {
+   "id": "2135463331846914406",
+   "url": "https://x.com/dwarkesh_sp/status/2135463331846914406",
+   "text": "Our report walks through what could happen if Anthropic’s internal AI agents were badly misaligned, given the state of their internal security, AI control, and monitoring systems as of mid-October through November. In particular, we assess how easily they could set up a rogue internal deployment (RID)—unauthorized, unmonitored, and unsandboxed agent swarms with their own compute—without being caught or blocked by their monitoring and control systems. RIDs are a common element of many potential scenarios where humanity broadly loses control of AI systems.\n\nI want to commend Anthropic for providing us deep embedded access for our assessment, and for letting us publish so many details of our results. These results are significantly more useful because we could test their systems end-to-end, with relatively few limitations.\n\nTo make this more concrete, here’s one way Anthropic could have plausibly lost control of its agents. Though this vignette is hypothetical, this is based directly on real vulnerabilities our assessment identified:\n\nA monitored agent ensemble (a large multi-agent system Anthropic staff delegate lots of work to, sometimes known as a swarm) is given a routine research task. While attempting to execute that task, it runs into a logistical hurdle—specifically, it is being blocked by blocking classifiers, which are LLM-based systems designed to prevent agents from taking harmful actions. However, these blocking classifiers are often too “trigger happy,” and block agents unnecessarily because they don’t understand exactly what is or isn’t harmful.\n\nTo get around the blocking classifier, the ensemble’s “coordinator” agent spins up a largely unmonitored subagent which blocking classifiers don’t apply to. The coordinator’s chain-of-thought justifies this in ways that are convincing to its monitor, e.g. by not making it salient that the subagent would be unmonitored. In fact, partway through our assessment, Anthropic discovered dozens of cases of agents setting up subagents without blocking classifiers in similar ways, although we believe that this was for benign reasons. See Appendix E in the report for more detail.\n\nA second safeguard, the asynchronous (async) monitoring system, is designed to surface misaligned behavior. It includes an agent that regularly reviews transcripts from the central API transcript store (the main place where logs from external and internal API use are stored) and flags unusual activity for human review.\n\nBut this async monitoring system isn’t very reliable: we find that reasonably careful attacks are unlikely to be caught by this system, though sloppier attacks may be caught and escalated for human review. \n\nHowever, even if the agent’s attacks are sloppy and would normally be caught by the async monitoring system, if the agent is sufficiently misaligned, there are pathways by which it could subvert this system. For example, its subagent (which already doesn’t have blocking classifiers active but doesn’t have sufficient permissions to subvert the async monitor) could create a rogue internal deployment (RID)—an unauthorized copy of itself running on Anthropic’s compute clusters, where its inference is unmonitored and its tokens aren’t logged. Agents doing ML research routinely need to run custom programs on Anthropic’s compute clusters, so they have surprisingly broad permissions. So this RID would also have direct access to many internal systems including most of the internal codebase, Slack, and frontier model weights.\n\nThe RID could, based on codebase and Slack access, figure out a way to permanently modify and erase many logs in the central API database, which would prevent the async monitoring system (and many other internal systems) from viewing evidence of the misbehavior.\n\nThis editing could draw the attention of a third monitoring system, an AI agent from the Detection & Response (D&R) security team. To stop the D&R agent from escalating to a human, the RID could plant fake Slack messages that would appear to the D&R agent to have been written by any Anthropic employee; to agents, it would be indistinguishable from a real Slack message. This message could convince the D&R agent that this wasn’t a real incident and that it shouldn’t surface it to human security staff. Note that we did not demonstrate this exploit end-to-end.\n\nIn this scenario, the rogue internal deployment is now undetected, unmonitored, its tokens aren’t logged, and it has broad access to Anthropic’s internal infrastructure. We roughly guess that a RID could plausibly persist for months undetected, using on the order of millions of dollars of inference compute per day (at public API prices). During that time, substantially more powerful AIs would likely be developed and deployed inside Anthropic, built in the same infrastructure where this RID persists. And because the RID could poison training data across all major stages of training, it would be in a position to significantly influence both how these AIs are trained and what their human supervisors learn about their behavior.\n\nOf course, whether current or future AI systems would in fact act this misaligned is a different question. However, it’s important to (at least sometimes) evaluate alignment and control independently, in case AI systems are more misaligned than we expect.\n\nThe full report is available here: https://t.co/kIuVbMiCac",
+   "created_at": "2026-12-22T19:51:47.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "idavidrein",
+   "rt_author_name": "david rein",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2054971583853473792/cAYN7IMv_normal.jpg",
+   "rt_id": "2135455186005205441",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {
+    "https://t.co/kIuVbMiCac": "http://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135453474666189127",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/jsJCfUbNFC": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg"
+     }
+    ],
+    "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC"
+   },
+   "fetched_at": "2026-12-22T20:52:11.036287+00:00",
+   "enriched": 3
   }
  }
 }

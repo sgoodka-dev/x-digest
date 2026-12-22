@@ -23821,6 +23821,33 @@
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135457422093570518": {
+   "id": "2135457422093570518",
+   "url": "https://x.com/deanwball/status/2135457422093570518",
+   "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://t.co/IEdV14CctW",
+   "created_at": "2026-12-22T19:28:18.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "OpenAI",
+   "rt_author_name": "OpenAI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
+   "rt_id": "2135455971493441626",
+   "likes": 0,
+   "retweets": 105,
+   "media": [],
+   "links": {
+    "https://t.co/IEdV14CctW": "https://openai.com/index/openai-safety-cases-update"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T20:52:11.036287+00:00",
+   "enriched": 3
   }
  }
 }

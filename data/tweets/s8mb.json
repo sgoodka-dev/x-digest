@@ -30761,6 +30761,43 @@
     "created_at": "2026-12-22T14:23:40.000000Z"
    },
    "enriched": 3
+  },
+  "2135477999763935272": {
+   "id": "2135477999763935272",
+   "url": "https://x.com/s8mb/status/2135477999763935272",
+   "text": "@nanransohoff Amazing work, incredible year!",
+   "created_at": "2026-12-22T20:50:05.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "nanransohoff",
+   "reply_to_id": "2135400380297310218",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T20:52:11.036287+00:00",
+   "parent": {
+    "id": "2135400380297310218",
+    "author_handle": "nanransohoff",
+    "author_name": "Nan Ransohoff",
+    "text": "This was a busy year for the Public Goods team at Stripe. We launched Intercept, a new $500m philanthropic initiative to make respiratory infections like the common cold & flu a thing of the past. We also expanded Frontier, our advance market commitment to scale carbon removal, with another $915m.\n\nMore about our work: https://t.co/2JMBtGOfSD",
+    "links": {
+     "https://t.co/2JMBtGOfSD": "https://public-goods.stripe.com"
+    },
+    "media": [],
+    "url": "https://x.com/nanransohoff/status/2135400380297310218",
+    "created_at": "2026-12-22T15:41:39.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

@@ -8515,6 +8515,48 @@
    },
    "fetched_at": "2026-12-22T17:58:27.628463+00:00",
    "enriched": 3
+  },
+  "2135450983912157514": {
+   "id": "2135450983912157514",
+   "url": "https://x.com/random_walker/status/2135450983912157514",
+   "text": "@gvrkiran Gatekeeping increases the perceived exclusivity of what the chosen partners are getting access to. Cynical, I know, but rational.",
+   "created_at": "2026-12-22T19:02:43.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": true,
+   "reply_to": "gvrkiran",
+   "reply_to_id": "2135441725942632530",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-22T20:52:11.036287+00:00",
+   "parent": {
+    "id": "2135441725942632530",
+    "author_handle": "gvrkiran",
+    "author_name": "Kiran Garimella",
+    "text": "this is an interesting take, especially this highlighted part ...\n\nbut i still dont understand how it helps Anthropic to appear like a gatekeeper, even in the R&amp;D business especially in say bio tech research for instance... https://t.co/2poeprMryX",
+    "links": {
+     "https://t.co/2poeprMryX": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKcrwBWcAEtArC.jpg"
+     }
+    ],
+    "url": "https://x.com/gvrkiran/status/2135441725942632530",
+    "created_at": "2026-12-22T18:25:56.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
