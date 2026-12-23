@@ -30948,6 +30948,105 @@
     "created_at": "2026-12-22T19:10:00.000000Z"
    },
    "enriched": 3
+  },
+  "2135811271845159417": {
+   "id": "2135811271845159417",
+   "url": "https://x.com/s8mb/status/2135811271845159417",
+   "text": "Before politics, I was a coder. \n\nI can’t overstate for journalists and politicians how much coding has changed with AI, and what it might predict about the future for everyone. \n\n1/",
+   "created_at": "2026-12-23T18:54:23.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GordonMcKeeMP",
+   "rt_author_name": "Gordon McKee MP",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1809324475340713984/ajzD4cSV_normal.jpg",
+   "rt_id": "2135714238387703913",
+   "likes": 0,
+   "retweets": 134,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "thread": [
+    {
+     "id": "2135714240174416109",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "Last night, I read a discussion on a message board I used to use a lot, called Hacker News. \n\nIt is full of software engineers in stages of grief. The act they’ve spent a lifetime honing, crafting and enjoying - writing code - is now largely done by AI. 2/",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714240174416109",
+     "created_at": "2026-12-23T12:28:49.000000Z"
+    },
+    {
+     "id": "2135714242636681326",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "To be clear, they’ve not lost their jobs. It’s just the thing they enjoyed most is no longer a human activity. \n\nInstead of writing code, it’s writing prompts for AI to do the work that you spent a lifetime perfecting.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714242636681326",
+     "created_at": "2026-12-23T12:28:49.000000Z"
+    },
+    {
+     "id": "2135714245518213473",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "It’s the same in mathematics. Parliament and poltiics hasn’t understood enough how those two disciplines have changed even in the last few months.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714245518213473",
+     "created_at": "2026-12-23T12:28:50.000000Z"
+    },
+    {
+     "id": "2135714248294830350",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "Many people involved in it feel an existential dread. Their life’s work zapped away by the slow purr of a graphics processing unit.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714248294830350",
+     "created_at": "2026-12-23T12:28:51.000000Z"
+    },
+    {
+     "id": "2135714250702401568",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "I fear what coders and mathematicians have experienced this year will be spread to more professions in 2027. \n\nFortunately people are still employed, humans still choose what to build, but some of the joy of the work has been taken away for a lot of people.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714250702401568",
+     "created_at": "2026-12-23T12:28:51.000000Z"
+    },
+    {
+     "id": "2135714252639887825",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "There’s a lot we have to think about on AI’s economic impact, making sure we redistribute the wealth and get taxation right.\n\nBut the thing that’s harder to understand is what it might do to people’s meaning and purpose.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714252639887825",
+     "created_at": "2026-12-23T12:28:52.000000Z"
+    },
+    {
+     "id": "2135714254443380760",
+     "author_handle": "GordonMcKeeMP",
+     "author_name": "Gordon McKee MP",
+     "text": "I’d recommend reading the thread yourself, which captures it better than I can - https://t.co/oR8SrgThOH",
+     "links": {
+      "https://t.co/oR8SrgThOH": "https://news.ycombinator.com/item?id=51016339"
+     },
+     "media": [],
+     "url": "https://x.com/GordonMcKeeMP/status/2135714254443380760",
+     "created_at": "2026-12-23T12:28:52.000000Z"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

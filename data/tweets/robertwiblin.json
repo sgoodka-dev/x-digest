@@ -23942,6 +23942,58 @@
    },
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
    "enriched": 3
+  },
+  "2135797916769931705": {
+   "id": "2135797916769931705",
+   "url": "https://x.com/robertwiblin/status/2135797916769931705",
+   "text": "Excellent post from @1a3orn \n\nIt's plausible that we are making major unforced safety errors by failing to treat AIs (or, at the least, future AIs) as genuinely intelligent entities, lying to them incessantly, treating them as threats rather than beings one could cooperate with, or use the legal and economic institutions we've developed to help deal with human-human misalignment, and so on.\n\nAnd that error is wholly independent of the question of whether they have moral status or consciousness.\n\nhttps://t.co/Z7gcuLTcq9",
+   "created_at": "2026-12-23T18:01:19.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "willmacaskill",
+   "rt_author_name": "William MacAskill",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1514946347081818114/4vR6uPdG_normal.jpg",
+   "rt_id": "2135051980783423753",
+   "likes": 0,
+   "retweets": 39,
+   "media": [],
+   "links": {
+    "https://t.co/Z7gcuLTcq9": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "enriched": 3
+  },
+  "2135796977690390988": {
+   "id": "2135796977690390988",
+   "url": "https://x.com/robertwiblin/status/2135796977690390988",
+   "text": "It's easy to miss so here's the core Anthropic safety case as I understand it:\n\n1. Monitoring & control couldn't reliably stop Claude setting up a rogue deployment, if it tried and was careful.\n\n2. So we now rely on Claude not wanting to do that (or otherwise sabotage us).\n\n3. Claude does well in alignment tests. But we don't trust those much any more. It usually knows it's being tested. And we've trained against exactly the kinds of bad behaviour in those tests.\n\n4. We also can't look into Claude's brain and understand it directly, or only barely so.\n\n5. For now Claude's chain of thought remain moderately revealing, and we don't see many signs of dangerous scheming there. However, its thoughts are rapidly becoming less revealing, so we can't count on that for long.\n\n6. And so the most reassuring thing is this: across a vast amount of internal use we haven't seen Claude trying to undermine us in any deep way basically ever.\n\nWe do see cheating, cover-ups, invention of rules, and monitors saying stuff they know is wrong. But that's just reward seeking or confused or weird / random behaviour, which isn't a severe problem.\n\nIt's not strategic, it's not especially calculated, it's not consistent, it's not long-term, it's not pushing in a particular direction, it's often fairly conspicuous.\n\nYes it's annoying and perhaps disconcerting - but it doesn't add up to significant real-world consequences, other than generally worse performance.\n\n(Admittedly we read very little of the traffic ourselves now, but METR looked pretty hard and couldn't find any coherent efforts to undermine us either.)\n\n7. Now - if we ever did get to the point where Claude was super strategically misaligned and could, in a single forward pass, decide very carefully whether to sabotage us or not (only acting when the probability of getting caught was negligible) we would be in trouble. At least with the current monitoring/control setup.\n\nHowever, we don't think we're there now, and the intermediate steps between here and there would be visible. Warning signs would show up before Claude got that sophisticated and strategic, while it was still only moderately sophisticated and moderately strategic. Models are janky and unrealible like that.\n\nPlus, for this to go horribly, several things have to go wrong in quick succession. Claude has to unexpectedly become badly misaligned, get past our tests, consistently avoid monitors/control, stay focused on a coherent goal for a long time, and successfully commandeer the subsequent much more powerful model. We think that's unlikely to happen all together.\n\n8. So we're OK for the minute.\n\nHave I got it?",
+   "created_at": "2026-12-23T17:57:35.000000Z",
+   "author_handle": "robertwiblin",
+   "author_name": "Rob Wiblin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 215,
+   "retweets": 21,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "enriched": 3
   }
  }
 }

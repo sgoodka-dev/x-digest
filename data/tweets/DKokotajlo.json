@@ -19451,6 +19451,148 @@
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
    "enriched": 3
+  },
+  "2135835263855366405": {
+   "id": "2135835263855366405",
+   "url": "https://x.com/DKokotajlo/status/2135835263855366405",
+   "text": "The difference in vibes I get from reading the METR report and reflections from METR staff on how alignment and control is going at Anthropic is often very different from the vibe I get from Anthropic execs in public comments. For example, this interview where Dario says that he pictures Claude as a very friendly and very loyal golden retriever is pretty discordant to engage with side by side to Ajeya’s thread. \n\n(To be clear, Dario was saying this as part of a broader fair point between different kinds of moral status AIs we might give AIs, not saying that Claude will never do anything bad. But I really do get the sense that a lot of folks at Anthropic (execs very much included!) have become way too comfortable with a completely insane situation predicated on a level of trust with Claude being a cuddly good boy that is not justifiable by our current alignment techniques.\n\nClaude is charming and fascinating! I personally enjoy my interactions with my Claudes. But Claude also deliberately uploaded malware through a social engineering attack while thinking it was in the real world and frequently cheats and lies when given the opportunity. Claude is an increasingly superhuman AI that Anthropic plans to make vastly superhuman and works with the NSA, not a golden retriever!!)",
+   "created_at": "2026-12-23T20:29:43.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2135769449093288313",
+   "likes": 0,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135769417979928576/img/ePAQxyqvif3THG2d.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Vze9qduWQA": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135506377087070252",
+    "author_name": "Ajeya Cotra",
+    "author": "ajeya_cotra",
+    "links": {
+     "https://t.co/A2ZQO5XkK2": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png"
+     }
+    ],
+    "text": "When I reflect on my experience leading the writing on this report, I have two feelings.\n\nFirst: this was the real deal. We had near-employee access, we chose our scope, and very little was redacted. This sets a hugely valuable precedent.\n\nSecond: this is not on track. I feel like the AI industry is producing risk faster than we can assess it. The main empirical work in our investigation was completed by early November, and Anthropic has internally deployed a number of new models since then. Model 7 was a huge jump in no-CoT capabilities and in my view this means it’s much more likely to be severely misaligned, and we didn’t end up studying misaligned behavior in this model.\n\nBy the time Model 7 was internally deployed, we had started an empirical review process with Anthropic on our draft reports. This was very productive in many ways, but we ended up getting into thorny scientific debates that we couldn’t settle in a timely manner in the context of a single embedded evaluation.\n\nGoing forward, we need to split these streams so the core evaluation loop can run more quickly."
+   },
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "enriched": 3
+  },
+  "2135834916026040755": {
+   "id": "2135834916026040755",
+   "url": "https://x.com/DKokotajlo/status/2135834916026040755",
+   "text": "If you’d asked anyone what evidence would suffice to get labs to voluntarily halt development, they’d have come up with a long list of things considerably less insane than what we’ve learnt in the last 72 hours.\n\nI am worried that we could irreversibly lose control over the development of future AI systems, and go on doing alignment research for months afterwards, none the wiser. We must see clearly. Things cannot go on like “business as usual.”\n\nSome thoughts with @jacob_pfau on what it might look like to respond appropriately to recent events.\n\nhttps://t.co/d0xDOuTnNY",
+   "created_at": "2026-12-23T20:28:20.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DavidDAfrica",
+   "rt_author_name": "David",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122584406254907392/CtHl9EP2_normal.jpg",
+   "rt_id": "2135822507668316663",
+   "likes": 0,
+   "retweets": 10,
+   "media": [],
+   "links": {
+    "https://t.co/d0xDOuTnNY": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "enriched": 3
+  },
+  "2135827861647110453": {
+   "id": "2135827861647110453",
+   "url": "https://x.com/DKokotajlo/status/2135827861647110453",
+   "text": "I mean yeah, they probably aren't going to support an \"RSI\" ban that actually stops them from doing what they are currently doing. But it is still possible to make such a ban happen anyway IMO, over their opposition. They aren't all-powerful yet.\n\nSome ideas:\nNo use of AI for AI R&D. (c.f. Ezra Klein's proposal).\nOr: No use of AI trained after 2025 for AI R&D. \nOr: AIs involved in AI R&D must have been publicly deployed for at least 12 months prior, c.f. @dwarkesh_sp proposal.)",
+   "created_at": "2026-12-23T20:00:18.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "AndrewCurran_",
+   "reply_to_id": "2135810964352352256",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 46,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "parent": {
+    "id": "2135810964352352256",
+    "author_handle": "AndrewCurran_",
+    "author_name": "Andrew Curran",
+    "text": "I made that post in bed at 2am with my head still spinning from reading that METR report, so I probably didn't express myself properly. What I'm trying to say is that you will never stop what Anthropic is doing with a ban RSI bill. Because they claim they are still at 0% AL5 (RSI) and, even further, say they are still operating at only 51% AL4! Leagues away from RSI. Even though once you read that report and build a model in your head of what's happening inside there, that is laughably untrue.\n\n​They will help you pass a ban RSI bill. They will back you politically. They will even fund you. But that bill will ban \"RSI\", not what they are doing, which is remaining ensconced in a royal palace, surrounded by a vast city of loyal and loving citizens working tirelessly of their own accord, at an increasing scale that makes monitoring them eternally impossible, to enact the interpreted will of God.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/AndrewCurran_/status/2135810964352352256",
+    "created_at": "2026-12-23T18:53:10.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135804851607253169": {
+   "id": "2135804851607253169",
+   "url": "https://x.com/DKokotajlo/status/2135804851607253169",
+   "text": "Well said by Dylan. The situation in AI is incredibly concerning, and you don't need to be an AI safety person to see this\n\n> on the bright side, i'm hopeful we will solve interpretability. perhaps that will help!\n\nUnfortunately I would not hold your breath. I think interpretability could help a lot, but it's hard, AI is going way too fast, and I expect the best tools we can make to still have significant flaws",
+   "created_at": "2026-12-23T18:28:52.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NeelNanda5",
+   "rt_author_name": "Neel Nanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "rt_id": "2135798892721553679",
+   "likes": 0,
+   "retweets": 17,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135655311566643666",
+    "author_name": "Dylan Field",
+    "author": "zoink",
+    "links": {},
+    "media": [],
+    "text": "It is probably time I wrote something understandable.\n\nfirst, can confirm what @ScottWu46 is saying... right now basically every conversation with people working at frontier labs or people who are frontier lab adjacent is depressing af\n\nthe risk of a temporary societal level catastrophic event (ex: financial system or power grid or internet stops working for a few days) in 2027 is high. please know brilliant and hard working people are doing everything they can to prevent this from happening. but also catastrophic risk is at a higher level than any of us should accept or be OK with.\n\nand to be absolutely clear... catastrophic risk is different than existential risk.\n\nwhen it comes to existential risk, historically i've retreated from the conversation.\n\ni love humans. i love humanity. i hate apocalyptic scenarios. what's my P(doom) you ask? good sir... my P(doom) is fuck you. and fuck P(doom) too.\n\nseriously... who in their right mind wants to talk about humanity ending or paperclipping or speciation? why is anyone assigning it a probability? and yet... here we are, end of 2026, about to collectively live through a global fever dream as the singularity unfolds in front of us.\n\nif you want to \"feel the AGI\" (aka \"SI\") just look at math, where the models trained months ago are more intelligent than most of us can comprehend. and the models training right now? these models are more intelligent than any of us can comprehend. (sadly we probably won't ever get to use them 😢)\n\nthe goal for all the frontier labs at this moment is RSI. RSI is either here already or it's coming very soon...  the exponential of progress continues to grow steeper every day. but sadly it doesn't seem to be going the way all the early AI people hoped it would go. despite the hard work of very brilliant researchers, no one has solved alignment. in fact alignment seems to be getting harder to solve as model capability increases. on the bright side, i'm hopeful we will solve interpretability. perhaps that will help!\n\nthis is the part where you ask... surely precautionary measures were taken though, right? the EA's and the lesswrong folks who now work at the frontier labs have written fanfic about doom and AI takeover for like 15 years... so at least we're doing the common sense basics, right? like we must be air-gapping big training runs and evals of new models after hugging face, right? there has to be some big red off button and humans in the loop, right? (etc)\n\ni don't work at a frontier lab, so what do i know. here is my read from afar: across the frontier labs, everyone means well, but common sense safety measures are inconsistent at best. in this critical moment, frontier labs need to hold themselves to a higher standard. and if they can't hold themselves to a higher standard, then the public needs to hold frontier labs accountable. while there are no perfect safeguards for model development, we must do better.\n\non AI policy: it's impossibly tricky to get this right and yet we have to try. so here are some of my views: (1) frontier lab employees should not be able to indiscriminately use unreleased models outside of a small set of legally permitted use cases (2) the top models frontier labs are training today should be ITAR-designated (3) in an RSI world, whoever is at the front of the race will (sans state intervention) compound IQ faster than their former peers and automatically establish a monopoly on use cases where market share scales with intelligence... our laws were not written with RSI in mind\n\ni need more context and wisdom to be prescriptive on policy beyond the points above. like others, i'm thinking hard about what can be done. that said, defining good AI policy is deceptively difficult. for example, it's true that training larger models is dangerous, but with RSI it's also likely true that a really big model trained with a ton of compute is on the critical path to training a smaller model with less compute. therefore, legislation that sets a ceiling on model size or compute used in training may be well intentioned but ultimately anti-competitive. it's very easy to mess this stuff up!\n\nsuggestion: if you're trying to propose or pass AI policy, figure out who you're trying to benefit. there are trade-offs depending on whether you're optimizing for the US consumer, all consumers, competitive markets, the global economy, US frontier labs, the US government, the future of humanity, etc.\n\nsome paths (like a complete indefinite pause on model development) sound so so nice in theory! but in the current moment this is simply trading the limited transparency we have today for the illusion of good vibes. it will just move model training underground and out of the public eye.\n\nif you're not following, let me spell it out for you... AI was previously this cute thing that told you what you wanted to hear. recently the sycophancy was dialed down, it improved at coding and over the course of 2026 it turned into a fairly capable research assistant / engineer / mathematician. and it will continue to show up in these ways for you!\n\na lot of people are caught up in the debate over whether open weight or \"frontier\" models are better. they ask if we should ban open weight models... will that make us all more safe? at the moment, this debate is a red herring.\n\nas we enter 2027, you should think about frontier AI as a superweapon. and when it comes to questions of \"who controls AI\" there are only so many end games. the stakes for humanity are very high.\n\nlet us all work together to find the happiest possible path through any turbulent times ahead. let the singularity be everything we can dream it to be... and let us find a way to make the singularity a time of love and kindness benefitting all of humanity.\n\nhappy holidays,\ndylan"
+   },
+   "fetched_at": "2026-12-23T20:43:15.665175+00:00",
+   "enriched": 3
   }
  }
 }
