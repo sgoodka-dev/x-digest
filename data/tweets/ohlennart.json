@@ -5716,6 +5716,123 @@
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
    "enriched": 3
+  },
+  "2135765783200309465": {
+   "id": "2135765783200309465",
+   "url": "https://x.com/ohlennart/status/2135765783200309465",
+   "text": "\"Europe should be taking advantage of the cutoff of DUV sales to China to try to capture some manufacturing equipment ...\"\n\n\"I understand Europe's emotional reaction here after two years of Trump tariffs and ... But the US has been trying to get ASML to cut off China sales for years, and ASML has instead just increased them.\"",
+   "created_at": "2026-12-23T15:53:37.000000Z",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135385817430532445",
+    "author_name": "Peter Harrell",
+    "author": "petereharrell",
+    "links": {
+     "https://t.co/a7qkc3TwIJ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaJp8kqXgAEFH6W.jpg"
+     }
+    ],
+    "text": "I strongly disagree with Europe's objections to the MATCH Act restricting chipmaking equipment sales to China. Let's start by looking at the market, where ASML responded to US chip controls in 2022 by selling as much *chipmaking* equipment to China as possible. https://t.co/a7qkc3TwIJ"
+   },
+   "fetched_at": "2026-12-23T17:54:13.043689+00:00",
+   "enriched": 3
+  },
+  "2135763122053062696": {
+   "id": "2135763122053062696",
+   "url": "https://x.com/ohlennart/status/2135763122053062696",
+   "text": "AI 2040's Plan A with \"Mutually Assured Compute Destruction\" suggested to put the US data centers in Mongolia.\nLooks like it'll be Kazakhstan instead.",
+   "created_at": "2026-12-23T15:43:03.000000Z",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 17,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134726035627212920",
+    "author_name": "Kian",
+    "author": "KianErfaan",
+    "links": {
+     "https://t.co/ZCdYdDLdod": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaASBDFXEAAtCPL.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaASBDJWgAAeBYL.jpg"
+     }
+    ],
+    "text": "those sneaky Kazakhs managed to get into both international AI organizations https://t.co/ZCdYdDLdod"
+   },
+   "fetched_at": "2026-12-23T17:54:13.043689+00:00",
+   "enriched": 3
+  },
+  "2135756446314934315": {
+   "id": "2135756446314934315",
+   "url": "https://x.com/ohlennart/status/2135756446314934315",
+   "text": "Many OOMs of parameter efficiency still to be found. That means drastically lower compute requirements, and eventually running this on a smartphone.\n\nNext to runaway RSI, I simply can't wrap my head around what this all implies.",
+   "created_at": "2026-12-23T15:16:31.000000Z",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 20,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135200646123209096",
+    "author_name": "shonu",
+    "author": "shonuudle",
+    "links": {},
+    "media": [],
+    "text": "What if big AI models are mostly a giant memorized encyclopedia wrapped around a tiny \"reasoning core\"?\n\nWe carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think.\n\nSome weird stuff happened (1/6)"
+   },
+   "fetched_at": "2026-12-23T17:54:13.043689+00:00",
+   "enriched": 3
   }
  }
 }

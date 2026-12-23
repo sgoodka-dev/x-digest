@@ -8597,6 +8597,57 @@
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
    "enriched": 3
+  },
+  "2135795920021389535": {
+   "id": "2135795920021389535",
+   "url": "https://x.com/random_walker/status/2135795920021389535",
+   "text": "I've seen a bunch of reactions to this picture that miss that \na) this is METR's swarm, not Anthropic's\nb) each dot is a whole ensemble of agents\n\nRoughly based on the report, the Anthropic swarm would look like this vs METR, each normalized in size to a period of one week: https://t.co/R5yZoRevJu",
+   "created_at": "2026-12-23T17:53:23.000000Z",
+   "author_handle": "random_walker",
+   "author_name": "Arvind Narayanan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1650881612756942850/bZYjMyFU_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jonasgeiping",
+   "rt_author_name": "Jonas Geiping",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1709278770345959424/_5S-Cnko_normal.jpg",
+   "rt_id": "2135713631870341146",
+   "likes": 0,
+   "retweets": 239,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png"
+    }
+   ],
+   "links": {
+    "https://t.co/R5yZoRevJu": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502843125833742",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/edUz8sit68": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg"
+     }
+    ],
+    "text": "Agent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized. https://t.co/edUz8sit68"
+   },
+   "fetched_at": "2026-12-23T17:54:13.043689+00:00",
+   "enriched": 3
   }
  }
 }
