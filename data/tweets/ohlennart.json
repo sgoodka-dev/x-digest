@@ -5676,6 +5676,46 @@
    },
    "fetched_at": "2026-12-21T15:44:05.147976+00:00",
    "enriched": 3
+  },
+  "2135686365002047694": {
+   "id": "2135686365002047694",
+   "url": "https://x.com/ohlennart/status/2135686365002047694",
+   "text": "Agree with Sacks here. Some of these chips are even assembled in China.\n\nEven if these chips were covered, export controls wouldn't stop this. They're about quantity. They make it harder to get thousands of chips for a data center, not one chip for a drone.",
+   "created_at": "2026-12-23T10:38:03.000000Z",
+   "author_handle": "ohlennart",
+   "author_name": "Lennart Heim",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1421449447482044420/_HX1YpJC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 13,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135566533699236190",
+    "author_name": "David Sacks",
+    "author": "DavidSacks",
+    "links": {
+     "https://t.co/tczNo07IXP": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaMOcEQaoAEsKug.jpg"
+     }
+    ],
+    "text": "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets. The issue here is a sanctions violation under the longstanding Iran embargo, not a breach of advanced chip export rules — which don’t apply to these products. Obviously all smuggling is bad and should be stopped, but this is not an export control failure. The Export Controls Modernization Act that Congress just passed doesn’t cover these products either."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
   }
  }
 }

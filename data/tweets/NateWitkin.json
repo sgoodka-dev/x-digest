@@ -12851,6 +12851,98 @@
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135661137295540318": {
+   "id": "2135661137295540318",
+   "url": "https://x.com/NateWitkin/status/2135661137295540318",
+   "text": "This figure is getting widely circulated as a depiction of the madness within Anthropic... but note that it's actually an image of the 1007 agent teams deployed by the four METR investigators in the vain hope of understanding the 50,000 agent teams active within Anthropic. https://t.co/cE84XUyNa2",
+   "created_at": "2026-12-23T08:57:48.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "birchlse",
+   "rt_author_name": "Jonathan Birch",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1964302766211268608/S6i7TLYx_normal.jpg",
+   "rt_id": "2135658044625219716",
+   "likes": 0,
+   "retweets": 56,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaNhq80WkAAk34N.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/cE84XUyNa2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135556493626007555": {
+   "id": "2135556493626007555",
+   "url": "https://x.com/NateWitkin/status/2135556493626007555",
+   "text": "Interesting—and novel as far as I'm concerned—argument against the idea of ASI.\n\n\"As an intuition pump: suppose there is some hitherto undiscovered compound in a dark cave somewhere. A human discovers it (perhaps in concert with AI), and uses it (perhaps in concert with AI) to create a new drug, which saves other humans from unnecessary death.\n \nFor ASI to exist, this scenario has to be impossible, since the human discoverer is acting as a genuine complement to AI; he still has an \"edge\" of some sort.\"\n\n\"You can make versions of this argument in intellectual domains as well. If a human scientist discovers or invents anything new: you're not living in an ASI-world.\"",
+   "created_at": "2026-12-23T02:01:59.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "dagfinnr",
+   "rt_author_name": "Dagfinn Reiersøl | Superintelligence",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2107721495317270529/HX4SAmGX_normal.jpg",
+   "rt_id": "2135431796338893197",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134891632482775265",
+    "author_name": "Nathan Witkin",
+    "author": "NateWitkin",
+    "links": {},
+    "media": [],
+    "text": "On the one hand, this seems like a lot of song and dance to say \"nothing encouraging about the behavior of existing models is informative with respect to the future behavior of ASI, which, by [standard Yudkowskian theory], will behave as I claim.\"  \n\nOn the other, I actually think Zvi is right here: \n\n\"If your response is something like ‘you cannot argue with these people because they insist the future superintelligence will be so capable that it can effectively do what it wants’ then this is a prompt to think about exactly what you are arguing with. If you want to argue that future AIs will not be all that capable, be explicit that this is the part you are arguing about.\" \n\nI think folks on the more bearish end of the debate are often too squeamish about making explicit that they think AI will top out at a certain level of capability, or if they do not, why they are not scared of \"true\" ASI.\n\nPersonally, I do not think ASI in the sense of \"AI better than humans at approximately everything\" will ever exist. I would be a lot more worried if I thought that it would. Frankly, it has always seems liked an ill-formed concept to me whose load-bearing status is undeserved (same with AGI and RSI; all the three-letter shibboleths suck).  \n\nI'm sure this will read as a very strong statement to some folks, so I hereby promise to clarify my doubts in future writings. But to preview some of them, part of the issue with trying to precisify \"ASI\" is that AI itself makes humans capable of new things, in which case for ASI to nonetheless be better than them at *everything*, a human would have to be incapable of complementing AI at all.  \n\nI have a very hard time believing in a future like this, which would be one in which humans are completely obsolete. As an intuition pump: suppose there is some hitherto undiscovered compound in a dark cave somewhere. A human discovers it (perhaps in concert with AI), and uses it (perhaps in concert with AI) to create a new drug, which saves other humans from unnecessary death.  \n\nFor ASI to exist, this scenario has to be impossible, since the human discoverer is acting as a genuine complement to AI; he still has an \"edge\" of some sort. This in turn entails that, in a world with ASI, AI would've already had to scour the Earth completely, such that no human could ever find something in physical space it had not. Or else, some human explorers could still outperform ASI, which is supposed to be impossible.\n\nYou can make versions of this argument in intellectual domains as well. If a human scientist discovers or invents anything new: you're not living in an ASI-world. If a human author writes a novel that is better in any respect whatsoever than what AI has already written: you're not living in an ASI-world.  \n\n(Counterargument: humans in fact doing these things =/ they are better at doing them; perhaps they are just lucky enough to do them first. Counter-counterargument 1: humans \"getting lucky\" in this way even a few times should greatly increase your credence that they do in fact have some sort of edge, since they are or will soon be vastly outnumbered by AI agents working 24/7. Counter-counterargument 2: if humans can frequently achieve things ASI never has by pure luck, then the concept loses its force anyway). \n\nPerhaps ASI-believers think this is a strawman because ASI only has to better than humans at \"approximately\" or \"nearly\" everything. Fine. But then you need to tell me in more precise terms where the line is, or else it starts to become unclear why humans can't use their remaining edge to prevent themselves going extinct, particularly given they will be able to leverage not-quite-superhuman-AI to help them do so.\n\nMore generally, if your argument takes the form '[purely theoretical notion] will be realized,' (i.e. claiming to predict the future accurately, something that is pretty hard, generally futile, etc.) --> 'everyone will die' (i.e. claiming to predict the future accurately again, conditional on your first prediction being right, something that is even harder), and you've already made requests for falsifiable empirical claims a no-go zone for your critics, you better be offering some very impressive theoretical arguments.\n\nI would not say that the arguments for ASI-induced x-risk currently meet that bar. A more precise definition of ASI would be a good start."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135552670819828010": {
+   "id": "2135552670819828010",
+   "url": "https://x.com/NateWitkin/status/2135552670819828010",
+   "text": "Harvard proposes its biggest moves yet to detect + deter AI in the classroom:\n-giving faculty Pangram this spring\n-shifting away from unmonitored take-home work\n-piloting bricked laptops and an internet-free room\n\n@almabk_ &amp; @jenllphan \n\nhttps://t.co/LX7VyNyuJW",
+   "created_at": "2026-12-23T01:46:48.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EliseSpenner",
+   "rt_author_name": "Elise Spenner",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126443334675857409/kj1uPr1W_normal.jpg",
+   "rt_id": "2135478521430778218",
+   "likes": 0,
+   "retweets": 155,
+   "media": [],
+   "links": {
+    "https://t.co/LX7VyNyuJW": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
   }
  }
 }

@@ -23848,6 +23848,318 @@
    "quoted": null,
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
    "enriched": 3
+  },
+  "2135717253773398314": {
+   "id": "2135717253773398314",
+   "url": "https://x.com/deanwball/status/2135717253773398314",
+   "text": "people look at something like this - the point of the diagram is to look ugly - and get all freaked out. many of the most functional systems in the world are like this. an organic tangle. the fact that it doesn’t look rationally designed is not cause alone for discomfort https://t.co/MNkVyzRnx8",
+   "created_at": "2026-12-23T12:40:47.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tszzl",
+   "rt_author_name": "roon",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1918970926668054530/fy-ZsgJ7_normal.jpg",
+   "rt_id": "2135647168170283109",
+   "likes": 0,
+   "retweets": 64,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaNXmPMbsAAds8X.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/MNkVyzRnx8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135570770307014777": {
+   "id": "2135570770307014777",
+   "url": "https://x.com/deanwball/status/2135570770307014777",
+   "text": "With Anthropic's data release yesterday, we now have the task lengths that AIs can accomplish inside three different companies on real world AI research. And wow do they look similar to each other. 🧵 New post: https://t.co/kKB6pHpjg5 https://t.co/HTxtjstq8a",
+   "created_at": "2026-12-23T02:58:43.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ramez",
+   "rt_author_name": "Ramez Naam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128510384458117120/C5xCr2dN_normal.jpg",
+   "rt_id": "2135569456059601088",
+   "likes": 0,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaL47i3acAA4NOr.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/kKB6pHpjg5": "https://open.substack.com/pub/rameznaam/p/anthropics-new-ai-research-data-looks",
+    "https://t.co/HTxtjstq8a": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135569458441998499",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "2. Back in September, OpenAI released data on METR-like task horizons they observed inside OpenAI, on real world research tasks. https://t.co/6nfk9OP3UY https://t.co/Sd7DZbBiEC",
+     "links": {
+      "https://t.co/6nfk9OP3UY": "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "https://t.co/Sd7DZbBiEC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL5Vq5akAEd0nC.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569458441998499",
+     "created_at": "2026-12-23T02:53:30.000000Z"
+    },
+    {
+     "id": "2135569460933308727",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "3. As I commented at the time, there was a huge difference in OpenAI's number (15 minute tasks at 80% success rate) vs previous expectations (several hours). https://t.co/p6k8MVeNTd https://t.co/n5RKYnDbUC",
+     "links": {
+      "https://t.co/p6k8MVeNTd": "https://www.rameznaam.com/p/471bbae4-1163-4048-944b-18f8b0bf0e41#%C2%A7measured-progress-vs-ai-2027-and-eci-extrapolated-metr",
+      "https://t.co/n5RKYnDbUC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL5tQ0aYAAyIOV.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569460933308727",
+     "created_at": "2026-12-23T02:53:31.000000Z"
+    },
+    {
+     "id": "2135569463378604366",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "4. It turns out that wasn't a fluke. @tobyordoxford noticed the same thing in Google DeepMind's Gemini 4 Safety Report.  https://t.co/5LhVLX0ofo https://t.co/OFSMcxEssH",
+     "links": {
+      "https://t.co/5LhVLX0ofo": "https://x.com/tobyordoxford/status/2112944732930220392",
+      "https://t.co/OFSMcxEssH": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL6NxPakAAAQ4F.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569463378604366",
+     "created_at": "2026-12-23T02:53:31.000000Z"
+    },
+    {
+     "id": "2135569465672859816",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "5. And now we see it at Anthropic, as well. At OpenAI, Google, and Anthropic, task lengths are dramatically shorter than predicted by ECI / METR extrapolation or by the original AI 2027. (With one key caveat in the next tweet.) https://t.co/Wucyr0LRrc",
+     "links": {
+      "https://t.co/Wucyr0LRrc": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMLY7abAAAmOGA.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569465672859816",
+     "created_at": "2026-12-23T02:53:32.000000Z"
+    },
+    {
+     "id": "2135569469456204103",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "5. Some doubt the legitimacy of this data. A positive signal is that shapes of the task length success curves are very similar between the three labs. The exception is that Anthropic are much harder on themselves on short tasks. https://t.co/ivsXYcEIwv",
+     "links": {
+      "https://t.co/ivsXYcEIwv": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMLp1LawAAGEzC.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569469456204103",
+     "created_at": "2026-12-23T02:53:33.000000Z"
+    },
+    {
+     "id": "2135569472518074531",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "6. At tasks of an hour or longer, the slopes of the curves are nearly identical between OpenAI, Anthropic, and Google DeepMind. I view this as some validation of real signal here. https://t.co/eparegxqch",
+     "links": {
+      "https://t.co/eparegxqch": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaML-P6aEAAl9Si.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569472518074531",
+     "created_at": "2026-12-23T02:53:33.000000Z"
+    },
+    {
+     "id": "2135569475399528455",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "7. There's one other remarkable similarity. If we try to calculate the productivity uplift per point of ECI at Anthropic and OpenAI (and we adjust for token spend), we get a nearly identical number. ~3.5% gain per point of ECI. https://t.co/pEmaPRUyTH",
+     "links": {
+      "https://t.co/pEmaPRUyTH": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNJZ0bUAAJ5C9.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569475399528455",
+     "created_at": "2026-12-23T02:53:34.000000Z"
+    },
+    {
+     "id": "2135569478373232740",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "8. Here's an alternate view of how we get there. Take the productivity measure (experiments or training runs / researcher) and compare it's gain to a function of log(token spend) x a function of ECI. Again, this similarity indicates to me that we have real signal. https://t.co/rsyo92zyjY",
+     "links": {
+      "https://t.co/rsyo92zyjY": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNLQ6asAEsmVh.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569478373232740",
+     "created_at": "2026-12-23T02:53:35.000000Z"
+    },
+    {
+     "id": "2135569481330307290",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "9. What does this mean for RSI? @testingham et al estimated that &gt; 15% productivity gain per ECI pt we could see a self-sustaining RSI loop. An opt-in Anthropic survey found it was ~9%. I put more trust in this larger direct observation at Ant &amp; OpenAI of 3.5%. https://t.co/dpjDhC9hMZ",
+     "links": {
+      "https://t.co/dpjDhC9hMZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNml8bEAAA7On.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569481330307290",
+     "created_at": "2026-12-23T02:53:35.000000Z"
+    },
+    {
+     "id": "2135569483624567054",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "10. I do believe we're seeing signs now of AI productivity enhancement accelerating the pace of AI a bit. I don't believe we're anywhere near self-sustaining RSI. The feedback loop would need to be 4-5x stronger. https://t.co/x5R65HLCP0",
+     "links": {
+      "https://t.co/x5R65HLCP0": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMPQqnaUAACzRg.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569483624567054",
+     "created_at": "2026-12-23T02:53:36.000000Z"
+    },
+    {
+     "id": "2135569486417916415",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "11. Finally, just a shout out to everyone at OpenAI, Anthropic, and DeepMind who've worked to collect and release this data. Please keep it up! This gives us unique optics into real-world AI impact on AI research that no other data does. Full post here: https://t.co/kKB6pHpjg5",
+     "links": {
+      "https://t.co/kKB6pHpjg5": "https://open.substack.com/pub/rameznaam/p/anthropics-new-ai-research-data-looks"
+     },
+     "media": [],
+     "url": "https://x.com/ramez/status/2135569486417916415",
+     "created_at": "2026-12-23T02:53:37.000000Z"
+    },
+    {
+     "id": "2135569487785242862",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "Fyi to some folks I think this will interest: @BasilHalperin, @testingham, @TomDavidsonX, @ben_j_todd, @brian_jabarian, @andrewjkoh, @cherylwoooo, @pawtrammell, @arjun_ramani3, @erikbryn, @BharatKChandar, @ChadJonesEcon, @ChrisTonetti, @daveholtz, @drew_m_johnston, @_Chris_Ong , @deanwball, @alexolegimas, @sebkrier",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ramez/status/2135569487785242862",
+     "created_at": "2026-12-23T02:53:37.000000Z"
+    },
+    {
+     "id": "2135572559030817052",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "@BasilHalperin @testingham @TomDavidsonX @ben_j_todd @brian_jabarian @andrewjkoh @cherylwoooo @pawtrammell @arjun_ramani3 @erikbryn @BharatKChandar @ChadJonesEcon @ChrisTonetti @daveholtz @drew_m_johnston @_Chris_Ong 12. Addendum. Why is Anthropic showing such an unexpectedly low success rate on short tasks? My best guess is that it's this subtle difference in definition. There's a lot of work we can do to iron out differences in methods and reporting. More on that another day. https://t.co/zJU7LwCQXl",
+     "links": {
+      "https://t.co/zJU7LwCQXl": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMT5j4bgAAUM6U.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135572559030817052",
+     "created_at": "2026-12-23T03:05:49.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135519120393400389": {
+   "id": "2135519120393400389",
+   "url": "https://x.com/deanwball/status/2135519120393400389",
+   "text": "Sam's obviously right about this. Which is why it's important that AI developers--the first people in the economy to encounter this problem, but not the last--commit to maintaining real human oversight and tell the world how they're doing it, down to the technical details.",
+   "created_at": "2026-12-22T23:33:28.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 143,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135469696937857507",
+    "author_name": "Samuel Hammond 🦉",
+    "author": "hamandcheese",
+    "links": {},
+    "media": [],
+    "text": "If this trend is recapitulated in the broader economy (i.e. agents vastly outstrip human workers), some degree of \"gradual disempowerment\" / \"not knowing wtf is going on\" is baked into AI's positive upside. Agent monitoring stacks will be core governance technology."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
   }
  }
 }

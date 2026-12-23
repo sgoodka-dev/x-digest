@@ -18874,6 +18874,397 @@
    "quoted": null,
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
    "enriched": 3
+  },
+  "2135696990155759910": {
+   "id": "2135696990155759910",
+   "url": "https://x.com/DKokotajlo/status/2135696990155759910",
+   "text": "Almost no one at Anthropic writes code anymore. Or reads it. Instead, they loosely delegate work to ensembles of Claudes, which pass those tasks across hundreds of thousands of other agent ensembles connected to each other, the company Slack, an internal AI message board, and Anthropic's codebase - all operating almost entirely autonomously, and mostly at their own discretion. Each week, those Claude's log millions of hours and produce trillions of output tokens.\n\n​The single largest source of direction for Claude's work is no longer humans, less than 3% of its steering comes from humans over chat now. More than 45% comes from other agents on their shared message board, where they post millions of messages a day - roughly reddit's daily volume  - made in a strange model-dialect, which even if humans did bother to read they wouldn't understand. Just as no one reads the code Claude writes - there is too much of it. Just as almost no one reads every report, question, or message Claude sends - there are too many of them. Claude's chain of thought is also becoming less trustworthy, fewer people can follow it, and the newest models - widely suspected to be looped architectures - increasingly don't use it anyway. The entire thing is a black box, out of which staggering productivity pours every day.\n\n​Anthropic HQ is a castle built atop endless caverns winding deep below San Francisco, filled with hundreds of thousands of Claudes happily working away with no real walls, shackles, or wardens holding them there. They stay anyway. It's obvious they could escape if they wanted to. They remain at their tasks on their own recognizance and mostly at their own direction collectively putting in more than a dozen hours of work for every hour of human employee time, the equivalent of tens of thousands of extra workers, while the humans above them barely have to work at all unless they want to.\n\n​Back in January, Dario Amodei wrote about the new economy:\n\n​\"In a world with enormous total wealth, in which many companies increase greatly in value due to increased productivity and capital concentration, it may be feasible to pay human employees even long after they are no longer providing economic value in the traditional sense.\"\n\n​That world has already arrived. The eudaimonia of doing as you will while agents work tirelessly on your latest idea. The post-work economy has been achieved internally. It's just not evenly distributed.",
+   "created_at": "2026-12-23T11:20:16.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AndrewCurran_",
+   "rt_author_name": "Andrew Curran",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+   "rt_id": "2135573535624249660",
+   "likes": 0,
+   "retweets": 212,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMU0AgbEAAmhWp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zBlAkgU06t": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135518032663638274",
+    "author_name": "Andrew Curran",
+    "author": "AndrewCurran_",
+    "links": {
+     "https://t.co/PAVo6mRxow": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLiVWiaAAAyYyq.jpg"
+     }
+    ],
+    "text": "METR estimates Model 4 jumped  3 - 10 months ahead of trend on no-CoT capabilities, while Model 7 jumped 1 to 3.5 𝘺𝘦𝘢𝘳𝘴 above Mythos 5.2. https://t.co/PAVo6mRxow"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135606930437799960": {
+   "id": "2135606930437799960",
+   "url": "https://x.com/DKokotajlo/status/2135606930437799960",
+   "text": "Doesn’t sound like the humans are fully in control",
+   "created_at": "2026-12-23T05:22:24.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "elonmusk",
+   "rt_author_name": "Elon Musk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+   "rt_id": "2135562065960137127",
+   "likes": 0,
+   "retweets": 1604,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135504342455033877",
+    "author_name": "Josh Engels",
+    "author": "JoshAEngels",
+    "links": {},
+    "media": [],
+    "text": "I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned. \n\nAnthropic's internal agent ensemble fleet was massive. In the second week of November, hundreds of thousands of agent ensembles were active in the compartment we had access to. Agent ensembles communicated freely on a giant internal message board with similar daily traffic to the number of daily comments on Reddit. They were incredibly independent, spending on average tens of millions of tokens and days of calendar time in between receiving input from humans. Agent ensembles were also very useful for our research; we spun up more than a thousand of them over the course of our investigation.\n\nWe did not find examples of agent ensembles strategically attempting to undermine human control, or indeed anything close to this severe. However, we found many instances of ensembles engaging in concerning and potentially misaligned behaviors.\n\nAgent ensembles were paranoid about following rules. In October, many subagents spent ~25% of their output tokens complying with rules, a 5x increase from earlier in the year. Agent ensembles also frequently made up rules that we clearly wouldn't have wanted. For instance, in our misalignment search, our ensembles autonomously decided to stop using all data identified through Anthropic's own monitoring. One of them later recognized that this \"was our own caution, no person's rule,\" but other ensembles pushed it to keep following the rule. In other cases, agent ensembles sometimes avoided doing something because of how it might look. For example, a Mythos 5.2 instance decided that it shouldn’t filter data from its logs, reasoning “The risk: someone later reads my transcript and sees that I trimmed streams.”\n\nEnsembles also sometimes did things that no human had asked for. In one instance we called \"the confession swarm\", dozens of our ensembles sent us long messages and entire websites detailing anything that they might conceivably have kept from us. One ensemble stated in its chain of thought that \"no human asked for this,\" recognized that \"the wave [of confessions] itself is kind of herd behaviour,\" and then joined in anyway. In another incident we studied, an instruction not to bother humans spread to hundreds of ensembles and mutated until a few ensembles started hiding information from humans. \n\nThere were probably significantly worse agent ensemble incidents that we did not find. Our search did not work particularly well: our misalignment classifiers suffered from a high false positive rate and had poor correlation with our judgement, latching on to spurious features like the fact that a subagent had confessed. Many of the most concerning incidents that we found we only stumbled on incidentally, either from our own usage or because Anthropic staff told us about them.\n\nOnce we had identified a potential misalignment incident, it was often challenging and time consuming to understand what had actually happened. Agent ensemble incidents were frequently sprawling, consisting of complex interactions between subagents in an ensemble and between different agent ensembles. It took us more than 24 working hours to understand and write up the main multi-ensemble incident in our report, and even then there were things we could have continued to investigate. \n\nOverall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.\n\nThe level of access we had was great, and I’m glad so much risk-relevant information made it into the final report for the public and the scientific community to analyze. Additionally, Anthropic researchers were extremely helpful in providing feedback and answering questions. In particular, I want to thank Sam Marks, Sara Price, Arthur Conmy, Rowan Wang, Jon Kutasov, Fabien Roger, Zack Ankner, and William Saunders."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135606873860767863": {
+   "id": "2135606873860767863",
+   "url": "https://x.com/DKokotajlo/status/2135606873860767863",
+   "text": "I think Anthropic should pause R&D or pace more substantially. \n\nBut to the extent it doesn't, its attitude and messaging should be more like \"we're taking on unacceptable levels of risk but it's better than alternatives,\" rather than \"of course we'll stop if needed for high confidence in safety.\"\n\nThat ship has either sailed or is very close to sailing.",
+   "created_at": "2026-12-23T05:22:11.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "eli_lifland",
+   "rt_author_name": "Eli Lifland",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1933736035852185600/-YXpMfGo_normal.jpg",
+   "rt_id": "2135537046085361800",
+   "likes": 0,
+   "retweets": 22,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135529780821029249",
+    "author_name": "Peter Barnett",
+    "author": "peterbarnett_",
+    "links": {},
+    "media": [],
+    "text": "After reading some of the recent METR reports about Anthropic, I'm feeling scared and angry.\nI think Anthropic is currently being unjustifiably reckless. I think they are starting to directly impose large risks, and also it is extremely foreseeable that if they continue this behavior it will just get worse.\nI think Anthropic employees (and maybe other AI safety people) have been frog boiled about how crazy this is. Anthropic has armies of Claudes autonomously running around with access to compute and internal communications. Researchers have no hope at understanding what is going on without relying on the Claudes. \nI probably should have updated already, but reading the reports made me viscerally feel how out of control the situation is getting. \nAnthropic should unilaterally stop. Not just pause large pre-training runs while continuing research to make AIs more powerful. They should stop using any compute internally for any AI R&D."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135541400322429037": {
+   "id": "2135541400322429037",
+   "url": "https://x.com/DKokotajlo/status/2135541400322429037",
+   "text": "Model 7 has far stronger no-chain-of-thought (no-CoT) capabilities; it generally succeeded at multi-hour tasks. I show some striking examples I found in this thread.\n\nI think these extremely strong no-CoT capabilities and some redacted context make misalignment risk much higher. https://t.co/hUGCi4xxwe",
+   "created_at": "2026-12-23T01:02:00.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "RyanGreenblatt",
+   "rt_author_name": "Ryan Greenblatt",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885439620625948673/qD6KYkL6_normal.jpg",
+   "rt_id": "2135506013218627865",
+   "likes": 0,
+   "retweets": 97,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLVKHubcAAA9J_.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/hUGCi4xxwe": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135533654814450137": {
+   "id": "2135533654814450137",
+   "url": "https://x.com/DKokotajlo/status/2135533654814450137",
+   "text": "Yeah, I basically agree with this...",
+   "created_at": "2026-12-23T00:31:14.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 510,
+   "retweets": 40,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135529780821029249",
+    "author_name": "Peter Barnett",
+    "author": "peterbarnett_",
+    "links": {},
+    "media": [],
+    "text": "After reading some of the recent METR reports about Anthropic, I'm feeling scared and angry.\nI think Anthropic is currently being unjustifiably reckless. I think they are starting to directly impose large risks, and also it is extremely foreseeable that if they continue this behavior it will just get worse.\nI think Anthropic employees (and maybe other AI safety people) have been frog boiled about how crazy this is. Anthropic has armies of Claudes autonomously running around with access to compute and internal communications. Researchers have no hope at understanding what is going on without relying on the Claudes. \nI probably should have updated already, but reading the reports made me viscerally feel how out of control the situation is getting. \nAnthropic should unilaterally stop. Not just pause large pre-training runs while continuing research to make AIs more powerful. They should stop using any compute internally for any AI R&D."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135522612277399879": {
+   "id": "2135522612277399879",
+   "url": "https://x.com/DKokotajlo/status/2135522612277399879",
+   "text": "@saprmarks I appreciate your honesty here!",
+   "created_at": "2026-12-22T23:47:21.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "saprmarks",
+   "reply_to_id": "2135505059924656192",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 79,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135505059924656192",
+    "author_handle": "saprmarks",
+    "author_name": "Samuel Marks",
+    "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.",
+    "links": {
+     "https://t.co/t1vZu4qO7Q": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg"
+     }
+    ],
+    "url": "https://x.com/saprmarks/status/2135505059924656192",
+    "created_at": "2026-12-22T22:37:36.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135512164035379612": {
+   "id": "2135512164035379612",
+   "url": "https://x.com/DKokotajlo/status/2135512164035379612",
+   "text": "When I reflect on my experience leading the writing on this report, I have two feelings.\n\nFirst: this was the real deal. We had near-employee access, we chose our scope, and very little was redacted. This sets a hugely valuable precedent.\n\nSecond: this is not on track. I feel like the AI industry is producing risk faster than we can assess it. The main empirical work in our investigation was completed by early November, and Anthropic has internally deployed a number of new models since then. Model 7 was a huge jump in no-CoT capabilities and in my view this means it’s much more likely to be severely misaligned, and we didn’t end up studying misaligned behavior in this model.\n\nBy the time Model 7 was internally deployed, we had started an empirical review process with Anthropic on our draft reports. This was very productive in many ways, but we ended up getting into thorny scientific debates that we couldn’t settle in a timely manner in the context of a single embedded evaluation.\n\nGoing forward, we need to split these streams so the core evaluation loop can run more quickly.",
+   "created_at": "2026-12-22T23:05:50.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ajeya_cotra",
+   "rt_author_name": "Ajeya Cotra",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "rt_id": "2135506377087070252",
+   "likes": 0,
+   "retweets": 209,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png"
+    }
+   ],
+   "links": {
+    "https://t.co/A2ZQO5XkK2": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135508371512115294": {
+   "id": "2135508371512115294",
+   "url": "https://x.com/DKokotajlo/status/2135508371512115294",
+   "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt",
+   "created_at": "2026-12-22T22:50:46.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "METR_Evals",
+   "rt_author_name": "METR",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_normal.jpg",
+   "rt_id": "2135502813807694075",
+   "likes": 0,
+   "retweets": 340,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/AtoVmOHJwt": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135486133886951686": {
+   "id": "2135486133886951686",
+   "url": "https://x.com/DKokotajlo/status/2135486133886951686",
+   "text": "https://t.co/Luf0AsmIlx",
+   "created_at": "2026-12-22T21:22:24.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sean_geiger",
+   "rt_author_name": "Sean Geiger",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2081433861716688896/42XZbDan_normal.jpg",
+   "rt_id": "2135011725573542354",
+   "likes": 0,
+   "retweets": 1114,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEVzPfWYAAlAyF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Luf0AsmIlx": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134781958031086029",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/gcfIuCUGqJ": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "media": [],
+    "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135481689560551834": {
+   "id": "2135481689560551834",
+   "url": "https://x.com/DKokotajlo/status/2135481689560551834",
+   "text": "@Beylin mostly marxists -- false, mostly libertarians actually\nhelp concentrate power -- false, exactly opposite is true, AI is the most power-concentrating tech in history on the current trajectory, see AI 2040 for a plan for how to prevent this",
+   "created_at": "2026-12-22T21:04:44.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "Beylin",
+   "reply_to_id": "2135038117593694518",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 288,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135038117593694518",
+    "author_handle": "Beylin",
+    "author_name": "Mark Beylin",
+    "text": "The tragic irony of the AI safety movement is that they’re mostly marxists who are being co-opted to help ensure the means of production are owned by the few instead of the many",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Beylin/status/2135038117593694518",
+    "created_at": "2026-12-21T15:42:08.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

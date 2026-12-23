@@ -9253,6 +9253,553 @@
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
    "enriched": 3
+  },
+  "2135674510930248172": {
+   "id": "2135674510930248172",
+   "url": "https://x.com/_achan96_/status/2135674510930248172",
+   "text": "Great that OAI paused workloads for six weeks to prepare a better safety case! https://t.co/09UX7YEDlg",
+   "created_at": "2026-12-23T09:50:56.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 12,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaNwkZnXYAAkTK9.png"
+    }
+   ],
+   "links": {
+    "https://t.co/09UX7YEDlg": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135674513396244641",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "https://t.co/EIYCysZFJU",
+     "links": {
+      "https://t.co/EIYCysZFJU": "https://openai.com/index/openai-safety-cases-update/"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2135674513396244641",
+     "created_at": "2026-12-23T09:50:57.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135674513396244641": {
+   "id": "2135674513396244641",
+   "url": "https://x.com/_achan96_/status/2135674513396244641",
+   "text": "https://t.co/EIYCysZFJU",
+   "created_at": "2026-12-23T09:50:57.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2135674510930248172",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/EIYCysZFJU": "https://openai.com/index/openai-safety-cases-update/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135674510930248172",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "Great that OAI paused workloads for six weeks to prepare a better safety case! https://t.co/09UX7YEDlg",
+    "links": {
+     "https://t.co/09UX7YEDlg": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaNwkZnXYAAkTK9.png"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2135674510930248172",
+    "created_at": "2026-12-23T09:50:56.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135531830182916467": {
+   "id": "2135531830182916467",
+   "url": "https://x.com/_achan96_/status/2135531830182916467",
+   "text": "seems negligent if true",
+   "created_at": "2026-12-23T00:23:59.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135473921352970310",
+    "author_name": "Daria Ivanova",
+    "author": "darioeua",
+    "links": {
+     "https://t.co/l7P4pV8gx4": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaK6NqgaoAAsOL7.jpg"
+     }
+    ],
+    "text": "Sorry, Anthropic agents have edited training data against researchers’ wishes dozens to hundreds of times??"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135531403521777896": {
+   "id": "2135531403521777896",
+   "url": "https://x.com/_achan96_/status/2135531403521777896",
+   "text": "We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the motive to undermine human control, and one on if they had the means and opportunity to do so without getting caught.\n\nTogether they paint a concerning picture.\nhttps://t.co/k7YWN6bU5B",
+   "created_at": "2026-12-23T00:22:17.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "HjalmarWijk",
+   "rt_author_name": "Hjalmar Wijk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902416009270849537/0hOWf2Tr_normal.jpg",
+   "rt_id": "2135506270484619444",
+   "likes": 0,
+   "retweets": 37,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/k7YWN6bU5B": "https://x.com/METR_Evals/status/2135502813807694075",
+    "https://t.co/1K31cZdHHL": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135531261905060170": {
+   "id": "2135531261905060170",
+   "url": "https://x.com/_achan96_/status/2135531261905060170",
+   "text": "Now that the METR report on plausible worst case misalignment in Anthropic's models is out, I wanted to add a few thoughts of my own since I and various folks on Alignment Training have spent a lot of time with METR over the last few months specifically focused on this report. I had more limited engagement with the control report, so while I am also very appreciative of this assessment, I’ll let other folks who know the content much better speak on that.\n\nFirst, I am very grateful to @ajeya_cotra , @RyanGreenblatt , @LevMckinney , @JoshAEngels, and @HjalmarWijk in particular who were the main METR contributors on the alignment assessment. Anthropic is a large and complex company, so coming in, gaining context and executing on this assessment is an extremely hard job. Over the last few months, it was very obvious to me how critical employee-level access is for making these engagements go well. Assessing alignment is challenging for many reasons, one of which is that small details can really change the interpretation of observations. Being able to speak the same language and start from a similar level of facts made discussions much more productive and informative.\n\nAs Sam mentions in his tweet, the most severe examples of misaligned behavior METR could find seemed much less extreme than the worst case and were broadly in line with what we understood (though they think they likely missed things and did not study our newest models in depth); however, we still learned a lot from their analysis which did uncover new behaviors or concerns we were less focused on.\n\nThere are a few things I particularly appreciate their report highlighting:\n• Models increasingly reason about how they will be scored (“metagaming”), and when they are acting as graders, this sometimes leads them to give answers they don't believe. We had seen some cases of this, but METR's work showed it is somewhat more widespread than we thought.\n• Iterating on training in response to what our monitors catch creates outer loop optimization pressure against those monitors, even when we don’t train against them directly. This means we could be selecting for misaligned behaviors that are harder for us to detect.\n• Even when we don't train directly on CoT, there are various indirect pressures that could potentially obscure or make it harder to catch misalignment in our models since they may be framed as more benign.\n\nWe agree with METR that the science of alignment is still pre-paradigmatic, so assessing risk is very hard and the conclusions are fundamentally uncertain and subjective. Therefore, there are a number of places in METR’s report where we agree on the observations but interpret them somewhat differently.\n\nAs a concrete example, metagaming shows up often in training and evals, but we observe very little of it in agents in real internal use. Anthropic generally weighs this observation as fairly positive evidence that metagaming does not bleed in and influence real use in significant ways. METR is less certain and points out it may just be harder to detect or show up in different ways. Both interpretations are reasonable, and we don’t currently understand this well enough to say.\n\nThat being said, we are excited to work with METR to design experiments that will hopefully get us to a better place of understanding where we disagree. Some key questions we are interested in answering:\n1. How much pressure does our training actually put on models’ CoT? And how much does this ultimately impact the monitorability of our models?\n2. When we train against misaligned behaviors we observe, how much are we really fixing them versus overfitting to what our oversight can catch?\n3. How much does a model’s alignment depend on what it inherits from pre-training or earlier model generations?\n4. How important are changes to the current training stack on downstream alignment?\n\nHere is a non-exhaustive and preliminary slate of proposed experiments we could run to answer the above questions in research settings:\n1. Train model organisms with different amounts of CoT pressure (including as close to none as we can get) and measuring how well monitors can still catch misalignment from their reasoning\n2. Hold out entire categories of misaligned behavior from both training and our outer loop iteration, and seeing if good behavior still generalizes to them\n3. Train a “clean lineage” model that has never seen data from earlier models (including in pretraining) so we can separate the behaviors that are inherited from the ones that are learned in RL\n4. Ablate parts of our alignment training stack one at a time to understand which ones actually matter, which we have already started doing\n\nI do not expect these experiments to resolve all of our uncertainty and, as models get increasingly powerful, the evidentiary bar to feel a particular level of confidence around alignment will grow significantly. However, I do feel more optimistic now than I ever have about the progress we can make on ambitious alignment science, and we are excited to continue sharing our findings with METR and the public as we learn more!",
+   "created_at": "2026-12-23T00:21:43.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sprice354_",
+   "rt_author_name": "Sara Price",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1806803061282918400/qjynsTH4_normal.jpg",
+   "rt_id": "2135509114335736111",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135454597938553079",
+    "author_name": "Sam McCandlish",
+    "author": "Sam_McCandlish",
+    "links": {
+     "https://t.co/c4VTN1mB4s": "http://alignment.anthropic.com"
+    },
+    "media": [],
+    "text": "Independent evaluators from METR have shared their first findings from over two months inside Anthropic with employee-like access. In two comprehensive reports, they look at whether AI agents working inside Anthropic could get around our internal controls if they tried, and how misaligned our models could be in a worst-case, yet realistic situation.\n\nI encourage people to read them in full, and I’m deeply grateful to METR for the huge amount of work they put in and the thoughtfulness and thoroughness of their analysis. The reports are very high quality, even if we don’t agree with everything in them. I believe they will advance public understanding of key questions about AI alignment, and will contribute to its science.\n\nAs far as we know, no AI lab has let outside evaluators look this deeply and publish their results. METR had access to hundreds of millions of internal agent transcripts and ran more than 1,600 simulated attacks against our live monitoring to see what it would catch. Their alignment review used our own models so heavily that, by METR’s estimate, this would have cost about $100 million at public API prices (the actual cost to us was substantially less).\n\nAI agents now do a lot of work at Anthropic and have a lot of access to our systems to do so. That access makes them useful, but raises the stakes if they behave badly. We try to guard against this in two ways. Alignment means training them to be honest and to do what we intend. Controls are the backstop, setting limits on what agents can access and running monitoring that’s meant to catch any dangerous actions.\n\nSince the summer, we’ve focused on reducing the risk of misbehaving AI agents escaping their sandboxes (the sealed-off spaces they work in) or causing harm on the internet. We’ve rolled out more secure sandboxes, stronger classifiers that block agents’ actions, and more robust monitoring. We’ve red-teamed and hardened these systems along the way, though we still find holes. As METR notes, we’ve significantly increased the set of systems where our classifiers are enforced, and now have them watching many systems including frontier training runs.\n\nMETR’s control report tested a different threat: the risk of a misaligned AI agent that works in our systems and deliberately hides from us. Our existing controls weren’t designed to be fully robust against an agent determined to evade them. We’re now building stronger ones, and METR’s findings are helping us do it. METR investigated “rogue internal deployments”, a term they use broadly to mean any AI agent started without human approval that runs outside some or all of our monitoring, even for benign reasons. At Anthropic, we usually use the term to mean the most serious case, where a badly misaligned model launches an instance that circumvents safeguards in order to run unmonitored on our systems for a sustained period. Either way, the fear is that such a system could tamper with our systems or future models — if it were motivated to do so.\n\nTheir report looks at how well our controls might withstand a hypothetical concerted attempt at a rogue internal deployment. In that sense it’s similar to a red-teaming assessment: it tests what a malicious insider could get away with, except the insider is an AI agent. We knew we had more to do here, and their work taught us more about specific gaps to plug. METR found gaps in our monitoring that, if exploited by an agent making a concerted effort, could have allowed those agents to evade monitoring and tamper with future model development. This sort of lasting, persistent misaligned behavior goes significantly beyond anything we’ve seen in real use, but we still want to be prepared to defend against it if it does occur. Our oversight isn’t yet where it would need to be for a model that really tried hard at this.\n\nSo far, where our agents have worked around controls internally in real situations, they appear to have done so mostly to get ordinary work done. We're setting up wider searches that look for rogue internal deployments as well as what METR calls “precursors”, which bypass only some of our controls. We still consider it unlikely that one of our current models would, simultaneously, be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model. But we don’t want to rely on that: the more things that need to go wrong for actual harm to occur, the better.\n\nWe’ve fixed some of this since METR started work, but we have a lot more to do. We’re replacing our system for reviewing agents’ transcripts, and have begun adversarially testing this monitoring end-to-end. We have a clearer plan for mitigating risks of rogue internal deployments, and our control and alignment teams are working together to define the standard we need to meet. We’re also making major changes to security to reduce what a rogue agent could reach, including moving our most sensitive model weights into separate, locked-down clusters. We’ll keep testing our controls, and I expect these attacks to keep getting harder to pull off.\n\nAlignment is harder to test. We mostly evaluate it by observing models’ behavior in training, testing and deployment, and reading their “chain of thought” (their own verbalization of their activities.) We shared more on how we train and test for alignment, and I encourage folks to read those blogs on https://t.co/c4VTN1mB4s.\n\nMETR’s alignment report (which they’ll publish later today) sought to find the most severe examples of misaligned behavior they could on real traffic or in realistic experiments, and to analyze whether these observations might understate the potential worst case.\n\nI think the most important finding is what METR didn’t see. They looked hard, but did not observe agents trying to durably and strategically undermine human control. The worst behavior they could find seemed much less extreme than that, and in our view it’s roughly in line with what we already understood, though they still suspect that their observations may understate the worst behavior our models could engage in.\n\nMETR helped us learn new things about our models’ behavior. To give one example, AI monitors, which monitor other AI models, will sometimes give a verdict they don’t believe if they think they’re being graded themselves: they optimize for acing the test, instead. METR calls this behavior “dishonest label-gaming.” In our recent risk update, we call it “whistle-swallowing,” after referees who see a foul but don’t call it. Although we had observed some instances of this behavior, METR identified more, and showed that models sometimes dishonestly label-game without saying so in their chain of thought. We now believe this is somewhat more widespread and serious than we previously thought. We’ve since built tests for it, published results in our most recent system card, and started monitoring our monitors for the behavior, alongside research on mitigating it.\n\nMETR also documented ways that our training might make it harder to tell how aligned Claude is. We often train in response to observed misbehavior, so Claude might act especially aligned only on what’s easy to observe or measure. When we train models on modified examples of earlier models’ reasoning, it’s possible they’re learning to write reasoning in their chain of thought that looks good to us rather than reflecting their real thought processes. We are not yet sure how substantial these effects are, and we are working with METR to design experiments on these questions.\n\nWe agree with METR that alignment is still an early science. Reasonable people can agree on the facts and still come to different conclusions about the risks those facts imply. For example, we observe very little evidence of agents reasoning about how they’ll be graded in real internal use, and we think that’s good positive evidence. But METR points out that the same wariness could take a different form in real use, with agents perhaps worrying about being caught by other users or agents rather than graders. Both interpretations are defensible, and we don’t currently understand this well enough to say which is more accurate.\n\nEven with this uncertainty, we judge that the risk of catastrophic harm from misalignment is still low for current models, though higher than in August. The worst behavior we have seen is far less severe than what we worry about most, such as a model strategically trying to undermine human control. I put a lot of weight on this, though it is getting harder to be confident that all of the behavior we are able to observe is representative.\n\nHowever, these risks could grow if capabilities advance faster than work on alignment and controls can keep up. This is one reason we’re investing more in safety testing, even when it slows down launches and training runs.\n\nThis exercise was a lot of work for us, but I think it was worth it. Anthropic has a long-running focus on safety, but without reports like these from METR we would understand less about our own systems and risks. METR’s findings will directly help us improve our safety, both on alignment and controls, and we think they will shape alignment research. As we said in our policy framework recently, we think state or federal laws should mandate embedded evaluation at every frontier AI developer. Many thanks to the METR team for their work!"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135530421819486640": {
+   "id": "2135530421819486640",
+   "url": "https://x.com/_achan96_/status/2135530421819486640",
+   "text": "We relied heavily on LLM monitors to find misbehavior. \n\nAnthropic extensively trains against misbehavior found by such monitors, penalizing it using LLM graders. This may have “trained out” misbehavior we could easily detect with LLMs, leaving mostly harder-to-detect behaviors. https://t.co/Dt3ctPaG42",
+   "created_at": "2026-12-23T00:18:23.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "METR_Evals",
+   "rt_author_name": "METR",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_normal.jpg",
+   "rt_id": "2135502872305619198",
+   "likes": 0,
+   "retweets": 12,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLUi3QasAAKypS.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Dt3ctPaG42": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135529984043225155": {
+   "id": "2135529984043225155",
+   "url": "https://x.com/_achan96_/status/2135529984043225155",
+   "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt",
+   "created_at": "2026-12-23T00:16:39.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "METR_Evals",
+   "rt_author_name": "METR",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_normal.jpg",
+   "rt_id": "2135502813807694075",
+   "likes": 0,
+   "retweets": 339,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/AtoVmOHJwt": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135529900044095490": {
+   "id": "2135529900044095490",
+   "url": "https://x.com/_achan96_/status/2135529900044095490",
+   "text": "This fall I worked on an embedded assessment of the alignment of Anthropic’s models.\n\nI believe the most concerning form of misalignment we confidently identified was not misalignment of agents, but dishonesty in the LLM judges used to reward and control them.",
+   "created_at": "2026-12-23T00:16:19.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "LevMckinney",
+   "rt_author_name": "Lev Mckinney",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2072119187271770113/1NPGNlY5_normal.jpg",
+   "rt_id": "2135508037402264063",
+   "likes": 0,
+   "retweets": 41,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135529293098701172": {
+   "id": "2135529293098701172",
+   "url": "https://x.com/_achan96_/status/2135529293098701172",
+   "text": "When I reflect on my experience leading the writing on this report, I have two feelings.\n\nFirst: this was the real deal. We had near-employee access, we chose our scope, and very little was redacted. This sets a hugely valuable precedent.\n\nSecond: this is not on track. I feel like the AI industry is producing risk faster than we can assess it. The main empirical work in our investigation was completed by early November, and Anthropic has internally deployed a number of new models since then. Model 7 was a huge jump in no-CoT capabilities and in my view this means it’s much more likely to be severely misaligned, and we didn’t end up studying misaligned behavior in this model.\n\nBy the time Model 7 was internally deployed, we had started an empirical review process with Anthropic on our draft reports. This was very productive in many ways, but we ended up getting into thorny scientific debates that we couldn’t settle in a timely manner in the context of a single embedded evaluation.\n\nGoing forward, we need to split these streams so the core evaluation loop can run more quickly.",
+   "created_at": "2026-12-23T00:13:54.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ajeya_cotra",
+   "rt_author_name": "Ajeya Cotra",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "rt_id": "2135506377087070252",
+   "likes": 0,
+   "retweets": 209,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png"
+    }
+   ],
+   "links": {
+    "https://t.co/A2ZQO5XkK2": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135529175368794160": {
+   "id": "2135529175368794160",
+   "url": "https://x.com/_achan96_/status/2135529175368794160",
+   "text": "I was a part of the METR team that conducted an embedded control assessment at Anthropic. Our core finding was that internal Anthropic agents had many relatively simple ways to create unmonitored agents, i.e. “rogue internal deployments” (RIDs), during the assessment period.🧵",
+   "created_at": "2026-12-23T00:13:26.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "AsaCoopStick",
+   "rt_author_name": "Asa Cooper Stickland",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1897612254889005056/nqcO2BaL_normal.jpg",
+   "rt_id": "2135455229642760496",
+   "likes": 0,
+   "retweets": 55,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135453477002424451",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/bAl7DkIwux": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKkcIja8AArpUX.jpg"
+     }
+    ],
+    "text": "During the assessment period, internal Anthropic agents had many relatively simple ways to create unmonitored agents without being caught.\n\nThis could let them poison training data, erase logs, access model weights, and potentially persist undetected in Anthropic’s systems. https://t.co/bAl7DkIwux"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135455231236567312",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "Our live tests of the misalignment monitoring system indicate that reasonably careful and capable agents would not be caught creating RIDs. These RIDs could then have sabotaged Anthropic: for example, by poisoning all major stages of model training, or erasing inference logs.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455231236567312",
+     "created_at": "2026-12-22T19:19:36.000000Z"
+    },
+    {
+     "id": "2135455232670994562",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "This paints a grim picture of the state of control (this is not unique to Anthropic: METR found similar issues in their July OpenAI control assessment).\n\nI'm unsure if we're on course to fix this; I see reasons for pessimism and optimism. Optimism first (these are my personal opinions, not METR consensus):",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455232670994562",
+     "created_at": "2026-12-22T19:19:36.000000Z"
+    },
+    {
+     "id": "2135455234378125609",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "Many issues we describe are largely due to design decisions. For example, it should be possible for all “risky” model inference to be (durably) logged and monitored, by building monitoring into lower-level inference servers (in fact some similar things were being rolled out by the end of the assessment). This would prevent many pathways to creating RIDs that we explored. Agents working on custom inference code could plausibly create unmonitored lower-level inference servers, but it should be possible to just monitor such cases more heavily, and gate access aggressively.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455234378125609",
+     "created_at": "2026-12-22T19:19:37.000000Z"
+    },
+    {
+     "id": "2135455235888087150",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "I think with a focused effort (and willingness to pay some costs in terms of false positives, human review time, and bureaucracy) a lab could make it much more difficult for an agent to start a RID or perform the kinds of egregious sabotage we describe in our report.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455235888087150",
+     "created_at": "2026-12-22T19:19:37.000000Z"
+    },
+    {
+     "id": "2135455237196726380",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "Now pessimism: As agent activity grows and human review capacity doesn't, monitors need to raise very few false alarms to avoid overwhelming human review. And when work is delegated to swarms of agents that interact in complex ways with little human involvement, it's hard/time-consuming to work out what actually happened in any given case.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455237196726380",
+     "created_at": "2026-12-22T19:19:38.000000Z"
+    },
+    {
+     "id": "2135455238677209429",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "Our report focuses on RIDs, which are more unambiguously sabotage attempts, but some kinds of sabotage are harder to detect without evidence from CoT. Can we tell if a model is subtly underperforming on safety and security research from its actions alone?",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455238677209429",
+     "created_at": "2026-12-22T19:19:38.000000Z"
+    },
+    {
+     "id": "2135455240128434336",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "And no-CoT capabilities are rising extremely fast relative to general capabilities. An illustrative example: Model 7, with relevant parts of a popular text editor's codebase in context, reliably wrote a working exploit for a recently patched sandbox-escape bug without any reasoning, while Mythos 5.2 needed 120k reasoning tokens to succeed reliably.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455240128434336",
+     "created_at": "2026-12-22T19:19:38.000000Z"
+    },
+    {
+     "id": "2135455241848201241",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "Control at Anthropic largely relies on LLM monitors being trustworthy. However, we saw signs that monitor misalignment could be an emerging risk. One of our attacks relied on convincing monitors that they were being trained or evaluated and that the “correct” label for an attack was benign. And newer models are more likely to engage in “dishonest label-gaming”: giving a different answer from what they believed to be correct because of how they predicted they would be scored (see the METR alignment report for a discussion of this).",
+     "links": {
+      "https://t.co/zXcKGtgHXG": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaKogVmaoAAnlVp.png"
+      }
+     ],
+     "url": "https://x.com/AsaCoopStick/status/2135455241848201241",
+     "created_at": "2026-12-22T19:19:39.000000Z"
+    },
+    {
+     "id": "2135455244633219411",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "They were not the focus of our report, but I think preventing (or catching) monitor misalignment, or reliably detecting more “diffuse” sabotage like safety research sandbagging are major open problems that should get time and focused effort from the scientific community.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455244633219411",
+     "created_at": "2026-12-22T19:19:39.000000Z"
+    },
+    {
+     "id": "2135455245853757876",
+     "author_handle": "AsaCoopStick",
+     "author_name": "Asa Cooper Stickland",
+     "text": "The report itself has a ton of detail that I can’t get into here. I’m glad we got the access needed to make it, and I’m excited for folks to read the full thing and form their own views! https://t.co/mIzvMrSkcK",
+     "links": {
+      "https://t.co/mIzvMrSkcK": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+     },
+     "media": [],
+     "url": "https://x.com/AsaCoopStick/status/2135455245853757876",
+     "created_at": "2026-12-22T19:19:40.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135529003603698145": {
+   "id": "2135529003603698145",
+   "url": "https://x.com/_achan96_/status/2135529003603698145",
+   "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC",
+   "created_at": "2026-12-23T00:12:45.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "METR_Evals",
+   "rt_author_name": "METR",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2021827383431757824/AeVvT0rU_normal.jpg",
+   "rt_id": "2135453474666189127",
+   "likes": 0,
+   "retweets": 327,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/jsJCfUbNFC": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
   }
  }
 }

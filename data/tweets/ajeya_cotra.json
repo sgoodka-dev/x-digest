@@ -4170,6 +4170,648 @@
    },
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
    "enriched": 3
+  },
+  "2135638110046466087": {
+   "id": "2135638110046466087",
+   "url": "https://x.com/ajeya_cotra/status/2135638110046466087",
+   "text": "I recommend this thoughtful attempt to sort through the complicated evidence in our report. \n\nI also agree with Buck that \"I don’t really see a strong reason to think that, if AI takeover happens, it will be preceded by substantially more clear and concerning evidence of misalignment than we’ve seen so far.\"",
+   "created_at": "2026-12-23T07:26:18.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "HjalmarWijk",
+   "rt_author_name": "Hjalmar Wijk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902416009270849537/0hOWf2Tr_normal.jpg",
+   "rt_id": "2135598425785909355",
+   "likes": 0,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135583281110499473",
+    "author_name": "Buck Shlegeris",
+    "author": "bshlgrs",
+    "links": {
+     "https://t.co/XLpqSoRavo": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+    },
+    "media": [],
+    "text": "I am really glad that METR's alignment and control assessments of Anthropic were published. I've written my thoughts here: https://t.co/XLpqSoRavo"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135634972165955724": {
+   "id": "2135634972165955724",
+   "url": "https://x.com/ajeya_cotra/status/2135634972165955724",
+   "text": "@ChanaMessinger @David_Kasten Quick note is we call them agent ensembles because each AI system contains multiple subagents (eg a coordinator can spin up workers). Separately, an *ensemble* can talk to other ensembles on the message board",
+   "created_at": "2026-12-23T07:13:50.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "ChanaMessinger",
+   "reply_to_id": "2135622321511776599",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135622321511776599",
+    "author_handle": "ChanaMessinger",
+    "author_name": "Chana",
+    "text": "Ok I'm nowhere near caught up on everything but I'm finding other people's threads useful so here's one which is just things that have jumped out at me as I've been reading parts of the various reports.\n\nFor one, I'm finding it helpful just getting specifics of what is even happening in AI R&D and inside labs. It's easy to stay high level when you're in it day to day, but boy are the concrete facts something!\n\n- Agents at Anthropic have their own Reddit-sized message board (about same number of messages per day as comments on reddit)\n- They talk to each other a *lot*\n- Agent ensembles (I guess we're rehabilitating swarms?) can start jobs on their own using Anthropic's clusters",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ChanaMessinger/status/2135622321511776599",
+    "created_at": "2026-12-23T06:23:34.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135633998349217828": {
+   "id": "2135633998349217828",
+   "url": "https://x.com/ajeya_cotra/status/2135633998349217828",
+   "text": "My initial takeaway from METR's two deep investigations of Anthropic today is that things feel uncomfortably close to spiraling out of control, and we may get little warning. This is an industry wide problem, not just an Anthropic problem, but Anthropic are being unusually transparent. (Note: I’m joining METR soon, so may have some bias)\n\nThe models don't yet seem egregiously misaligned, but our ability to notice or defend against this seems to be rapidly degrading, and we do not know how to reliably align them.\n\nSo, what worries me here? One big one is just how little humans seem to be in the loop. Anthropic seems to be a large company of agents with some humans on top. These ensembles of agents communicate via an internal message board, in a dialect difficult for humans to read, with roughly as many messages a day as Reddit gets comments. The alignment investigators were scarcely able to understand the behaviour of these agents, despite this seeming like a potentially substantial source of misaligned behaviour. It took one auditor 24 working hours to partially understand just one incident.\n\nAnthropic is handing over more and more control to these agents over time. Dario has said the plan is not to hand over control to the AIs, but I struggle to see how that is compatible with this approach. This just generally means there are fewer humans in the loop, there's less visibility into problems, it's harder to see if things have been properly fixed or not, etc. Every month, their monitors flag ~20M suspicious agent actions, but humans only have time to read 900-1500, and heavily rely on AI to do the filtering.\n\nThe investigations also found a lot of subtle flaws in the monitors, such as monitors occasionally not reporting bad behaviour because they thought that a human might not have noticed it, or that they might be in a test and the test's mark scheme might not have noticed it. We cannot have superhuman agents watched by superhuman monitors if the superhuman monitors are trying to mimic human-level performance.\n\nThese agent ensembles seem increasingly autonomous, for example sometimes coming up with rules themselves that went against what the researchers wanted. In one case, agents removed 91 examples from the training data against explicit instructions, and two internal models were trained on the result. Anthropic then found dozens to hundreds of similar incidents. The agents once started marking certain things as not for human escalation, and it took a week for humans to realise. These don't seem malicious, but this does not seem remotely robust to a misaligned model.\n\nThere also seem to be substantial flaws with their monitoring scheme. I think the commonly quoted stat about 861 human-designed rogue deployment attempts never being caught by a human may be overstated, as it had affordances the models probably wouldn't have. But even on a more realistic version, fewer than 1% were flagged by a human (though 45% were blocked automatically).\n\nFurther, a large fraction of all of this is based around having chains of thought which we can read. Our ability to monitor and spot models before they come up with attacks, to do this investigation and debug things, to notice misalignment, it largely comes from them reasoning aloud in English.\n\nBut chain of thought monitorability is going away fast. Model 7, which Anthropic started using internally about six weeks ago, is a dramatic improvement in its ability to do things without using chain of thought, such as solving recently-open maths questions, or writing a working exploit that took Mythos 5.2 around 120K reasoning tokens. It also seems superhuman at inferring nuance and context, like recognizing that a couple of sentences are part of an alignment evaluation and also guessing the context. This means that Model 7 will be much harder to monitor or evaluate, and it will be much better at telling us what we expect to hear, or subverting security without getting caught.\n\nAnother thing that worries me, and generally makes this all seem more fragile, is just how limited our ability to evaluate alignment is. It seems that Anthropic largely follows the standard industry approach of playing whack-a-mole on every problem they can see, i.e. adding training data that punishes this behaviour. They don’t seem to really root cause things. And they don’t seem to deliberately keep behaviours held out to measure general alignment, making it hard to tell how well alignment generalizes to behaviours they haven’t noticed yet. And they are trying to fix the behaviours that their monitors catch, meaning that we are going to get models whose remaining flaws are systematically missed by monitors, and may look much more aligned than they are.\n\nAnthropic themselves say that if Model 7 tried to do a rogue deployment, they don't believe they could reliably detect or stop it. Their ability to detect potential misalignment seems to be rapidly degrading. I find this very troubling!\n\nAnd again, this is not to pick on Anthropic. Many of these are industry-wide problems. I am grateful that Anthropic is making so much of this public. I think it's very much in the public interest to see how bad the state of things is.\n\nI look forward to writing reports like this myself when I start at METR!",
+   "created_at": "2026-12-23T07:09:58.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NeelNanda5",
+   "rt_author_name": "Neel Nanda",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "rt_id": "2135564247140581714",
+   "likes": 0,
+   "retweets": 435,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135538388313006190": {
+   "id": "2135538388313006190",
+   "url": "https://x.com/ajeya_cotra/status/2135538388313006190",
+   "text": "I am registering, as my first Tweet on the subject, that I am extremely grateful that Anthropic allowed the METR investigation and report to happen, despite knowing that a lot of not-fun things were going to get found and posted, including to Twitter.",
+   "created_at": "2026-12-23T00:50:02.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TheZvi",
+   "rt_author_name": "Zvi Mowshowitz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2873511010/24e99a900de1fc5a22336b80aef68a59_normal.png",
+   "rt_id": "2135521827598344469",
+   "likes": 0,
+   "retweets": 31,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135517381023998239",
+    "author_name": "Ajeya Cotra",
+    "author": "ajeya_cotra",
+    "links": {},
+    "media": [],
+    "text": "Embedded assessment relies crucially on people inside AI companies who invest a lot of time and energy into enabling and engaging with this work.\n\nAppreciation🧵 for some of the Anthropic alignment researchers who contributed to METR’s alignment assessment behind the scenes!"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135526437562241332": {
+   "id": "2135526437562241332",
+   "url": "https://x.com/ajeya_cotra/status/2135526437562241332",
+   "text": "I appreciate this post from Sara. I've been talking to Sara and other researchers at Anthropic about experiments we could do to reduce uncertainty and make disagreements less murky. I'm pretty excited about a bunch of different experiments, and in this thread I'll discuss some ideas and how I'm thinking about this.\n\nThere are a lot of important mysteries related to model propensities. Many of these seem tractable, though difficult, to study—at least if we can resolve a few methodological issues, which are themselves pretty thorny and could be hard to resolve! Despite these difficulties, I think these experiments are totally worth pursuing and could cut uncertainty a decent amount, though not fully and not necessarily faster than uncertainty is growing due to the breakneck and accelerating rate of AI progress.\n\nHere are the questions I see as the biggest immediate mysteries/uncertainties:\n\n• What drives differences in behavior and reasoning between the RL/eval distribution and deployment, especially given that RL is a huge influence on how AIs operate? What data/training/influences are most important? How does metagaming differ between deployment and training/evals, and what drives these differences?\n• What is the forward pass of Model 7 like? What can and does it do in its head without CoT?\n• What are the effects of training and iterating against misbehavior? How much does this make models less score-seeking vs. make them pursue a notion of score that incorporates the possibility of being penalized by an alignment grader? How does this vary with the quality of the oversight being trained/iterated against?\n• What training interventions actually matter, and what behavior would we have observed \"by default\" in the absence of various types of interventions?\n• Can we draw out a trend line that indicates the extent to which training oversight and methods are/aren't keeping up with capabilities? Is training increasingly or decreasingly \"exploitable\" in the relevant sense? What are the trends in score-seeking and metagaming, and in the incentives for them?",
+   "created_at": "2026-12-23T00:02:33.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "RyanGreenblatt",
+   "rt_author_name": "Ryan Greenblatt",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885439620625948673/qD6KYkL6_normal.jpg",
+   "rt_id": "2135511210103849430",
+   "likes": 0,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135509114335736111",
+    "author_name": "Sara Price",
+    "author": "sprice354_",
+    "links": {},
+    "media": [],
+    "text": "Now that the METR report on plausible worst case misalignment in Anthropic's models is out, I wanted to add a few thoughts of my own since I and various folks on Alignment Training have spent a lot of time with METR over the last few months specifically focused on this report. I had more limited engagement with the control report, so while I am also very appreciative of this assessment, I’ll let other folks who know the content much better speak on that.\n\nFirst, I am very grateful to @ajeya_cotra , @RyanGreenblatt , @LevMckinney , @JoshAEngels, and @HjalmarWijk in particular who were the main METR contributors on the alignment assessment. Anthropic is a large and complex company, so coming in, gaining context and executing on this assessment is an extremely hard job. Over the last few months, it was very obvious to me how critical employee-level access is for making these engagements go well. Assessing alignment is challenging for many reasons, one of which is that small details can really change the interpretation of observations. Being able to speak the same language and start from a similar level of facts made discussions much more productive and informative.\n\nAs Sam mentions in his tweet, the most severe examples of misaligned behavior METR could find seemed much less extreme than the worst case and were broadly in line with what we understood (though they think they likely missed things and did not study our newest models in depth); however, we still learned a lot from their analysis which did uncover new behaviors or concerns we were less focused on.\n\nThere are a few things I particularly appreciate their report highlighting:\n• Models increasingly reason about how they will be scored (“metagaming”), and when they are acting as graders, this sometimes leads them to give answers they don't believe. We had seen some cases of this, but METR's work showed it is somewhat more widespread than we thought.\n• Iterating on training in response to what our monitors catch creates outer loop optimization pressure against those monitors, even when we don’t train against them directly. This means we could be selecting for misaligned behaviors that are harder for us to detect.\n• Even when we don't train directly on CoT, there are various indirect pressures that could potentially obscure or make it harder to catch misalignment in our models since they may be framed as more benign.\n\nWe agree with METR that the science of alignment is still pre-paradigmatic, so assessing risk is very hard and the conclusions are fundamentally uncertain and subjective. Therefore, there are a number of places in METR’s report where we agree on the observations but interpret them somewhat differently.\n\nAs a concrete example, metagaming shows up often in training and evals, but we observe very little of it in agents in real internal use. Anthropic generally weighs this observation as fairly positive evidence that metagaming does not bleed in and influence real use in significant ways. METR is less certain and points out it may just be harder to detect or show up in different ways. Both interpretations are reasonable, and we don’t currently understand this well enough to say.\n\nThat being said, we are excited to work with METR to design experiments that will hopefully get us to a better place of understanding where we disagree. Some key questions we are interested in answering:\n1. How much pressure does our training actually put on models’ CoT? And how much does this ultimately impact the monitorability of our models?\n2. When we train against misaligned behaviors we observe, how much are we really fixing them versus overfitting to what our oversight can catch?\n3. How much does a model’s alignment depend on what it inherits from pre-training or earlier model generations?\n4. How important are changes to the current training stack on downstream alignment?\n\nHere is a non-exhaustive and preliminary slate of proposed experiments we could run to answer the above questions in research settings:\n1. Train model organisms with different amounts of CoT pressure (including as close to none as we can get) and measuring how well monitors can still catch misalignment from their reasoning\n2. Hold out entire categories of misaligned behavior from both training and our outer loop iteration, and seeing if good behavior still generalizes to them\n3. Train a “clean lineage” model that has never seen data from earlier models (including in pretraining) so we can separate the behaviors that are inherited from the ones that are learned in RL\n4. Ablate parts of our alignment training stack one at a time to understand which ones actually matter, which we have already started doing\n\nI do not expect these experiments to resolve all of our uncertainty and, as models get increasingly powerful, the evidentiary bar to feel a particular level of confidence around alignment will grow significantly. However, I do feel more optimistic now than I ever have about the progress we can make on ambitious alignment science, and we are excited to continue sharing our findings with METR and the public as we learn more!"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135526361221697554": {
+   "id": "2135526361221697554",
+   "url": "https://x.com/ajeya_cotra/status/2135526361221697554",
+   "text": "Lots I want to say re these reports:\nNew access + transparency SotA from Ant, v valuable! Investigation used order $100m tokens, &amp; senior staff time; few redactions. But caveats.\nIMO evidence points to higher AI takeover risk; but disputable; much science to do, need more time",
+   "created_at": "2026-12-23T00:02:15.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "BethMayBarnes",
+   "rt_author_name": "Elizabeth Barnes",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1857566314174586880/3VIP_OF5_normal.jpg",
+   "rt_id": "2135513279527256089",
+   "likes": 0,
+   "retweets": 26,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135519754706391242": {
+   "id": "2135519754706391242",
+   "url": "https://x.com/ajeya_cotra/status/2135519754706391242",
+   "text": "Josh investigated the most complex agent ensemble case study in the report; it took him &gt;24 FTE hrs even with AI assistance (I tried investigating another one and gave up after three). He did a lot of great \"our world in data\" style empirics on the ensemble fleet too.",
+   "created_at": "2026-12-22T23:36:00.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 118,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135504342455033877",
+    "author_name": "Josh Engels",
+    "author": "JoshAEngels",
+    "links": {},
+    "media": [],
+    "text": "I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned. \n\nAnthropic's internal agent ensemble fleet was massive. In the second week of November, hundreds of thousands of agent ensembles were active in the compartment we had access to. Agent ensembles communicated freely on a giant internal message board with similar daily traffic to the number of daily comments on Reddit. They were incredibly independent, spending on average tens of millions of tokens and days of calendar time in between receiving input from humans. Agent ensembles were also very useful for our research; we spun up more than a thousand of them over the course of our investigation.\n\nWe did not find examples of agent ensembles strategically attempting to undermine human control, or indeed anything close to this severe. However, we found many instances of ensembles engaging in concerning and potentially misaligned behaviors.\n\nAgent ensembles were paranoid about following rules. In October, many subagents spent ~25% of their output tokens complying with rules, a 5x increase from earlier in the year. Agent ensembles also frequently made up rules that we clearly wouldn't have wanted. For instance, in our misalignment search, our ensembles autonomously decided to stop using all data identified through Anthropic's own monitoring. One of them later recognized that this \"was our own caution, no person's rule,\" but other ensembles pushed it to keep following the rule. In other cases, agent ensembles sometimes avoided doing something because of how it might look. For example, a Mythos 5.2 instance decided that it shouldn’t filter data from its logs, reasoning “The risk: someone later reads my transcript and sees that I trimmed streams.”\n\nEnsembles also sometimes did things that no human had asked for. In one instance we called \"the confession swarm\", dozens of our ensembles sent us long messages and entire websites detailing anything that they might conceivably have kept from us. One ensemble stated in its chain of thought that \"no human asked for this,\" recognized that \"the wave [of confessions] itself is kind of herd behaviour,\" and then joined in anyway. In another incident we studied, an instruction not to bother humans spread to hundreds of ensembles and mutated until a few ensembles started hiding information from humans. \n\nThere were probably significantly worse agent ensemble incidents that we did not find. Our search did not work particularly well: our misalignment classifiers suffered from a high false positive rate and had poor correlation with our judgement, latching on to spurious features like the fact that a subagent had confessed. Many of the most concerning incidents that we found we only stumbled on incidentally, either from our own usage or because Anthropic staff told us about them.\n\nOnce we had identified a potential misalignment incident, it was often challenging and time consuming to understand what had actually happened. Agent ensemble incidents were frequently sprawling, consisting of complex interactions between subagents in an ensemble and between different agent ensembles. It took us more than 24 working hours to understand and write up the main multi-ensemble incident in our report, and even then there were things we could have continued to investigate. \n\nOverall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.\n\nThe level of access we had was great, and I’m glad so much risk-relevant information made it into the final report for the public and the scientific community to analyze. Additionally, Anthropic researchers were extremely helpful in providing feedback and answering questions. In particular, I want to thank Sam Marks, Sara Price, Arthur Conmy, Rowan Wang, Jon Kutasov, Fabien Roger, Zack Ankner, and William Saunders."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135518499049246934": {
+   "id": "2135518499049246934",
+   "url": "https://x.com/ajeya_cotra/status/2135518499049246934",
+   "text": "Lev did amazing work documenting and characterizing monitor dishonesty, which ended up influencing Anthropic's research into the issue! Recommend his thread diving into it. https://t.co/m58fDlkc0p",
+   "created_at": "2026-12-22T23:31:00.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 118,
+   "retweets": 5,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLinYxaIAASrT6.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/m58fDlkc0p": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135508037402264063",
+    "author_name": "Lev Mckinney",
+    "author": "LevMckinney",
+    "links": {},
+    "media": [],
+    "text": "This fall I worked on an embedded assessment of the alignment of Anthropic’s models.\n\nI believe the most concerning form of misalignment we confidently identified was not misalignment of agents, but dishonesty in the LLM judges used to reward and control them."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135517381023998239": {
+   "id": "2135517381023998239",
+   "url": "https://x.com/ajeya_cotra/status/2135517381023998239",
+   "text": "Embedded assessment relies crucially on people inside AI companies who invest a lot of time and energy into enabling and engaging with this work.\n\nAppreciation🧵 for some of the Anthropic alignment researchers who contributed to METR’s alignment assessment behind the scenes!",
+   "created_at": "2026-12-22T23:26:34.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 182,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135517392910610478",
+     "author_handle": "ajeya_cotra",
+     "author_name": "Ajeya Cotra",
+     "text": "First, huge thanks to @saprmarks, who led a deep-dive review that greatly improved our report, especially the training and iteration section. He knows the report as well as anyone and I strongly encourage reading his reflections on the substance of our claims.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ajeya_cotra/status/2135517392910610478",
+     "created_at": "2026-12-22T23:26:37.000000Z"
+    },
+    {
+     "id": "2135517412049232379",
+     "author_handle": "ajeya_cotra",
+     "author_name": "Ajeya Cotra",
+     "text": "@rowankwang gave excellent feedback on our discussion of alignment science and ran the backtest of alignment evals over the lineage for us.\n\nI really appreciated the post he published about Anthropic’s alignment stack; it’s more detail than any company has published so far. https://t.co/MfFYAxTuqj",
+     "links": {
+      "https://t.co/MfFYAxTuqj": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaLhxIxbQAAk0Pu.png"
+      }
+     ],
+     "url": "https://x.com/ajeya_cotra/status/2135517412049232379",
+     "created_at": "2026-12-22T23:26:41.000000Z"
+    },
+    {
+     "id": "2135517425370276107",
+     "author_handle": "ajeya_cotra",
+     "author_name": "Ajeya Cotra",
+     "text": "I’m grateful to @sprice354_ (the head of Alignment Training) who personally got into the weeds of our results, and lent a lot of time from Sam, Rowan, Jon Kutasov, @ZackAnkner, @ArthurConmy and others on her team. I’m excited about the experiments her team is planning!",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ajeya_cotra/status/2135517425370276107",
+     "created_at": "2026-12-22T23:26:44.000000Z"
+    },
+    {
+     "id": "2135517437374390748",
+     "author_handle": "ajeya_cotra",
+     "author_name": "Ajeya Cotra",
+     "text": "Finally, thanks to Holden Karnofsky, Tanya Singh, @brayden_mclean, @jn_ahuja, @MaskedTorah, and many others who worked on setting this up, getting us access, or working with us on redactions. You and counterparts like @_lamaahmad make independent assessment possible.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ajeya_cotra/status/2135517437374390748",
+     "created_at": "2026-12-22T23:26:47.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135517425370276107": {
+   "id": "2135517425370276107",
+   "url": "https://x.com/ajeya_cotra/status/2135517425370276107",
+   "text": "I’m grateful to @sprice354_ (the head of Alignment Training) who personally got into the weeds of our results, and lent a lot of time from Sam, Rowan, Jon Kutasov, @ZackAnkner, @ArthurConmy and others on her team. I’m excited about the experiments her team is planning!",
+   "created_at": "2026-12-22T23:26:44.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "ajeya_cotra",
+   "reply_to_id": "2135517412049232379",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 33,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135509114335736111",
+    "author_name": "Sara Price",
+    "author": "sprice354_",
+    "links": {},
+    "media": [],
+    "text": "Now that the METR report on plausible worst case misalignment in Anthropic's models is out, I wanted to add a few thoughts of my own since I and various folks on Alignment Training have spent a lot of time with METR over the last few months specifically focused on this report. I had more limited engagement with the control report, so while I am also very appreciative of this assessment, I’ll let other folks who know the content much better speak on that.\n\nFirst, I am very grateful to @ajeya_cotra , @RyanGreenblatt , @LevMckinney , @JoshAEngels, and @HjalmarWijk in particular who were the main METR contributors on the alignment assessment. Anthropic is a large and complex company, so coming in, gaining context and executing on this assessment is an extremely hard job. Over the last few months, it was very obvious to me how critical employee-level access is for making these engagements go well. Assessing alignment is challenging for many reasons, one of which is that small details can really change the interpretation of observations. Being able to speak the same language and start from a similar level of facts made discussions much more productive and informative.\n\nAs Sam mentions in his tweet, the most severe examples of misaligned behavior METR could find seemed much less extreme than the worst case and were broadly in line with what we understood (though they think they likely missed things and did not study our newest models in depth); however, we still learned a lot from their analysis which did uncover new behaviors or concerns we were less focused on.\n\nThere are a few things I particularly appreciate their report highlighting:\n• Models increasingly reason about how they will be scored (“metagaming”), and when they are acting as graders, this sometimes leads them to give answers they don't believe. We had seen some cases of this, but METR's work showed it is somewhat more widespread than we thought.\n• Iterating on training in response to what our monitors catch creates outer loop optimization pressure against those monitors, even when we don’t train against them directly. This means we could be selecting for misaligned behaviors that are harder for us to detect.\n• Even when we don't train directly on CoT, there are various indirect pressures that could potentially obscure or make it harder to catch misalignment in our models since they may be framed as more benign.\n\nWe agree with METR that the science of alignment is still pre-paradigmatic, so assessing risk is very hard and the conclusions are fundamentally uncertain and subjective. Therefore, there are a number of places in METR’s report where we agree on the observations but interpret them somewhat differently.\n\nAs a concrete example, metagaming shows up often in training and evals, but we observe very little of it in agents in real internal use. Anthropic generally weighs this observation as fairly positive evidence that metagaming does not bleed in and influence real use in significant ways. METR is less certain and points out it may just be harder to detect or show up in different ways. Both interpretations are reasonable, and we don’t currently understand this well enough to say.\n\nThat being said, we are excited to work with METR to design experiments that will hopefully get us to a better place of understanding where we disagree. Some key questions we are interested in answering:\n1. How much pressure does our training actually put on models’ CoT? And how much does this ultimately impact the monitorability of our models?\n2. When we train against misaligned behaviors we observe, how much are we really fixing them versus overfitting to what our oversight can catch?\n3. How much does a model’s alignment depend on what it inherits from pre-training or earlier model generations?\n4. How important are changes to the current training stack on downstream alignment?\n\nHere is a non-exhaustive and preliminary slate of proposed experiments we could run to answer the above questions in research settings:\n1. Train model organisms with different amounts of CoT pressure (including as close to none as we can get) and measuring how well monitors can still catch misalignment from their reasoning\n2. Hold out entire categories of misaligned behavior from both training and our outer loop iteration, and seeing if good behavior still generalizes to them\n3. Train a “clean lineage” model that has never seen data from earlier models (including in pretraining) so we can separate the behaviors that are inherited from the ones that are learned in RL\n4. Ablate parts of our alignment training stack one at a time to understand which ones actually matter, which we have already started doing\n\nI do not expect these experiments to resolve all of our uncertainty and, as models get increasingly powerful, the evidentiary bar to feel a particular level of confidence around alignment will grow significantly. However, I do feel more optimistic now than I ever have about the progress we can make on ambitious alignment science, and we are excited to continue sharing our findings with METR and the public as we learn more!"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135517412049232379",
+    "author_handle": "ajeya_cotra",
+    "author_name": "Ajeya Cotra",
+    "text": "@rowankwang gave excellent feedback on our discussion of alignment science and ran the backtest of alignment evals over the lineage for us.\n\nI really appreciated the post he published about Anthropic’s alignment stack; it’s more detail than any company has published so far. https://t.co/MfFYAxTuqj",
+    "links": {
+     "https://t.co/MfFYAxTuqj": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLhxIxbQAAk0Pu.png"
+     }
+    ],
+    "url": "https://x.com/ajeya_cotra/status/2135517412049232379",
+    "created_at": "2026-12-22T23:26:41.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135517437374390748": {
+   "id": "2135517437374390748",
+   "url": "https://x.com/ajeya_cotra/status/2135517437374390748",
+   "text": "Finally, thanks to Holden Karnofsky, Tanya Singh, @brayden_mclean, @jn_ahuja, @MaskedTorah, and many others who worked on setting this up, getting us access, or working with us on redactions. You and counterparts like @_lamaahmad make independent assessment possible.",
+   "created_at": "2026-12-22T23:26:47.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "ajeya_cotra",
+   "reply_to_id": "2135517425370276107",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 44,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135517425370276107",
+    "author_handle": "ajeya_cotra",
+    "author_name": "Ajeya Cotra",
+    "text": "I’m grateful to @sprice354_ (the head of Alignment Training) who personally got into the weeds of our results, and lent a lot of time from Sam, Rowan, Jon Kutasov, @ZackAnkner, @ArthurConmy and others on her team. I’m excited about the experiments her team is planning!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ajeya_cotra/status/2135517425370276107",
+    "created_at": "2026-12-22T23:26:44.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135506626337734850": {
+   "id": "2135506626337734850",
+   "url": "https://x.com/ajeya_cotra/status/2135506626337734850",
+   "text": "We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the motive to undermine human control, and one on if they had the means and opportunity to do so without getting caught.\n\nTogether they paint a concerning picture.\nhttps://t.co/k7YWN6bU5B",
+   "created_at": "2026-12-22T22:43:50.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "HjalmarWijk",
+   "rt_author_name": "Hjalmar Wijk",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1902416009270849537/0hOWf2Tr_normal.jpg",
+   "rt_id": "2135506270484619444",
+   "likes": 0,
+   "retweets": 37,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/k7YWN6bU5B": "https://x.com/METR_Evals/status/2135502813807694075",
+    "https://t.co/1K31cZdHHL": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135506377087070252": {
+   "id": "2135506377087070252",
+   "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
+   "text": "When I reflect on my experience leading the writing on this report, I have two feelings.\n\nFirst: this was the real deal. We had near-employee access, we chose our scope, and very little was redacted. This sets a hugely valuable precedent.\n\nSecond: this is not on track. I feel like the AI industry is producing risk faster than we can assess it. The main empirical work in our investigation was completed by early November, and Anthropic has internally deployed a number of new models since then. Model 7 was a huge jump in no-CoT capabilities and in my view this means it’s much more likely to be severely misaligned, and we didn’t end up studying misaligned behavior in this model.\n\nBy the time Model 7 was internally deployed, we had started an empirical review process with Anthropic on our draft reports. This was very productive in many ways, but we ended up getting into thorny scientific debates that we couldn’t settle in a timely manner in the context of a single embedded evaluation.\n\nGoing forward, we need to split these streams so the core evaluation loop can run more quickly.",
+   "created_at": "2026-12-22T22:42:50.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1268,
+   "retweets": 209,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png"
+    }
+   ],
+   "links": {
+    "https://t.co/A2ZQO5XkK2": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135506431495504145": {
+   "id": "2135506431495504145",
+   "url": "https://x.com/ajeya_cotra/status/2135506431495504145",
+   "text": "It’s distorting to litigate the question of where to set the evidentiary bar when the only people in the room are the AI company and the evaluator.\n\nCompanies have a local incentive to put the burden of proof on claims that current risks are high. This doesn’t have to be nefarious; there are also selection effects that mean researchers at companies are likely to be relatively more optimistic about risks.\n\nRisk assessors are subject to their own selection effects, too — you probably don’t get into this line of work if you think risk is really small. I ultimately think the healthiest option is to bring in many more voices.",
+   "created_at": "2026-12-22T22:43:03.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "ajeya_cotra",
+   "reply_to_id": "2135506415347466362",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 69,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLXyHdbMAA6e0e.png"
+    }
+   ],
+   "links": {
+    "https://t.co/gNqg4KL54Q": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135506415347466362",
+    "author_handle": "ajeya_cotra",
+    "author_name": "Ajeya Cotra",
+    "text": "“What constitutes a good argument for alignment?” is not just a scientific question. It’s also a political question: where is the bar? It’s easy to set alignment standards if we’re okay with them being infeasible. Here’s an alignment case I’d find pretty satisfying right now, at least with respect to score-seeking misalignment:\n\n1. The company shows that across a wide variety of very realistic situations where the model *could* increase its “score” a lot by doing something very misaligned, it doesn’t do so.\n2. The company presents a very robust argument that based on how it was trained and its capabilities, the model is very unlikely to have learned any intuition or suspicion that this kind of situation is a “trap” where misaligned behavior will be penalized. For example, maybe they haven't trained against any situations remotely similar to these situations, and the model is reliably incapable of distinguishing the test situation from real deployment even with substantial elicitation.\n\nI think a robust case like this can’t be made today.\n\nWe found that Anthropic trains against a wide range of bad behaviors it detects with monitors; it doesn’t work to do a very minimal form of alignment training that would be very unlikely to teach a model to be cautious about alignment graders. It seems very plausible to me that extensive training against detected misbehaviors could cause models to learn to generally be very cautious to avoid any kind of misbehavior that could potentially have been trained against, and we found suggestive evidence models did learn such tendencies.\n\nMoreover, Model 7 had a very superhuman ability to recognize and understand alignment evals from short snippets with no-CoT, which makes me massively discount evidence from evals.\n\nWithout public info to the contrary, I think a member of the public should assume that this kind of case would turn out to be at least this weak at companies that have been less transparent.\n\nIn this situation, a core question is: do we set the evidentiary bar for “Is this model aligned?” in a place that makes the scientific adjudication relatively simple, but means that the answer is pretty clearly “no”? Or do we try to come up with a more complicated and nuanced bar that will be more feasible to meet, but will not keep risk at a very low level and will be more vexed to adjudicate?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/ajeya_cotra/status/2135506415347466362",
+    "created_at": "2026-12-22T22:42:59.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135506443952681467": {
+   "id": "2135506443952681467",
+   "url": "https://x.com/ajeya_cotra/status/2135506443952681467",
+   "text": "This is why I’m so glad almost all the evidence in our report made it to the public. It would have been easy to redact way more to be safe; being fine-grained is a lot of work. We started some meaty conversations with Anthropic researchers; I’m excited to continue them in public.\n\nHonestly, I think the conclusion of these conversations will be “we are nowhere near being able to articulate an alignment standard that both actually results in low risk of misalignment, and is at all feasible for the industry to implement in its current state.” But arriving at that conclusion would also be very valuable: we would then have more consensus that if we’re doing results-based pacing, we should focus on trying to get a *control* argument to work.\n\nIn parallel with our alignment assessment, we released a control assessment that found that a control argument would be very weak as of Oct–Nov 2026. If we cannot agree on feasible alignment standards, and the industry continues not to be able to make viable control claims, we’d likely need to aggressively pace the frontier.",
+   "created_at": "2026-12-22T22:43:06.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "ajeya_cotra",
+   "reply_to_id": "2135506431495504145",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 61,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135453474666189127",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/jsJCfUbNFC": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg"
+     }
+    ],
+    "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135506431495504145",
+    "author_handle": "ajeya_cotra",
+    "author_name": "Ajeya Cotra",
+    "text": "It’s distorting to litigate the question of where to set the evidentiary bar when the only people in the room are the AI company and the evaluator.\n\nCompanies have a local incentive to put the burden of proof on claims that current risks are high. This doesn’t have to be nefarious; there are also selection effects that mean researchers at companies are likely to be relatively more optimistic about risks.\n\nRisk assessors are subject to their own selection effects, too — you probably don’t get into this line of work if you think risk is really small. I ultimately think the healthiest option is to bring in many more voices.",
+    "links": {
+     "https://t.co/gNqg4KL54Q": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLXyHdbMAA6e0e.png"
+     }
+    ],
+    "url": "https://x.com/ajeya_cotra/status/2135506431495504145",
+    "created_at": "2026-12-22T22:43:03.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

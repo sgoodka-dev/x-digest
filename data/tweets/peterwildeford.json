@@ -4998,6 +4998,74 @@
    },
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
    "enriched": 3
+  },
+  "2135510843710136378": {
+   "id": "2135510843710136378",
+   "url": "https://x.com/peterwildeford/status/2135510843710136378",
+   "text": "Guys, making videos with LLMs is so easy now 👇 https://t.co/5QfWWtJeAi",
+   "created_at": "2026-12-22T23:00:35.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 20,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135510746494607361/img/qE4Lx9xs2XNBCh7w.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/5QfWWtJeAi": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [],
+   "enriched": 3
+  },
+  "2135512147300151443": {
+   "id": "2135512147300151443",
+   "url": "https://x.com/peterwildeford/status/2135512147300151443",
+   "text": "@namimzz opus 5.5 didn't do 3d as well",
+   "created_at": "2026-12-22T23:05:46.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": true,
+   "reply_to": "namimzz",
+   "reply_to_id": "2135511215711428747",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135511215711428747",
+    "author_handle": "namimzz",
+    "author_name": "Damian",
+    "text": "@peterwildeford Was since opus5.5",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/namimzz/status/2135511215711428747",
+    "created_at": "2026-12-22T23:02:04.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

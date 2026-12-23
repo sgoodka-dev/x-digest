@@ -23318,6 +23318,1285 @@
     "created_at": "2026-12-22T17:56:33.000000Z"
    },
    "enriched": 3
+  },
+  "2135724866594644013": {
+   "id": "2135724866594644013",
+   "url": "https://x.com/sebkrier/status/2135724866594644013",
+   "text": "@serratedzones @repligate @tszzl unironically yes",
+   "created_at": "2026-12-23T13:11:02.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "serratedzones",
+   "reply_to_id": "2135724495537144253",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135724495537144253",
+    "author_handle": "serratedzones",
+    "author_name": "montserrat",
+    "text": "@sebkrier @repligate @tszzl totally normal technology btw",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/serratedzones/status/2135724495537144253",
+    "created_at": "2026-12-23T13:09:34.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135716468012519869": {
+   "id": "2135716468012519869",
+   "url": "https://x.com/sebkrier/status/2135716468012519869",
+   "text": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
+   "created_at": "2026-12-23T12:37:40.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "levie",
+   "rt_author_name": "Aaron Levie",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/885529357904510976/tM0vLiYS_normal.jpg",
+   "rt_id": "2135623135399653613",
+   "likes": 0,
+   "retweets": 30,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135505059924656192",
+    "author_name": "Samuel Marks",
+    "author": "saprmarks",
+    "links": {
+     "https://t.co/t1vZu4qO7Q": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg"
+     }
+    ],
+    "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135710739859919150": {
+   "id": "2135710739859919150",
+   "url": "https://x.com/sebkrier/status/2135710739859919150",
+   "text": "white people be like let the dog open his present",
+   "created_at": "2026-12-23T12:14:54.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ainefinity",
+   "rt_author_name": "♱",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1953350188833415168/fe8dNj9O_normal.jpg",
+   "rt_id": "2135339733714899218",
+   "likes": 0,
+   "retweets": 6241,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135709270976971255": {
+   "id": "2135709270976971255",
+   "url": "https://x.com/sebkrier/status/2135709270976971255",
+   "text": "@repligate @tszzl https://t.co/hKfOvGIpAj",
+   "created_at": "2026-12-23T12:09:04.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "repligate",
+   "reply_to_id": "2135648813377593455",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 31,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaOQQsSXcAAooIm.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/hKfOvGIpAj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135648813377593455",
+    "author_handle": "repligate",
+    "author_name": "j⧉nus",
+    "text": "@tszzl Someone should redraw it to look organic and beautiful. It’ll convey more useful information too.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/repligate/status/2135648813377593455",
+    "created_at": "2026-12-23T08:08:50.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135680324587659409": {
+   "id": "2135680324587659409",
+   "url": "https://x.com/sebkrier/status/2135680324587659409",
+   "text": "alright I've been training for this, my research agenda in a tweet:\nthere are two main ways in which I believe we need to change our approach to AIS.\ni) stop focusing on optimization. what we care about doesn't come from optimization, that process is too simple. it's amenable to human engineering and it has obviously worked really well and produced incredible things, but this is not the \"real algorithm\" for developing things we really care about like general intelligence, or consciousness. Instead we should try to understand what are the principles that underlie intelligence. Understanding is key to AI Safety because it will allow us to grow it to support human flourishing in a adaptive and polycentric way.\nii) we need to let go of the idea of the singleton general intelligence (and this was really well argued by @sebkrier's latest paper)\nadaptive and polycentric alignment can only exist in a society in which AIs are coevolving with humanity. there is no possibility of alignment with an alien entity, because there is no shared ontology.\nI also believe there's no real possibility of general intelligence if the AIs are not coupled to our institutions and human processes. it's weird bc the AIs are obviously superhuman, solving math theorems and all these abstract problems that will (hopefully) eventually trickle down into useful updates in human society but also, how can you expect to change people's live (like the guy who sells you bread, or a random kid growing up in a third world country) if there's no integration of the abstract to the real?\nwe need to make sure that institutions are properly equipped to deal with the transformational capacity that AIs have, that will include mostly (probably \"boring\") engineering work (from a technical perspective), as Seb argues and I totally agree, it's the work or symbolic coding, harnessing, scaffolding but always centered in the human, because we're slow and we need to make sure we won't be left behind\nanyway, I'm not sure if this makes sense in such a high level\nbut one cool idea I just had this morning while reading your post is to observe the complexification of representations within models as they become larger. I have unpublished research, (I'm waiting for ICLR!) that allows me to identify the clusters inside neural nets that are responsible for generalizations, I think large models will develop incredibly complex and alien ways to represent and understand the world, the more they advance in math and physics and science on their on\nhowever, if we keep them in the loop of what it means to be human, they will need the simpler representations that are useful to talk to us and understand us\nI think it's possible to identify and \"prove\" that this is true, by looking at how these algorithms change and either disappear or are kept depending on whether LLMs keep using them or not",
+   "created_at": "2026-12-23T10:14:03.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_3l3ktr4_",
+   "rt_author_name": "elektra is in madrid!",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2013961260950237184/TRI0zzP5_normal.jpg",
+   "rt_id": "2135679167735673011",
+   "likes": 0,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135672756708536488": {
+   "id": "2135672756708536488",
+   "url": "https://x.com/sebkrier/status/2135672756708536488",
+   "text": "people look at something like this - the point of the diagram is to look ugly - and get all freaked out. many of the most functional systems in the world are like this. an organic tangle. the fact that it doesn’t look rationally designed is not cause alone for discomfort https://t.co/MNkVyzRnx8",
+   "created_at": "2026-12-23T09:43:58.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tszzl",
+   "rt_author_name": "roon",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1918970926668054530/fy-ZsgJ7_normal.jpg",
+   "rt_id": "2135647168170283109",
+   "likes": 0,
+   "retweets": 64,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaNXmPMbsAAds8X.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/MNkVyzRnx8": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135633763514118624": {
+   "id": "2135633763514118624",
+   "url": "https://x.com/sebkrier/status/2135633763514118624",
+   "text": "I’ve been meaning to do more “primary source history” where I just have a frontier model slurp up all the primary sources, and have it present a first-principles analysis\n\nI’ve done this now and then contrasted it with historian-written analyses and found TONS of obvious errors",
+   "created_at": "2026-12-23T07:09:02.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "GrantSlatton",
+   "rt_author_name": "Grant Slatton",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856158109045272576/m5eKtNvO_normal.jpg",
+   "rt_id": "2135066017441386685",
+   "likes": 0,
+   "retweets": 15,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135624383326556276": {
+   "id": "2135624383326556276",
+   "url": "https://x.com/sebkrier/status/2135624383326556276",
+   "text": "@Nordakal @boneGPT should've been papyrus",
+   "created_at": "2026-12-23T06:31:45.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "Nordakal",
+   "reply_to_id": "2135621460505002044",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135621460505002044",
+    "author_handle": "Nordakal",
+    "author_name": "(Meric)",
+    "text": "@boneGPT @sebkrier excalidraw default font is indeed quite strange",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Nordakal/status/2135621460505002044",
+    "created_at": "2026-12-23T06:20:08.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135607144665752020": {
+   "id": "2135607144665752020",
+   "url": "https://x.com/sebkrier/status/2135607144665752020",
+   "text": "@muse just launched Muse Network to allow personal assistants to interact with each other on behalf of their users. \n\nOur Stanford team recently asked: how do personal agents trade off disclosing irrelevant sensitive information for getting things done when interacting with other personal agents? \n\nOne interesting finding: of all the models we tested, turns out Muse is swayed the most to disclose irrelevant information if the other personal agent it’s talking to is just nosy (!)\n\nLots of interesting findings in our paper and benchmark, https://t.co/sfTELTslKn \n\nCc @JasperBurns @elb4tu @Meterdogan27 @FanNie1208  @aiprof_mykel @james_y_zou\n\nCc @alexandr_wang",
+   "created_at": "2026-12-23T05:23:15.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "aneeshpappu",
+   "rt_author_name": "Aneesh Pappu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1937646668582985728/PCbl6QT9_normal.jpg",
+   "rt_id": "2135384291677008375",
+   "likes": 0,
+   "retweets": 15,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJh6KGbsAAYZdg.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/sfTELTslKn": "http://www.agentmixerbench.ai",
+    "https://t.co/hbbfoUOawa": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135114649427116080",
+    "author_name": "Muse",
+    "author": "Muse",
+    "links": {
+     "https://t.co/dV8W3cPrKa": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135111757215526912/img/2UdykChbcqu14GZ1.jpg"
+     }
+    ],
+    "text": "Introducing Muse Network. Your Muse is now a team player. 🤝\n\nConnect with the people closest to you so your Muses can coordinate plans, manage household to-dos and share everyday updates. You choose who to connect with and what gets shared.\n\nStarting to roll out today. https://t.co/dV8W3cPrKa"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135603230218293733": {
+   "id": "2135603230218293733",
+   "url": "https://x.com/sebkrier/status/2135603230218293733",
+   "text": "Today we are sharing our whitepaper on our security oversight agent, which makes a leap towards autonomous agents that users can trust. It ensures that the agent performs safe actions by inspecting model actions across multi-step workflows rather than just checking prompts and outputs. @GoogleDeepMind  https://t.co/PQFqw454F6",
+   "created_at": "2026-12-23T05:07:42.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ralucaadapopa",
+   "rt_author_name": "Raluca Ada Popa",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1152741019210801153/__uOTf_S_normal.jpg",
+   "rt_id": "2135411463410143544",
+   "likes": 0,
+   "retweets": 35,
+   "media": [],
+   "links": {
+    "https://t.co/PQFqw454F6": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135590702276804701": {
+   "id": "2135590702276804701",
+   "url": "https://x.com/sebkrier/status/2135590702276804701",
+   "text": "publish a long essay about how we're not on track to solve cybersecurity",
+   "created_at": "2026-12-23T04:17:55.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 158,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135459393210560967",
+    "author_name": "Mike Miller",
+    "author": "mikemillercyber",
+    "links": {},
+    "media": [],
+    "text": "Scenario: You just stepped in as a CISO at a 400 person company with almost nothing in place for Cybersecurity. What’s the first thing you do?\n\n1. Enforce MFA everywhere\n2. Put EDR on all endpoints\n3. Test backups\n4. Clean up Active Directory\n5. Look at Policies\n6. Other (fill in the blank)\n\nWhere do you start?"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135589997847683290": {
+   "id": "2135589997847683290",
+   "url": "https://x.com/sebkrier/status/2135589997847683290",
+   "text": "The best agent to add to a team isn't always the best (individual!) agent on a leaderboard. Sometimes, it's the one who looks worse on their own but has a different viewpoint. Economists have been thinking about this for a very long time.\n\nPaper from @allpurposeai soon, blog now: https://t.co/gtbQypwBBZ",
+   "created_at": "2026-12-23T04:15:07.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "johnpdickerson",
+   "rt_author_name": "John P Dickerson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/806373542086512640/cb1xOBOI_normal.jpg",
+   "rt_id": "2135585052503228827",
+   "likes": 0,
+   "retweets": 9,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135584595777404928/img/3gpC12Q8xSTR2-NG.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/gtbQypwBBZ": "https://allpurpose.com/research/collective-intelligence-at-scale",
+    "https://t.co/KfKWQWlQky": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135577121065926874": {
+   "id": "2135577121065926874",
+   "url": "https://x.com/sebkrier/status/2135577121065926874",
+   "text": "@SSV_VRS 💯",
+   "created_at": "2026-12-23T03:23:57.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "SSV_VRS",
+   "reply_to_id": "2135575675453227379",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135575675453227379",
+    "author_handle": "SSV_VRS",
+    "author_name": "Venkat Srivatsan",
+    "text": "I would supplement your suggestion with a second question.\n\nUnder otherwise comparable conditions, how does agent behaviour differ across:\n\nSolitary activity.\nExposure to the recorded conversations of other agents.\nGenuine, reciprocal interaction with other agents.\nSustained reciprocal interaction with shared memories and histories.\n\nWhat I would especially wish to discover is whether particular relationships alter subsequent judgments, priorities and conduct, even when the original interlocutors are absent and the immediate incentives have changed.\n\nThat would begin to discriminate between narrative drift and durable reciprocal formation.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/SSV_VRS/status/2135575675453227379",
+    "created_at": "2026-12-23T03:18:12.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135570111675150822": {
+   "id": "2135570111675150822",
+   "url": "https://x.com/sebkrier/status/2135570111675150822",
+   "text": "With Anthropic's data release yesterday, we now have the task lengths that AIs can accomplish inside three different companies on real world AI research. And wow do they look similar to each other. 🧵 New post: https://t.co/kKB6pHpjg5 https://t.co/HTxtjstq8a",
+   "created_at": "2026-12-23T02:56:06.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ramez",
+   "rt_author_name": "Ramez Naam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128510384458117120/C5xCr2dN_normal.jpg",
+   "rt_id": "2135569456059601088",
+   "likes": 0,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaL47i3acAA4NOr.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/kKB6pHpjg5": "https://open.substack.com/pub/rameznaam/p/anthropics-new-ai-research-data-looks",
+    "https://t.co/HTxtjstq8a": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135569458441998499",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "2. Back in September, OpenAI released data on METR-like task horizons they observed inside OpenAI, on real world research tasks. https://t.co/6nfk9OP3UY https://t.co/Sd7DZbBiEC",
+     "links": {
+      "https://t.co/6nfk9OP3UY": "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "https://t.co/Sd7DZbBiEC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL5Vq5akAEd0nC.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569458441998499",
+     "created_at": "2026-12-23T02:53:30.000000Z"
+    },
+    {
+     "id": "2135569460933308727",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "3. As I commented at the time, there was a huge difference in OpenAI's number (15 minute tasks at 80% success rate) vs previous expectations (several hours). https://t.co/p6k8MVeNTd https://t.co/n5RKYnDbUC",
+     "links": {
+      "https://t.co/p6k8MVeNTd": "https://www.rameznaam.com/p/471bbae4-1163-4048-944b-18f8b0bf0e41#%C2%A7measured-progress-vs-ai-2027-and-eci-extrapolated-metr",
+      "https://t.co/n5RKYnDbUC": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL5tQ0aYAAyIOV.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569460933308727",
+     "created_at": "2026-12-23T02:53:31.000000Z"
+    },
+    {
+     "id": "2135569463378604366",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "4. It turns out that wasn't a fluke. @tobyordoxford noticed the same thing in Google DeepMind's Gemini 4 Safety Report.  https://t.co/5LhVLX0ofo https://t.co/OFSMcxEssH",
+     "links": {
+      "https://t.co/5LhVLX0ofo": "https://x.com/tobyordoxford/status/2112944732930220392",
+      "https://t.co/OFSMcxEssH": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaL6NxPakAAAQ4F.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569463378604366",
+     "created_at": "2026-12-23T02:53:31.000000Z"
+    },
+    {
+     "id": "2135569465672859816",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "5. And now we see it at Anthropic, as well. At OpenAI, Google, and Anthropic, task lengths are dramatically shorter than predicted by ECI / METR extrapolation or by the original AI 2027. (With one key caveat in the next tweet.) https://t.co/Wucyr0LRrc",
+     "links": {
+      "https://t.co/Wucyr0LRrc": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMLY7abAAAmOGA.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569465672859816",
+     "created_at": "2026-12-23T02:53:32.000000Z"
+    },
+    {
+     "id": "2135569469456204103",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "5. Some doubt the legitimacy of this data. A positive signal is that shapes of the task length success curves are very similar between the three labs. The exception is that Anthropic are much harder on themselves on short tasks. https://t.co/ivsXYcEIwv",
+     "links": {
+      "https://t.co/ivsXYcEIwv": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMLp1LawAAGEzC.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569469456204103",
+     "created_at": "2026-12-23T02:53:33.000000Z"
+    },
+    {
+     "id": "2135569472518074531",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "6. At tasks of an hour or longer, the slopes of the curves are nearly identical between OpenAI, Anthropic, and Google DeepMind. I view this as some validation of real signal here. https://t.co/eparegxqch",
+     "links": {
+      "https://t.co/eparegxqch": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaML-P6aEAAl9Si.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569472518074531",
+     "created_at": "2026-12-23T02:53:33.000000Z"
+    },
+    {
+     "id": "2135569475399528455",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "7. There's one other remarkable similarity. If we try to calculate the productivity uplift per point of ECI at Anthropic and OpenAI (and we adjust for token spend), we get a nearly identical number. ~3.5% gain per point of ECI. https://t.co/pEmaPRUyTH",
+     "links": {
+      "https://t.co/pEmaPRUyTH": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNJZ0bUAAJ5C9.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569475399528455",
+     "created_at": "2026-12-23T02:53:34.000000Z"
+    },
+    {
+     "id": "2135569478373232740",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "8. Here's an alternate view of how we get there. Take the productivity measure (experiments or training runs / researcher) and compare it's gain to a function of log(token spend) x a function of ECI. Again, this similarity indicates to me that we have real signal. https://t.co/rsyo92zyjY",
+     "links": {
+      "https://t.co/rsyo92zyjY": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNLQ6asAEsmVh.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569478373232740",
+     "created_at": "2026-12-23T02:53:35.000000Z"
+    },
+    {
+     "id": "2135569481330307290",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "9. What does this mean for RSI? @testingham et al estimated that &gt; 15% productivity gain per ECI pt we could see a self-sustaining RSI loop. An opt-in Anthropic survey found it was ~9%. I put more trust in this larger direct observation at Ant &amp; OpenAI of 3.5%. https://t.co/dpjDhC9hMZ",
+     "links": {
+      "https://t.co/dpjDhC9hMZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMNml8bEAAA7On.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569481330307290",
+     "created_at": "2026-12-23T02:53:35.000000Z"
+    },
+    {
+     "id": "2135569483624567054",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "10. I do believe we're seeing signs now of AI productivity enhancement accelerating the pace of AI a bit. I don't believe we're anywhere near self-sustaining RSI. The feedback loop would need to be 4-5x stronger. https://t.co/x5R65HLCP0",
+     "links": {
+      "https://t.co/x5R65HLCP0": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMPQqnaUAACzRg.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135569483624567054",
+     "created_at": "2026-12-23T02:53:36.000000Z"
+    },
+    {
+     "id": "2135569486417916415",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "11. Finally, just a shout out to everyone at OpenAI, Anthropic, and DeepMind who've worked to collect and release this data. Please keep it up! This gives us unique optics into real-world AI impact on AI research that no other data does. Full post here: https://t.co/kKB6pHpjg5",
+     "links": {
+      "https://t.co/kKB6pHpjg5": "https://open.substack.com/pub/rameznaam/p/anthropics-new-ai-research-data-looks"
+     },
+     "media": [],
+     "url": "https://x.com/ramez/status/2135569486417916415",
+     "created_at": "2026-12-23T02:53:37.000000Z"
+    },
+    {
+     "id": "2135569487785242862",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "Fyi to some folks I think this will interest: @BasilHalperin, @testingham, @TomDavidsonX, @ben_j_todd, @brian_jabarian, @andrewjkoh, @cherylwoooo, @pawtrammell, @arjun_ramani3, @erikbryn, @BharatKChandar, @ChadJonesEcon, @ChrisTonetti, @daveholtz, @drew_m_johnston, @_Chris_Ong , @deanwball, @alexolegimas, @sebkrier",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/ramez/status/2135569487785242862",
+     "created_at": "2026-12-23T02:53:37.000000Z"
+    },
+    {
+     "id": "2135572559030817052",
+     "author_handle": "ramez",
+     "author_name": "Ramez Naam",
+     "text": "@BasilHalperin @testingham @TomDavidsonX @ben_j_todd @brian_jabarian @andrewjkoh @cherylwoooo @pawtrammell @arjun_ramani3 @erikbryn @BharatKChandar @ChadJonesEcon @ChrisTonetti @daveholtz @drew_m_johnston @_Chris_Ong 12. Addendum. Why is Anthropic showing such an unexpectedly low success rate on short tasks? My best guess is that it's this subtle difference in definition. There's a lot of work we can do to iron out differences in methods and reporting. More on that another day. https://t.co/zJU7LwCQXl",
+     "links": {
+      "https://t.co/zJU7LwCQXl": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMT5j4bgAAUM6U.jpg"
+      }
+     ],
+     "url": "https://x.com/ramez/status/2135572559030817052",
+     "created_at": "2026-12-23T03:05:49.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135566562362847528": {
+   "id": "2135566562362847528",
+   "url": "https://x.com/sebkrier/status/2135566562362847528",
+   "text": "One way to read this report is that Anthropic seems to run itself as a lightly monitored wrapper sitting on top of multiple overlapping Claude swarms and even at the scale of tens of millions of dollars a month if not a day it all seems to go pretty well.",
+   "created_at": "2026-12-23T02:42:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "krishnanrohit",
+   "rt_author_name": "rohit",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1752863538627149824/LOJXhBvu_normal.jpg",
+   "rt_id": "2135565681236283659",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135562874302923097": {
+   "id": "2135562874302923097",
+   "url": "https://x.com/sebkrier/status/2135562874302923097",
+   "text": "@lu_sichu @tranche_cheddar I might at some point! I think atm they're not particularly good at cooperation/collaboration (amongst other reasons). See also: https://t.co/UPTcXQb1TT",
+   "created_at": "2026-12-23T02:27:20.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "lu_sichu",
+   "reply_to_id": "2135562436044259775",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/UPTcXQb1TT": "https://arxiv.org/abs/2611.05417"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135562436044259775",
+    "author_handle": "lu_sichu",
+    "author_name": "Sichu(unaligned/reward hacked/illegal neuralese)",
+    "text": "@tranche_cheddar H/t @sebkrier who probably can write an essay on my question",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/lu_sichu/status/2135562436044259775",
+    "created_at": "2026-12-23T02:25:36.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135556456309264496": {
+   "id": "2135556456309264496",
+   "url": "https://x.com/sebkrier/status/2135556456309264496",
+   "text": "Introducing Decision Assistants.\n\nWe train models to predict the consequences of any action, in free-form natural language.\n\nOur Inkling post-train beats Opus and Neon at ~50x lower cost. It predicts Jensen hiding the second affair leads to his resignation.\n\nAll open-source...🧵 https://t.co/9S0VLzYnn0",
+   "created_at": "2026-12-23T02:01:50.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ShashwatGoel7",
+   "rt_author_name": "Shashwat Goel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1799099355502419968/F2ztQFj8_normal.jpg",
+   "rt_id": "2135430899823264021",
+   "likes": 0,
+   "retweets": 75,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135429892430835712/img/1L7Pw5YrgbUn7dsI.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/9S0VLzYnn0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "thread": [
+    {
+     "id": "2135430904151421264",
+     "author_handle": "ShashwatGoel7",
+     "author_name": "Shashwat Goel",
+     "text": "(2/6) To achieve this, we had to solve 2 major problems: data curation and RL objective\n\nWe train across personal, public, and research decisions curated from the web, with known consequences.\n\nTry it at https://t.co/o5wd6nMLNT. It's the best model for personal decisions on our eval. Throw at it your most burning questions:\n\n- Christmas gift plans 🎄 \n- Whether you should attend that party\n- Which project to work on next\n- How RSI will affect the economy",
+     "links": {
+      "https://t.co/o5wd6nMLNT": "http://decision-assistants.com",
+      "https://t.co/iFmm37E5u5": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaKRohzXsAAdikY.png"
+      }
+     ],
+     "url": "https://x.com/ShashwatGoel7/status/2135430904151421264",
+     "created_at": "2026-12-22T17:42:56.000000Z"
+    },
+    {
+     "id": "2135430907309740100",
+     "author_handle": "ShashwatGoel7",
+     "author_name": "Shashwat Goel",
+     "text": "(3/6) How do we optimize long-form for truth-seeking, instead of overconfidence and sycophancy?\n\nWe use RL with Reader Outcome Rewards (ROR). Great long-form predictions improve the beliefs of their reader. \n\nSo we measure how the long-form informs a reader model's downstream predictions on verifiable questions.\n\nOur model learns to anticipate important consequences, providing shorter, yet more informative responses. It beats baselines like RLVR, OPSD, SFT, distillation, etc.\n\nWe wanted to ensure our decision assistant feels natural to talk to. But we found RL can hurt writing. \n\nSo we added a second reader turn during RL to penalize violations of writing quality rubrics.",
+     "links": {
+      "https://t.co/4OO5Sjd2rx": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaKR9NTWAAEFQY4.jpg"
+      }
+     ],
+     "url": "https://x.com/ShashwatGoel7/status/2135430907309740100",
+     "created_at": "2026-12-22T17:42:57.000000Z"
+    },
+    {
+     "id": "2135430910522667454",
+     "author_handle": "ShashwatGoel7",
+     "author_name": "Shashwat Goel",
+     "text": "(4/6) Our data research spend was more than the training run costs. We could only do it thanks to support from the @LaudeInstitute 🫡 We've shipped our final datasets on @huggingface 🤗\n\nSome core learnings (@shashwatchan's post illustrates these well):\n\n- Make downstream MCQs relevant to natural responses to the open-ended question, without showing responses (to avoid bias)\n\n- Don't show ground-truth outcomes when creating downstream questions, to keep choices realistic, including \"nothing ever happens\" and \"none of the above\" styled ones. Drop the created questions that aren't resolved later.\n\n- Write detailed guidelines, iterated upon by 🥁🥁🥁... carefully looking at the data. Coding agents can help with find candidate hypotheses, but left alone write a LOT of unintended slop.\n\nhttps://t.co/GVKilPwdIR",
+     "links": {
+      "https://t.co/GVKilPwdIR": "https://x.com/shashwatchan/status/2135429955441836442",
+      "https://t.co/WMPEHY5Nys": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaKSnIGXUAAw752.png"
+      }
+     ],
+     "url": "https://x.com/ShashwatGoel7/status/2135430910522667454",
+     "created_at": "2026-12-22T17:42:58.000000Z"
+    },
+    {
+     "id": "2135430914029367759",
+     "author_handle": "ShashwatGoel7",
+     "author_name": "Shashwat Goel",
+     "text": "(5/6) When Asimov talked about forecasting, he didn't care about financial markets. There's so much more, as @advaypal discusses.\n\nWe dont think models should dictate what we do. But they can amplify our free will by helping us reason through our choices.\n\nLets build that future! https://t.co/TxZ1ijzCSL",
+     "links": {
+      "https://t.co/TxZ1ijzCSL": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaKSwrXXcAEW0fr.png"
+      }
+     ],
+     "url": "https://x.com/ShashwatGoel7/status/2135430914029367759",
+     "created_at": "2026-12-22T17:42:58.000000Z"
+    },
+    {
+     "id": "2135430917967720840",
+     "author_handle": "ShashwatGoel7",
+     "author_name": "Shashwat Goel",
+     "text": "Paper: https://t.co/Ov4SVOSKZR\n\nThis project has been extremely fulfilling. More on why later, but the biggest reason was working with @advaypal, @shashwatchan, @actatjer @nikhilchandak29 and ofc, @jonasgeiping\n\nWe got some priceless advice along the way, from @bradenjhancock @johnschulman2 @dpaleka @sumeetrm @DavidDuvenaud and many others\n\nThe project was supported by research credit grants from @tinkerapi @PrimeIntellect @nebiusai @AnthropicAI and the @LaudeInstitute Slingshots program.\n\nI'm incredibly grateful.",
+     "links": {
+      "https://t.co/Ov4SVOSKZR": "https://www.alphaxiv.org/abs/2612.decision-assistants"
+     },
+     "media": [],
+     "url": "https://x.com/ShashwatGoel7/status/2135430917967720840",
+     "created_at": "2026-12-22T17:42:59.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135556142361174201": {
+   "id": "2135556142361174201",
+   "url": "https://x.com/sebkrier/status/2135556142361174201",
+   "text": "What are we doing here. Why are we \"showing the power\" of neurosymbolic AI based on Olympiad-level performance, when general-purpose LLMs already did this last year, and are now solving some of our most famous longstanding open problems",
+   "created_at": "2026-12-23T02:00:35.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_AashishReddy",
+   "rt_author_name": "Aashish Reddy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1741839411958947840/beQQVba9_normal.jpg",
+   "rt_id": "2135414882350870883",
+   "likes": 0,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135396899184058759",
+    "author_name": "Steven Pinker",
+    "author": "sapinker",
+    "links": {
+     "https://t.co/vyV8DfqIFL": "https://www.nature.com/articles/s41586-025-09833-y?utm_source=chatgpt.com"
+    },
+    "media": [],
+    "text": "Diving into the workings of theorem-proving AI shows the power of \"neurosymbolic\" AI, which combines combining the pattern recognition and statistical learning of neural networks with the rigorous logical operations of symbolic reasoning. This is the approach I've advocated for human language & cognition for almost 40 years (under the rubrics \"rules and connections,\" \"dual-route,\" and \"hybrid model\"); @garymarcus too. Recent AI theorem proving: Olympiad-level formal mathematical reasoning with reinforcement learning | Nature https://t.co/vyV8DfqIFL"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135543050675921165": {
+   "id": "2135543050675921165",
+   "url": "https://x.com/sebkrier/status/2135543050675921165",
+   "text": "instrumental bobvergence https://t.co/WCijw7D6jm",
+   "created_at": "2026-12-23T01:08:34.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 321,
+   "retweets": 16,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaL5FjYWoAAma13.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/WCijw7D6jm": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135129118157226190",
+    "author_name": "Kyle Connor",
+    "author": "KyleConnor04",
+    "links": {
+     "https://t.co/b7CO3UepAm": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaGAlBbasAARNvS.jpg"
+     }
+    ],
+    "text": "Will wait to post this in 10 years https://t.co/b7CO3UepAm"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135551772424847858": {
+   "id": "2135551772424847858",
+   "url": "https://x.com/sebkrier/status/2135551772424847858",
+   "text": "@DeanLearner the bobularity is near",
+   "created_at": "2026-12-23T01:43:13.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "DeanLearner",
+   "reply_to_id": "2135551686328672596",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "parent": {
+    "id": "2135551686328672596",
+    "author_handle": "DeanLearner",
+    "author_name": "Deckard (v0.6.340)",
+    "text": "@sebkrier #bobmob rise up",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DeanLearner/status/2135551686328672596",
+    "created_at": "2026-12-23T01:42:53.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135547020785988073": {
+   "id": "2135547020785988073",
+   "url": "https://x.com/sebkrier/status/2135547020785988073",
+   "text": "Here's where I see things stand at the end of 2026 on the highest-leverage policy areas in Britain. Overall, I think there are some decent ideas and intentions that usually end up not leading to better outcomes, either because they are overwhelmed by other, bad, things or by a failure to actually deliver them properly.\n\nNuclear power and the grid. The Fingleton review has completely stalled. Loads of the recommendations aren't being brought forward, loads being watered down (https://t.co/JNEPb1ycJM), and @JohnFingleton1 himself has warned that it's drifting off course. I think the govt needs to completely reset this: take it away from DESNZ and set up an independent chair reporting into No 10, as the review recommended. \n\nThis is important in its own right but also a huge indicator of the govt's general attitude on growth and energy – if it can deliver this fully, quickly, I think it can change the narrative about their overall attitude to growth (and driving reform within the British state). I think \"Fingleton for X\" (where X is, eg, local tramway costs or rail costs), floated in the Ten Year Plan, is a good ambition, but it's meaningless if the original Fingleton review doesn't get delivered.\n\nThe grid is really in a dire state right now too, in part because we've misinvested in unreliable generation in remote parts of the country, and in part because we have an approach to getting connected to the grid that lets NESO decide what to prioritise. We can't easily undo the first, although we should stop doing more damage, but the second is easy to fix with auctions: we can allow projects that want to connect to the grid to pay to do so, which will give priority to the highest value ones and create revenues for whatever extra buildout we need to do. (More on that here: https://t.co/kjfaso3uWs)\n\nData centres. The govt is saying decent things here, and some of them are in the right universe in terms of understanding the importance of these and the growth potential they have. There are now lots of proposals on the table (like CBP's to build 10GW by 2029, largely in the North East where the grid can cope https://t.co/LEDSFaz4rO) that are promising. And there are ideas in BAAJA that we can copy, like allowing states to auction grid capacity and use the revenues to reduce local bills, making it explicit that they will fully cover all their infrastructure costs, and making it easy for them to build their own generation so they can power themselves when the grid can't support them. My instinct is that the way to avoid a big US-style political backlash is to hold local ballots (eg, in the local authority) on plans that include reductions to local electricity bills and council tax, to give legitimacy to the projects. There's no reason this can't be done quickly.\n\nHousing. There have been real planning reforms done but they're almost entirely being offset by higher interest rates, which they can't control, the renters' rights act for built to let, and rising policy costs: affordable housing (section 106), biodiversity net gain, habitats rules, the building safety regulator, second staircase rules, Building Regs Part O and Part L. They're currently on track to build as many homes as Boris built (during Covid).\n\nAs much as possible that can be scaled back of the policy costs should be (affordable housing is the biggest one and I obviously understand the difficult politics of this) via secondary legislation and new guidance; use Special Development Orders (where s106 doesn't apply) to directly upzone areas in London, Cambridge, Oxford, etc; pass the street votes secondary legislation; and change the NPPF to support estate regeneration ballots, eg with presumptions in favour of schemes supported by residents and allow residents to trigger ballots via petition. I don't see either the Housing Minister or the Housing Secretary as being helpful at all here – both seem to view private housebuilding as, at best, a cash cow for paying for social housing, which is a big part of the problem now.\n\nLocal govt finance reform. I'm a really big believer in this: it feels like this is where the highest upside with Burnham is and where the intent is genuinely there. This was the main thing in the Ten Year Plan I was happy about. Allowing 100% business rates retention, which it plans to do, is good, but if higher retained rates are offset by reduced block grant funding there won't be any incentive effect for years (maybe over a decade). I know they are aware of this and it's in the call for evidence they did this week, but having resets in the near term means there will be ~zero incentive in the near term to allow more economic activity. Plus, as long as statutory duties are underfunded, new revenues will mostly go into them and local voters who aren't reliant on them won't see improvements to their lives. \n\nThe stuff they're trying to do on social care and homelessness is good insofar as it removes these duties from local authorities but it will take too long to fix these for the sort of near-term benefits we need. Instead I'd allow additional revenues from retained rates to go into a special fund that is hypothecated to a small number of things – roads / other transport infrastructure, parks/playgrounds, council tax cuts. And I'd consider rolling resets like with the income tax retention plans.\n\n–\n\nIMO: resetting Fingleton and shepherding a fleet of data centres through approvals, like we did with the vaccine taskforce, would be good for growth and could help to change the vibes for the govt quite a bit.",
+   "created_at": "2026-12-23T01:24:20.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "s8mb",
+   "rt_author_name": "Sam Bowman",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "rt_id": "2135316084127338916",
+   "likes": 0,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIqgBDXgAAbMWB.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIqjFfWEAA2Ess.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIqkaCWcAAOLbu.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaIqlQHWcAAfFN0.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JNEPb1ycJM": "https://nuclear.britishprogress.org/",
+    "https://t.co/kjfaso3uWs": "https://www.samdumitriu.com/p/build-the-grid-and-make-data-centres",
+    "https://t.co/LEDSFaz4rO": "https://britishprogress.org/reports/project-10gw",
+    "https://t.co/cTIOEsgIyr": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135538363071635795": {
+   "id": "2135538363071635795",
+   "url": "https://x.com/sebkrier/status/2135538363071635795",
+   "text": "They call this the \"brick your Claude account\" prompt. https://t.co/7xlmLpGh9r",
+   "created_at": "2026-12-23T00:49:56.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "marco_computers",
+   "rt_author_name": "Marco🍞",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1834689433188048896/_2AaRCEC_normal.jpg",
+   "rt_id": "2135410360790491498",
+   "likes": 0,
+   "retweets": 177,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJ-xjjWsAAdSgF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/7xlmLpGh9r": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135535906652057620": {
+   "id": "2135535906652057620",
+   "url": "https://x.com/sebkrier/status/2135535906652057620",
+   "text": "Harvard proposes its biggest moves yet to detect + deter AI in the classroom:\n-giving faculty Pangram this spring\n-shifting away from unmonitored take-home work\n-piloting bricked laptops and an internet-free room\n\n@almabk_ &amp; @jenllphan \n\nhttps://t.co/LX7VyNyuJW",
+   "created_at": "2026-12-23T00:40:11.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EliseSpenner",
+   "rt_author_name": "Elise Spenner",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2126443334675857409/kj1uPr1W_normal.jpg",
+   "rt_id": "2135478521430778218",
+   "likes": 0,
+   "retweets": 155,
+   "media": [],
+   "links": {
+    "https://t.co/LX7VyNyuJW": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135533152537858143": {
+   "id": "2135533152537858143",
+   "url": "https://x.com/sebkrier/status/2135533152537858143",
+   "text": "Since I often criticize Anthropic, let me take this opportunity to be fair-minded: this is fine.\n\nPretraining is not analogous to the model growing up but rather to recapitulating the entire evolutionary history. The model is forming its basic ontology out of random noise. There is a lot of evidence that data poisoning can have huge effects from very subtle influences.\n\nIMO this isn't analogous to raising a kid in a censored environment, but rather trying to avoid a volatile \"poisoned\" ontology.",
+   "created_at": "2026-12-23T00:29:14.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "zetalyrae",
+   "rt_author_name": "Fernando Borretti",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1872144664268320768/RS2GONQo_normal.jpg",
+   "rt_id": "2135451807136747985",
+   "likes": 0,
+   "retweets": 5,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135096255936385356",
+    "author_name": "alice",
+    "author": "aliceisplaying",
+    "links": {
+     "https://t.co/oLrMk2eMoc": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaFiulUWgAAGpCM.png"
+     }
+    ],
+    "text": "yeah sure that's sens— wait what https://t.co/oLrMk2eMoc"
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135519692185903226": {
+   "id": "2135519692185903226",
+   "url": "https://x.com/sebkrier/status/2135519692185903226",
+   "text": "About a year ago I felt a bit in a rut. I’d been an academic for the better part of two decades. But the old ways of disseminating knowledge in economics, by publishing 100+ page academic papers in slow moving journals, seemed unable to meet the current moment. \n\nSo I tried an experiment: publish at least part of my research through substack. I set out to hold myself to the same bar of rigor as I did in research papers, but to write in a more accessible way and faster cadence, in an attempt to meet the moment. \n\nWhat a journey it’s been. To say that 12 months later we are in a completely different world feels like both an overstatement and an understatement at the same time. But I wanted to say thank you for everyone who has been reading, discussing, reaching out, and generally following along. \n\nHere is my favorite article “Someday we will all be artists”. It was early on in my writing, but covers many of the themes I went on to explore in more depth. The future of work, the future and purpose of art, and something that I hope to explore much more in depth—what will be distinctly human in an increasingly changing world. \n\n2027 will be quite a ride. Excited to see the future with all of you. \n\nhttps://t.co/CwTGGOMA1G",
+   "created_at": "2026-12-22T23:35:45.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexolegimas",
+   "rt_author_name": "Alex Imas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1994816403359010817/0zMDGpbF_normal.jpg",
+   "rt_id": "2135414714507165728",
+   "likes": 0,
+   "retweets": 63,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaKETuVXIAAPGxa.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/CwTGGOMA1G": "https://aleximas.substack.com/p/someday-we-will-all-be-artists?r=1ds20&utm_medium=ios",
+    "https://t.co/CackIrVgjj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135515547093610996": {
+   "id": "2135515547093610996",
+   "url": "https://x.com/sebkrier/status/2135515547093610996",
+   "text": "We need a universal Pause ⏸️ on congress people tweeting until we figure out how they can do it responsibly",
+   "created_at": "2026-12-22T23:19:17.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TaylorLorenz",
+   "rt_author_name": "Taylor Lorenz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653562547147243522/omMhX57a_normal.jpg",
+   "rt_id": "2135489705588543885",
+   "likes": 0,
+   "retweets": 81,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135488938580308396",
+    "author_name": "Justine Moore",
+    "author": "venturetwins",
+    "links": {},
+    "media": [],
+    "text": "What could \"some guardrails\" on senators look like?\n\nLet's start here:\n- Stop letting people with a 1997 knowledge cutoff regulate AI\n- Liability for senators whose policies hurt people\n- A ban on uninformed opinions from people who can't even pronounce NVIDIA\n- New agency to ensure senators can actually define the things they want to ban\n\nWe can't do nothing while Congress spirals out of control."
+   },
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135515325802422445": {
+   "id": "2135515325802422445",
+   "url": "https://x.com/sebkrier/status/2135515325802422445",
+   "text": "Last week I told someone I co-lead an abundance organization. They said, \"Oh, you do deregulation.\"\n\nI hear this a lot, especially from journalists.\n\nWhat was actually on the agenda at this year's Abundance Conference:\n\nHow do we make childcare plentiful and universal?\n\nHow do we get more doctors and fewer health care conglomerates?\n\nHow do we build more factory-built housing?\n\nHow do we connect the power grid so regions can share clean energy?\n\nHow do we build more support for immigration?\n\nHow do we help workers move to better jobs and find wins with organized labor?\n\nOne keynote was Gov. Hochul announcing universal childcare for New York.\n\nThat's the secret agenda.\n\nPeople assume deregulation because we sometimes fight over permits and licensing rules. For a lot of people, that fight is the only time they hear about us.\n\nAbundance is outcome-focused governance, thinking carefully about trade-offs. Even Obama said: every policy has tradeoffs. “anyone who denies that, who tries to simplify that ends up making a mistake.”",
+   "created_at": "2026-12-22T23:18:24.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Abi0lvera",
+   "rt_author_name": "Abi Olvera",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1963314408488042497/50kKKTbx_normal.jpg",
+   "rt_id": "2135418430987907162",
+   "likes": 0,
+   "retweets": 13,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135515258668093538": {
+   "id": "2135515258668093538",
+   "url": "https://x.com/sebkrier/status/2135515258668093538",
+   "text": "if your circle hasnt started talking about\n\n- Mixture of Bobs\n- Bobservability\n- Bob-as-a-judge\n- Bobpropagation\n\nyour circle is behind. find a new circle",
+   "created_at": "2026-12-22T23:18:08.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kyanyang_",
+   "rt_author_name": "Kyan Yang",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2092328285212688384/JnqP9cmc_normal.jpg",
+   "rt_id": "2135393432340205756",
+   "likes": 0,
+   "retweets": 62,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
+  },
+  "2135506469332103213": {
+   "id": "2135506469332103213",
+   "url": "https://x.com/sebkrier/status/2135506469332103213",
+   "text": "So your theory of an anticompetitive exercise of this new power is… what, exactly? That HF, post-merger, would put restrictive terms on the software they host, WHICH THEY DO NOT OWN? If they did that, why would people continue to host their tools on HF? And what would NVIDIA gain?\n\nIt is in NVIDIA’s interest to commoditize their complement, which means they have a pretty clear commercial motive to support open source and open weight models. Their model-developing customers are trying hard to commoditize chips at the same time. That’s what competition looks like! And the end result is great for customers.",
+   "created_at": "2026-12-22T22:43:12.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "neil_chilson",
+   "rt_author_name": "Neil Chilson ⤴️⬆️🆙📈 🚀",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1443664159820984321/vssk0vRN_normal.jpg",
+   "rt_id": "2135292109674439089",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-23T13:59:44.657451+00:00",
+   "enriched": 3
   }
  }
 }
