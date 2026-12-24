@@ -5106,6 +5106,50 @@
    },
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
    "enriched": 3
+  },
+  "2136189569573978121": {
+   "id": "2136189569573978121",
+   "url": "https://x.com/peterwildeford/status/2136189569573978121",
+   "text": "👀",
+   "created_at": "2026-12-24T19:57:36.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136174581362909659",
+    "author_name": "Daniel Eth (yes, Eth is my actual last name)",
+    "author": "daniel_271828",
+    "links": {
+     "https://t.co/TStQc0ZtIY": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaU3dehbkAAbtgh.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaU3defaoAAFy7Y.jpg"
+     }
+    ],
+    "text": "Markets don’t seem to think Trump’s decision to sign the export control package is particularly bad for the AI industry https://t.co/TStQc0ZtIY"
+   },
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "enriched": 3
   }
  }
 }

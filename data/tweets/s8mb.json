@@ -31117,6 +31117,227 @@
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
    "enriched": 3
+  },
+  "2136199715654074386": {
+   "id": "2136199715654074386",
+   "url": "https://x.com/s8mb/status/2136199715654074386",
+   "text": "@ATabarrok @WorksInProgMag Glad you liked it!!",
+   "created_at": "2026-12-24T20:37:55.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "ATabarrok",
+   "reply_to_id": "2136198739664457923",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "parent": {
+    "id": "2136198739664457923",
+    "author_handle": "ATabarrok",
+    "author_name": "Alex Tabarrok",
+    "text": "The @WorksInProgMag gift wrap that came with the Dec. issue is turning out to be very useful.\n\nThanks guys! https://t.co/uk1yQpdWXi",
+    "links": {
+     "https://t.co/uk1yQpdWXi": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaVNbRkXMAAuuDL.jpg"
+     }
+    ],
+    "url": "https://x.com/ATabarrok/status/2136198739664457923",
+    "created_at": "2026-12-24T20:34:02.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136196260419797412": {
+   "id": "2136196260419797412",
+   "url": "https://x.com/s8mb/status/2136196260419797412",
+   "text": "I’ve always found it immersion breaking when people are much larger on the TV screen than in real life. So today I got Claude Code to fix it: now the image changes size to keep people on screen at exactly the size they’d be if they were in the room with us. Took 20 mins to fix. https://t.co/CHG96WoTrf",
+   "created_at": "2026-12-24T20:24:11.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 15,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaVLLVdWUAAm5DX.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/CHG96WoTrf": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "enriched": 3
+  },
+  "2136197532636287118": {
+   "id": "2136197532636287118",
+   "url": "https://x.com/s8mb/status/2136197532636287118",
+   "text": "@C_nrad Would you pay £4.99/month?",
+   "created_at": "2026-12-24T20:29:15.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "C_nrad",
+   "reply_to_id": "2136196594550878438",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "parent": {
+    "id": "2136196594550878438",
+    "author_handle": "C_nrad",
+    "author_name": "Art Appreciator",
+    "text": "@s8mb How much does a subscription to this service cost?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/C_nrad/status/2136196594550878438",
+    "created_at": "2026-12-24T20:25:31.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136197172609617972": {
+   "id": "2136197172609617972",
+   "url": "https://x.com/s8mb/status/2136197172609617972",
+   "text": "@raphshirley Only if you’re watching something that displays people at different sizes in different shots.",
+   "created_at": "2026-12-24T20:27:49.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "raphshirley",
+   "reply_to_id": "2136196644865458350",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "parent": {
+    "id": "2136196644865458350",
+    "author_handle": "raphshirley",
+    "author_name": "¡ungesamtkomödiewerk! (not parody)",
+    "text": "@s8mb So every shot zooms in or out? What about shots with people at different distances?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/raphshirley/status/2136196644865458350",
+    "created_at": "2026-12-24T20:25:43.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136193606385856722": {
+   "id": "2136193606385856722",
+   "url": "https://x.com/s8mb/status/2136193606385856722",
+   "text": "@NoelRock Merry Christmas Noel - enjoy!",
+   "created_at": "2026-12-24T20:13:38.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "NoelRock",
+   "reply_to_id": "2136193433802858982",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "parent": {
+    "id": "2136193433802858982",
+    "author_handle": "NoelRock",
+    "author_name": "Noel Rock",
+    "text": "Some things can’t be beaten. Book and a pint by the fire. \n\nHappy Christmas. https://t.co/3XJBfsrvBU",
+    "links": {
+     "https://t.co/3XJBfsrvBU": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaUNvg_XgAAayGd.jpg"
+     }
+    ],
+    "url": "https://x.com/NoelRock/status/2136193433802858982",
+    "created_at": "2026-12-24T20:12:57.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136185942650110448": {
+   "id": "2136185942650110448",
+   "url": "https://x.com/s8mb/status/2136185942650110448",
+   "text": "@michaelmiraflor Go to the Grant Museum of Zoology, Sir John Soane’s Museum, and use an agent to watch for tickets to the Bayeux Tapestry that go up when people cancel.",
+   "created_at": "2026-12-24T19:43:11.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "michaelmiraflor",
+   "reply_to_id": "2136134985942008209",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T20:40:07.130858+00:00",
+   "parent": {
+    "id": "2136134985942008209",
+    "author_handle": "michaelmiraflor",
+    "author_name": "Michael J. Miraflor",
+    "text": "Booking London for a week mid/late January. \n\nHaven’t been since 2019. Need all the recs you can throw at me.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/michaelmiraflor/status/2136134985942008209",
+    "created_at": "2026-12-24T16:20:42.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
