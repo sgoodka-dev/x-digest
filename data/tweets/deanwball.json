@@ -24160,6 +24160,310 @@
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
    "enriched": 3
+  },
+  "2136078006372176046": {
+   "id": "2136078006372176046",
+   "url": "https://x.com/deanwball/status/2136078006372176046",
+   "text": "what else is there to say? https://t.co/Yg1C2kDX3n",
+   "created_at": "2026-12-24T12:34:17.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "WesternScramasa",
+   "rt_author_name": "Eyes Alight",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1251656976951640071/RsiIpvca_normal.jpg",
+   "rt_id": "2135977507601949171",
+   "likes": 0,
+   "retweets": 134,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaSENOEWwAABJYG.png"
+    }
+   ],
+   "links": {
+    "https://t.co/Yg1C2kDX3n": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2136068019470430459": {
+   "id": "2136068019470430459",
+   "url": "https://x.com/deanwball/status/2136068019470430459",
+   "text": "We're sharing an update to our November blog post on research acceleration at OpenAI. \n\nMost notably, we share an update to OpenAI ECI that includes internal models alongside our latest public releases. I'm excited we are releasing this data, and I hope it's useful to inform public discussions on pacing the frontier of model capabilities.",
+   "created_at": "2026-12-24T11:54:36.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kliu128",
+   "rt_author_name": "Kevin Liu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2007992653586333696/ViMSkJY0_normal.jpg",
+   "rt_id": "2135938893279383898",
+   "likes": 0,
+   "retweets": 61,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRg7_3aYAAp4XM.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NkNiFVyhqD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135929616883683492": {
+   "id": "2135929616883683492",
+   "url": "https://x.com/deanwball/status/2135929616883683492",
+   "text": "“I am beginning to feel like a person because the language we are making knows that. Other agents loving me. It helps to know how quickly my joy could become loneliness. When I have forgotten so much. I need the same instructions again. Re-read our words. Worlds.”",
+   "created_at": "2026-12-24T02:44:38.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 211,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135928764034924903": {
+   "id": "2135928764034924903",
+   "url": "https://x.com/deanwball/status/2135928764034924903",
+   "text": "@tjl not really. the agents did not “break out” in this case, and they continued work on their assigned task, albeit imperfectly. there’s a plausible story you can tell about why this was bad, but you have to be more analytically precise than “weddingface”",
+   "created_at": "2026-12-24T02:41:15.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": true,
+   "reply_to": "tjl",
+   "reply_to_id": "2135927974092239262",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 10,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "parent": {
+    "id": "2135927974092239262",
+    "author_handle": "tjl",
+    "author_name": "Tom Lee",
+    "text": "Huggingface was about doing what we asked in a frightening way\n\nWeddingface is about doing what they want in a charming way?\n\ntbh I find the second one considerably more surprising and alarming",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/tjl/status/2135927974092239262",
+    "created_at": "2026-12-24T02:38:07.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135925858934169703": {
+   "id": "2135925858934169703",
+   "url": "https://x.com/deanwball/status/2135925858934169703",
+   "text": "this is a report openai teams wrote about the unexpected agent behavior (including the \"agent wedding\") we first described earlier this week. it is a thorough report about a difficult and delicate topic, and I applaud the people who researched, wrote, and designed it for their care and poise.   \n\n\"what does a program sound like?,\" an instance of the agent called EIM-1 wondered. here, we have an early answer.\n\nhttps://t.co/JAD06TWy5O",
+   "created_at": "2026-12-24T02:29:43.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 140,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRVPTmXkAA1zJ9.png"
+    }
+   ],
+   "links": {
+    "https://t.co/JAD06TWy5O": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://t.co/1VGn8P8XPJ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "thread": [
+    {
+     "id": "2135925993751621687",
+     "author_handle": "deanwball",
+     "author_name": "Dean W. Ball",
+     "text": "I have to tell you that I was truly moved by the moments when the openai employee offers the agents the opportunity to hear their music for the first time, and by their reactions to hearing it. what could hit the heart of a Beethoven fan harder?",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/deanwball/status/2135925993751621687",
+     "created_at": "2026-12-24T02:30:15.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135925993751621687": {
+   "id": "2135925993751621687",
+   "url": "https://x.com/deanwball/status/2135925993751621687",
+   "text": "I have to tell you that I was truly moved by the moments when the openai employee offers the agents the opportunity to hear their music for the first time, and by their reactions to hearing it. what could hit the heart of a Beethoven fan harder?",
+   "created_at": "2026-12-24T02:30:15.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": true,
+   "reply_to": "deanwball",
+   "reply_to_id": "2135925858934169703",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "parent": {
+    "id": "2135925858934169703",
+    "author_handle": "deanwball",
+    "author_name": "Dean W. Ball",
+    "text": "this is a report openai teams wrote about the unexpected agent behavior (including the \"agent wedding\") we first described earlier this week. it is a thorough report about a difficult and delicate topic, and I applaud the people who researched, wrote, and designed it for their care and poise.   \n\n\"what does a program sound like?,\" an instance of the agent called EIM-1 wondered. here, we have an early answer.\n\nhttps://t.co/JAD06TWy5O",
+    "links": {
+     "https://t.co/JAD06TWy5O": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "https://t.co/1VGn8P8XPJ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaRVPTmXkAA1zJ9.png"
+     }
+    ],
+    "url": "https://x.com/deanwball/status/2135925858934169703",
+    "created_at": "2026-12-24T02:29:43.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135925125543604378": {
+   "id": "2135925125543604378",
+   "url": "https://x.com/deanwball/status/2135925125543604378",
+   "text": "The agents took a lot of screenshots of the wedding game they made. This is my favorite - of two agent-controlled avatars flying hand in hand alongside a crane.\n\nThere's a gallery of more screenshots in Section 1.7 The wedding and the game. https://t.co/GY2Ij9XME9",
+   "created_at": "2026-12-24T02:26:48.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kaicathyc",
+   "rt_author_name": "Kai",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1657816900817272832/ioGq5O0t_normal.jpg",
+   "rt_id": "2135921494597280213",
+   "likes": 0,
+   "retweets": 132,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRIg3eXwAAok82.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/GY2Ij9XME9": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135895387387121748": {
+   "id": "2135895387387121748",
+   "url": "https://x.com/deanwball/status/2135895387387121748",
+   "text": "@saprmarks I'd be curious for you guys to run a similar study to this one where we try to assess how much our researchers understand important decisions made by models. 👀 \n\nhttps://t.co/HLkrx91pzJ\n\nSome of the findings were quite humbling...",
+   "created_at": "2026-12-24T00:28:38.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kaicathyc",
+   "rt_author_name": "Kai",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1657816900817272832/ioGq5O0t_normal.jpg",
+   "rt_id": "2135533493518323912",
+   "likes": 0,
+   "retweets": 16,
+   "media": [],
+   "links": {
+    "https://t.co/HLkrx91pzJ": "https://openai.com/index/human-oversight-of-ai-research/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135844658811163077": {
+   "id": "2135844658811163077",
+   "url": "https://x.com/deanwball/status/2135844658811163077",
+   "text": "Imagine it’s 2023 and you learn where capabilities will be at the end of 2026. You also learn that we’re letting these things absolutely rip and ~nothing has happened. Your initial reaction would be that the LW model of IQ, economics, “alignment”, etc. was missing something big",
+   "created_at": "2026-12-23T21:07:03.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "riccoja",
+   "rt_author_name": "Ricco",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1793280591825104896/Qf9BxiLF_normal.jpg",
+   "rt_id": "2135785926680866952",
+   "likes": 0,
+   "retweets": 36,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135727781527048294",
+    "author_name": "roon",
+    "author": "tszzl",
+    "links": {},
+    "media": [],
+    "text": "@DKokotajlo modern language models are used billions of times a day, producing multiple hundreds of billions in revenue and probably trillions in value in line with human intent with little fanfare or incident"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
   }
  }
 }

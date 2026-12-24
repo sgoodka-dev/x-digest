@@ -5066,6 +5066,46 @@
     "created_at": "2026-12-22T23:02:04.000000Z"
    },
    "enriched": 3
+  },
+  "2135913870304727284": {
+   "id": "2135913870304727284",
+   "url": "https://x.com/peterwildeford/status/2135913870304727284",
+   "text": "AI models are much more skilled at not needing to verbalize their reasoning, including solving advanced math problems with no thinking required.\n\nThis is a big deal both for what it says about capabilities advancement and what it says about our ability to monitor AIs.",
+   "created_at": "2026-12-24T01:42:04.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 26,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135518032663638274",
+    "author_name": "Andrew Curran",
+    "author": "AndrewCurran_",
+    "links": {
+     "https://t.co/PAVo6mRxow": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLiVWiaAAAyYyq.jpg"
+     }
+    ],
+    "text": "METR estimates Model 4 jumped  3 - 10 months ahead of trend on no-CoT capabilities, while Model 7 jumped 1 to 3.5 𝘺𝘦𝘢𝘳𝘴 above Mythos 5.2. https://t.co/PAVo6mRxow"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
   }
  }
 }

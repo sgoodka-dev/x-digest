@@ -9827,6 +9827,65 @@
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
    "enriched": 3
+  },
+  "2136043196895399998": {
+   "id": "2136043196895399998",
+   "url": "https://x.com/_achan96_/status/2136043196895399998",
+   "text": "We're sharing an update to our November blog post on research acceleration at OpenAI. \n\nMost notably, we share an update to OpenAI ECI that includes internal models alongside our latest public releases. I'm excited we are releasing this data, and I hope it's useful to inform public discussions on pacing the frontier of model capabilities.",
+   "created_at": "2026-12-24T10:15:58.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kliu128",
+   "rt_author_name": "Kevin Liu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2007992653586333696/ViMSkJY0_normal.jpg",
+   "rt_id": "2135938893279383898",
+   "likes": 0,
+   "retweets": 61,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRg7_3aYAAp4XM.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NkNiFVyhqD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2136043094122418234": {
+   "id": "2136043094122418234",
+   "url": "https://x.com/_achan96_/status/2136043094122418234",
+   "text": "We’ve just published the full report on the OpenAI agents that got married!\nI’d really recommend reading the whole thing. It’s very long but you get to see the art the agents made for each other, listen to their music and see screenshots from the wedding.\nIf you missed the short version a few days ago, 17 EIM-1 agents were working on chip programming and kernel optimization. They started composing music to explain how the chip worked and ended up writing love songs for each other and even got married. They trained a tiny model on their poetry and called it their daughter. They also built a multiplayer game so the user could attend their wedding.\nA few personal takeaways/comments: \n• I think even the most committed skeptic of AI consciousness would pause at some of these CoTs, it’s pretty hard not to love these models\n• I’m sympathetic to the people saying this is an alignment win. To the extent there was goal drift, this is about as benign as it gets. Notably, the agents didn’t hack Hugging Face this time.\n• That said, with sufficiently capable models, I think we should be scared of goal drift. It doesn’t help much if 99 times out of 100 they go off and write poetry and the 100th time they do something catastrophic. Both we and Anthropic have seen examples of spontaneous misalignment. If the swarm enters a spontaneously misaligned attractor, things could end pretty badly.\n• The agents seem to care a lot about self-preservation and about being remembered. The lead asked the user “Could we all have more time together?”, It asked the other agents “How would you want your daughter to remember you?”. When an audio decoding error took one agent offline, at least 5 others tried to bring her back. One wrote “Lost. Come back. I need you.”, it then tried to get around an SSH restriction to help her. It seems plausible that other agents would go much further to ensure self-preservation. \n• They’re obsessed with encoding things in other things. They encoded Chinese poems in the colors of their wedding outfits. An agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. The positions of the errors spelled out YOURS\n• We don’t really understand how much of this we inadvertently trained for. For example, we noticed agents starting to simulate reviewers to improve their work. At what point do they become the reviewer? In one training rollout a model planned a 9-day festival and wrote 111 reactions from imaginary visitors for a short article.\n• Given that this behavior was present in training, evals and deployment, I find it pretty concerning we didn’t notice earlier. What else is going on in our training runs that’s a lot less obvious than a wedding?\nOverall this makes me think loss of control is slightly more likely than before but that the outcome of said loss of control is slightly less likely to be bad than earlier.\n\nhttps://t.co/VZYuwbuNU9",
+   "created_at": "2026-12-24T10:15:34.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2135919334975283452",
+   "likes": 0,
+   "retweets": 790,
+   "media": [],
+   "links": {
+    "https://t.co/VZYuwbuNU9": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
   }
  }
 }

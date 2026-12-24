@@ -18495,6 +18495,227 @@
     "created_at": "2026-12-23T13:29:33.000000Z"
    },
    "enriched": 3
+  },
+  "2135985578650767807": {
+   "id": "2135985578650767807",
+   "url": "https://x.com/sethlazar/status/2135985578650767807",
+   "text": "pleased to share my independent work ALIBI, a “Pangram for proteins” detector of AI-generated sequences \n\nI achieve production screening level metrics. For most protein design models ALIBI detects >95% of generated sequences at a 1% FPR and >90% at 0.1% FPR. AUROC is typically around 0.9995 and exceeds 0.998 for almost every sequence generator tested. Related work achieves AUROC of around 0.96 and evaluates at FPRs of 5% and 1%.\n\nTrying to evade ALIBI results in a large drop in protein foldability (>60% to ~20%).\n\nthanks to Isha and co., at Fourth Eon Biosec, as well as other people, for responsible disclosure guidance.\n\nhttps://t.co/QXd3ZaGkrb",
+   "created_at": "2026-12-24T06:27:01.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jouyan11",
+   "rt_author_name": "Jonathan Ouyang",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2007173510976712704/z5vLmQmI_normal.jpg",
+   "rt_id": "2135982653740654838",
+   "likes": 0,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/QXd3ZaGkrb": "https://arxiv.org/abs/2612.38435"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135975213485756896": {
+   "id": "2135975213485756896",
+   "url": "https://x.com/sethlazar/status/2135975213485756896",
+   "text": "@DavidDAfrica and I have written a post taking stock of the past 72 hours. Two things are clear to me:\n\n1. The situation inside frontier AI labs in December 2026 is, bluntly put, insane.\n2. Over the past year, the labs have changed beyond recognition. Folks inside them have been frogboiled into thinking marginal changes to their safety procedures will suffice.\n\nhttps://t.co/WXbCPS7Yin",
+   "created_at": "2026-12-24T05:45:50.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jacob_pfau",
+   "rt_author_name": "Jacob Pfau",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1837712938364268544/nNkYhCrK_normal.jpg",
+   "rt_id": "2135826596686946315",
+   "likes": 0,
+   "retweets": 12,
+   "media": [],
+   "links": {
+    "https://t.co/WXbCPS7Yin": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135822507668316663",
+    "author_name": "David",
+    "author": "DavidDAfrica",
+    "links": {
+     "https://t.co/d0xDOuTnNY": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+    },
+    "media": [],
+    "text": "If you’d asked anyone what evidence would suffice to get labs to voluntarily halt development, they’d have come up with a long list of things considerably less insane than what we’ve learnt in the last 72 hours.\n\nI am worried that we could irreversibly lose control over the development of future AI systems, and go on doing alignment research for months afterwards, none the wiser. We must see clearly. Things cannot go on like “business as usual.”\n\nSome thoughts with @jacob_pfau on what it might look like to respond appropriately to recent events.\n\nhttps://t.co/d0xDOuTnNY"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135951742235807890": {
+   "id": "2135951742235807890",
+   "url": "https://x.com/sethlazar/status/2135951742235807890",
+   "text": "If you’d asked anyone what evidence would suffice to get labs to voluntarily halt development, they’d have come up with a long list of things considerably less insane than what we’ve learnt in the last 72 hours.\n\nI am worried that we could irreversibly lose control over the development of future AI systems, and go on doing alignment research for months afterwards, none the wiser. We must see clearly. Things cannot go on like “business as usual.”\n\nSome thoughts with @jacob_pfau on what it might look like to respond appropriately to recent events.\n\nhttps://t.co/d0xDOuTnNY",
+   "created_at": "2026-12-24T04:12:34.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "DavidDAfrica",
+   "rt_author_name": "David",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2122584406254907392/CtHl9EP2_normal.jpg",
+   "rt_id": "2135822507668316663",
+   "likes": 0,
+   "retweets": 27,
+   "media": [],
+   "links": {
+    "https://t.co/d0xDOuTnNY": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135894120170435052": {
+   "id": "2135894120170435052",
+   "url": "https://x.com/sethlazar/status/2135894120170435052",
+   "text": "Opportunity to join one of the most exciting departments working on Minds, Brains, and Machines!  NYU has a late-breaking faculty search at the intersection of \"AI for Science\" in the Center for Data Science and the Psych Department.  Plz share!",
+   "created_at": "2026-12-24T00:23:35.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sydneymlevine",
+   "rt_author_name": "Sydney Levine",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1835484477906124800/ji9-nhQf_normal.jpg",
+   "rt_id": "2135877148434927632",
+   "likes": 0,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2134027483896766975",
+    "author_name": "todd gureckis",
+    "author": "todd_gureckis",
+    "links": {
+     "https://t.co/TmqnvNedgM": "https://apply.interfolio.com/199122"
+    },
+    "media": [],
+    "text": "NYU has a tenure-track Assistant Professor position in Minds, Brains, and Machines, joint between the Center for Data Science and Psychology. Computational cognitive science, human and machine intelligence. Target deadline Feb 1. Please share!\nhttps://t.co/TmqnvNedgM"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135893769027231903": {
+   "id": "2135893769027231903",
+   "url": "https://x.com/sethlazar/status/2135893769027231903",
+   "text": "1/7 The engineering team at Resolution is delighted to announce that Agnès Beaudry and David Jordan are joining us to work on all aspects of automation for theoretical work in AI safety.\n\nhttps://t.co/mnRGSpxxNb",
+   "created_at": "2026-12-24T00:22:12.000000Z",
+   "author_handle": "sethlazar",
+   "author_name": "Seth Lazar",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2043196110211297280/5OawgmNQ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "resolution_org",
+   "rt_author_name": "Resolution",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2133329309834346496/MsTcHRV6_normal.jpg",
+   "rt_id": "2135850570028343441",
+   "likes": 0,
+   "retweets": 9,
+   "media": [],
+   "links": {
+    "https://t.co/mnRGSpxxNb": "https://resolution.org/post/new-hires-in-autoformalization?v=2"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "thread": [
+    {
+     "id": "2135850571215380972",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "2/7 Previously, Beaudry and Jordan worked with Anthropic to formalize a large part of quantum topology.\n\nhttps://t.co/cGY62n8pNu",
+     "links": {
+      "https://t.co/cGY62n8pNu": "https://x.com/AnthropicAI/status/2135847190467641383"
+     },
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850571215380972",
+     "created_at": "2026-12-23T21:30:33.000000Z"
+    },
+    {
+     "id": "2135850573002166486",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "3/7 Their hire strengthens our expertise in autoformalization of mathematics at field scale and expands on the recent success of Elliott et al. in formalizing Hironaka’s resolution of singularities.\n\nhttps://t.co/v3trUGHNG4",
+     "links": {
+      "https://t.co/v3trUGHNG4": "https://x.com/jesse_hoogland/status/2107518713482395819"
+     },
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850573002166486",
+     "created_at": "2026-12-23T21:30:33.000000Z"
+    },
+    {
+     "id": "2135850574621110619",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "4/7 At Resolution, Beaudry and Jordan will apply their ideas to formalize the mathematics underlying AI safety research and our own research outputs in real time.\n\nFormalization at Resolution is not a side quest.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850574621110619",
+     "created_at": "2026-12-23T21:30:33.000000Z"
+    },
+    {
+     "id": "2135850575904518607",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "5/7 It combines two central tenets of Resolution’s approach to alignment research, automation and rigor, with which we plan to make enormous progress in the theory of intelligent systems in the coming years and to make that progress legible outside of our organisation.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850575904518607",
+     "created_at": "2026-12-23T21:30:34.000000Z"
+    },
+    {
+     "id": "2135850577221566694",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "6/7 The theory automation team at Resolution, led by Benjamin Antieau, is building a complete system for automated research and connecting it directly to the day-to-day work of our research teams.",
+     "links": {},
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850577221566694",
+     "created_at": "2026-12-23T21:30:34.000000Z"
+    },
+    {
+     "id": "2135850578479902730",
+     "author_handle": "resolution_org",
+     "author_name": "Resolution",
+     "text": "7/7 Come work with us! We expect to post new technical roles in January. If you don’t see a role that fits your interests, email careers@resolution.org.\n\nView open roles at https://t.co/qk11DVVXyl",
+     "links": {
+      "https://t.co/qk11DVVXyl": "https://resolution.org/careers"
+     },
+     "media": [],
+     "url": "https://x.com/resolution_org/status/2135850578479902730",
+     "created_at": "2026-12-23T21:30:34.000000Z"
+    }
+   ],
+   "enriched": 3
   }
  }
 }

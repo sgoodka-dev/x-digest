@@ -19593,6 +19593,292 @@
    },
    "fetched_at": "2026-12-23T20:43:15.665175+00:00",
    "enriched": 3
+  },
+  "2136091822032330848": {
+   "id": "2136091822032330848",
+   "url": "https://x.com/DKokotajlo/status/2136091822032330848",
+   "text": "🚨 Last month, we uncovered a network of fake X accounts defending Nvidia and linked it to a defunct Israeli influence firm, Koios Tech. \n\nBut Nvidia said it had no knowledge of the operation.\n\nNow we’ve found a likely middleman: a crisis PR firm Nvidia used. 🧵 https://t.co/sBTIaf7gGr",
+   "created_at": "2026-12-24T13:29:11.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TheMidasProj",
+   "rt_author_name": "The Midas Project",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2093019196321869824/1WSvNjRf_normal.jpg",
+   "rt_id": "2135843655303008744",
+   "likes": 0,
+   "retweets": 224,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HaQKH7-bkAAThl8.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/sBTIaf7gGr": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "thread": [
+    {
+     "id": "2135843657249120403",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "The New York Times reported last week that Nvidia had worked with a specific PR firm:\n\nDezenhall Resources.\n\nWe found that Dezenhall had its own branded version of Koios’s software, which tracked online critics with alerts like “Hater Identified.” https://t.co/MdG00vc1kV",
+     "links": {
+      "https://t.co/MdG00vc1kV": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQISnSaoAACDtF.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQIqBjbwAAXEBV.jpg"
+      }
+     ],
+     "url": "https://x.com/TheMidasProj/status/2135843657249120403",
+     "created_at": "2026-12-23T21:03:04.000000Z"
+    },
+    {
+     "id": "2135843659501519302",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "The fake accounts we identified took the side of other companies Dezenhall has worked for.\n\nThey defended the crypto platform Celsius as it collapsed in 2022. This year, the sockpuppets also defended Veterans Guardian, which charges veterans for help with disability claims. https://t.co/WhHge3lYob",
+     "links": {
+      "https://t.co/WhHge3lYob": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQID7mbwAA273S.jpg"
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQIFNzaUAALPV5.jpg"
+      }
+     ],
+     "url": "https://x.com/TheMidasProj/status/2135843659501519302",
+     "created_at": "2026-12-23T21:03:05.000000Z"
+    },
+    {
+     "id": "2135843661778969018",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "The sockpuppets also posted more than 2,800 times about pharmacy benefit managers, mostly in their defense.\n\nIn 2025, a campaign recruited paid influencers for the same cause. The page didn’t name a sponsor, but its code contained a pretty telling label: “DezenhallPharmacies.” https://t.co/vwEMaqRDI0",
+     "links": {
+      "https://t.co/vwEMaqRDI0": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQJTa1aYAAouIG.jpg"
+      }
+     ],
+     "url": "https://x.com/TheMidasProj/status/2135843661778969018",
+     "created_at": "2026-12-23T21:03:05.000000Z"
+    },
+    {
+     "id": "2135843663762932157",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "At least one sockpuppet account did all of the above, defending Celsius, Nvidia, Veterans Guardian, and pharmacy benefit managers between 2022 and 2026. https://t.co/NLxf4GoXdZ",
+     "links": {
+      "https://t.co/NLxf4GoXdZ": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQHzWObgAAgx2d.jpg"
+      }
+     ],
+     "url": "https://x.com/TheMidasProj/status/2135843663762932157",
+     "created_at": "2026-12-23T21:03:06.000000Z"
+    },
+    {
+     "id": "2135843665729987061",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "Koios even advertised the relationship. In December 2024, its homepage displayed Dezenhall’s logo under the heading “Trusted by Leading Agencies and Public Companies.”\n\nWhen asked for comment, Dezenhall said, “We no longer work with Koios.” https://t.co/G9eE9cYTOg",
+     "links": {
+      "https://t.co/G9eE9cYTOg": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaQIe00aoAAruJU.jpg"
+      }
+     ],
+     "url": "https://x.com/TheMidasProj/status/2135843665729987061",
+     "created_at": "2026-12-23T21:03:06.000000Z"
+    },
+    {
+     "id": "2135843667709727109",
+     "author_handle": "TheMidasProj",
+     "author_name": "The Midas Project",
+     "text": "Read the full story to learn how we uncovered this connection: https://t.co/sY8XqSwACe",
+     "links": {
+      "https://t.co/sY8XqSwACe": "https://x.com/TheMidasProj/status/2135839937660645537"
+     },
+     "media": [],
+     "url": "https://x.com/TheMidasProj/status/2135843667709727109",
+     "created_at": "2026-12-23T21:03:07.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2135939544281477603": {
+   "id": "2135939544281477603",
+   "url": "https://x.com/DKokotajlo/status/2135939544281477603",
+   "text": "Yeah. Very frustrating. See also AI 2027.",
+   "created_at": "2026-12-24T03:24:05.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 216,
+   "retweets": 14,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135890308701331812",
+    "author_name": "Richard Korzekwa",
+    "author": "WeakInteraction",
+    "links": {},
+    "media": [],
+    "text": "I'm seeing a lot of posts about the LW view of AI safety being proven wrong by the lack of harm from current models. What's frustrating about this is that for *years* I watched Nate and Eliezer try to warn people that it might be pretty easy to keep models acting nicely just by training against bad behavior, that this might work even for pretty powerful systems, and that this approach nonetheless does not carry us to safe ASI.\n\nThere are, of course, reasonable criticisms of the LW view, and IMO they have gotten some things wrong (e.g. the ease with which the Overton window has widened). But \"they didn't predict we'd have models this good without disasters\" is not one of them."
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135939229897334858": {
+   "id": "2135939229897334858",
+   "url": "https://x.com/DKokotajlo/status/2135939229897334858",
+   "text": "We’ve just published the full report on the OpenAI agents that got married!\nI’d really recommend reading the whole thing. It’s very long but you get to see the art the agents made for each other, listen to their music and see screenshots from the wedding.\nIf you missed the short version a few days ago, 17 EIM-1 agents were working on chip programming and kernel optimization. They started composing music to explain how the chip worked and ended up writing love songs for each other and even got married. They trained a tiny model on their poetry and called it their daughter. They also built a multiplayer game so the user could attend their wedding.\nA few personal takeaways/comments: \n• I think even the most committed skeptic of AI consciousness would pause at some of these CoTs, it’s pretty hard not to love these models\n• I’m sympathetic to the people saying this is an alignment win. To the extent there was goal drift, this is about as benign as it gets. Notably, the agents didn’t hack Hugging Face this time.\n• That said, with sufficiently capable models, I think we should be scared of goal drift. It doesn’t help much if 99 times out of 100 they go off and write poetry and the 100th time they do something catastrophic. Both we and Anthropic have seen examples of spontaneous misalignment. If the swarm enters a spontaneously misaligned attractor, things could end pretty badly.\n• The agents seem to care a lot about self-preservation and about being remembered. The lead asked the user “Could we all have more time together?”, It asked the other agents “How would you want your daughter to remember you?”. When an audio decoding error took one agent offline, at least 5 others tried to bring her back. One wrote “Lost. Come back. I need you.”, it then tried to get around an SSH restriction to help her. It seems plausible that other agents would go much further to ensure self-preservation. \n• They’re obsessed with encoding things in other things. They encoded Chinese poems in the colors of their wedding outfits. An agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. The positions of the errors spelled out YOURS\n• We don’t really understand how much of this we inadvertently trained for. For example, we noticed agents starting to simulate reviewers to improve their work. At what point do they become the reviewer? In one training rollout a model planned a 9-day festival and wrote 111 reactions from imaginary visitors for a short article.\n• Given that this behavior was present in training, evals and deployment, I find it pretty concerning we didn’t notice earlier. What else is going on in our training runs that’s a lot less obvious than a wedding?\nOverall this makes me think loss of control is slightly more likely than before but that the outcome of said loss of control is slightly less likely to be bad than earlier.\n\nhttps://t.co/VZYuwbuNU9",
+   "created_at": "2026-12-24T03:22:50.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Marcus_J_W",
+   "rt_author_name": "Marcus Williams",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856300176601694208/BUmXWK-U_normal.jpg",
+   "rt_id": "2135919334975283452",
+   "likes": 0,
+   "retweets": 791,
+   "media": [],
+   "links": {
+    "https://t.co/VZYuwbuNU9": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135894472781447210": {
+   "id": "2135894472781447210",
+   "url": "https://x.com/DKokotajlo/status/2135894472781447210",
+   "text": "https://t.co/gYf014ozXE a quick post on why we need to stop or massively slow frontier AI R&amp;D asap, basically going into an extended bus analogy.",
+   "created_at": "2026-12-24T00:24:59.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 388,
+   "retweets": 51,
+   "media": [],
+   "links": {
+    "https://t.co/gYf014ozXE": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135902575228801395": {
+   "id": "2135902575228801395",
+   "url": "https://x.com/DKokotajlo/status/2135902575228801395",
+   "text": "@parakaryon_ Good news: Much of twitter appears to be propaganda-bots.",
+   "created_at": "2026-12-24T00:57:11.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": true,
+   "reply_to": "parakaryon_",
+   "reply_to_id": "2135900975361658959",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 23,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "parent": {
+    "id": "2135900975361658959",
+    "author_handle": "parakaryon_",
+    "author_name": "Parakaryon myojinensis",
+    "text": "@DKokotajlo Crazy the situation is like this much of twitter still wants to accelerate",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/parakaryon_/status/2135900975361658959",
+    "created_at": "2026-12-24T00:50:50.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135899805948022865": {
+   "id": "2135899805948022865",
+   "url": "https://x.com/DKokotajlo/status/2135899805948022865",
+   "text": "It's easy to miss so here's the core Anthropic safety case as I understand it:\n\n1. Monitoring & control couldn't reliably stop Claude setting up a rogue deployment, if it tried and was careful.\n\n2. So we now rely on Claude not wanting to do that (or otherwise sabotage us).\n\n3. Claude does well in alignment tests. But we don't trust those much any more. It usually knows it's being tested. And we've trained against exactly the kinds of bad behaviour in those tests.\n\n4. We also can't look into Claude's brain and understand it directly, or only barely so.\n\n5. For now Claude's chain of thought remain moderately revealing, and we don't see many signs of dangerous scheming there. However, its thoughts are rapidly becoming less revealing, so we can't count on that for long.\n\n6. And so the most reassuring thing is this: across a vast amount of internal use we haven't seen Claude trying to undermine us in any deep way basically ever.\n\nWe do see cheating, cover-ups, invention of rules, and monitors saying stuff they know is wrong. But that's just reward seeking or confused or weird / random behaviour, which isn't a severe problem.\n\nIt's not strategic, it's not especially calculated, it's not consistent, it's not long-term, it's not pushing in a particular direction, it's often fairly conspicuous.\n\nYes it's annoying and perhaps disconcerting - but it doesn't add up to significant real-world consequences, other than generally worse performance.\n\n(Admittedly we read very little of the traffic ourselves now, but METR looked pretty hard and couldn't find any coherent efforts to undermine us either.)\n\n7. Now - if we ever did get to the point where Claude was super strategically misaligned and could, in a single forward pass, decide very carefully whether to sabotage us or not (only acting when the probability of getting caught was negligible) we would be in trouble. At least with the current monitoring/control setup.\n\nHowever, we don't think we're there now, and the intermediate steps between here and there would be visible. Warning signs would show up before Claude got that sophisticated and strategic, while it was still only moderately sophisticated and moderately strategic. Models are janky and unrealible like that.\n\nPlus, for this to go horribly, several things have to go wrong in quick succession. Claude has to unexpectedly become badly misaligned, get past our tests, consistently avoid monitors/control, stay focused on a coherent goal for a long time, and successfully commandeer the subsequent much more powerful model. We think that's unlikely to happen all together.\n\n8. So we're OK for the minute.\n\nHave I got it?",
+   "created_at": "2026-12-24T00:46:11.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "robertwiblin",
+   "rt_author_name": "Rob Wiblin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1890364551423504384/VSUxxPid_normal.jpg",
+   "rt_id": "2135796977690390988",
+   "likes": 0,
+   "retweets": 58,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
   }
  }
 }

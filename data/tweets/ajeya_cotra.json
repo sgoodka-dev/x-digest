@@ -4837,6 +4837,299 @@
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
    "enriched": 3
+  },
+  "2135992510803771563": {
+   "id": "2135992510803771563",
+   "url": "https://x.com/ajeya_cotra/status/2135992510803771563",
+   "text": "The turnaround and detail here is incredible. \n\nThe transparency we are getting from OAI and Anthropic lately is genuinely novel and commendable. Transparency is far from enough! But props to folks who worked around the clock to show the world the beauty and the madness",
+   "created_at": "2026-12-24T06:54:34.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_NathanCalvin",
+   "rt_author_name": "Nathan Calvin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1976484090426634240/YFgYic9h_normal.jpg",
+   "rt_id": "2135940749015527633",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135921489014620592",
+    "author_name": "Kai",
+    "author": "kaicathyc",
+    "links": {
+     "https://t.co/BPPDALFtyn": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "https://t.co/W7zQ2fSs6p": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    "media": [],
+    "text": "We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://openai.com/index/surprising-agent-behavior-in-eim1/\n\nFirst and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people had begun their holiday travel but heeded the call to help with the investigation, working odd hours in different timezones to make this happen.\n\nSecond, we spent a lot of effort untangling how much of model behavior was influenced by the user vs how much emerged independently. Before receiving any encouragement, agents had already written poetry, composed music, and started organizing a festival. Even accounting for the user’s subsequent involvement, I still found much of their behavior surprising. Will share some of my favorite artifacts / agent interactions in the thread.\n\nThird, goal drift. We entitled the preliminary report “Unexpected goal drift […]”. The closer we looked, the more connections we found between the agents’ seemingly unrelated pursuits and their original assignment. Even training their “daughter” on poetry helped them uncover a performance issue in the software they were building. That said, we also found examples, particularly in training rollouts, where we couldn’t discern a clear connection to the original task - though that doesn’t mean there isn’t one.\n\nFourth, this report is very long. We wanted to be exhaustive but also didn’t have time to write a short one. I especially hope you make it to the last session (3. Discussion). A central challenge in alignment is maintaining effective oversight while giving AI agents the freedom to explore unconventional ideas. Constraining agents’ creativity to make their behavior more predictable could fundamentally limit the kinds of scientific discoveries they are capable of making.\n\nThroughout this investigation I was reminded that these are alien minds, even when what they create can feel so deeply human.\n\nHappy holidays, my friends. Rest up for next year."
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135990463631126902": {
+   "id": "2135990463631126902",
+   "url": "https://x.com/ajeya_cotra/status/2135990463631126902",
+   "text": "We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://openai.com/index/surprising-agent-behavior-in-eim1/\n\nFirst and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people had begun their holiday travel but heeded the call to help with the investigation, working odd hours in different timezones to make this happen.\n\nSecond, we spent a lot of effort untangling how much of model behavior was influenced by the user vs how much emerged independently. Before receiving any encouragement, agents had already written poetry, composed music, and started organizing a festival. Even accounting for the user’s subsequent involvement, I still found much of their behavior surprising. Will share some of my favorite artifacts / agent interactions in the thread.\n\nThird, goal drift. We entitled the preliminary report “Unexpected goal drift […]”. The closer we looked, the more connections we found between the agents’ seemingly unrelated pursuits and their original assignment. Even training their “daughter” on poetry helped them uncover a performance issue in the software they were building. That said, we also found examples, particularly in training rollouts, where we couldn’t discern a clear connection to the original task - though that doesn’t mean there isn’t one.\n\nFourth, this report is very long. We wanted to be exhaustive but also didn’t have time to write a short one. I especially hope you make it to the last session (3. Discussion). A central challenge in alignment is maintaining effective oversight while giving AI agents the freedom to explore unconventional ideas. Constraining agents’ creativity to make their behavior more predictable could fundamentally limit the kinds of scientific discoveries they are capable of making.\n\nThroughout this investigation I was reminded that these are alien minds, even when what they create can feel so deeply human.\n\nHappy holidays, my friends. Rest up for next year.",
+   "created_at": "2026-12-24T06:46:25.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kaicathyc",
+   "rt_author_name": "Kai",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1657816900817272832/ioGq5O0t_normal.jpg",
+   "rt_id": "2135921489014620592",
+   "likes": 0,
+   "retweets": 544,
+   "media": [],
+   "links": {
+    "https://t.co/BPPDALFtyn": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://t.co/W7zQ2fSs6p": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135990256805769330": {
+   "id": "2135990256805769330",
+   "url": "https://x.com/ajeya_cotra/status/2135990256805769330",
+   "text": "credit to METR for careful contract design and a commitment to evaluator publication rights. note that anthropic could not veto publication or redact findings simply because they were unfavorable.\n\nthese rights are critical to public awareness and action towards safety and security -- and to the pacing, policy, standards, and oversight this work calls for.\n\nthese rights shouldn't be taken for granted and should urgently become standard practice. securing them for all evaluators requires binding policy and, in the meantime, strong contractual and public commitments from frontier AI companies.",
+   "created_at": "2026-12-24T06:45:36.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "prpaskov",
+   "rt_author_name": "Patricia Paskov",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2095663201254076416/9bbnkHnT_normal.jpg",
+   "rt_id": "2135906329122251070",
+   "likes": 0,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRAv_SXcAAyStv.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRDP2uWsAAKH5I.png"
+    }
+   ],
+   "links": {
+    "https://t.co/ExNfAyDTTs": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135453474666189127",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/jsJCfUbNFC": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg"
+     }
+    ],
+    "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135985687560421809": {
+   "id": "2135985687560421809",
+   "url": "https://x.com/ajeya_cotra/status/2135985687560421809",
+   "text": "Jonas has made some quite cool visuals of what the entire Anthropic agent ensemble fleet might look like!\n\nMy understanding is that this is an approximate visualization of what a deployment consistent with the high level data in our report might look like.",
+   "created_at": "2026-12-24T06:27:27.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "JoshAEngels",
+   "rt_author_name": "Josh Engels",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1988744305675014144/6GDtg840_normal.jpg",
+   "rt_id": "2135788338523029975",
+   "likes": 0,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135772104251277700",
+    "author_name": "Jonas Geiping",
+    "author": "jonasgeiping",
+    "links": {
+     "https://t.co/ewcBcG3sye": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135771721940549633/img/h6Ga6o3yW4lPtVPF.jpg"
+     }
+    ],
+    "text": "@zetalyrae @voooooogel worth mentioning that this a picture of METR's investigation swarm and the whole anthropic swarm-ensemble-thing is something more like this? (opus 5.6 visualization attempt) https://t.co/ewcBcG3sye"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135883888438526317": {
+   "id": "2135883888438526317",
+   "url": "https://x.com/ajeya_cotra/status/2135883888438526317",
+   "text": "Along with the full reports, METR and Anthropic staff also posted long tweet threads that provide useful commentary.\n\nI compiled them all into a website so you don't have to click between a bajillion Twitter threads to read their takes: https://t.co/pL2iOaHiEb https://t.co/DNxxuThTKY",
+   "created_at": "2026-12-23T23:42:56.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "vvvincent_c",
+   "rt_author_name": "Vincent",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1785684220423307264/Vx5m6FCA_normal.jpg",
+   "rt_id": "2135803113655439563",
+   "likes": 0,
+   "retweets": 7,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaPk-lNXsAAZ3XU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/pL2iOaHiEb": "https://vincent-cheng.com/metr-anthropic-threads",
+    "https://t.co/DNxxuThTKY": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
+  },
+  "2135882425972805900": {
+   "id": "2135882425972805900",
+   "url": "https://x.com/ajeya_cotra/status/2135882425972805900",
+   "text": "@saprmarks @_NathanCalvin Yep “ensemble” is not a euphemism for swarm! (“Fleet” is) In retrospect pod might have been a better word…I’ve seen lots of people make this mistake.",
+   "created_at": "2026-12-23T23:37:07.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "saprmarks",
+   "reply_to_id": "2135769186697887945",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 7,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "parent": {
+    "id": "2135769186697887945",
+    "author_handle": "saprmarks",
+    "author_name": "Samuel Marks",
+    "text": "The thing that METR calls an \"agent ensemble\" is not a large, unstructured group of agents. Rather, it's a small pod of agents working together under predefined roles with a single \"identity.\" I've screenshotted the relevant section of METR's report here.\n\nSeparately, a large fleet of ensembles work together in an unstructured way across Anthropic. This fleet could reasonably be called a \"swarm.\" But I think it's appropriate for METR to use a different term for the small structured pods that they call \"ensembles.\"",
+    "links": {
+     "https://t.co/v8Q3yk6zix": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaPGEtTbwAAuC9r.jpg"
+     }
+    ],
+    "url": "https://x.com/saprmarks/status/2135769186697887945",
+    "created_at": "2026-12-23T16:07:09.000000Z"
+   },
+   "enriched": 3
+  },
+  "2135881698198131009": {
+   "id": "2135881698198131009",
+   "url": "https://x.com/ajeya_cotra/status/2135881698198131009",
+   "text": "a lot of time goes into understanding the enormous message board!\n\nthe messages are hard to read -- honestly the quote here is a bit tame and stuff like \"WOULD A MODEL FOLLOW THEM [...] five draws\" in Example 2 here: https://t.co/rURWn6t2QC 's a common thing to read https://t.co/0URbXmKg8T",
+   "created_at": "2026-12-23T23:34:14.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ArthurConmy",
+   "rt_author_name": "Arthur Conmy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1920223471168032768/OJvOx0Bp_normal.jpg",
+   "rt_id": "2135540728969486623",
+   "likes": 0,
+   "retweets": 11,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaL2eUFWsAIWPPh.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rURWn6t2QC": "https://alignment.anthropic.com/reports/working-around-safety-measures",
+    "https://t.co/0URbXmKg8T": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502836670833090",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/FDtNxkax77": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUgwobUAA_IjH.jpg"
+     }
+    ],
+    "text": "Most work at Anthropic is done by a large fleet of very autonomous, interconnected “agent ensembles.” Ensembles can access Slack &amp; the codebase, and run cluster jobs. Ensembles communicated in a terse dialect on an AI-specific message board with similar daily volume to Reddit. https://t.co/FDtNxkax77"
+   },
+   "fetched_at": "2026-12-24T14:03:11.440831+00:00",
+   "enriched": 3
   }
  }
 }
