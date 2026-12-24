@@ -4111,6 +4111,73 @@
     "created_at": "2026-12-22T07:04:22.000000Z"
    },
    "enriched": 3
+  },
+  "2136156098940068180": {
+   "id": "2136156098940068180",
+   "url": "https://x.com/testingham/status/2136156098940068180",
+   "text": "The four types of art:\n\ninsincere + unskilled = ugly\ninsincere + skilled = competent\nsincere + unskilled = naive\nsincere + skilled = beautiful\n\nSkill can improve with practice, sincerity cannot. Sincerity isn't under conscious control. It's innate, or part of your upbringing, or sometimes it can be brought on by drinking wine to drown out the inner critic.\n\nSincerity does better out-of-sample. Someone with little sincerity can produce good quality output with practice if they stay in a narrow domain or copy others' styles. When they try something new then their insincerity will show through.\n\nSincerity & skill are substitutes. In a sense they're substitutes: you can produce tolerable artworks either if you're sincere or if you're skilled. Thus there are higher returns to acquiring skill for people who are insincere: people with no artistic gift (insincere) will have reason to keep practicing, while people who are sincere can just do things impromptu. However in another sense they're complements: the highest art requires both.\n\nEXAMPLES:\n\nNaive painters: Naive painters can't paint well-proportioned bodies, they can't paint the shadows going in the right direction or of the right color, yet still their paintings are not ugly because they don't pretend to be doing something that they're not.\n\nUninformed forecasters: People who forecast facts they have very little knowledge about yet are still well-calibrated, because they don't pretend to knowledge that they don't have.\n\nUngraceful dancers. A ballerina who can do all the right moves on-stage, but when off-stage shuffles around gracelessly.\n\nColtrane: \"you can play on a shoestring if you're sincere\".",
+   "created_at": "2026-12-24T17:44:36.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "enriched": 3
+  },
+  "2136147307959914841": {
+   "id": "2136147307959914841",
+   "url": "https://x.com/testingham/status/2136147307959914841",
+   "text": "@Kwathomas0 they look similar but the rate of acceleration is still very different right? if you normalized based on the pre-trend, then plotted the post-trend, they'd be super different.",
+   "created_at": "2026-12-24T17:09:40.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": true,
+   "reply_to": "Kwathomas0",
+   "reply_to_id": "2136128327337607208",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "parent": {
+    "id": "2136128327337607208",
+    "author_handle": "Kwathomas0",
+    "author_name": "Thomas Kwa",
+    "text": "hmm https://t.co/PQJhzPOuU6",
+    "links": {
+     "https://t.co/PQJhzPOuU6": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaUJbGyasAAiEBF.jpg"
+     }
+    ],
+    "url": "https://x.com/Kwathomas0/status/2136128327337607208",
+    "created_at": "2026-12-24T15:54:15.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

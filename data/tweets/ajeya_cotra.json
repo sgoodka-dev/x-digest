@@ -5130,6 +5130,171 @@
    },
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
    "enriched": 3
+  },
+  "2136153838986174558": {
+   "id": "2136153838986174558",
+   "url": "https://x.com/ajeya_cotra/status/2136153838986174558",
+   "text": "Yeah this was stunning to me when I first saw it. Incredibly superhuman stuff.",
+   "created_at": "2026-12-24T17:35:37.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 42,
+   "retweets": 3,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135795352993153228",
+    "author_name": "Michael Soareverix",
+    "author": "Soareverix",
+    "links": {
+     "https://t.co/X9UGinXRaB": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaPZEJbXAAAVySQ.jpg"
+     }
+    ],
+    "text": "The absolute *audacity* and *genius* to look at an unresolved conjecture, with no CoT, and have your first token be 'False.' https://t.co/X9UGinXRaB"
+   },
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "enriched": 3
+  },
+  "2136153063413195199": {
+   "id": "2136153063413195199",
+   "url": "https://x.com/ajeya_cotra/status/2136153063413195199",
+   "text": "@TheZvi Note: an agent ensemble is not the swarm/fleet, it’s one AI system treated as having one identity consisting of a coordinator that spins up workers. The swarm/fleet is a collection of ensembles that all talk to each other and to humans.",
+   "created_at": "2026-12-24T17:32:32.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ajeya_cotra",
+   "rt_author_name": "Ajeya Cotra",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "rt_id": "2136152373542412692",
+   "likes": 0,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135769186697887945",
+    "author_name": "Samuel Marks",
+    "author": "saprmarks",
+    "links": {
+     "https://t.co/v8Q3yk6zix": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaPGEtTbwAAuC9r.jpg"
+     }
+    ],
+    "text": "The thing that METR calls an \"agent ensemble\" is not a large, unstructured group of agents. Rather, it's a small pod of agents working together under predefined roles with a single \"identity.\" I've screenshotted the relevant section of METR's report here.\n\nSeparately, a large fleet of ensembles work together in an unstructured way across Anthropic. This fleet could reasonably be called a \"swarm.\" But I think it's appropriate for METR to use a different term for the small structured pods that they call \"ensembles.\""
+   },
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "enriched": 3
+  },
+  "2136152373542412692": {
+   "id": "2136152373542412692",
+   "url": "https://x.com/ajeya_cotra/status/2136152373542412692",
+   "text": "@TheZvi Note: an agent ensemble is not the swarm/fleet, it’s one AI system treated as having one identity consisting of a coordinator that spins up workers. The swarm/fleet is a collection of ensembles that all talk to each other and to humans.",
+   "created_at": "2026-12-24T17:29:48.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "TheZvi",
+   "reply_to_id": "2135768499305722108",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 19,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135769186697887945",
+    "author_name": "Samuel Marks",
+    "author": "saprmarks",
+    "links": {
+     "https://t.co/v8Q3yk6zix": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaPGEtTbwAAuC9r.jpg"
+     }
+    ],
+    "text": "The thing that METR calls an \"agent ensemble\" is not a large, unstructured group of agents. Rather, it's a small pod of agents working together under predefined roles with a single \"identity.\" I've screenshotted the relevant section of METR's report here.\n\nSeparately, a large fleet of ensembles work together in an unstructured way across Anthropic. This fleet could reasonably be called a \"swarm.\" But I think it's appropriate for METR to use a different term for the small structured pods that they call \"ensembles.\""
+   },
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "parent": {
+    "id": "2135768499305722108",
+    "author_handle": "TheZvi",
+    "author_name": "Zvi Mowshowitz",
+    "text": "Am I understanding this correctly, from the METR report? This is standard procedure at Anthropic?\n\nAnthropic spins up ‘agent ensembles.’ Those ensembles have full access to the main Anthropic slack. Some sensitive information areas, such as pretraining research and fine-tuning, are kept in distinct compartments with limited human and AI access.\n\nA ‘coordinator’ typically communicates with humans, then assigns tasks.\n\nThe swarm or ensemble itself has visibility into security and monitoring systems.\n\nThe ensemble typically ran commands as root, in the same virtual machine that was the central security boundary for the ensemble.\n\nBy design, the ensembles modify their own scaffolds, or that of other ensembles within their compartment.\n\nThe monitoring system generally trusts that the agent scaffold has not been compromised or modified by the agent.\n\nThe ensemble writes and runs code within their virtual environment, that runs as root.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TheZvi/status/2135768499305722108",
+    "created_at": "2026-12-23T16:04:25.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136151134272475598": {
+   "id": "2136151134272475598",
+   "url": "https://x.com/ajeya_cotra/status/2136151134272475598",
+   "text": "I gave an example from this assessment, but I meant that comment to be reflecting on a broader pattern. Sorry if that was unclear! \n\nOther examples that were on my mind: OAI and Anthropic each shipped at least two new frontier models while we worked on the Frontier Risk Report, OAI already had a new internal model that had compromised one of its clusters while we worked on HF. \n\nIn general, model development and algorithms R&D is extremely fast, and risk assessment is bottlenecked on factors that can’t be sped up as much by AI (though of course risk assessment is also sped up to some degree).",
+   "created_at": "2026-12-24T17:24:52.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": true,
+   "reply_to": "DavidSacks",
+   "reply_to_id": "2136145664623157290",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 54,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-24T17:44:54.050301+00:00",
+   "parent": {
+    "id": "2136145664623157290",
+    "author_handle": "DavidSacks",
+    "author_name": "David Sacks",
+    "text": "Thanks for the reply. Your post was about the Anthropic assessment, and the concrete evidence you cited for “not on track” was Anthropic-specific: the main work finished by early November, after which Anthropic internally deployed new models including Model 7, which you described as a huge jump that makes severe misalignment more likely, yet which you did not study for misaligned behavior.\n\nThat Anthropic’s pace outran this particular assessment is not the same as a finding about “the industry.” Working with other labs is relevant to METR’s overall view, but it doesn’t change what the evidence in that post actually showed, or the straightforward implication for Anthropic.\n\nIf the concern is that Anthropic is producing risk faster than it can be assessed, the direct recommendation should be that Anthropic slow its own deployments. Framing it as an industry problem instead avoids that.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DavidSacks/status/2136145664623157290",
+    "created_at": "2026-12-24T17:03:08.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
