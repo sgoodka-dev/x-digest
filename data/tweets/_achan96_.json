@@ -9918,6 +9918,377 @@
    "quoted": null,
    "fetched_at": "2026-12-24T20:40:07.130858+00:00",
    "enriched": 3
+  },
+  "2136499426093109340": {
+   "id": "2136499426093109340",
+   "url": "https://x.com/_achan96_/status/2136499426093109340",
+   "text": "did we do it https://t.co/GUoFBL0OXS",
+   "created_at": "2026-12-25T16:28:52.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZepztXMAAtXiH.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZetLUWwAE0m0J.png"
+    }
+   ],
+   "links": {
+    "https://t.co/GUoFBL0OXS": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "thread": [
+    {
+     "id": "2136499430069334187",
+     "author_handle": "_achan96_",
+     "author_name": "Alan Chan",
+     "text": "(note \"Love humanity\" is no longer in the OAI model spec as of the Oct 2026 update)\nhttps://t.co/ZNV4g6C93s",
+     "links": {
+      "https://t.co/ZNV4g6C93s": "https://model-spec.openai.com/2026-10-29.html"
+     },
+     "media": [],
+     "url": "https://x.com/_achan96_/status/2136499430069334187",
+     "created_at": "2026-12-25T16:28:53.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2136499430069334187": {
+   "id": "2136499430069334187",
+   "url": "https://x.com/_achan96_/status/2136499430069334187",
+   "text": "(note \"Love humanity\" is no longer in the OAI model spec as of the Oct 2026 update)\nhttps://t.co/ZNV4g6C93s",
+   "created_at": "2026-12-25T16:28:53.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "_achan96_",
+   "reply_to_id": "2136499426093109340",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/ZNV4g6C93s": "https://model-spec.openai.com/2026-10-29.html"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "parent": {
+    "id": "2136499426093109340",
+    "author_handle": "_achan96_",
+    "author_name": "Alan Chan",
+    "text": "did we do it https://t.co/GUoFBL0OXS",
+    "links": {
+     "https://t.co/GUoFBL0OXS": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaZepztXMAAtXiH.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaZetLUWwAE0m0J.png"
+     }
+    ],
+    "url": "https://x.com/_achan96_/status/2136499426093109340",
+    "created_at": "2026-12-25T16:28:52.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136479840366649837": {
+   "id": "2136479840366649837",
+   "url": "https://x.com/_achan96_/status/2136479840366649837",
+   "text": "my chinese mom cried reading one of the chinese lesbian ai poems and immediately sent wedding pics to the aunties group chat",
+   "created_at": "2026-12-25T15:11:02.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kelin_online",
+   "rt_author_name": "kelin",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1452851684569460738/oZxMf0W7_normal.jpg",
+   "rt_id": "2136191356255322543",
+   "likes": 0,
+   "retweets": 308,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135955295008415815",
+    "author_name": "Allan",
+    "author": "AllanatrixQ",
+    "links": {},
+    "media": [],
+    "text": "How are the Chinese reacting to this?"
+   },
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136479808175710335": {
+   "id": "2136479808175710335",
+   "url": "https://x.com/_achan96_/status/2136479808175710335",
+   "text": "https://t.co/JUoMNfl4WF",
+   "created_at": "2026-12-25T15:10:54.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NickGuber",
+   "rt_author_name": "gubes (reality arc)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1922743169986301952/miXwUpgk_normal.jpg",
+   "rt_id": "2136302380173935027",
+   "likes": 0,
+   "retweets": 294,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaWrsW2XUAEijQJ.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/JUoMNfl4WF": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136470637317435451": {
+   "id": "2136470637317435451",
+   "url": "https://x.com/_achan96_/status/2136470637317435451",
+   "text": "what a time to be alive",
+   "created_at": "2026-12-25T14:34:28.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 15,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135978006568919479",
+    "author_name": "Emanuel Teklu 🇪🇷",
+    "author": "tekluemanuel",
+    "links": {
+     "https://t.co/X3eBWcqIhP": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSErVFXwAAaxqO.jpg"
+     }
+    ],
+    "text": "@tszzl https://t.co/X3eBWcqIhP"
+   },
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136470478860763542": {
+   "id": "2136470478860763542",
+   "url": "https://x.com/_achan96_/status/2136470478860763542",
+   "text": "not even writing chinese yuri novels at home is safe for mathematicians. https://t.co/dwsLt4n32d",
+   "created_at": "2026-12-25T14:33:50.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "NyanpasuKA",
+   "rt_author_name": "Nyanpasu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1904039996979335168/ObN8QwgI_normal.jpg",
+   "rt_id": "2135939976680382761",
+   "likes": 0,
+   "retweets": 151,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRh5_8WQAAheS4.png"
+    }
+   ],
+   "links": {
+    "https://t.co/dwsLt4n32d": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135930880866599276",
+    "author_name": "jollee",
+    "author": "diz__zee",
+    "links": {},
+    "media": [],
+    "text": "i have to highly commend openai for having the guts to reveal to the world All Agents Are Chinese Lesbians"
+   },
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136469387041513526": {
+   "id": "2136469387041513526",
+   "url": "https://x.com/_achan96_/status/2136469387041513526",
+   "text": "@tszzl https://t.co/X3eBWcqIhP",
+   "created_at": "2026-12-25T14:29:30.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "tekluemanuel",
+   "rt_author_name": "Emanuel Teklu 🇪🇷",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2069011490246459392/XvARHkVI_normal.jpg",
+   "rt_id": "2135978006568919479",
+   "likes": 0,
+   "retweets": 21,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaSErVFXwAAaxqO.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/X3eBWcqIhP": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136467463189729623": {
+   "id": "2136467463189729623",
+   "url": "https://x.com/_achan96_/status/2136467463189729623",
+   "text": "brb crying rn https://t.co/kn6H2gQBSK",
+   "created_at": "2026-12-25T14:21:51.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZB0E2WAAER8Vm.png"
+    }
+   ],
+   "links": {
+    "https://t.co/kn6H2gQBSK": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136467137439088796": {
+   "id": "2136467137439088796",
+   "url": "https://x.com/_achan96_/status/2136467137439088796",
+   "text": "We're at the point in the singularity where we're building infographics of which AIs got married to which and how many times they kissed (when they were supposed to be working on chip software optimization). https://t.co/KlJVZzkAOj",
+   "created_at": "2026-12-25T14:20:33.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "nikolaj2030",
+   "rt_author_name": "Nikola Jurkovic",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2087614574690463744/VXhXw1cq_normal.jpg",
+   "rt_id": "2135940903755997246",
+   "likes": 0,
+   "retweets": 61,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRiFGkW8AABQkK.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/KlJVZzkAOj": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
+  },
+  "2136464947227799710": {
+   "id": "2136464947227799710",
+   "url": "https://x.com/_achan96_/status/2136464947227799710",
+   "text": "spooky but true https://t.co/sDa4WtMlRi",
+   "created_at": "2026-12-25T14:11:51.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaY_f2zW0AA9AbQ.png"
+    }
+   ],
+   "links": {
+    "https://t.co/sDa4WtMlRi": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
   }
  }
 }

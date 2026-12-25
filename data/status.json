@@ -1,11 +1,11 @@
 {
  "last_run": {
-  "started": "2026-12-25T13:59:48.186638+00:00",
+  "started": "2026-12-25T17:45:59.928476+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 0,
-    "total": 333
+    "new": 10,
+    "total": 343
    },
    "add_hawk": {
     "ok": true,
@@ -14,7 +14,7 @@
    },
    "ajeya_cotra": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 213
    },
    "alxndrdavies": {
@@ -34,13 +34,13 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 660
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 0,
-    "total": 344
+    "new": 1,
+    "total": 345
    },
    "jkcarlsmith": {
     "ok": true,
@@ -79,8 +79,8 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 7,
-    "total": 1078
+    "new": 1,
+    "total": 1079
    },
    "random_walker": {
     "ok": true,
@@ -99,12 +99,12 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 942
    },
    "nabeelqu": {
     "ok": true,
-    "new": 7,
+    "new": 0,
     "total": 266
    },
    "theobearman": {
@@ -114,7 +114,7 @@
    },
    "peterwildeford": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 148
    },
    "anton_d_leicht": {
@@ -139,16 +139,16 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 9,
-    "total": 673
+    "new": 3,
+    "total": 676
    },
    "NeelNanda5": {
     "ok": true,
-    "new": 15,
-    "total": 157
+    "new": 4,
+    "total": 161
    }
   },
-  "new_tweets": 44,
-  "finished": "2026-12-25T14:01:35.335864+00:00"
+  "new_tweets": 19,
+  "finished": "2026-12-25T17:46:57.549941+00:00"
  }
 }

@@ -26453,6 +26453,142 @@
    "quoted": null,
    "fetched_at": "2026-12-25T13:59:48.186638+00:00",
    "enriched": 3
+  },
+  "2136496798944366714": {
+   "id": "2136496798944366714",
+   "url": "https://x.com/sebkrier/status/2136496798944366714",
+   "text": "Not sure about the agreed facts:\n\n1. Pretty impressive/strong models behave themselves, and better so than the preceding weaker versions.\n2. Yes, though I'd argue we increasingly understand the reasons.\n3. Eh, I think they'll do better. You can't just extrapolate from today's behavior in any case.\n\nI think trajectory 1 makes sense but trajectory 2 not so much (questionable leaps). E.g. how successful the evil swarm is at \"taking over\" a large amount of compute assumes zero defenses, controls failing, irreversible actions etc. Ofc if you take the pessimistic/worst case option at each step, you get a bad scenario. The disagreement is partly about the shape of the overall thing but also the extent to which you can limit damages, adjust over time, learn from failures and so on. \n\nThe classic AI safety view is that the rate of defensive and institutional adaptation relative to capability gains will necessarily fail and cause extinction (or something of this magnitude). This I don't buy.",
+   "created_at": "2026-12-25T16:18:25.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "norvid_studies",
+   "reply_to_id": "2136126383214739603",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "parent": {
+    "id": "2136126383214739603",
+    "author_handle": "norvid_studies",
+    "author_name": "norvid_studies",
+    "text": "@sebkrier what do you think https://t.co/sU4wJnK3oR",
+    "links": {
+     "https://t.co/sU4wJnK3oR": "https://x.com/norvid_studies/status/2135877507106709841"
+    },
+    "media": [],
+    "url": "https://x.com/norvid_studies/status/2136126383214739603",
+    "created_at": "2026-12-24T15:46:31.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136462890437595190": {
+   "id": "2136462890437595190",
+   "url": "https://x.com/sebkrier/status/2136462890437595190",
+   "text": "@TimSchnabel Very kind :) others were early too, e.g. @jzl86:",
+   "created_at": "2026-12-25T14:03:41.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "TimSchnabel",
+   "reply_to_id": "2136460555443380489",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1874140573327929376",
+    "author_name": "Séb Krier",
+    "author": "sebkrier",
+    "links": {
+     "https://t.co/Dlhv285WR0": "https://arxiv.org/abs/2412.19010",
+     "https://t.co/OEflc28xLv": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GgJFidZXMAAViHL.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GgJGKu_XAAASxMi.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GgJG8aKWsAApqel.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/GgJHILtXgAAdhGb.png"
+     }
+    ],
+    "text": "So glad this is finally out - a must read for anyone interested in alignment from a multi-agent perspective. Societies function not through alignment of values, but through shared mechanisms for resolving conflicts; \"appropriateness\" is an important social technology for maintaining stability despite fundamental disagreements. Gg @jzl86 et al! https://t.co/Dlhv285WR0"
+   },
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "parent": {
+    "id": "2136460555443380489",
+    "author_handle": "TimSchnabel",
+    "author_name": "Tim Schnabel",
+    "text": "@sebkrier Yeah, I feel like you need to get more public credit for seeing far ahead around the corner on this one. Now becoming clear that we'd all be better off if more of us had heeded your call to be thinking about these dynamics earlier.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TimSchnabel/status/2136460555443380489",
+    "created_at": "2026-12-25T13:54:24.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136462540766896524": {
+   "id": "2136462540766896524",
+   "url": "https://x.com/sebkrier/status/2136462540766896524",
+   "text": "There are so many cools ways each person having their personal agent could solve coordination problems. In many negotiations, parties can fall into the trap of seeing the situation as a zero-sum game, where one side's gain is necessarily the other side's loss; but that's not always the case and agent-based negotiations could help avoid this.\n\nFor coordination problems that involve allocating limited resources (money, time, personnel, etc.), AI agents could help find an optimal distribution by analyzing each party's needs, constraints, and preferences. They could explore different potential compromises, propose solutions that balance everyone's interests, and adapt as the situation evolves. \n\nYou could imagine the same principles applied at higher levels: better coordination for disaster response, for example, where agents could efficiently divide tasks and allocate resources among multiple organizations, or even in negotiating international treaties someday, where agents could help parties find common ground and focus on long-term mutual benefits.\n\nThe appeal is that agents would explore a wider range of potential solutions and agreement structures than human negotiators could generate or evaluate on their own. Better models could help predict the outcomes of different solutions, allowing the parties to make more informed, objectively-grounded decisions. \n\nConditional on agent neutrality, you could design systems to help build trust among parties and steer them away from short-term tactical plays that undermine long-term benefits or the sustainability of agreements. As usual it's not a panacea, but there's clearly a lot to explore here!",
+   "created_at": "2026-12-25T14:02:17.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sebkrier",
+   "rt_author_name": "Séb Krier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "rt_id": "1793783460429009199",
+   "likes": 0,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GOTLhjmWsAA0S69.jpg"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/GOTLhqiWsAA6Ik8.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/rjYLIQbiqU": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T17:45:59.928476+00:00",
+   "enriched": 3
   }
  }
 }
