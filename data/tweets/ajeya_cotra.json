@@ -5480,6 +5480,53 @@
     "created_at": "2026-12-24T19:07:56.000000Z"
    },
    "enriched": 3
+  },
+  "2136243154848518292": {
+   "id": "2136243154848518292",
+   "url": "https://x.com/ajeya_cotra/status/2136243154848518292",
+   "text": "Surprised I haven't seen more discussion of this figure from the report, showing how Anthropic models descend from one another!\n\nNew models are trained to imitate earlier ones, so tendencies can be inherited. That may be partly why it's hard to find a behavior's \"root cause\". https://t.co/1RqrAblLuH",
+   "created_at": "2026-12-24T23:30:32.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "CFGeek",
+   "rt_author_name": "Charles Foster",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1275311615974371328/KXU6IR5f_normal.jpg",
+   "rt_id": "2136207926943752498",
+   "likes": 0,
+   "retweets": 8,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaVVydFaIAAwmn5.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/1RqrAblLuH": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135502813807694075",
+    "author_name": "METR",
+    "author": "METR_Evals",
+    "links": {
+     "https://t.co/AtoVmOHJwt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLUfdGbQAAEEqL.jpg"
+     }
+    ],
+    "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
+   },
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
   }
  }
 }

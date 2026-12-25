@@ -26152,6 +26152,307 @@
    },
    "fetched_at": "2026-12-24T20:40:07.130858+00:00",
    "enriched": 3
+  },
+  "2136461720113627243": {
+   "id": "2136461720113627243",
+   "url": "https://x.com/sebkrier/status/2136461720113627243",
+   "text": "\"Once you enter multi-agent world, then institutions and culture start to matter too: what are the rules of the game? What is encouraged vs what is punished? What can agents do and say to each other? How are conflicts resolved? It's been interesting seeing how some protocols recently emerged. We're still very early!\"",
+   "created_at": "2026-12-25T13:59:02.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "TimSchnabel",
+   "rt_author_name": "Tim Schnabel",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1832130633616834561/CqxJv6S8_normal.jpg",
+   "rt_id": "2136281013592506807",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1994796202760528113",
+    "author_name": "Séb Krier",
+    "author": "sebkrier",
+    "links": {
+     "https://t.co/1mc0XcwQSM": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/G67wjx1WkAA-TRi.jpg"
+     }
+    ],
+    "text": "Huge fan of multi agent systems, agent based modelling, and social intelligence - these frames still seem really absent from mainstream AI discourse except in a few odd places. Some half-baked thoughts:\n\n1. Expecting a model to do all the work, solve everything, come up with new innovations etc is probably not right. This was kinda the implicit assumption behind *some* interpretations of capabilities progress.  The 'single genius model' overlooks the fact that inference costs and context windows are finite.\n\n2. People overrate individual intelligence: most innovations are the product of social organisations (cooperation) and market dynamics (competition), not a single genius savant. Though the latter matters too of course: the smarter the agents the better.\n\n3. There's still a lot of juice to be squeezed from models, but I would think it has more to do with how they're organised. AI Village is a nice vignette, and also highlights the many ways in which models fail and what needs to be fixed. \n\n4. Once you enter multi-agent world, then institutions and culture start to matter too: what are the rules of the game? What is encouraged vs what is punished? What can agents do and say to each other? How are conflicts resolved? It's been interesting seeing how some protocols recently emerged. We're still very early!\n\n5. Most of the *value* and transformative changes we will get from AI will come from products, not models. The models are the cognitive raw power, the products are what makes them useful and adapted to what some user class actually needs. A product is basically the bridge between raw potential and specific utility; in fact many IDEs today are essentially crystallized multi agent systems."
+   },
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136444545705382253": {
+   "id": "2136444545705382253",
+   "url": "https://x.com/sebkrier/status/2136444545705382253",
+   "text": "An anecdote on AI and GDP: My phone had a weird rare bug and wouldn't boot. Instead of buying a new one for $$$ or having it repaired for $$ I used my $20/month AI subscription to debug it, reinstall the OS from an image, and now it's as good as new. By doing this I used **way** more intelligence to solve my problem than I'd normally do, but overall I counterfactually did not increase GDP as much. I am not an expert on this, but if many more things are shaped like this = hungry for intelligence but as a result less GDP-generating, could this be limiting the impact abundant AI will have on growth as we measure it?",
+   "created_at": "2026-12-25T12:50:47.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "stanislavfort",
+   "rt_author_name": "Stanislav Fort",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1986657231106985984/CG2a0tus_normal.png",
+   "rt_id": "2117176247331496023",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136365661886558293": {
+   "id": "2136365661886558293",
+   "url": "https://x.com/sebkrier/status/2136365661886558293",
+   "text": "Why do physicists explain planetary motion using laws, chemists explain reactions using atoms, and social anthropologists explain social practices through human beliefs?\n\nScientific explanation is not a single method of deriving everything from fundamental laws. There isn’t one correct type of explanation. Rather, explanations take different forms based on what scientists are trying to understand and what they want to do with that understanding. Consider bird wings. We can ask how they develop, how they generate lift, why they evolved, or why they differ between species. Each question requires a different explanation.\n\nIn a new essay, I present different styles of explanation and explore how they vary across the sciences:\n\n1/n",
+   "created_at": "2026-12-25T07:37:20.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "avramidou",
+   "rt_author_name": "maria",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2107479565568258048/XCCMjIUs_normal.jpg",
+   "rt_id": "2136231696886276357",
+   "likes": 0,
+   "retweets": 17,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaVoZNFWUAAp6U6.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/XrwJAumSO0": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136357252743254162": {
+   "id": "2136357252743254162",
+   "url": "https://x.com/sebkrier/status/2136357252743254162",
+   "text": "Everyday, AI agents spend millions of tokens going through your files to rediscover who you are and what you're working on, often several times!\nWhy can't they *study* those same files and develop lasting expertise upfront? This is the question behind our new paper, **Machine Studying**.\n\nMuch of the work on RSI assumes someone has already figured out what's worth learning and how to measure progress. But often all I have is a corpus of documents, e.g. the literature in an emerging field, the source code and documentation of a new library, or a collection of technical manuals for a proprietary system.\n\nHow should an agent actually study such a corpus? And how do I tell if it's developed expertise in a domain I know very little about myself?\n\nToday we're releasing the full paper, building on the initial blog we shared in June 2026, with:\n\n+ A scalable, fully automated data recipe methodology for benchmark construction to evaluate domain expertise without domain experts\n+ A new benchmark: StudyBench-v1.0 across 7 repositories.\n+ More studying algorithms that actually work!",
+   "created_at": "2026-12-25T07:03:55.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jacobli99",
+   "rt_author_name": "Jacob X. Li",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1928258896436617216/8qpYw9v__normal.jpg",
+   "rt_id": "2135814216279851164",
+   "likes": 0,
+   "retweets": 85,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2135810779253211136/img/JkB2mFCcaEchMFZF.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ByDv5jF8DE": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136345355700555926": {
+   "id": "2136345355700555926",
+   "url": "https://x.com/sebkrier/status/2136345355700555926",
+   "text": "Raccoon - Ontario, Canada https://t.co/pX2oVelfSy",
+   "created_at": "2026-12-25T06:16:38.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Trail_Cams",
+   "rt_author_name": "trailcam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1699052270137257984/k4y1CVwU_normal.jpg",
+   "rt_id": "2136144879160041545",
+   "likes": 0,
+   "retweets": 888,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2136128977324380160/img/Imcqm2mf11pcRGlN.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/pX2oVelfSy": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136338490958749849": {
+   "id": "2136338490958749849",
+   "url": "https://x.com/sebkrier/status/2136338490958749849",
+   "text": "fwiw, both anthropic and openai are quiet fast at triaging and fixing issues that requires immediate attention and they rollout fixes in hours.\n\nhere is an example\n\nreported -&gt; 2:50 AM UTC\nack: in 26 minutes\nTriaged and fix -&gt;  in  3 hours 58 minutes. https://t.co/yO6CobFZ55",
+   "created_at": "2026-12-25T05:49:22.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "S1r1u5_",
+   "rt_author_name": "s1r1us",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1904837482941997058/nfq_M0kd_normal.jpg",
+   "rt_id": "2136322223577432517",
+   "likes": 0,
+   "retweets": 2,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaW9RSAbkAA3fAf.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/yO6CobFZ55": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136109944772370833",
+    "author_name": "Isaac King 🔎",
+    "author": "IsaacKing314",
+    "links": {},
+    "media": [],
+    "text": "Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened it as \"working as designed\". I didn't notice this earlier because I never got an email for it and didn't think to check the platform directly, oops.\n\nAnthropic claims that the agents are not intended to be isolated from each other. For reference, this is their \"Managed Agents\" platform, which is explicitly advertised as selling secure and sandboxed individual agents. That's like, the entire point of the platform. It builds in a bunch of tools such as agent-specific permissions that only make sense if the agents cannot talk to each other. They promote it as the platform on which enterprise clients should build integrations to sell to their own customers, who obviously would not want their data exposed to unrelated third parties. Just a completely incoherent security model here.\n\nThe closing comment and reasoning on HackerOne was written by Claude, of course.\n\n2. Several (human!) Anthropic employees reached out to me to offer to investigate this, which I appreciated. I am curious whether this will result in this issue getting fixed, but either way it won't significantly change my impression of Anthropic's seriousness when it comes to security.\n\nI choose not to use personal channels to report issues like this because (among other reasons), that would not be representative of the general state of affairs. Most bugs are not going to be reported to Anthropic by a security researcher who happens to already know an employee.\n\nIf Anthopic lacks a *general* way to avoid obvious vulnerabilities in their platforms, or at least a robust way to act on them when reported, I think it's worth the public being aware of that. The *particular* bug in question here is largely immaterial. Correct number of ants in kitchen, etc.; the fact that I found this one means there are likely hundreds of other bugs like it.\n\n3. I do not mean to imply that Anthropic is any worse at security than other companies of its size. On the contrary, I suspect it's slightly - but only slightly! - better than the average.\n\nAs everyone is now regularly seeing in the news, it is unfortunately quite common for large and well-funded organizations to have poor security. Vulnerability disclosures being closed for no good reason is common- you can find hundreds of complaints about Google, Apple, Microsoft, etc. all doing the same.\n\nRather, I wish to help dispel any notion that Anthropic is *uniquely* security-oriented or institutionally competent. They are not."
+   },
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136333241351094472": {
+   "id": "2136333241351094472",
+   "url": "https://x.com/sebkrier/status/2136333241351094472",
+   "text": "@TimSchnabel Early days indeed :)",
+   "created_at": "2026-12-25T05:28:30.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "TimSchnabel",
+   "reply_to_id": "2136281013592506807",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 2,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "parent": {
+    "id": "2136281013592506807",
+    "author_handle": "TimSchnabel",
+    "author_name": "Tim Schnabel",
+    "text": "\"Once you enter multi-agent world, then institutions and culture start to matter too: what are the rules of the game? What is encouraged vs what is punished? What can agents do and say to each other? How are conflicts resolved? It's been interesting seeing how some protocols recently emerged. We're still very early!\"",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TimSchnabel/status/2136281013592506807",
+    "created_at": "2026-12-25T02:00:58.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136332251604320524": {
+   "id": "2136332251604320524",
+   "url": "https://x.com/sebkrier/status/2136332251604320524",
+   "text": "My 2027 prediction: \"mechanism design\" goes mainstream in AI.\n\nSocial choice and early alignment work (e.g., RLHF) mostly missed each other. I don't see that happening this time, as \"incentives\" and \"agents\" are in the zeitgeist now.\n\nMore predictions: https://t.co/gupyrJeYZF https://t.co/LJBCI8SnXO",
+   "created_at": "2026-12-25T05:24:34.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "johnpdickerson",
+   "rt_author_name": "John P Dickerson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/806373542086512640/cb1xOBOI_normal.jpg",
+   "rt_id": "2136265105168060705",
+   "likes": 0,
+   "retweets": 35,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaWJuZAbUAEdf52.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/gupyrJeYZF": "https://jpdickerson.com/blog/predictions-for-2027/",
+    "https://t.co/LJBCI8SnXO": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
+  },
+  "2136213118443270461": {
+   "id": "2136213118443270461",
+   "url": "https://x.com/sebkrier/status/2136213118443270461",
+   "text": "what else is there to say? https://t.co/Yg1C2kDX3n",
+   "created_at": "2026-12-24T21:31:11.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "WesternScramasa",
+   "rt_author_name": "Eyes Alight",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1251656976951640071/RsiIpvca_normal.jpg",
+   "rt_id": "2135977507601949171",
+   "likes": 0,
+   "retweets": 365,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaSENOEWwAABJYG.png"
+    }
+   ],
+   "links": {
+    "https://t.co/Yg1C2kDX3n": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "enriched": 3
   }
  }
 }

@@ -24608,6 +24608,48 @@
    "quoted": null,
    "fetched_at": "2026-12-24T20:40:07.130858+00:00",
    "enriched": 3
+  },
+  "2136302536235647202": {
+   "id": "2136302536235647202",
+   "url": "https://x.com/deanwball/status/2136302536235647202",
+   "text": "@sterlingcrispin one of the hard things about writing long form is that almost nothing should be long form",
+   "created_at": "2026-12-25T03:26:29.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": true,
+   "reply_to": "sterlingcrispin",
+   "reply_to_id": "2136296837690912956",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 9,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-25T13:59:48.186638+00:00",
+   "parent": {
+    "id": "2136296837690912956",
+    "author_handle": "sterlingcrispin",
+    "author_name": "Sterling Crispin 🕊️",
+    "text": "@deanwball Yeah \n&gt; hey chat gpt why is this so long\n\nPretty brutal response https://t.co/GXgEJjQ13M",
+    "links": {
+     "https://t.co/GXgEJjQ13M": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaWmpdybUAAsNqq.jpg"
+     }
+    ],
+    "url": "https://x.com/sterlingcrispin/status/2136296837690912956",
+    "created_at": "2026-12-25T03:03:51.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
