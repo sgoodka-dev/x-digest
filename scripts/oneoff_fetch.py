@@ -45,10 +45,19 @@ def main():
             keep(t, "root", root)
         replies = pages(f"/twitter/tweets/{root}/comments", 25)
         quotes = pages(f"/twitter/tweets/{root}/quotes", 10)
+        author = (out.get(root, {}).get("norm") or {}).get("author_handle", "").lower()
+        # the author's own replies are the thread: keep them all, in order
+        for t in sorted(replies, key=lambda t: int(t.get("id_str") or 0)):
+            if str(t.get("id_str")) != root and (t.get("user") or {}).get("screen_name", "").lower() == author:
+                keep(t, "thread", root)
         cand = {}
         for t in replies:
+            if str(t.get("id_str")) == root or (t.get("user") or {}).get("screen_name", "").lower() == author:
+                continue
             cand[str(t.get("id_str"))] = (t, "reply")
         for t in quotes:
+            if (t.get("user") or {}).get("screen_name", "").lower() == author:
+                continue
             cand.setdefault(str(t.get("id_str")), (t, "quote"))
         top = sorted(cand.values(), key=lambda x: x[0].get("favorite_count") or 0, reverse=True)[:TOP_N]
         for i, (t, role) in enumerate(top, 1):
