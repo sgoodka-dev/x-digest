@@ -6105,6 +6105,41 @@
     "created_at": "2026-12-25T22:22:42.000000Z"
    },
    "enriched": 3
+  },
+  "2136880787945291855": {
+   "id": "2136880787945291855",
+   "url": "https://x.com/NeelNanda5/status/2136880787945291855",
+   "text": "No? That seems perfectly compatible with thinking that eg Anthropic has x% chance of doom, OpenAI has 2x%, open source has a marginal x/2% chance on top. In this model, you want to accelerate Anthropic because they're safer than OpenAI, even though they're highly risky in an absolute sense, because you think that someone getting to AGI first is inevitable. And you are against open source because it adds additional risk via misuse, even though it's behind the frontier and so is not adding substantial loss of control risk.",
+   "created_at": "2026-12-26T17:44:15.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": true,
+   "reply_to": "BlancheMinerva",
+   "reply_to_id": "2136857739188175080",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-26T19:25:46.227202+00:00",
+   "parent": {
+    "id": "2136857739188175080",
+    "author_handle": "BlancheMinerva",
+    "author_name": "Stella Biderman",
+    "text": "@NeelNanda5 If, given the choice between two options, you would prefer to accelerate AI research at OpenAI and Anthropic and decelerate open source AI research rather than the reverse, would you agree that that demonstrates a revealed preference that views open source as more dangerous?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/BlancheMinerva/status/2136857739188175080",
+    "created_at": "2026-12-26T16:12:40.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

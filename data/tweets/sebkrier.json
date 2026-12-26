@@ -27290,6 +27290,63 @@
     "created_at": "2026-12-26T14:43:08.000000Z"
    },
    "enriched": 3
+  },
+  "2136896337543086397": {
+   "id": "2136896337543086397",
+   "url": "https://x.com/sebkrier/status/2136896337543086397",
+   "text": "https://t.co/qOaM9CfPFc",
+   "created_at": "2026-12-26T18:46:03.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "yumcarton",
+   "rt_author_name": "Frogmouth",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2091015723900399617/pFlOmhA3_normal.jpg",
+   "rt_id": "2132735940661555669",
+   "likes": 0,
+   "retweets": 961,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkAB-2XsAAetgq.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/qOaM9CfPFc": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-26T19:25:46.227202+00:00",
+   "enriched": 3
+  },
+  "2136868271206904175": {
+   "id": "2136868271206904175",
+   "url": "https://x.com/sebkrier/status/2136868271206904175",
+   "text": "@kimmonismus I get the line of argument (I really do), but if you look at all of human history: the concentration of power is *always* worse for humanity than the proliferation of knowledge, however (potentially) dangerous.",
+   "created_at": "2026-12-26T16:54:31.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "alexolegimas",
+   "rt_author_name": "Alex Imas",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1994816403359010817/0zMDGpbF_normal.jpg",
+   "rt_id": "2136858654645334213",
+   "likes": 0,
+   "retweets": 35,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-26T19:25:46.227202+00:00",
+   "enriched": 3
   }
  }
 }
