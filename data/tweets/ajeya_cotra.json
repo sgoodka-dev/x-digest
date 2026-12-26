@@ -5527,6 +5527,46 @@
    },
    "fetched_at": "2026-12-25T13:59:48.186638+00:00",
    "enriched": 3
+  },
+  "2136621979939860736": {
+   "id": "2136621979939860736",
+   "url": "https://x.com/ajeya_cotra/status/2136621979939860736",
+   "text": "In this post, I'll discuss how to interpret our no-chain-of-thought (no-CoT) results from Model 7.\n\nWhen the model answers, it basically^ needs its full output figured out. So e.g. when it says \"False\" in the disproof example, it almost certainly already knows the counterexample (rather than figuring it out afterwards token by token as it's writing it out).\n\nThe prompt format we use involves using a large number of (content-less) filler tokens to get an understanding of how much thinking can and does happen just inside the model's head when there are many tokens in context. So the model can think through the answer (in its head) when processing these filler tokens and when processing the question/task itself, but can't verbalize any reasoning. Using filler tokens as the prompt format performed best (relative to, e.g., repeating the question many times) and is pretty simple.\n\nThe prompt looks something like:\n\n```\n<explanation of how filler tokens work and that the model should respond immediately>\n\n[the exact task along with requirements like character limits on the output and other context]\n\n1 2 3 [... up to some large number of filler tokens]\n\nAnswer: <the model responds here>\n```\n\nUsing filler tokens like this performs worse than letting the model reason freely with the same number of tokens, so our measures of no-CoT capabilities shouldn't be interpreted as measuring token/compute efficiency.\n\nFAQ:\n\nQ: Does this mean the model could do this much reasoning \"in its head\" without verbalizing anything in realistic cases?\n\nA: Yep, though it might need some plausible excuse to put a bunch of filler tokens in context. And it can't necessarily do many hard reasoning tasks in its head simultaneously, so if it's applying itself fully to one task (e.g., the task it is actually trying to solve in verbalized reasoning), that could limit its capacity to use the same tokens to think (in its head) about unrelated things. It's not clear exactly how much real conditions deviate from the test conditions we use (e.g., differences in realistic filler tokens), but overall I think you should expect the model to be able to do a ton of unverbalized reasoning in realistic cases! Also keep in mind that we expect these examples understate Model 7's no-CoT capabilities for redacted reasons.\n\nQ: Does this mean Model 7 is vastly smarter per token than prior AIs because it can do stuff with no tokens?\n\nA: Our results don't measure efficiency per token, as we're using a bunch of filler tokens, and are better understood as a measure of covert capabilities and the extent of what Model 7 could be doing in its head. They do mean Model 7 is much better at doing tasks totally in its head without verbalizing any reasoning, but this doesn't necessarily mean the model is more efficient overall.\n\nQ: Aren't these examples probably just from memorization / contamination?\n\nA: I tried hard to check for this (including trying to determine whether the model was trained on this in RL) and don't think the results are downstream of memorization. Of course, Model 7 is surely leveraging being extremely knowledgeable and might be trained on somewhat similar tasks. However, it's not trivial to check for contamination, so it's possible that, even though things don't seem contaminated/memorized, some of the examples I cite actually are significantly downstream of contamination. But I overall feel pretty confident that the examples aren't misleading, in that you'd see similar results from Model 7 on similar uncontaminated tasks. (Among specific examples, I'm least confident about Mystery Hunt and specifically the first automated alignment auditing example. See footnotes in the report for details.)\n\nWhen I say \"contamination\", I'm excluding things like \"training on tasks in that general area\" so long as the tasks are sufficiently distinct. In general, because LLMs are knowledgeable and have so much \"experience\" from training, you'd expect them to do relatively better on tasks close to other common/typical tasks, and so surely the no-CoT capabilities are also relatively higher on tasks that are more typical for LLMs, though it's unclear how much. That said, I don't think there is reason to expect that the *jump* in no-CoT capabilities for Model 7 over prior LLMs is relatively higher on more typical tasks, and my sense is that the very strong no-CoT capabilities are very general.\n\n===\n\n^It can nail down details for outputs that involve many tokens as it is generating these tokens, but you should imagine it has already figured out the hardest parts before responding (on the actually difficult examples). This is because the tasks we use have very short and information-dense outputs to prevent significant effective reasoning in the output (e.g., exploits that are only a few hundred characters long). We can also test this directly in some cases, e.g., when we waited until after the filler tokens to tell it which cell of the Guardian Genius 280 crossword we wanted, it still got virtually all cells right (being able to write it all out is somewhat easier as it doesn't require extracting out a specific characters, this is in addition to allowing for doing a bit of sequential processing).",
+   "created_at": "2026-12-26T00:35:51.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "RyanGreenblatt",
+   "rt_author_name": "Ryan Greenblatt",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1885439620625948673/qD6KYkL6_normal.jpg",
+   "rt_id": "2136583000314003523",
+   "likes": 0,
+   "retweets": 58,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135506015869432280",
+    "author_name": "Ryan Greenblatt",
+    "author": "RyanGreenblatt",
+    "links": {
+     "https://t.co/3TKsARySE8": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaLV7zDbcAAtPNx.jpg"
+     }
+    ],
+    "text": "We evaluated Model 7 on previously open (generally minor) conjectures that had short proofs or disproofs; it could resolve many of these without CoT and with low character limits. It disproved Alon's coupon-collector conjecture and the volume conjecture for all knots. https://t.co/3TKsARySE8"
+   },
+   "fetched_at": "2026-12-26T13:24:35.026336+00:00",
+   "enriched": 3
   }
  }
 }
