@@ -11,7 +11,8 @@ d = json.load(open(os.path.join(ROOT, "data", "oneoff.json"), encoding="utf-8"))
 out = os.path.join(ROOT, "data", "oneoff_media")
 os.makedirs(out, exist_ok=True)
 for tid, v in d.items():
-    media = ((v["raw"].get("extendedEntities") or {}).get("media")) or []
+    raw = v["raw"]
+    media = ((raw.get("extended_entities") or raw.get("extendedEntities") or raw.get("entities") or {}).get("media")) or []
     for i, m in enumerate(media):
         url, ext = m.get("media_url_https"), "jpg"
         mp4 = [x for x in (m.get("video_info") or {}).get("variants") or []
