@@ -27133,6 +27133,163 @@
    "quoted": null,
    "fetched_at": "2026-12-26T13:24:35.026336+00:00",
    "enriched": 3
+  },
+  "2136865212426780705": {
+   "id": "2136865212426780705",
+   "url": "https://x.com/sebkrier/status/2136865212426780705",
+   "text": "I'd love to join, but I'm stuck at home in extreme pain from stage 4 lung cancer, something that’s likely to be cured with AI in the coming years if I can avoid death.\n\nNot just for me. For you when you get sick, your kids, your parents, your loved ones, and millions of others.\n\nThink about that while you march.",
+   "created_at": "2026-12-26T16:42:22.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kevinace",
+   "rt_author_name": "Kevin Wimer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1897349988750970880/tqgsieov_normal.jpg",
+   "rt_id": "2135812332735402141",
+   "likes": 0,
+   "retweets": 674,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135435333932319076",
+    "author_name": "March to Freeze AI",
+    "author": "MarchtoFreezeAI",
+    "links": {
+     "https://t.co/YZK0ZgBSiy": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135428608533356544/img/jEeiGTgSqEN_r5er.jpg"
+     }
+    ],
+    "text": "We’re marching to freeze AI in London and San Francisco. 🧊 🤖\n\nIt will be the biggest AI safety march in history.\n\nJoin us on March 13th. https://t.co/YZK0ZgBSiy"
+   },
+   "fetched_at": "2026-12-26T16:51:34.742504+00:00",
+   "enriched": 3
+  },
+  "2136848482812018718": {
+   "id": "2136848482812018718",
+   "url": "https://x.com/sebkrier/status/2136848482812018718",
+   "text": "Before anyone gets excited, please remember that we, as Americans, live in a society in which it is illegal to sell contact lenses without the sign-off of someone who went to medical school.",
+   "created_at": "2026-12-26T15:35:53.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "LinusMixson",
+   "rt_author_name": "Linus Mixson",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2050020506901131264/j6uwQ_qt_normal.jpg",
+   "rt_id": "2136753218831151597",
+   "likes": 0,
+   "retweets": 4,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136269723289751916",
+    "author_name": "Veridien",
+    "author": "VeridienAI",
+    "links": {
+     "https://t.co/ei0YPaYEMD": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136269707288457216/img/fQXAi7c4V9XvVLtg.jpg"
+     }
+    ],
+    "text": "Two new frontier models came out this month. Can they do surgery?\n\nWe gave GPT-6.3 Astra and Claude Opus 5.6 a full hysterectomy, simulated in NVIDIA Isaac Sim with the new Isaac for Healthcare. The tissue is made of 61,000 soft elements and bleeds and cuts realistically.\n\nBoth removed the uterus, but neither did it safely. There's still a long way to go for generalist surgical models."
+   },
+   "fetched_at": "2026-12-26T16:51:34.742504+00:00",
+   "enriched": 3
+  },
+  "2136836200346345817": {
+   "id": "2136836200346345817",
+   "url": "https://x.com/sebkrier/status/2136836200346345817",
+   "text": "@krishnanrohit scary. you're completely disempowered!",
+   "created_at": "2026-12-26T14:47:05.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "krishnanrohit",
+   "reply_to_id": "2136577613766565959",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 10,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-26T16:51:34.742504+00:00",
+   "parent": {
+    "id": "2136577613766565959",
+    "author_handle": "krishnanrohit",
+    "author_name": "rohit",
+    "text": "Beware world, I mapped some of my codex agent ensembles https://t.co/Ig5XA8Cadg",
+    "links": {
+     "https://t.co/Ig5XA8Cadg": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Haal_faawAA-eoj.jpg"
+     }
+    ],
+    "url": "https://x.com/krishnanrohit/status/2136577613766565959",
+    "created_at": "2026-12-25T21:39:33.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136836018129019210": {
+   "id": "2136836018129019210",
+   "url": "https://x.com/sebkrier/status/2136836018129019210",
+   "text": "@calco_io CalCo always a step ahead. Will do!",
+   "created_at": "2026-12-26T14:46:21.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "calco_io",
+   "reply_to_id": "2136835205142876309",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-26T16:51:34.742504+00:00",
+   "parent": {
+    "id": "2136835205142876309",
+    "author_handle": "calco_io",
+    "author_name": "CalCo",
+    "text": "@sebkrier We did this and will be releasing the models soon. DM me for early access",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/calco_io/status/2136835205142876309",
+    "created_at": "2026-12-26T14:43:08.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
