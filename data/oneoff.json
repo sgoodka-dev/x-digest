@@ -47,7 +47,7 @@
    "reply_count": 38,
    "retweet_count": 73,
    "favorite_count": 867,
-   "views_count": 90241,
+   "views_count": 90242,
    "bookmark_count": 363,
    "lang": "en",
    "entities": {
@@ -87,8 +87,7 @@
    "quoted": null
   },
   "role": "root",
-  "root": "2135796977690390988",
-  "rank": 1
+  "root": "2135796977690390988"
  },
  "2135822277145207201": {
   "raw": {
@@ -179,7 +178,7 @@
     "reply_count": 38,
     "retweet_count": 73,
     "favorite_count": 867,
-    "views_count": 90241,
+    "views_count": 90242,
     "bookmark_count": 363,
     "lang": "en",
     "entities": {
@@ -199,7 +198,7 @@
    "reply_count": 7,
    "retweet_count": 37,
    "favorite_count": 591,
-   "views_count": 41609,
+   "views_count": 41610,
    "bookmark_count": 80,
    "lang": "en",
    "entities": {
@@ -247,7 +246,7 @@
   },
   "role": "quote",
   "root": "2135796977690390988",
-  "rank": 2
+  "rank": 1
  },
  "2135877247139741866": {
   "raw": {
@@ -347,7 +346,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 3
+  "rank": 2
  },
  "2135799300286538023": {
   "raw": {
@@ -438,7 +437,7 @@
     "reply_count": 38,
     "retweet_count": 73,
     "favorite_count": 867,
-    "views_count": 90241,
+    "views_count": 90242,
     "bookmark_count": 363,
     "lang": "en",
     "entities": {
@@ -506,7 +505,7 @@
   },
   "role": "quote",
   "root": "2135796977690390988",
-  "rank": 4
+  "rank": 3
  },
  "2135849922259730781": {
   "raw": {
@@ -606,7 +605,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 5
+  "rank": 4
  },
  "2135839495752724523": {
   "raw": {
@@ -656,7 +655,7 @@
    "reply_count": 0,
    "retweet_count": 11,
    "favorite_count": 94,
-   "views_count": 4488,
+   "views_count": 4489,
    "bookmark_count": 13,
    "lang": "en",
    "entities": {
@@ -715,7 +714,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 6
+  "rank": 5
  },
  "2135839391864242239": {
   "raw": {
@@ -815,7 +814,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 7
+  "rank": 6
  },
  "2135812775855472947": {
   "raw": {
@@ -915,7 +914,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 8
+  "rank": 7
  },
  "2136023678047429115": {
   "raw": {
@@ -1006,7 +1005,7 @@
     "reply_count": 38,
     "retweet_count": 73,
     "favorite_count": 867,
-    "views_count": 90241,
+    "views_count": 90242,
     "bookmark_count": 363,
     "lang": "en",
     "entities": {
@@ -1074,7 +1073,7 @@
   },
   "role": "quote",
   "root": "2135796977690390988",
-  "rank": 9
+  "rank": 8
  },
  "2135824219191857613": {
   "raw": {
@@ -1174,7 +1173,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 10
+  "rank": 9
  },
  "2135877630616559746": {
   "raw": {
@@ -1274,7 +1273,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 11
+  "rank": 10
  },
  "2135813719976239387": {
   "raw": {
@@ -1365,7 +1364,7 @@
     "reply_count": 38,
     "retweet_count": 73,
     "favorite_count": 867,
-    "views_count": 90241,
+    "views_count": 90242,
     "bookmark_count": 363,
     "lang": "en",
     "entities": {
@@ -1433,7 +1432,7 @@
   },
   "role": "quote",
   "root": "2135796977690390988",
-  "rank": 12
+  "rank": 11
  },
  "2135844843683479940": {
   "raw": {
@@ -1533,7 +1532,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 13
+  "rank": 12
  },
  "2135817235956687208": {
   "raw": {
@@ -1660,7 +1659,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 14
+  "rank": 13
  },
  "2135911073790534072": {
   "raw": {
@@ -1751,7 +1750,7 @@
     "reply_count": 38,
     "retweet_count": 73,
     "favorite_count": 867,
-    "views_count": 90241,
+    "views_count": 90242,
     "bookmark_count": 363,
     "lang": "en",
     "entities": {
@@ -1819,7 +1818,7 @@
   },
   "role": "quote",
   "root": "2135796977690390988",
-  "rank": 15
+  "rank": 14
  },
  "2135825909546664276": {
   "raw": {
@@ -1919,107 +1918,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 16
- },
- "2135825166332752072": {
-  "raw": {
-   "tweet_created_at": "2026-12-23T19:49:36.000000Z",
-   "id": 2135825166332752072,
-   "id_str": "2135825166332752072",
-   "type": "reply",
-   "conversation_id_str": "2135796977690390988",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "@robertwiblin You forgot the whole personhood thing which they use as excuse to thwart all dissent, as they envision taking steps toward the Claude Reich.",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2135796977690390988,
-   "in_reply_to_status_id_str": "2135796977690390988",
-   "in_reply_to_user_id": 47268595,
-   "in_reply_to_user_id_str": "47268595",
-   "in_reply_to_screen_name": "robertwiblin",
-   "user": {
-    "id": 457903255,
-    "id_str": "457903255",
-    "name": "The Slop Cop",
-    "screen_name": "Listless_Vessel",
-    "location": "",
-    "url": "",
-    "description": "Anti-fascism/authoritarianism, pro-free speech, pro-independent research and media; it takes intelligent voters to make democracy function",
-    "protected": false,
-    "verified": false,
-    "followers_count": 107,
-    "friends_count": 282,
-    "listed_count": 3,
-    "favourites_count": 5364,
-    "statuses_count": 5615,
-    "created_at": "2012-01-07T23:32:30.000000Z",
-    "profile_banner_url": "https://pbs.twimg.com/profile_banners/457903255/1700973326",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/1944803520449761280/-BjvMdEb_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 1,
-   "favorite_count": 5,
-   "views_count": 614,
-   "bookmark_count": 0,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [
-     {
-      "id_str": "47268595",
-      "indices": [
-       0,
-       13
-      ],
-      "name": "Rob Wiblin",
-      "screen_name": "robertwiblin"
-     }
-    ],
-    "display_text_range": [
-     14,
-     154
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2135825166332752072",
-   "url": "https://x.com/Listless_Vessel/status/2135825166332752072",
-   "text": "@robertwiblin You forgot the whole personhood thing which they use as excuse to thwart all dissent, as they envision taking steps toward the Claude Reich.",
-   "created_at": "2026-12-23T19:49:36.000000Z",
-   "author_handle": "Listless_Vessel",
-   "author_name": "The Slop Cop",
-   "is_reply": true,
-   "reply_to": "robertwiblin",
-   "reply_to_id": "2135796977690390988",
-   "avatar": "https://pbs.twimg.com/profile_images/1944803520449761280/-BjvMdEb_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 5,
-   "retweets": 1,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2135796977690390988",
-  "rank": 17
+  "rank": 15
  },
  "2135831882386342297": {
   "raw": {
@@ -2221,7 +2120,107 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 18
+  "rank": 16
+ },
+ "2135825166332752072": {
+  "raw": {
+   "tweet_created_at": "2026-12-23T19:49:36.000000Z",
+   "id": 2135825166332752072,
+   "id_str": "2135825166332752072",
+   "type": "reply",
+   "conversation_id_str": "2135796977690390988",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "@robertwiblin You forgot the whole personhood thing which they use as excuse to thwart all dissent, as they envision taking steps toward the Claude Reich.",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2135796977690390988,
+   "in_reply_to_status_id_str": "2135796977690390988",
+   "in_reply_to_user_id": 47268595,
+   "in_reply_to_user_id_str": "47268595",
+   "in_reply_to_screen_name": "robertwiblin",
+   "user": {
+    "id": 457903255,
+    "id_str": "457903255",
+    "name": "The Slop Cop",
+    "screen_name": "Listless_Vessel",
+    "location": "",
+    "url": "",
+    "description": "Anti-fascism/authoritarianism, pro-free speech, pro-independent research and media; it takes intelligent voters to make democracy function",
+    "protected": false,
+    "verified": false,
+    "followers_count": 107,
+    "friends_count": 282,
+    "listed_count": 3,
+    "favourites_count": 5364,
+    "statuses_count": 5615,
+    "created_at": "2012-01-07T23:32:30.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/457903255/1700973326",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/1944803520449761280/-BjvMdEb_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 1,
+   "favorite_count": 5,
+   "views_count": 614,
+   "bookmark_count": 0,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [
+     {
+      "id_str": "47268595",
+      "indices": [
+       0,
+       13
+      ],
+      "name": "Rob Wiblin",
+      "screen_name": "robertwiblin"
+     }
+    ],
+    "display_text_range": [
+     14,
+     154
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2135825166332752072",
+   "url": "https://x.com/Listless_Vessel/status/2135825166332752072",
+   "text": "@robertwiblin You forgot the whole personhood thing which they use as excuse to thwart all dissent, as they envision taking steps toward the Claude Reich.",
+   "created_at": "2026-12-23T19:49:36.000000Z",
+   "author_handle": "Listless_Vessel",
+   "author_name": "The Slop Cop",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2135796977690390988",
+   "avatar": "https://pbs.twimg.com/profile_images/1944803520449761280/-BjvMdEb_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "reply",
+  "root": "2135796977690390988",
+  "rank": 17
  },
  "2135982004134953042": {
   "raw": {
@@ -2321,7 +2320,7 @@
   },
   "role": "reply",
   "root": "2135796977690390988",
-  "rank": 19
+  "rank": 18
  },
  "2135849795625357351": {
   "raw": {
@@ -2423,6 +2422,106 @@
    "rt_id": "",
    "likes": 4,
    "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "reply",
+  "root": "2135796977690390988",
+  "rank": 19
+ },
+ "2135844616234541173": {
+  "raw": {
+   "tweet_created_at": "2026-12-23T21:06:53.000000Z",
+   "id": 2135844616234541173,
+   "id_str": "2135844616234541173",
+   "type": "reply",
+   "conversation_id_str": "2135796977690390988",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "@robertwiblin Yes,\nBut they also plan to build significantly smarter models as fast as possible \nwhich have been trending worse in many safety dimensions",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2135796977690390988,
+   "in_reply_to_status_id_str": "2135796977690390988",
+   "in_reply_to_user_id": 47268595,
+   "in_reply_to_user_id_str": "47268595",
+   "in_reply_to_screen_name": "robertwiblin",
+   "user": {
+    "id": 1308689966,
+    "id_str": "1308689966",
+    "name": "Meta Metta ⏹️",
+    "screen_name": "onMetaMetta",
+    "location": "Los Angeles",
+    "url": "",
+    "description": "I'm an instant of conscious experience\nI'm an object detector labeling bits of the world as 'Me'\nI'm the entire lightcone of computation that created me",
+    "protected": false,
+    "verified": true,
+    "followers_count": 365,
+    "friends_count": 508,
+    "listed_count": 6,
+    "favourites_count": 17070,
+    "statuses_count": 2245,
+    "created_at": "2013-03-27T21:36:44.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/1308689966/1646739519",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/2131844845874655233/qvXXGoSg_normal.jpg",
+    "can_dm": true,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 1,
+   "favorite_count": 4,
+   "views_count": 577,
+   "bookmark_count": 0,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [
+     {
+      "id_str": "47268595",
+      "indices": [
+       0,
+       13
+      ],
+      "name": "Rob Wiblin",
+      "screen_name": "robertwiblin"
+     }
+    ],
+    "display_text_range": [
+     14,
+     153
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2135844616234541173",
+   "url": "https://x.com/onMetaMetta/status/2135844616234541173",
+   "text": "@robertwiblin Yes,\nBut they also plan to build significantly smarter models as fast as possible \nwhich have been trending worse in many safety dimensions",
+   "created_at": "2026-12-23T21:06:53.000000Z",
+   "author_handle": "onMetaMetta",
+   "author_name": "Meta Metta ⏹️",
+   "is_reply": true,
+   "reply_to": "robertwiblin",
+   "reply_to_id": "2135796977690390988",
+   "avatar": "https://pbs.twimg.com/profile_images/2131844845874655233/qvXXGoSg_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 4,
+   "retweets": 1,
    "media": [],
    "links": {},
    "article": null,
@@ -2532,440 +2631,7 @@
    "quoted": null
   },
   "role": "root",
-  "root": "2132887146675724728",
-  "rank": 1
- },
- "2132887367883342186": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:15:50.000000Z",
-   "id": 2132887367883342186,
-   "id_str": "2132887367883342186",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "AI-related profits are poised to escape tax because AI is capital-intensive, IP-heavy, hard to connect to a single geographic location, vertically integrated, and generates returns highly concentrated in the hands a few investors and executives. 3/8",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887282151800948,
-   "in_reply_to_status_id_str": "2132887282151800948",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 2,
-   "retweet_count": 7,
-   "favorite_count": 35,
-   "views_count": 9075,
-   "bookmark_count": 9,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     249
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887367883342186",
-   "url": "https://x.com/lilybatch/status/2132887367883342186",
-   "text": "AI-related profits are poised to escape tax because AI is capital-intensive, IP-heavy, hard to connect to a single geographic location, vertically integrated, and generates returns highly concentrated in the hands a few investors and executives. 3/8",
-   "created_at": "2026-12-15T17:15:50.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887282151800948",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 35,
-   "retweets": 7,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 2
- },
- "2132994364146073944": {
-  "raw": {
-   "tweet_created_at": "2026-12-16T00:21:00.000000Z",
-   "id": 2132994364146073944,
-   "id_str": "2132994364146073944",
-   "type": "quote",
-   "conversation_id_str": "2132994364146073944",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "Important",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": null,
-   "in_reply_to_status_id_str": null,
-   "in_reply_to_user_id": null,
-   "in_reply_to_user_id_str": null,
-   "in_reply_to_screen_name": null,
-   "user": {
-    "id": 279036722,
-    "id_str": "279036722",
-    "name": "Jason Furman",
-    "screen_name": "jasonfurman",
-    "location": "Cambridge, MA",
-    "url": "https://jasonfurman.org",
-    "description": "Professor @Harvard, Director @HarvardBizGov, Senior Fellow @PIIE, teaches Ec10, words @nytopinion, proprietor https://t.co/4eOTjrd0x4, was Chair of Pres Obama's CEA.",
-    "protected": false,
-    "verified": true,
-    "followers_count": 343525,
-    "friends_count": 2003,
-    "listed_count": 3566,
-    "favourites_count": 7675,
-    "statuses_count": 22789,
-    "created_at": "2011-04-08T13:22:58.000000Z",
-    "profile_banner_url": "https://pbs.twimg.com/profile_banners/279036722/1523843097",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/822302571888922632/6X-Xm966_normal.jpg",
-    "can_dm": true,
-    "affiliation_label": null
-   },
-   "quoted_status_id": 2132887146675724728,
-   "quoted_status_id_str": "2132887146675724728",
-   "is_quote_status": true,
-   "quoted_status": {
-    "tweet_created_at": "2026-12-15T17:14:57.000000Z",
-    "id": 2132887146675724728,
-    "id_str": "2132887146675724728",
-    "type": "tweet",
-    "conversation_id_str": "2132887146675724728",
-    "community_id_str": null,
-    "community_name": null,
-    "text": null,
-    "full_text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n",
-    "source": "",
-    "truncated": false,
-    "in_reply_to_status_id": null,
-    "in_reply_to_status_id_str": null,
-    "in_reply_to_user_id": null,
-    "in_reply_to_user_id_str": null,
-    "in_reply_to_screen_name": null,
-    "user": {
-     "id": 3815443175,
-     "id_str": "3815443175",
-     "name": "Lily Batchelder",
-     "screen_name": "lilybatch",
-     "location": "Washington, DC",
-     "url": "",
-     "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-     "protected": false,
-     "verified": false,
-     "followers_count": 11850,
-     "friends_count": 501,
-     "listed_count": 290,
-     "favourites_count": 565,
-     "statuses_count": 2083,
-     "created_at": "2015-09-29T14:28:41.000000Z",
-     "profile_banner_url": "",
-     "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-     "can_dm": false,
-     "affiliation_label": null
-    },
-    "quoted_status_id": null,
-    "quoted_status_id_str": null,
-    "is_quote_status": false,
-    "quoted_status": null,
-    "retweeted_status": null,
-    "quote_count": 15,
-    "reply_count": 8,
-    "retweet_count": 43,
-    "favorite_count": 158,
-    "views_count": 40617,
-    "bookmark_count": 151,
-    "lang": "en",
-    "entities": {
-     "hashtags": [],
-     "symbols": [],
-     "urls": [
-      {
-       "display_url": "hamiltonproject.org/wp-content/upl…",
-       "expanded_url": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf",
-       "indices": [
-        228,
-        251
-       ],
-       "url": "https://t.co/l7hdKYwI8n"
-      }
-     ],
-     "user_mentions": [],
-     "display_text_range": [
-      0,
-      251
-     ]
-    },
-    "is_pinned": false
-   },
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 3,
-   "retweet_count": 1,
-   "favorite_count": 32,
-   "views_count": 11794,
-   "bookmark_count": 12,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     9
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132994364146073944",
-   "url": "https://x.com/jasonfurman/status/2132994364146073944",
-   "text": "Important",
-   "created_at": "2026-12-16T00:21:00.000000Z",
-   "author_handle": "jasonfurman",
-   "author_name": "Jason Furman",
-   "is_reply": false,
-   "reply_to": "",
-   "reply_to_id": "",
-   "avatar": "https://pbs.twimg.com/profile_images/822302571888922632/6X-Xm966_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 32,
-   "retweets": 1,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": {
-    "article": null,
-    "id": "2132887146675724728",
-    "author_name": "Lily Batchelder",
-    "author": "lilybatch",
-    "links": {
-     "https://t.co/l7hdKYwI8n": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf"
-    },
-    "media": [],
-    "text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n"
-   }
-  },
-  "role": "quote",
-  "root": "2132887146675724728",
-  "rank": 3
- },
- "2132928155199643730": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T19:57:54.000000Z",
-   "id": 2132928155199643730,
-   "id_str": "2132928155199643730",
-   "type": "quote",
-   "conversation_id_str": "2132928155199643730",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "Murderer's Row of tax wonks taking on one of the more important tax questions facing the country -- highly recommend:",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": null,
-   "in_reply_to_status_id_str": null,
-   "in_reply_to_user_id": null,
-   "in_reply_to_user_id_str": null,
-   "in_reply_to_screen_name": null,
-   "user": {
-    "id": 887924208,
-    "id_str": "887924208",
-    "name": "Bharat Ramamurti",
-    "screen_name": "BharatRamamurti",
-    "location": "",
-    "url": "",
-    "description": "Executive Director, GroundTruth; Former Deputy Director of the National Economic Council. Occasionally writing here: https://t.co/6sCXYkt8MA",
-    "protected": false,
-    "verified": true,
-    "followers_count": 43550,
-    "friends_count": 1482,
-    "listed_count": 561,
-    "favourites_count": 6719,
-    "statuses_count": 5627,
-    "created_at": "2012-10-18T02:07:52.000000Z",
-    "profile_banner_url": "https://pbs.twimg.com/profile_banners/887924208/1609039302",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/1942898257308397569/VLCoiOL__normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": 2132887146675724728,
-   "quoted_status_id_str": "2132887146675724728",
-   "is_quote_status": true,
-   "quoted_status": {
-    "tweet_created_at": "2026-12-15T17:14:57.000000Z",
-    "id": 2132887146675724728,
-    "id_str": "2132887146675724728",
-    "type": "tweet",
-    "conversation_id_str": "2132887146675724728",
-    "community_id_str": null,
-    "community_name": null,
-    "text": null,
-    "full_text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n",
-    "source": "",
-    "truncated": false,
-    "in_reply_to_status_id": null,
-    "in_reply_to_status_id_str": null,
-    "in_reply_to_user_id": null,
-    "in_reply_to_user_id_str": null,
-    "in_reply_to_screen_name": null,
-    "user": {
-     "id": 3815443175,
-     "id_str": "3815443175",
-     "name": "Lily Batchelder",
-     "screen_name": "lilybatch",
-     "location": "Washington, DC",
-     "url": "",
-     "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-     "protected": false,
-     "verified": false,
-     "followers_count": 11850,
-     "friends_count": 501,
-     "listed_count": 290,
-     "favourites_count": 565,
-     "statuses_count": 2083,
-     "created_at": "2015-09-29T14:28:41.000000Z",
-     "profile_banner_url": "",
-     "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-     "can_dm": false,
-     "affiliation_label": null
-    },
-    "quoted_status_id": null,
-    "quoted_status_id_str": null,
-    "is_quote_status": false,
-    "quoted_status": null,
-    "retweeted_status": null,
-    "quote_count": 15,
-    "reply_count": 8,
-    "retweet_count": 43,
-    "favorite_count": 158,
-    "views_count": 40617,
-    "bookmark_count": 151,
-    "lang": "en",
-    "entities": {
-     "hashtags": [],
-     "symbols": [],
-     "urls": [
-      {
-       "display_url": "hamiltonproject.org/wp-content/upl…",
-       "expanded_url": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf",
-       "indices": [
-        228,
-        251
-       ],
-       "url": "https://t.co/l7hdKYwI8n"
-      }
-     ],
-     "user_mentions": [],
-     "display_text_range": [
-      0,
-      251
-     ]
-    },
-    "is_pinned": false
-   },
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 6,
-   "favorite_count": 29,
-   "views_count": 4567,
-   "bookmark_count": 8,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     117
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132928155199643730",
-   "url": "https://x.com/BharatRamamurti/status/2132928155199643730",
-   "text": "Murderer's Row of tax wonks taking on one of the more important tax questions facing the country -- highly recommend:",
-   "created_at": "2026-12-15T19:57:54.000000Z",
-   "author_handle": "BharatRamamurti",
-   "author_name": "Bharat Ramamurti",
-   "is_reply": false,
-   "reply_to": "",
-   "reply_to_id": "",
-   "avatar": "https://pbs.twimg.com/profile_images/1942898257308397569/VLCoiOL__normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 29,
-   "retweets": 6,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": {
-    "article": null,
-    "id": "2132887146675724728",
-    "author_name": "Lily Batchelder",
-    "author": "lilybatch",
-    "links": {
-     "https://t.co/l7hdKYwI8n": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf"
-    },
-    "media": [],
-    "text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n"
-   }
-  },
-  "role": "quote",
-  "root": "2132887146675724728",
-  "rank": 4
+  "root": "2132887146675724728"
  },
  "2132887282151800948": {
   "raw": {
@@ -3155,9 +2821,933 @@
    "article": null,
    "quoted": null
   },
-  "role": "reply",
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887367883342186": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:15:50.000000Z",
+   "id": 2132887367883342186,
+   "id_str": "2132887367883342186",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "AI-related profits are poised to escape tax because AI is capital-intensive, IP-heavy, hard to connect to a single geographic location, vertically integrated, and generates returns highly concentrated in the hands a few investors and executives. 3/8",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887282151800948,
+   "in_reply_to_status_id_str": "2132887282151800948",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 2,
+   "retweet_count": 7,
+   "favorite_count": 35,
+   "views_count": 9075,
+   "bookmark_count": 9,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     249
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887367883342186",
+   "url": "https://x.com/lilybatch/status/2132887367883342186",
+   "text": "AI-related profits are poised to escape tax because AI is capital-intensive, IP-heavy, hard to connect to a single geographic location, vertically integrated, and generates returns highly concentrated in the hands a few investors and executives. 3/8",
+   "created_at": "2026-12-15T17:15:50.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887282151800948",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 35,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887422664872283": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:16:03.000000Z",
+   "id": 2132887422664872283,
+   "id_str": "2132887422664872283",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "Other industries, like digital services and pharma, share these characteristics and have been able to achieve exceptionally low tax rates. But AI will likely be able to exploit the tax planning opportunities such characteristics create at an unprecedented scale. 4/8",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887367883342186,
+   "in_reply_to_status_id_str": "2132887367883342186",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 2,
+   "favorite_count": 16,
+   "views_count": 3596,
+   "bookmark_count": 3,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     266
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887422664872283",
+   "url": "https://x.com/lilybatch/status/2132887422664872283",
+   "text": "Other industries, like digital services and pharma, share these characteristics and have been able to achieve exceptionally low tax rates. But AI will likely be able to exploit the tax planning opportunities such characteristics create at an unprecedented scale. 4/8",
+   "created_at": "2026-12-15T17:16:03.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887367883342186",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 16,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887472145359203": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:16:15.000000Z",
+   "id": 2132887472145359203,
+   "id_str": "2132887472145359203",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "AI-proofing the tax code cannot wait. Congress is politically loathe to enact reforms with any hint of retroactivity. Every month massive current and future profits are escaping tax, including by generating tax losses to be used in the future. 5/8",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887422664872283,
+   "in_reply_to_status_id_str": "2132887422664872283",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 2,
+   "reply_count": 1,
+   "retweet_count": 7,
+   "favorite_count": 22,
+   "views_count": 3582,
+   "bookmark_count": 1,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     247
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887472145359203",
+   "url": "https://x.com/lilybatch/status/2132887472145359203",
+   "text": "AI-proofing the tax code cannot wait. Congress is politically loathe to enact reforms with any hint of retroactivity. Every month massive current and future profits are escaping tax, including by generating tax losses to be used in the future. 5/8",
+   "created_at": "2026-12-15T17:16:15.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887422664872283",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 22,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887543276597715": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:16:32.000000Z",
+   "id": 2132887543276597715,
+   "id_str": "2132887543276597715",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "We also argue that addressing weaknesses and loopholes in the tax code only for AI-related profits probably will not work. AI is likely to permeate the economy in ways that any definition of “AI-related” could not be workably defined or enforced. 6/8",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887472145359203,
+   "in_reply_to_status_id_str": "2132887472145359203",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 2,
+   "favorite_count": 15,
+   "views_count": 2232,
+   "bookmark_count": 2,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     250
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887543276597715",
+   "url": "https://x.com/lilybatch/status/2132887543276597715",
+   "text": "We also argue that addressing weaknesses and loopholes in the tax code only for AI-related profits probably will not work. AI is likely to permeate the economy in ways that any definition of “AI-related” could not be workably defined or enforced. 6/8",
+   "created_at": "2026-12-15T17:16:32.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887472145359203",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 15,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887599761256757": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:16:45.000000Z",
+   "id": 2132887599761256757,
+   "id_str": "2132887599761256757",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "There may be other important rationales for AI-specific tax reforms, like addressing safety concerns or climate externalities. But if the goal is ensuring tax revenues rise proportionately with AI-related profits, the reforms we outline are key. 7/8",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887543276597715,
+   "in_reply_to_status_id_str": "2132887543276597715",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 2,
+   "retweet_count": 0,
+   "favorite_count": 10,
+   "views_count": 1745,
+   "bookmark_count": 1,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     249
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887599761256757",
+   "url": "https://x.com/lilybatch/status/2132887599761256757",
+   "text": "There may be other important rationales for AI-specific tax reforms, like addressing safety concerns or climate externalities. But if the goal is ensuring tax revenues rise proportionately with AI-related profits, the reforms we outline are key. 7/8",
+   "created_at": "2026-12-15T17:16:45.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887543276597715",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 10,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132887685324788060": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T17:17:05.000000Z",
+   "id": 2132887685324788060,
+   "id_str": "2132887685324788060",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "Thanks to may amazing co-authors, Brandon DeBot, @AvivaAronDine, Matt Leiwant, @jleibenluft, @davidckamin, @dashching. A shorter summary of the paper is here. 8/8 https://t.co/0J0hfaycuu",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887599761256757,
+   "in_reply_to_status_id_str": "2132887599761256757",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 3815443175,
+    "id_str": "3815443175",
+    "name": "Lily Batchelder",
+    "screen_name": "lilybatch",
+    "location": "Washington, DC",
+    "url": "",
+    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+    "protected": false,
+    "verified": false,
+    "followers_count": 11850,
+    "friends_count": 501,
+    "listed_count": 290,
+    "favourites_count": 565,
+    "statuses_count": 2083,
+    "created_at": "2015-09-29T14:28:41.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 1,
+   "favorite_count": 11,
+   "views_count": 1624,
+   "bookmark_count": 3,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [
+     {
+      "display_url": "taxlawcenter.org/blog/takeaways…",
+      "expanded_url": "https://taxlawcenter.org/blog/takeaways-on-ai-proofing-the-federal-tax-system",
+      "indices": [
+       163,
+       186
+      ],
+      "url": "https://t.co/0J0hfaycuu"
+     }
+    ],
+    "user_mentions": [
+     {
+      "id_str": "857967339698106373",
+      "indices": [
+       49,
+       63
+      ],
+      "name": "Aviva Aron-Dine",
+      "screen_name": "AvivaAronDine"
+     },
+     {
+      "id_str": "453503113",
+      "indices": [
+       79,
+       91
+      ],
+      "name": "Jacob Leibenluft",
+      "screen_name": "jleibenluft"
+     },
+     {
+      "id_str": "805578672547700736",
+      "indices": [
+       93,
+       105
+      ],
+      "name": "David Kamin",
+      "screen_name": "davidckamin"
+     },
+     {
+      "id_str": "46531626",
+      "indices": [
+       107,
+       117
+      ],
+      "name": "Chye-Ching Huang",
+      "screen_name": "dashching"
+     }
+    ],
+    "display_text_range": [
+     0,
+     186
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132887685324788060",
+   "url": "https://x.com/lilybatch/status/2132887685324788060",
+   "text": "Thanks to may amazing co-authors, Brandon DeBot, @AvivaAronDine, Matt Leiwant, @jleibenluft, @davidckamin, @dashching. A shorter summary of the paper is here. 8/8 https://t.co/0J0hfaycuu",
+   "created_at": "2026-12-15T17:17:05.000000Z",
+   "author_handle": "lilybatch",
+   "author_name": "Lily Batchelder",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887599761256757",
+   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 11,
+   "retweets": 1,
+   "media": [],
+   "links": {
+    "https://t.co/0J0hfaycuu": "https://taxlawcenter.org/blog/takeaways-on-ai-proofing-the-federal-tax-system"
+   },
+   "article": null,
+   "quoted": null
+  },
+  "role": "thread",
+  "root": "2132887146675724728"
+ },
+ "2132994364146073944": {
+  "raw": {
+   "tweet_created_at": "2026-12-16T00:21:00.000000Z",
+   "id": 2132994364146073944,
+   "id_str": "2132994364146073944",
+   "type": "quote",
+   "conversation_id_str": "2132994364146073944",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "Important",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": null,
+   "in_reply_to_status_id_str": null,
+   "in_reply_to_user_id": null,
+   "in_reply_to_user_id_str": null,
+   "in_reply_to_screen_name": null,
+   "user": {
+    "id": 279036722,
+    "id_str": "279036722",
+    "name": "Jason Furman",
+    "screen_name": "jasonfurman",
+    "location": "Cambridge, MA",
+    "url": "https://jasonfurman.org",
+    "description": "Professor @Harvard, Director @HarvardBizGov, Senior Fellow @PIIE, teaches Ec10, words @nytopinion, proprietor https://t.co/4eOTjrd0x4, was Chair of Pres Obama's CEA.",
+    "protected": false,
+    "verified": true,
+    "followers_count": 343525,
+    "friends_count": 2003,
+    "listed_count": 3566,
+    "favourites_count": 7675,
+    "statuses_count": 22789,
+    "created_at": "2011-04-08T13:22:58.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/279036722/1523843097",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/822302571888922632/6X-Xm966_normal.jpg",
+    "can_dm": true,
+    "affiliation_label": null
+   },
+   "quoted_status_id": 2132887146675724728,
+   "quoted_status_id_str": "2132887146675724728",
+   "is_quote_status": true,
+   "quoted_status": {
+    "tweet_created_at": "2026-12-15T17:14:57.000000Z",
+    "id": 2132887146675724728,
+    "id_str": "2132887146675724728",
+    "type": "tweet",
+    "conversation_id_str": "2132887146675724728",
+    "community_id_str": null,
+    "community_name": null,
+    "text": null,
+    "full_text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n",
+    "source": "",
+    "truncated": false,
+    "in_reply_to_status_id": null,
+    "in_reply_to_status_id_str": null,
+    "in_reply_to_user_id": null,
+    "in_reply_to_user_id_str": null,
+    "in_reply_to_screen_name": null,
+    "user": {
+     "id": 3815443175,
+     "id_str": "3815443175",
+     "name": "Lily Batchelder",
+     "screen_name": "lilybatch",
+     "location": "Washington, DC",
+     "url": "",
+     "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+     "protected": false,
+     "verified": false,
+     "followers_count": 11850,
+     "friends_count": 501,
+     "listed_count": 290,
+     "favourites_count": 565,
+     "statuses_count": 2083,
+     "created_at": "2015-09-29T14:28:41.000000Z",
+     "profile_banner_url": "",
+     "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+     "can_dm": false,
+     "affiliation_label": null
+    },
+    "quoted_status_id": null,
+    "quoted_status_id_str": null,
+    "is_quote_status": false,
+    "quoted_status": null,
+    "retweeted_status": null,
+    "quote_count": 15,
+    "reply_count": 8,
+    "retweet_count": 43,
+    "favorite_count": 158,
+    "views_count": 40617,
+    "bookmark_count": 151,
+    "lang": "en",
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "hamiltonproject.org/wp-content/upl…",
+       "expanded_url": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf",
+       "indices": [
+        228,
+        251
+       ],
+       "url": "https://t.co/l7hdKYwI8n"
+      }
+     ],
+     "user_mentions": [],
+     "display_text_range": [
+      0,
+      251
+     ]
+    },
+    "is_pinned": false
+   },
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 3,
+   "retweet_count": 1,
+   "favorite_count": 32,
+   "views_count": 11794,
+   "bookmark_count": 12,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     9
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132994364146073944",
+   "url": "https://x.com/jasonfurman/status/2132994364146073944",
+   "text": "Important",
+   "created_at": "2026-12-16T00:21:00.000000Z",
+   "author_handle": "jasonfurman",
+   "author_name": "Jason Furman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/822302571888922632/6X-Xm966_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 32,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132887146675724728",
+    "author_name": "Lily Batchelder",
+    "author": "lilybatch",
+    "links": {
+     "https://t.co/l7hdKYwI8n": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf"
+    },
+    "media": [],
+    "text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n"
+   }
+  },
+  "role": "quote",
   "root": "2132887146675724728",
-  "rank": 5
+  "rank": 1
+ },
+ "2132928155199643730": {
+  "raw": {
+   "tweet_created_at": "2026-12-15T19:57:54.000000Z",
+   "id": 2132928155199643730,
+   "id_str": "2132928155199643730",
+   "type": "quote",
+   "conversation_id_str": "2132928155199643730",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "Murderer's Row of tax wonks taking on one of the more important tax questions facing the country -- highly recommend:",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": null,
+   "in_reply_to_status_id_str": null,
+   "in_reply_to_user_id": null,
+   "in_reply_to_user_id_str": null,
+   "in_reply_to_screen_name": null,
+   "user": {
+    "id": 887924208,
+    "id_str": "887924208",
+    "name": "Bharat Ramamurti",
+    "screen_name": "BharatRamamurti",
+    "location": "",
+    "url": "",
+    "description": "Executive Director, GroundTruth; Former Deputy Director of the National Economic Council. Occasionally writing here: https://t.co/6sCXYkt8MA",
+    "protected": false,
+    "verified": true,
+    "followers_count": 43550,
+    "friends_count": 1482,
+    "listed_count": 561,
+    "favourites_count": 6719,
+    "statuses_count": 5627,
+    "created_at": "2012-10-18T02:07:52.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/887924208/1609039302",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/1942898257308397569/VLCoiOL__normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": 2132887146675724728,
+   "quoted_status_id_str": "2132887146675724728",
+   "is_quote_status": true,
+   "quoted_status": {
+    "tweet_created_at": "2026-12-15T17:14:57.000000Z",
+    "id": 2132887146675724728,
+    "id_str": "2132887146675724728",
+    "type": "tweet",
+    "conversation_id_str": "2132887146675724728",
+    "community_id_str": null,
+    "community_name": null,
+    "text": null,
+    "full_text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n",
+    "source": "",
+    "truncated": false,
+    "in_reply_to_status_id": null,
+    "in_reply_to_status_id_str": null,
+    "in_reply_to_user_id": null,
+    "in_reply_to_user_id_str": null,
+    "in_reply_to_screen_name": null,
+    "user": {
+     "id": 3815443175,
+     "id_str": "3815443175",
+     "name": "Lily Batchelder",
+     "screen_name": "lilybatch",
+     "location": "Washington, DC",
+     "url": "",
+     "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+     "protected": false,
+     "verified": false,
+     "followers_count": 11850,
+     "friends_count": 501,
+     "listed_count": 290,
+     "favourites_count": 565,
+     "statuses_count": 2083,
+     "created_at": "2015-09-29T14:28:41.000000Z",
+     "profile_banner_url": "",
+     "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+     "can_dm": false,
+     "affiliation_label": null
+    },
+    "quoted_status_id": null,
+    "quoted_status_id_str": null,
+    "is_quote_status": false,
+    "quoted_status": null,
+    "retweeted_status": null,
+    "quote_count": 15,
+    "reply_count": 8,
+    "retweet_count": 43,
+    "favorite_count": 158,
+    "views_count": 40617,
+    "bookmark_count": 151,
+    "lang": "en",
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "hamiltonproject.org/wp-content/upl…",
+       "expanded_url": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf",
+       "indices": [
+        228,
+        251
+       ],
+       "url": "https://t.co/l7hdKYwI8n"
+      }
+     ],
+     "user_mentions": [],
+     "display_text_range": [
+      0,
+      251
+     ]
+    },
+    "is_pinned": false
+   },
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 6,
+   "favorite_count": 29,
+   "views_count": 4567,
+   "bookmark_count": 8,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     117
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2132928155199643730",
+   "url": "https://x.com/BharatRamamurti/status/2132928155199643730",
+   "text": "Murderer's Row of tax wonks taking on one of the more important tax questions facing the country -- highly recommend:",
+   "created_at": "2026-12-15T19:57:54.000000Z",
+   "author_handle": "BharatRamamurti",
+   "author_name": "Bharat Ramamurti",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1942898257308397569/VLCoiOL__normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 29,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132887146675724728",
+    "author_name": "Lily Batchelder",
+    "author": "lilybatch",
+    "links": {
+     "https://t.co/l7hdKYwI8n": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf"
+    },
+    "media": [],
+    "text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n"
+   }
+  },
+  "role": "quote",
+  "root": "2132887146675724728",
+  "rank": 2
  },
  "2134619161514962944": {
   "raw": {
@@ -3328,7 +3918,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 6
+  "rank": 3
  },
  "2133065811266871613": {
   "raw": {
@@ -3499,97 +4089,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 7
- },
- "2132887472145359203": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:16:15.000000Z",
-   "id": 2132887472145359203,
-   "id_str": "2132887472145359203",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "AI-proofing the tax code cannot wait. Congress is politically loathe to enact reforms with any hint of retroactivity. Every month massive current and future profits are escaping tax, including by generating tax losses to be used in the future. 5/8",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887422664872283,
-   "in_reply_to_status_id_str": "2132887422664872283",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 2,
-   "reply_count": 1,
-   "retweet_count": 7,
-   "favorite_count": 22,
-   "views_count": 3582,
-   "bookmark_count": 1,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     247
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887472145359203",
-   "url": "https://x.com/lilybatch/status/2132887472145359203",
-   "text": "AI-proofing the tax code cannot wait. Congress is politically loathe to enact reforms with any hint of retroactivity. Every month massive current and future profits are escaping tax, including by generating tax losses to be used in the future. 5/8",
-   "created_at": "2026-12-15T17:16:15.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887422664872283",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 22,
-   "retweets": 7,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 8
+  "rank": 4
  },
  "2133001301156155750": {
   "raw": {
@@ -3760,7 +4260,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 9
+  "rank": 5
  },
  "2132922637063979052": {
   "raw": {
@@ -3931,7 +4431,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 10
+  "rank": 6
  },
  "2132952129254183250": {
   "raw": {
@@ -4102,187 +4602,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 11
- },
- "2132887422664872283": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:16:03.000000Z",
-   "id": 2132887422664872283,
-   "id_str": "2132887422664872283",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "Other industries, like digital services and pharma, share these characteristics and have been able to achieve exceptionally low tax rates. But AI will likely be able to exploit the tax planning opportunities such characteristics create at an unprecedented scale. 4/8",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887367883342186,
-   "in_reply_to_status_id_str": "2132887367883342186",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 2,
-   "favorite_count": 16,
-   "views_count": 3596,
-   "bookmark_count": 3,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     266
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887422664872283",
-   "url": "https://x.com/lilybatch/status/2132887422664872283",
-   "text": "Other industries, like digital services and pharma, share these characteristics and have been able to achieve exceptionally low tax rates. But AI will likely be able to exploit the tax planning opportunities such characteristics create at an unprecedented scale. 4/8",
-   "created_at": "2026-12-15T17:16:03.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887367883342186",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 16,
-   "retweets": 2,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 12
- },
- "2132887543276597715": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:16:32.000000Z",
-   "id": 2132887543276597715,
-   "id_str": "2132887543276597715",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "We also argue that addressing weaknesses and loopholes in the tax code only for AI-related profits probably will not work. AI is likely to permeate the economy in ways that any definition of “AI-related” could not be workably defined or enforced. 6/8",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887472145359203,
-   "in_reply_to_status_id_str": "2132887472145359203",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 1,
-   "retweet_count": 2,
-   "favorite_count": 15,
-   "views_count": 2232,
-   "bookmark_count": 2,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     250
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887543276597715",
-   "url": "https://x.com/lilybatch/status/2132887543276597715",
-   "text": "We also argue that addressing weaknesses and loopholes in the tax code only for AI-related profits probably will not work. AI is likely to permeate the economy in ways that any definition of “AI-related” could not be workably defined or enforced. 6/8",
-   "created_at": "2026-12-15T17:16:32.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887472145359203",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 15,
-   "retweets": 2,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 13
+  "rank": 7
  },
  "2133080100899881388": {
   "raw": {
@@ -4382,236 +4702,7 @@
   },
   "role": "reply",
   "root": "2132887146675724728",
-  "rank": 14
- },
- "2132887685324788060": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:17:05.000000Z",
-   "id": 2132887685324788060,
-   "id_str": "2132887685324788060",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "Thanks to may amazing co-authors, Brandon DeBot, @AvivaAronDine, Matt Leiwant, @jleibenluft, @davidckamin, @dashching. A shorter summary of the paper is here. 8/8 https://t.co/0J0hfaycuu",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887599761256757,
-   "in_reply_to_status_id_str": "2132887599761256757",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 0,
-   "retweet_count": 1,
-   "favorite_count": 11,
-   "views_count": 1624,
-   "bookmark_count": 3,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [
-     {
-      "display_url": "taxlawcenter.org/blog/takeaways…",
-      "expanded_url": "https://taxlawcenter.org/blog/takeaways-on-ai-proofing-the-federal-tax-system",
-      "indices": [
-       163,
-       186
-      ],
-      "url": "https://t.co/0J0hfaycuu"
-     }
-    ],
-    "user_mentions": [
-     {
-      "id_str": "857967339698106373",
-      "indices": [
-       49,
-       63
-      ],
-      "name": "Aviva Aron-Dine",
-      "screen_name": "AvivaAronDine"
-     },
-     {
-      "id_str": "453503113",
-      "indices": [
-       79,
-       91
-      ],
-      "name": "Jacob Leibenluft",
-      "screen_name": "jleibenluft"
-     },
-     {
-      "id_str": "805578672547700736",
-      "indices": [
-       93,
-       105
-      ],
-      "name": "David Kamin",
-      "screen_name": "davidckamin"
-     },
-     {
-      "id_str": "46531626",
-      "indices": [
-       107,
-       117
-      ],
-      "name": "Chye-Ching Huang",
-      "screen_name": "dashching"
-     }
-    ],
-    "display_text_range": [
-     0,
-     186
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887685324788060",
-   "url": "https://x.com/lilybatch/status/2132887685324788060",
-   "text": "Thanks to may amazing co-authors, Brandon DeBot, @AvivaAronDine, Matt Leiwant, @jleibenluft, @davidckamin, @dashching. A shorter summary of the paper is here. 8/8 https://t.co/0J0hfaycuu",
-   "created_at": "2026-12-15T17:17:05.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887599761256757",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 11,
-   "retweets": 1,
-   "media": [],
-   "links": {
-    "https://t.co/0J0hfaycuu": "https://taxlawcenter.org/blog/takeaways-on-ai-proofing-the-federal-tax-system"
-   },
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 15
- },
- "2132887599761256757": {
-  "raw": {
-   "tweet_created_at": "2026-12-15T17:16:45.000000Z",
-   "id": 2132887599761256757,
-   "id_str": "2132887599761256757",
-   "type": "reply",
-   "conversation_id_str": "2132887146675724728",
-   "community_id_str": null,
-   "community_name": null,
-   "text": null,
-   "full_text": "There may be other important rationales for AI-specific tax reforms, like addressing safety concerns or climate externalities. But if the goal is ensuring tax revenues rise proportionately with AI-related profits, the reforms we outline are key. 7/8",
-   "source": "",
-   "truncated": false,
-   "in_reply_to_status_id": 2132887543276597715,
-   "in_reply_to_status_id_str": "2132887543276597715",
-   "in_reply_to_user_id": 3815443175,
-   "in_reply_to_user_id_str": "3815443175",
-   "in_reply_to_screen_name": "lilybatch",
-   "user": {
-    "id": 3815443175,
-    "id_str": "3815443175",
-    "name": "Lily Batchelder",
-    "screen_name": "lilybatch",
-    "location": "Washington, DC",
-    "url": "",
-    "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
-    "protected": false,
-    "verified": false,
-    "followers_count": 11850,
-    "friends_count": 501,
-    "listed_count": 290,
-    "favourites_count": 565,
-    "statuses_count": 2083,
-    "created_at": "2015-09-29T14:28:41.000000Z",
-    "profile_banner_url": "",
-    "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-    "can_dm": false,
-    "affiliation_label": null
-   },
-   "quoted_status_id": null,
-   "quoted_status_id_str": null,
-   "is_quote_status": false,
-   "quoted_status": null,
-   "retweeted_status": null,
-   "quote_count": 0,
-   "reply_count": 2,
-   "retweet_count": 0,
-   "favorite_count": 10,
-   "views_count": 1745,
-   "bookmark_count": 1,
-   "lang": "en",
-   "entities": {
-    "hashtags": [],
-    "symbols": [],
-    "urls": [],
-    "user_mentions": [],
-    "display_text_range": [
-     0,
-     249
-    ]
-   },
-   "is_pinned": false
-  },
-  "norm": {
-   "id": "2132887599761256757",
-   "url": "https://x.com/lilybatch/status/2132887599761256757",
-   "text": "There may be other important rationales for AI-specific tax reforms, like addressing safety concerns or climate externalities. But if the goal is ensuring tax revenues rise proportionately with AI-related profits, the reforms we outline are key. 7/8",
-   "created_at": "2026-12-15T17:16:45.000000Z",
-   "author_handle": "lilybatch",
-   "author_name": "Lily Batchelder",
-   "is_reply": true,
-   "reply_to": "lilybatch",
-   "reply_to_id": "2132887543276597715",
-   "avatar": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
-   "is_retweet": false,
-   "rt_author": "",
-   "rt_author_name": "",
-   "rt_avatar": "",
-   "rt_id": "",
-   "likes": 10,
-   "retweets": 0,
-   "media": [],
-   "links": {},
-   "article": null,
-   "quoted": null
-  },
-  "role": "reply",
-  "root": "2132887146675724728",
-  "rank": 16
+  "rank": 8
  },
  "2132950796018840022": {
   "raw": {
@@ -4844,7 +4935,7 @@
   },
   "role": "reply",
   "root": "2132887146675724728",
-  "rank": 17
+  "rank": 9
  },
  "2132967706735661112": {
   "raw": {
@@ -5015,7 +5106,7 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 18
+  "rank": 10
  },
  "2134618395316216202": {
   "raw": {
@@ -5115,7 +5206,7 @@
   },
   "role": "reply",
   "root": "2132887146675724728",
-  "rank": 19
+  "rank": 11
  },
  "2133024562082464061": {
   "raw": {
@@ -5286,6 +5377,377 @@
   },
   "role": "quote",
   "root": "2132887146675724728",
-  "rank": 20
+  "rank": 12
+ },
+ "2134392139358335144": {
+  "raw": {
+   "tweet_created_at": "2026-12-19T20:55:15.000000Z",
+   "id": 2134392139358335144,
+   "id_str": "2134392139358335144",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "@lilybatch Stop taxing income. Solved.",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887146675724728,
+   "in_reply_to_status_id_str": "2132887146675724728",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 790222766,
+    "id_str": "790222766",
+    "name": "John Zeller",
+    "screen_name": "JohnZeller3",
+    "location": "USA",
+    "url": "",
+    "description": "Make the future beautiful",
+    "protected": false,
+    "verified": true,
+    "followers_count": 545,
+    "friends_count": 2075,
+    "listed_count": 7,
+    "favourites_count": 44578,
+    "statuses_count": 29613,
+    "created_at": "2012-08-29T21:51:22.000000Z",
+    "profile_banner_url": "",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/987343775746875392/m3P2cvHx_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0,
+   "favorite_count": 1,
+   "views_count": 98,
+   "bookmark_count": 0,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [
+     {
+      "id_str": "3815443175",
+      "indices": [
+       0,
+       10
+      ],
+      "name": "Lily Batchelder",
+      "screen_name": "lilybatch"
+     }
+    ],
+    "display_text_range": [
+     11,
+     38
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2134392139358335144",
+   "url": "https://x.com/JohnZeller3/status/2134392139358335144",
+   "text": "@lilybatch Stop taxing income. Solved.",
+   "created_at": "2026-12-19T20:55:15.000000Z",
+   "author_handle": "JohnZeller3",
+   "author_name": "John Zeller",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887146675724728",
+   "avatar": "https://pbs.twimg.com/profile_images/987343775746875392/m3P2cvHx_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "reply",
+  "root": "2132887146675724728",
+  "rank": 13
+ },
+ "2135037265701470564": {
+  "raw": {
+   "tweet_created_at": "2026-12-21T15:38:45.000000Z",
+   "id": 2135037265701470564,
+   "id_str": "2135037265701470564",
+   "type": "quote",
+   "conversation_id_str": "2135037265701470564",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "This is it.",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": null,
+   "in_reply_to_status_id_str": null,
+   "in_reply_to_user_id": null,
+   "in_reply_to_user_id_str": null,
+   "in_reply_to_screen_name": null,
+   "user": {
+    "id": 219199228,
+    "id_str": "219199228",
+    "name": "Alex Song",
+    "screen_name": "alexsongis",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/in/alexsong2009/",
+    "description": "Mostly tweets about financial engineering and pokemon. ex Ramp. ex hedge fund and securitization investor. attended small schools in palo alto and cambridge.",
+    "protected": false,
+    "verified": true,
+    "followers_count": 8853,
+    "friends_count": 1665,
+    "listed_count": 108,
+    "favourites_count": 10788,
+    "statuses_count": 39047,
+    "created_at": "2010-11-24T05:51:42.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/219199228/1412223761",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/740560486752616454/AxKCBrF-_normal.jpg",
+    "can_dm": true,
+    "affiliation_label": null
+   },
+   "quoted_status_id": 2132887146675724728,
+   "quoted_status_id_str": "2132887146675724728",
+   "is_quote_status": true,
+   "quoted_status": {
+    "tweet_created_at": "2026-12-15T17:14:57.000000Z",
+    "id": 2132887146675724728,
+    "id_str": "2132887146675724728",
+    "type": "tweet",
+    "conversation_id_str": "2132887146675724728",
+    "community_id_str": null,
+    "community_name": null,
+    "text": null,
+    "full_text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n",
+    "source": "",
+    "truncated": false,
+    "in_reply_to_status_id": null,
+    "in_reply_to_status_id_str": null,
+    "in_reply_to_user_id": null,
+    "in_reply_to_user_id_str": null,
+    "in_reply_to_screen_name": null,
+    "user": {
+     "id": 3815443175,
+     "id_str": "3815443175",
+     "name": "Lily Batchelder",
+     "screen_name": "lilybatch",
+     "location": "Washington, DC",
+     "url": "",
+     "description": "Kopple Professor @nyulaw. Former Asst. Secretary Tax Policy @USTreasury, Dep. Dir. @WhiteHouse NEC, Chief Tax Counsel @SenateFinance. @lilybatch.bsky.soc",
+     "protected": false,
+     "verified": false,
+     "followers_count": 11850,
+     "friends_count": 501,
+     "listed_count": 290,
+     "favourites_count": 565,
+     "statuses_count": 2083,
+     "created_at": "2015-09-29T14:28:41.000000Z",
+     "profile_banner_url": "",
+     "profile_image_url_https": "https://pbs.twimg.com/profile_images/648867854213885952/aDdWUYlS_normal.jpg",
+     "can_dm": false,
+     "affiliation_label": null
+    },
+    "quoted_status_id": null,
+    "quoted_status_id_str": null,
+    "is_quote_status": false,
+    "quoted_status": null,
+    "retweeted_status": null,
+    "quote_count": 15,
+    "reply_count": 8,
+    "retweet_count": 43,
+    "favorite_count": 158,
+    "views_count": 40617,
+    "bookmark_count": 151,
+    "lang": "en",
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "hamiltonproject.org/wp-content/upl…",
+       "expanded_url": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf",
+       "indices": [
+        228,
+        251
+       ],
+       "url": "https://t.co/l7hdKYwI8n"
+      }
+     ],
+     "user_mentions": [],
+     "display_text_range": [
+      0,
+      251
+     ]
+    },
+    "is_pinned": false
+   },
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0,
+   "favorite_count": 1,
+   "views_count": 859,
+   "bookmark_count": 3,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [],
+    "display_text_range": [
+     0,
+     11
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2135037265701470564",
+   "url": "https://x.com/alexsongis/status/2135037265701470564",
+   "text": "This is it.",
+   "created_at": "2026-12-21T15:38:45.000000Z",
+   "author_handle": "alexsongis",
+   "author_name": "Alex Song",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/740560486752616454/AxKCBrF-_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2132887146675724728",
+    "author_name": "Lily Batchelder",
+    "author": "lilybatch",
+    "links": {
+     "https://t.co/l7hdKYwI8n": "https://www.hamiltonproject.org/wp-content/uploads/2026/12/20261215_THP_AITax_FullPaper.pdf"
+    },
+    "media": [],
+    "text": "Just posted a new co-authored paper, “How to AI Proof the Federal Tax System”. We argue AI-related profits exhibit all the traits of profits that historically have been able to obtain low or zero tax rates, but on steroids. 1/8 https://t.co/l7hdKYwI8n"
+   }
+  },
+  "role": "quote",
+  "root": "2132887146675724728",
+  "rank": 14
+ },
+ "2134363221679083956": {
+  "raw": {
+   "tweet_created_at": "2026-12-19T19:00:21.000000Z",
+   "id": 2134363221679083956,
+   "id_str": "2134363221679083956",
+   "type": "reply",
+   "conversation_id_str": "2132887146675724728",
+   "community_id_str": null,
+   "community_name": null,
+   "text": null,
+   "full_text": "@lilybatch Could the positive externalities be so large that we should subsidize AI rather than tax it?",
+   "source": "",
+   "truncated": false,
+   "in_reply_to_status_id": 2132887599761256757,
+   "in_reply_to_status_id_str": "2132887599761256757",
+   "in_reply_to_user_id": 3815443175,
+   "in_reply_to_user_id_str": "3815443175",
+   "in_reply_to_screen_name": "lilybatch",
+   "user": {
+    "id": 874522035187101696,
+    "id_str": "874522035187101696",
+    "name": "S.J.F. 🇪🇺🇺🇦",
+    "screen_name": "S_J_Foelsing",
+    "location": "",
+    "url": "https://www.amazon.com/Beginning-Infinity-Explanations-Transform-World/dp/0143121359/?_encoding=UTF8",
+    "description": "“The growth of knowledge depends entirely upon disagreement\" Karl Popper, The Myth of the Framework",
+    "protected": false,
+    "verified": false,
+    "followers_count": 231,
+    "friends_count": 5816,
+    "listed_count": 2,
+    "favourites_count": 202112,
+    "statuses_count": 4772,
+    "created_at": "2017-06-13T07:01:15.000000Z",
+    "profile_banner_url": "https://pbs.twimg.com/profile_banners/874522035187101696/1720616006",
+    "profile_image_url_https": "https://pbs.twimg.com/profile_images/1754817124625768448/xFMuOHVI_normal.jpg",
+    "can_dm": false,
+    "affiliation_label": null
+   },
+   "quoted_status_id": null,
+   "quoted_status_id_str": null,
+   "is_quote_status": false,
+   "quoted_status": null,
+   "retweeted_status": null,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0,
+   "favorite_count": 0,
+   "views_count": 1,
+   "bookmark_count": 0,
+   "lang": "en",
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": [
+     {
+      "id_str": "3815443175",
+      "indices": [
+       0,
+       10
+      ],
+      "name": "Lily Batchelder",
+      "screen_name": "lilybatch"
+     }
+    ],
+    "display_text_range": [
+     11,
+     103
+    ]
+   },
+   "is_pinned": false
+  },
+  "norm": {
+   "id": "2134363221679083956",
+   "url": "https://x.com/S_J_Foelsing/status/2134363221679083956",
+   "text": "@lilybatch Could the positive externalities be so large that we should subsidize AI rather than tax it?",
+   "created_at": "2026-12-19T19:00:21.000000Z",
+   "author_handle": "S_J_Foelsing",
+   "author_name": "S.J.F. 🇪🇺🇺🇦",
+   "is_reply": true,
+   "reply_to": "lilybatch",
+   "reply_to_id": "2132887599761256757",
+   "avatar": "https://pbs.twimg.com/profile_images/1754817124625768448/xFMuOHVI_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null
+  },
+  "role": "reply",
+  "root": "2132887146675724728",
+  "rank": 15
  }
 }
