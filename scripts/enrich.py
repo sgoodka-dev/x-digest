@@ -147,9 +147,32 @@ def main():
             m = STATUS.match(dest or "")
             if m and m.group(1) not in own:
                 wanted.setdefault(m.group(1), []).append((t, "linked"))
-        if (t.get("is_reply") and not t.get("is_retweet") and t.get("reply_to_id")
-                and not t.get("parent")):
-            wanted.setdefault(t["reply_to_id"], []).append((t, "parent"))
+
+    # Reposts collected before rt_reply_to_id existed: look the original up
+    # once to learn whether it was itself a reply.
+    olds = [t for t in recent if t.get("is_retweet") and t.get("rt_id")
+            and "rt_reply_to_id" not in t][:150]
+    if olds:
+        try:
+            got = provider.fetch_tweets_by_ids([t["rt_id"] for t in olds], retry_single=0)
+        except Exception as e:  # noqa: BLE001
+            print(f"  repost lookup failed: {e}", file=sys.stderr)
+            got = None
+        if got is not None:
+            for t in olds:
+                o = got.get(t["rt_id"]) or {}
+                t["rt_reply_to_id"] = o.get("reply_to_id") or ""
+                t["rt_reply_to"] = o.get("reply_to") or ""
+
+    # Reply parents: the tweet a reply answers, or for a repost of a reply,
+    # the tweet the original answers. Independent of VERSION, and retried on
+    # later runs (up to 3 tries) when the parent didn't come back.
+    for t in recent:
+        pid = (t.get("rt_reply_to_id") if t.get("is_retweet") else t.get("reply_to_id"))
+        if (pid and not (t.get("parent") or {}).get("text")
+                and t.get("parent_tries", 0) < 3):
+            t["parent_tries"] = t.get("parent_tries", 0) + 1
+            wanted.setdefault(pid, []).append((t, "parent"))
     # Quoted tweets the API sent back as a bare id (no author or text).
     # Independent of VERSION, so it also repairs tweets enriched earlier.
     for t in recent:

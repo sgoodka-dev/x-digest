@@ -106,12 +106,15 @@ def _norm_tweet(t, fallback_handle=""):
         rt_author, rt_author_name = ru.get("screen_name") or "", ru.get("name") or ""
         rt_avatar = ru.get("profile_image_url_https") or ""
         rt_id = str(rt.get("id_str") or rt.get("id") or "")
+        rt_reply_to_id = str(rt.get("in_reply_to_status_id_str") or "")
+        rt_reply_to = rt.get("in_reply_to_screen_name") or ""
         display_text, media = _text(rt), _media(rt) or _media(t)
         links, article = _links(rt), _article(rt)
         if not quoted and isinstance(rt.get("quoted_status"), dict):
             quoted = rt["quoted_status"]
     else:
         rt_author = rt_author_name = rt_avatar = rt_id = ""
+        rt_reply_to_id = rt_reply_to = ""
         display_text, media, links, article = _text(t), _media(t), _links(t), _article(t)
     qid = str(t.get("quoted_status_id_str") or "")
     quoted_out = None
@@ -140,6 +143,8 @@ def _norm_tweet(t, fallback_handle=""):
         "rt_author_name": rt_author_name,
         "rt_avatar": rt_avatar,
         "rt_id": rt_id,
+        "rt_reply_to_id": rt_reply_to_id,
+        "rt_reply_to": rt_reply_to,
         "likes": t.get("favorite_count") or 0,
         "retweets": t.get("retweet_count") or 0,
         "media": media,
@@ -208,8 +213,9 @@ def fetch_user_tweets(handle, max_pages=3, newer_than_id=None, include_replies=F
     return out
 
 
-def fetch_tweets_by_ids(ids):
-    """Fetch tweets by id (100 per request). Missing/deleted ones are skipped."""
+def fetch_tweets_by_ids(ids, retry_single=40):
+    """Fetch tweets by id (100 per request). Any the batch call leaves out are
+    tried once more one by one; deleted/private ones are skipped."""
     out = {}
     ids = [str(i) for i in ids if i]
     for k in range(0, len(ids), 100):
@@ -218,6 +224,13 @@ def fetch_tweets_by_ids(ids):
             n = _norm_tweet(t)
             if n["id"]:
                 out[n["id"]] = n
+    for i in [i for i in ids if i not in out][:retry_single]:
+        try:
+            t = _get(f"/twitter/tweets/{i}")
+        except RuntimeError:
+            continue
+        if isinstance(t, dict) and (t.get("id_str") or t.get("id")):
+            out[i] = _norm_tweet(t)
     return out
 
 

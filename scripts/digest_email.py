@@ -228,12 +228,13 @@ def card(t):
         av = avatar(t.get("avatar"), name)
     when = pd(t["created_at"]).astimezone(LON).strftime("%a %-d %b · %H:%M")
     reply = ""
-    if t.get("is_reply") and not rt:
-        to = t.get("reply_to")
+    par = t.get("parent") if (t.get("parent") or {}).get("text") else None
+    if (t.get("is_reply") and not rt) or (rt and par):
+        to = (t.get("rt_reply_to") if rt else t.get("reply_to")) or (par or {}).get("author_handle")
         reply = (f"<div class=rep>Replying to <span class=bl>@{esc(to)}</span></div>"
                  if to else "<div class=rep>Reply</div>")
-        if t.get("parent") and t["parent"].get("text"):
-            reply += embed(as_embed(t["parent"]), "pa")
+        if par:
+            reply += embed(as_embed(par), "pa")
     text = t.get("text") or ""
     if t.get("is_reply") and not rt:          # X hides the leading @handles
         text = re.sub(r"^(@\w{1,15}\s+)+", "", text) or text
@@ -241,7 +242,8 @@ def card(t):
     if t.get("quoted") and t["quoted"].get("text"):
         embeds.append(t["quoted"])
     for lt in t.get("linked") or []:
-        if lt.get("text") and all(lt.get("id") != e.get("id") for e in embeds):
+        if (lt.get("text") and all(lt.get("id") != e.get("id") for e in embeds)
+                and lt.get("id") != (par or {}).get("id")):
             embeds.append(as_embed(lt))
     shown_ids = {e.get("id") for e in embeds if e.get("id")}
     q = "".join(embed(e) for e in embeds)
@@ -271,6 +273,7 @@ def card(t):
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 LINK = "color:#1d9bf0;text-decoration:none"
 BUDGET = 120_000   # max email size in bytes; lowest-liked items dropped beyond this
+MAX_ATTACHMENTS = 90
 
 # Mail apps (Yahoo, Gmail) strip <style> blocks, so every style is inlined.
 STYLES = {
@@ -473,12 +476,31 @@ def main():
     )
     body = inline(body)
     body = re.sub(r"\s+", " ", body).strip()
+    # Pictures go in as inline attachments (cid:), which the sending tool
+    # fetches from these URLs; mail apps and tools that drop linked images
+    # still show them. Same picture, same attachment.
+    atts, cids = [], {}
+    def to_cid(m):
+        u = html.unescape(m.group(2))
+        if u not in cids:
+            if len(atts) >= MAX_ATTACHMENTS:
+                return f"src='{m.group(2)}'"
+            name = re.sub(r"[^\w.-]", "", u.split("?")[0].rsplit("/", 1)[-1]) or "image.jpg"
+            if "." not in name:
+                name += ".jpg"
+            cids[u] = f"img{len(atts)}"
+            atts.append({"filename": f"{len(atts):02d}-{name}", "url": u, "contentId": cids[u]})
+        return f"src='cid:{cids[u]}'"
+    body = re.sub(r"(?<=<img )([^>]*?)src='([^']+)'", lambda m: m.group(1) + to_cid(m), body)
+    with open(f"{out}/attachments.json", "w", encoding="utf-8") as f:
+        json.dump(atts, f, ensure_ascii=False)
     open(f"{out}/body.html", "w", encoding="utf-8").write(body)
     open(f"{out}/subj.txt", "w", encoding="utf-8").write(
         f"X digest: {shown_total} {tws} \u2014 {ds}")
     print(f"COUNT={shown_total}")
     print("WARN=" + ("yes" if warn else "no"))
     print(f"BYTES={len(body.encode())}")
+    print(f"IMAGES={len(atts)}")
 
 
 if __name__ == "__main__":
