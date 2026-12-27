@@ -7028,7 +7028,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T20:43:15.665175+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135477931610886277",
+   "rt_reply_to": "DKokotajlo",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135477931610886277",
+    "author_handle": "DKokotajlo",
+    "author_name": "Daniel Kokotajlo",
+    "text": "@tszzl ....you think it is effective? Why?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/DKokotajlo/status/2135477931610886277",
+    "created_at": "2026-12-22T20:49:48.000000Z"
+   }
   },
   "2136099550259511730": {
    "id": "2136099550259511730",
@@ -7136,7 +7149,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136058115166486684": {
    "id": "2136058115166486684",
@@ -7161,7 +7176,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136056053020463476": {
    "id": "2136056053020463476",
