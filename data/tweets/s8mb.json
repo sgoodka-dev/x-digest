@@ -32123,6 +32123,43 @@
    "quoted": null,
    "fetched_at": "2026-12-27T13:35:44.955194+00:00",
    "enriched": 3
+  },
+  "2137202460922196365": {
+   "id": "2137202460922196365",
+   "url": "https://x.com/s8mb/status/2137202460922196365",
+   "text": "@salonium I’ve been looking forward to this one!",
+   "created_at": "2026-12-27T15:02:28.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "salonium",
+   "reply_to_id": "2137196010782756955",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T17:23:05.967403+00:00",
+   "parent": {
+    "id": "2137196010782756955",
+    "author_handle": "salonium",
+    "author_name": "Saloni",
+    "text": "Big new end-of-year post!\n\n• Breakthroughs for previously untreatable cancers\n• First mRNA cancer vaccine\n• Single-dose cure for sleeping sickness\n• Cure for some with Hep B\n• Gene therapy for congenital deafness\n\nand more:\nhttps://t.co/bJiFgCl5bT",
+    "links": {
+     "https://t.co/bJiFgCl5bT": "https://www.scientificdiscovery.dev/p/medical-breakthroughs-in-2026"
+    },
+    "media": [],
+    "url": "https://x.com/salonium/status/2137196010782756955",
+    "created_at": "2026-12-27T14:36:50.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

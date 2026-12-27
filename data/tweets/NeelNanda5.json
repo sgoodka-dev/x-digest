@@ -6280,6 +6280,86 @@
     "created_at": "2026-12-26T01:42:52.000000Z"
    },
    "enriched": 3
+  },
+  "2137234138834874533": {
+   "id": "2137234138834874533",
+   "url": "https://x.com/NeelNanda5/status/2137234138834874533",
+   "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report.",
+   "created_at": "2026-12-27T17:08:21.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2137092567556665796",
+   "likes": 0,
+   "retweets": 162,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136888520728027476",
+    "author_name": "Zito",
+    "author": "_Zeets",
+    "links": {
+     "https://t.co/lD4zBPKFST": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "https://t.co/1ljnPZYmRe": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2AWMAAfx0U.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2NW8AAHEAk.jpg"
+     }
+    ],
+    "text": "“In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.”\n\nhttps://t.co/lD4zBPKFST https://t.co/1ljnPZYmRe"
+   },
+   "fetched_at": "2026-12-27T17:23:05.967403+00:00",
+   "enriched": 3
+  },
+  "2137234063958106121": {
+   "id": "2137234063958106121",
+   "url": "https://x.com/NeelNanda5/status/2137234063958106121",
+   "text": "@anshulkundaje Whack-a-mole and having absolutely no guarantees is normal across the industry, unfortunately. We understand disappointingly little about modern ML with any real confidence",
+   "created_at": "2026-12-27T17:08:03.000000Z",
+   "author_handle": "NeelNanda5",
+   "author_name": "Neel Nanda",
+   "is_reply": true,
+   "reply_to": "anshulkundaje",
+   "reply_to_id": "2136762541728747523",
+   "avatar": "https://pbs.twimg.com/profile_images/1542528376845615104/hWSoUGaN_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 10,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T17:23:05.967403+00:00",
+   "parent": {
+    "id": "2136762541728747523",
+    "author_handle": "anshulkundaje",
+    "author_name": "Anshul Kundaje",
+    "text": "If any of this is true (I can't really tell if this is all an elaborate perfomative act between Anthropic &amp; METR), it suggests Anthropic is largely playing whack-a-mole &amp; releasing products into the wild that have very few guarantees even for totally benign use cases.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/anshulkundaje/status/2136762541728747523",
+    "created_at": "2026-12-26T09:54:23.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

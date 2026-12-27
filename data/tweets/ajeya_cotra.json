@@ -5567,6 +5567,51 @@
    },
    "fetched_at": "2026-12-26T13:24:35.026336+00:00",
    "enriched": 3
+  },
+  "2137215180199354574": {
+   "id": "2137215180199354574",
+   "url": "https://x.com/ajeya_cotra/status/2137215180199354574",
+   "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report.",
+   "created_at": "2026-12-27T15:53:01.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2137092567556665796",
+   "likes": 0,
+   "retweets": 161,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136888520728027476",
+    "author_name": "Zito",
+    "author": "_Zeets",
+    "links": {
+     "https://t.co/lD4zBPKFST": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "https://t.co/1ljnPZYmRe": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2AWMAAfx0U.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2NW8AAHEAk.jpg"
+     }
+    ],
+    "text": "“In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.”\n\nhttps://t.co/lD4zBPKFST https://t.co/1ljnPZYmRe"
+   },
+   "fetched_at": "2026-12-27T17:23:05.967403+00:00",
+   "enriched": 3
   }
  }
 }
