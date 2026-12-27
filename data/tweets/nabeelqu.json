@@ -7760,6 +7760,51 @@
     "created_at": "2026-12-24T22:58:36.000000Z"
    },
    "enriched": 3
+  },
+  "2137272326014005560": {
+   "id": "2137272326014005560",
+   "url": "https://x.com/nabeelqu/status/2137272326014005560",
+   "text": "@mrianleslie Moncrieff and Kilmartin!",
+   "created_at": "2026-12-27T19:40:05.000000Z",
+   "author_handle": "nabeelqu",
+   "author_name": "Nabeel S. Qureshi",
+   "is_reply": true,
+   "reply_to": "mrianleslie",
+   "reply_to_id": "2137214484477317199",
+   "avatar": "https://pbs.twimg.com/profile_images/1857140980421668864/0prdKK32_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T19:45:52.343920+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2137214484477317199",
+    "author_handle": "mrianleslie",
+    "author_name": "Ian Leslie",
+    "text": "I got this because it’s meant to be a good translation but “The Way by Swann’s” - really? https://t.co/gJV1kgsaMc",
+    "links": {
+     "https://t.co/gJV1kgsaMc": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HajpPoHXkAAWf8_.jpg"
+     }
+    ],
+    "url": "https://x.com/mrianleslie/status/2137214484477317199",
+    "created_at": "2026-12-27T15:50:15.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

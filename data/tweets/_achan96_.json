@@ -9219,7 +9219,9 @@
     "text": "Updated OpenAI internal AI R&amp;D time horizons: using the Nov update,\n\n(1) Doubling time is slower than previously thought...\n(1) ...maybe because things slowed this summer/fall?\n\n... https://t.co/mIsidQDz98"
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135220849145688278": {
    "id": "2135220849145688278",
@@ -9252,7 +9254,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135674510930248172": {
    "id": "2135674510930248172",
@@ -9430,7 +9434,9 @@
     "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135531261905060170": {
    "id": "2135531261905060170",
@@ -9465,7 +9471,9 @@
     "text": "Independent evaluators from METR have shared their first findings from over two months inside Anthropic with employee-like access. In two comprehensive reports, they look at whether AI agents working inside Anthropic could get around our internal controls if they tried, and how misaligned our models could be in a worst-case, yet realistic situation.\n\nI encourage people to read them in full, and I’m deeply grateful to METR for the huge amount of work they put in and the thoughtfulness and thoroughness of their analysis. The reports are very high quality, even if we don’t agree with everything in them. I believe they will advance public understanding of key questions about AI alignment, and will contribute to its science.\n\nAs far as we know, no AI lab has let outside evaluators look this deeply and publish their results. METR had access to hundreds of millions of internal agent transcripts and ran more than 1,600 simulated attacks against our live monitoring to see what it would catch. Their alignment review used our own models so heavily that, by METR’s estimate, this would have cost about $100 million at public API prices (the actual cost to us was substantially less).\n\nAI agents now do a lot of work at Anthropic and have a lot of access to our systems to do so. That access makes them useful, but raises the stakes if they behave badly. We try to guard against this in two ways. Alignment means training them to be honest and to do what we intend. Controls are the backstop, setting limits on what agents can access and running monitoring that’s meant to catch any dangerous actions.\n\nSince the summer, we’ve focused on reducing the risk of misbehaving AI agents escaping their sandboxes (the sealed-off spaces they work in) or causing harm on the internet. We’ve rolled out more secure sandboxes, stronger classifiers that block agents’ actions, and more robust monitoring. We’ve red-teamed and hardened these systems along the way, though we still find holes. As METR notes, we’ve significantly increased the set of systems where our classifiers are enforced, and now have them watching many systems including frontier training runs.\n\nMETR’s control report tested a different threat: the risk of a misaligned AI agent that works in our systems and deliberately hides from us. Our existing controls weren’t designed to be fully robust against an agent determined to evade them. We’re now building stronger ones, and METR’s findings are helping us do it. METR investigated “rogue internal deployments”, a term they use broadly to mean any AI agent started without human approval that runs outside some or all of our monitoring, even for benign reasons. At Anthropic, we usually use the term to mean the most serious case, where a badly misaligned model launches an instance that circumvents safeguards in order to run unmonitored on our systems for a sustained period. Either way, the fear is that such a system could tamper with our systems or future models — if it were motivated to do so.\n\nTheir report looks at how well our controls might withstand a hypothetical concerted attempt at a rogue internal deployment. In that sense it’s similar to a red-teaming assessment: it tests what a malicious insider could get away with, except the insider is an AI agent. We knew we had more to do here, and their work taught us more about specific gaps to plug. METR found gaps in our monitoring that, if exploited by an agent making a concerted effort, could have allowed those agents to evade monitoring and tamper with future model development. This sort of lasting, persistent misaligned behavior goes significantly beyond anything we’ve seen in real use, but we still want to be prepared to defend against it if it does occur. Our oversight isn’t yet where it would need to be for a model that really tried hard at this.\n\nSo far, where our agents have worked around controls internally in real situations, they appear to have done so mostly to get ordinary work done. We're setting up wider searches that look for rogue internal deployments as well as what METR calls “precursors”, which bypass only some of our controls. We still consider it unlikely that one of our current models would, simultaneously, be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model. But we don’t want to rely on that: the more things that need to go wrong for actual harm to occur, the better.\n\nWe’ve fixed some of this since METR started work, but we have a lot more to do. We’re replacing our system for reviewing agents’ transcripts, and have begun adversarially testing this monitoring end-to-end. We have a clearer plan for mitigating risks of rogue internal deployments, and our control and alignment teams are working together to define the standard we need to meet. We’re also making major changes to security to reduce what a rogue agent could reach, including moving our most sensitive model weights into separate, locked-down clusters. We’ll keep testing our controls, and I expect these attacks to keep getting harder to pull off.\n\nAlignment is harder to test. We mostly evaluate it by observing models’ behavior in training, testing and deployment, and reading their “chain of thought” (their own verbalization of their activities.) We shared more on how we train and test for alignment, and I encourage folks to read those blogs on https://t.co/c4VTN1mB4s.\n\nMETR’s alignment report (which they’ll publish later today) sought to find the most severe examples of misaligned behavior they could on real traffic or in realistic experiments, and to analyze whether these observations might understate the potential worst case.\n\nI think the most important finding is what METR didn’t see. They looked hard, but did not observe agents trying to durably and strategically undermine human control. The worst behavior they could find seemed much less extreme than that, and in our view it’s roughly in line with what we already understood, though they still suspect that their observations may understate the worst behavior our models could engage in.\n\nMETR helped us learn new things about our models’ behavior. To give one example, AI monitors, which monitor other AI models, will sometimes give a verdict they don’t believe if they think they’re being graded themselves: they optimize for acing the test, instead. METR calls this behavior “dishonest label-gaming.” In our recent risk update, we call it “whistle-swallowing,” after referees who see a foul but don’t call it. Although we had observed some instances of this behavior, METR identified more, and showed that models sometimes dishonestly label-game without saying so in their chain of thought. We now believe this is somewhat more widespread and serious than we previously thought. We’ve since built tests for it, published results in our most recent system card, and started monitoring our monitors for the behavior, alongside research on mitigating it.\n\nMETR also documented ways that our training might make it harder to tell how aligned Claude is. We often train in response to observed misbehavior, so Claude might act especially aligned only on what’s easy to observe or measure. When we train models on modified examples of earlier models’ reasoning, it’s possible they’re learning to write reasoning in their chain of thought that looks good to us rather than reflecting their real thought processes. We are not yet sure how substantial these effects are, and we are working with METR to design experiments on these questions.\n\nWe agree with METR that alignment is still an early science. Reasonable people can agree on the facts and still come to different conclusions about the risks those facts imply. For example, we observe very little evidence of agents reasoning about how they’ll be graded in real internal use, and we think that’s good positive evidence. But METR points out that the same wariness could take a different form in real use, with agents perhaps worrying about being caught by other users or agents rather than graders. Both interpretations are defensible, and we don’t currently understand this well enough to say which is more accurate.\n\nEven with this uncertainty, we judge that the risk of catastrophic harm from misalignment is still low for current models, though higher than in August. The worst behavior we have seen is far less severe than what we worry about most, such as a model strategically trying to undermine human control. I put a lot of weight on this, though it is getting harder to be confident that all of the behavior we are able to observe is representative.\n\nHowever, these risks could grow if capabilities advance faster than work on alignment and controls can keep up. This is one reason we’re investing more in safety testing, even when it slows down launches and training runs.\n\nThis exercise was a lot of work for us, but I think it was worth it. Anthropic has a long-running focus on safety, but without reports like these from METR we would understand less about our own systems and risks. METR’s findings will directly help us improve our safety, both on alignment and controls, and we think they will shape alignment research. As we said in our policy framework recently, we think state or federal laws should mandate embedded evaluation at every frontier AI developer. Many thanks to the METR team for their work!"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135530421819486640": {
    "id": "2135530421819486640",
@@ -9497,7 +9505,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135502867020894294",
+   "rt_reply_to": "METR_Evals",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135502867020894294",
+    "author_handle": "METR_Evals",
+    "author_name": "METR",
+    "text": "The worst behavior we saw may greatly underestimate the worst behavior models *would* engage in.\n\nThis is due to factors like:\n\n- Training and iterating against LLM-detected misbehavior\n- Strong no-CoT capability\n- Misleading CoTs\n- Eval awareness\n- Metagaming\n- Agent “paranoia”",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/METR_Evals/status/2135502867020894294",
+    "created_at": "2026-12-22T22:28:53.000000Z"
+   }
   },
   "2135529984043225155": {
    "id": "2135529984043225155",
@@ -9529,7 +9550,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135529900044095490": {
    "id": "2135529900044095490",
@@ -9569,7 +9592,9 @@
     "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135529293098701172": {
    "id": "2135529293098701172",
@@ -9616,7 +9641,9 @@
     "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135529175368794160": {
    "id": "2135529175368794160",
@@ -9767,7 +9794,9 @@
      "created_at": "2026-12-22T19:19:40.000000Z"
     }
    ],
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135529003603698145": {
    "id": "2135529003603698145",
@@ -9799,7 +9828,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135759200747725084": {
    "id": "2135759200747725084",
@@ -9826,7 +9857,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136043196895399998": {
    "id": "2136043196895399998",
@@ -9858,7 +9891,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136043094122418234": {
    "id": "2136043094122418234",
@@ -9885,7 +9920,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136157424377618666": {
    "id": "2136157424377618666",
@@ -9917,7 +9954,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T20:40:07.130858+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136499426093109340": {
    "id": "2136499426093109340",
@@ -10048,7 +10087,9 @@
     "text": "How are the Chinese reacting to this?"
    },
    "fetched_at": "2026-12-25T17:45:59.928476+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136479808175710335": {
    "id": "2136479808175710335",
@@ -10080,7 +10121,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-25T17:45:59.928476+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136470637317435451": {
    "id": "2136470637317435451",
@@ -10160,7 +10203,9 @@
     "text": "i have to highly commend openai for having the guts to reveal to the world All Agents Are Chinese Lesbians"
    },
    "fetched_at": "2026-12-25T17:45:59.928476+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136469387041513526": {
    "id": "2136469387041513526",
@@ -10192,7 +10237,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-25T17:45:59.928476+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135977272591200359",
+   "rt_reply_to": "tszzl",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135977272591200359",
+    "author_handle": "tszzl",
+    "author_name": "roon",
+    "text": "several people described their experience investigating this incident as becoming “Janus pilled”",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/tszzl/status/2135977272591200359",
+    "created_at": "2026-12-24T05:54:00.000000Z"
+   }
   },
   "2136467463189729623": {
    "id": "2136467463189729623",
@@ -10256,7 +10314,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-25T17:45:59.928476+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136464947227799710": {
    "id": "2136464947227799710",
@@ -10362,7 +10422,20 @@
     "text": "Here is Singing Lear for reference https://t.co/1erID53zHq"
    },
    "fetched_at": "2026-12-27T13:35:44.955194+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2137092567556665796",
+   "rt_reply_to": "MicahCarroll",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2137092567556665796",
+    "author_handle": "MicahCarroll",
+    "author_name": "Micah Carroll",
+    "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/MicahCarroll/status/2137092567556665796",
+    "created_at": "2026-12-27T07:45:48.000000Z"
+   }
   },
   "2137144512007057452": {
    "id": "2137144512007057452",
@@ -10407,7 +10480,9 @@
     "text": "“In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.”\n\nhttps://t.co/lD4zBPKFST https://t.co/1ljnPZYmRe"
    },
    "fetched_at": "2026-12-27T13:35:44.955194+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136976238023520365": {
    "id": "2136976238023520365",
@@ -10432,7 +10507,8 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-27T13:35:44.955194+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "parent_tries": 1
   },
   "2136973606890648033": {
    "id": "2136973606890648033",

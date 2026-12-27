@@ -18353,7 +18353,9 @@
      "created_at": "2026-12-22T23:06:03.000000Z"
     }
    ],
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135609830174032348": {
    "id": "2135609830174032348",
@@ -18521,7 +18523,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135975213485756896": {
    "id": "2135975213485756896",
@@ -18558,7 +18562,9 @@
     "text": "If you’d asked anyone what evidence would suffice to get labs to voluntarily halt development, they’d have come up with a long list of things considerably less insane than what we’ve learnt in the last 72 hours.\n\nI am worried that we could irreversibly lose control over the development of future AI systems, and go on doing alignment research for months afterwards, none the wiser. We must see clearly. Things cannot go on like “business as usual.”\n\nSome thoughts with @jacob_pfau on what it might look like to respond appropriately to recent events.\n\nhttps://t.co/d0xDOuTnNY"
    },
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": "DavidDAfrica"
   },
   "2135951742235807890": {
    "id": "2135951742235807890",
@@ -18585,7 +18591,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135894120170435052": {
    "id": "2135894120170435052",
@@ -18620,7 +18628,9 @@
     "text": "NYU has a tenure-track Assistant Professor position in Minds, Brains, and Machines, joint between the Center for Data Science and Psychology. Computational cognitive science, human and machine intelligence. Target deadline Feb 1. Please share!\nhttps://t.co/TmqnvNedgM"
    },
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135893769027231903": {
    "id": "2135893769027231903",
@@ -18715,7 +18725,9 @@
      "created_at": "2026-12-23T21:30:34.000000Z"
     }
    ],
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   }
  }
 }

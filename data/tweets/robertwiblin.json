@@ -22128,7 +22128,9 @@
     "text": "For years the defence of racing to build superintelligence was: \"If we don't, someone else will, and there's no way to coordinate.\"\n\nDomestically, that defence is dead.\n\nAB1 and SB27 would bind all AI companies and give them time to do things properly. They'll likely pass.\n\nIf coordination is the issue, AI labs should help improve and support them - thereby guaranteeing that they pass without being watered down.\n\nIndividual staff should also either publicly support, or join the discussion to help make them better if they have specific concerns.\n\nI spoke with bill co-sponsor Nick Beckstead about what they each do, their chances of success, how fast they can pass, the best objections, areas for improvement, and how everyone can help.\n\nOn the 80,000 Hours podcast, links below:\n\n00:00 Can California slow AI self-improvement?\n10:29 AB 1: Embedded evaluators inside labs\n21:18 When is it OK to risk other people’s lives without their consent?\n27:08 How lab insiders can influence laws\n35:04 What lawmakers need to hear from lab staff\n40:18 How to get involved in SB 27 and AB 1\n47:30 How likely are these bills to pass?\n58:03 Will AI companies simply leave California?\n01:03:20 The objections Nick finds least persuasive\n01:05:46 Six ways an AI regulator could fail\n01:14:18 Could AI have its Three Mile Island?\n01:21:59 “Literally risking other peoples’ lives”\n01:28:22 Too much pacing?\n01:41:52 Why AI safety is bipartisan\n01:47:12 Jobs at California’s new AI regulator\n01:53:03 Working through AI crunch time"
    },
    "fetched_at": "2026-12-21T22:38:25.046606+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135108493132599298": {
    "id": "2135108493132599298",
@@ -22400,7 +22402,9 @@
     "text": "This definitely wasn't coordinated."
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135338749320139150": {
    "id": "2135338749320139150",
@@ -22558,7 +22562,9 @@
     "text": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://t.co/BtwhtvRJnG"
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135325072789549137": {
    "id": "2135325072789549137",
@@ -22594,7 +22600,9 @@
     "text": "All I want for Christmas is for AI labs to pace for a day.\n\nHere's a proposal from Nightingale for how this could look: https://t.co/p9UVeH1fkv\n\nIf there's anything I've learned working in tech, it's that nothing works the first time. I worry we're spending too much time theorizing about how to pace the frontier and not enough time learning from experience. Implementing and verifying pacing across thousand-person research orgs is going to be really hard, and I suspect many of the problems we'll encounter haven't even occurred to us yet.\n\nChristmas is admittedly quite soon, but even if we miss it, I think the broader idea of treating pacing itself as an iterative exercise is really important. I'd love to see the labs pick a day to try this together, see what breaks, and iterate.\n\nI'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency."
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135316732378046552": {
    "id": "2135316732378046552",
@@ -22658,7 +22666,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135305666445398052": {
    "id": "2135305666445398052",
@@ -22706,7 +22716,9 @@
     "text": "I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare.\n\nOverall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust them. They'd make mistakes and encounter bugs, but rather than acknowledging it they'd often think it wasn't a big deal or, on occasion, just straight up try to gaslight me into thinking nothing is wrong.\n\nIn one memorable debugging session with Claude Code I asked it, as a sanity check, what the expected value would be of an \"always fold\" strategy when the player has $100 in the pot. It told me that according to its algorithm, the EV was -$93. When I pointed out how strange that was, hoping it would realize on its own that there's a bug, it reassured me that $93 was close to $100 so it was probably fine. (Once I prompted it to specifically consider blockers as a potential issue, it acknowledged that the algorithm indeed wasn't accounting for them properly.) Codex was not much better on this, and ran into its own set of (interestingly) distinct bugs and algorithmic mistakes that I had to carefully work through. Fortunately, I was able to work through these because I'm an expert on poker solvers, but I don't think there are many other people that could have succeeded at making this solver by using AI coding tools.\n\nThe most frustrating experience was making a GUI. After a dozen back-and-forths, neither Codex nor Claude Code were able to make the frontend I requested, though Claude Code's was at least prettier. I'm inexperienced at frontend, so perhaps what I was asking for simply wasn't possible, but if that was the case then I wish they would have *told* me it was difficult or impossible instead of repeatedly making broken implementations or things I didn't request. It highlighted to me how there's still a big difference between working with a human teammate and working with an AI.\n\nAfter the initial implementations were complete and debugged, I asked Codex and Claude Code to create optimized C++ versions. On this, Codex did surprisingly well. Its C++ version was 6x faster than Claude Code's (even after multiple iterations of prompting for further optimizations). Codex's optimizations still weren't as good as what I could make, but then again I spent 6 years of PhD making poker bots. Overall, I thought Codex did an impressive job on this.\n\nMy final request was asking the AIs if they could come up with novel algorithms that could solve NLTH rivers even faster. Neither succeeded at this, which was not surprising. LLMs are getting better quickly, but developing novel algorithms for this sort of thing is a months-long research project for a human expert. LLMs aren't at that level yet."
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135303804338028556": {
    "id": "2135303804338028556",
@@ -22738,7 +22750,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135301208407503123": {
    "id": "2135301208407503123",
@@ -22860,7 +22874,9 @@
     "text": "I'm updating this post. In the six weeks since I made this post, token spend rose 105%. The 90th-percentile OpenAI researcher’s spend rose to around $23,000 worth of tokens per day by October 18th. These numbers are now two months out of date, and no new numbers have been disclosed since then. God knows what it is now, honestly. And it's not two model generations ahead internally anymore - at Anthropic, for example, it is now four. The gap between what is available to the public and the labs is rapidly widening into an unbridgeable chasm."
    },
    "fetched_at": "2026-12-22T17:58:27.628463+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135424813388718463": {
    "id": "2135424813388718463",
@@ -23081,7 +23097,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135733549302964627": {
    "id": "2135733549302964627",
@@ -23154,7 +23172,9 @@
     "text": "Having seen our report, the actual situation seems much worse to me:\n1. Models are not “aligned by default”: The story is more like trying to patch pre-existing misalignment, rather than just making sure not to introduce bad behaviors. Models inherit behavioral tendencies from previous models, including misalignment, which has to be actively trained out. There’s an initial phase of RL more focused on capabilities, then a phase that’s substantially dedicated to eliciting and penalizing bad behavior."
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135726585118703625": {
    "id": "2135726585118703625",
@@ -23194,7 +23214,9 @@
     "text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135701491243458797": {
    "id": "2135701491243458797",
@@ -23219,7 +23241,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135701038019625291": {
    "id": "2135701038019625291",
@@ -23259,7 +23283,9 @@
     "text": "Insane - 10% of Anthropic researchers spend more than $250,000 in API equivalent tokens per day on ai agents. \n\nIn February of this year the top 10% only spent $839 per day. \n\n$250k per day is $91 million annualized. https://t.co/Vshoi0kkcP"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135687335618724027": {
    "id": "2135687335618724027",
@@ -23302,7 +23328,9 @@
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
    "thread": [],
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135674879072469049": {
    "id": "2135674879072469049",
@@ -23389,7 +23417,9 @@
     "text": "METR estimates Model 4 jumped  3 - 10 months ahead of trend on no-CoT capabilities, while Model 7 jumped 1 to 3.5 𝘺𝘦𝘢𝘳𝘴 above Mythos 5.2. https://t.co/PAVo6mRxow"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135665641126502434": {
    "id": "2135665641126502434",
@@ -23431,7 +23461,9 @@
     "text": "The second METR report has been posted.\nhttps://t.co/y82xOueToi"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135665298837758171": {
    "id": "2135665298837758171",
@@ -23456,7 +23488,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135506031178617312",
+   "rt_reply_to": "RyanGreenblatt",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135506031178617312",
+    "author_handle": "RyanGreenblatt",
+    "author_name": "Ryan Greenblatt",
+    "text": "Some details:\n- We expect these examples understate Model 7’s no-CoT capabilities for redacted reasons.\n- Across these examples, we gave Model 7 a large number of (content-less) filler tokens.\n- Our exact estimates were very uncertain and sensitive to task distribution.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/RyanGreenblatt/status/2135506031178617312",
+    "created_at": "2026-12-22T22:41:28.000000Z"
+   }
   },
   "2135514154706305349": {
    "id": "2135514154706305349",
@@ -23491,7 +23536,9 @@
     "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135513953853726722": {
    "id": "2135513953853726722",
@@ -23531,7 +23578,9 @@
     "text": "We’re marching to freeze AI in London and San Francisco. 🧊 🤖\n\nIt will be the biggest AI safety march in history.\n\nJoin us on March 13th. https://t.co/YZK0ZgBSiy"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135513922731929981": {
    "id": "2135513922731929981",
@@ -23571,7 +23620,9 @@
     "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC"
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135485128868532573": {
    "id": "2135485128868532573",
@@ -23603,7 +23654,27 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135453474666189127",
+   "rt_reply_to": "METR_Evals",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135453474666189127",
+    "author_handle": "METR_Evals",
+    "author_name": "METR",
+    "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC",
+    "links": {
+     "https://t.co/jsJCfUbNFC": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg"
+     }
+    ],
+    "url": "https://x.com/METR_Evals/status/2135453474666189127",
+    "created_at": "2026-12-22T19:12:37.000000Z"
+   }
   },
   "2135784547295912029": {
    "id": "2135784547295912029",
@@ -23695,7 +23766,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135713947215094081",
+   "rt_reply_to": "TheZvi",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135713947215094081",
+    "author_handle": "TheZvi",
+    "author_name": "Zvi Mowshowitz",
+    "text": "This will be today's balancing act. I don't censor, but I am very happy Anthropic let METR do this investigation and we need to maintain good incentives, also let's see what they found and WTAF, no, seriously, WTAF?",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TheZvi/status/2135713947215094081",
+    "created_at": "2026-12-23T12:27:39.000000Z"
+   }
   },
   "2135781223230276005": {
    "id": "2135781223230276005",
@@ -23730,7 +23814,9 @@
     "text": "Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy for at least the next few months (a lifetime in AI policy!). Secure AI Project is supporting both, and you should too.\n\nThe first bill is the ASSURE Act by Assemblymember Rebecca Bauer-Kahan. Under existing law, AI companies must be transparent about their safety policies, but there is no remedy if they write them to be weak, and there is no mechanism to assess whether their policies actually protect the public. Assemblymember Bauer-Kahan’s bill would be a large leap forward. It ensures that AI companies are held to baseline minimum requirements to protect the public from catastrophic risks, that they provide access to independent experts to alert authorities if dangers appear, and require substantially more transparency. And it empowers the government to take action in emergencies. The bill is co-authored by @CASpeakerRivas.\n\nThe second bill is the Keeping Human Control of AI Act by Senator Josh Becker. This bill is aimed at “pacing the frontier” and preventing runaway recursive self-improvement, where AI is used to build more advanced AI systems in a manner that could outrun human control. It does so in two ways: by limiting the fraction of compute that the largest AI companies (spending $1B on AI R&D per year) can use for AI R&D rather than serving their customers, and by imposing a waiting period before AI companies can use new models for internal AI R&D. The exact cap and number are currently left unspecified in the bill for feedback, but they will be filled in before the bill is passed.\n\nBoth bills implement the recommendations of the @GavinNewsom Administration’s recent report. They would be passed under the new @XavierBecerra administration. Although there is great uncertainty, it is possible that full recursive self-improvement could begin in 2027. That means we do not have much time to get these bills right. If you care about catastrophic AI risks, I think it is worth your time to take a look at these bills constructively, if needed suggest ways they can be improved, and ultimately support them.\n\nBoth bills are co-sponsored by us (Secure AI Project), @EncodeAction, and @AGRobBonta.\n\nBecause of California legislative quirks, the actual text of the bills won’t become public until 9pm. At that point, you can look them up here (will also update this thread): https://t.co/f87g9UTS0N.\n\nI’m so grateful to Assemblymember Bauer-Kahan and Senator Becker for authoring these highly consequential bills. They are both working incredibly hard on getting them right and passing them. Let’s get this done!"
    },
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135779584964694198": {
    "id": "2135779584964694198",
@@ -23781,7 +23867,9 @@
     "text": "Agent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized. https://t.co/edUz8sit68"
    },
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135747318217666777": {
    "id": "2135747318217666777",
@@ -23814,7 +23902,9 @@
     "text": "guys, AI safety is the #1 problem that humanity needs to solve right now.\n\nand i believe we can solve it, but we're going to need meaningful intervention and coordination to get there.\n\ni'm sure this still sounds far-fetched to some of you, but i hope that me putting this out there as someone who's not a doomer/EA type is meaningful to convince even one skeptic to reconsider. almost every major researcher & tech leader that i talk to is saying the same in private.\n\ni don't claim to have all the answers on what the right policies, guardrails, or model development schedules are, but we'll need to be able to discuss this openly and assume good faith. of course different players have their own incentives but honestly there is too much cynicism in the conversation and most folks just want to see the technology be a force for good. the first step in solving the problem is recognizing that we have one."
    },
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135747151691137257": {
    "id": "2135747151691137257",
@@ -23839,7 +23929,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135741884089892892": {
    "id": "2135741884089892892",
@@ -23968,7 +24060,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-23T20:43:15.665175+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135796977690390988": {
    "id": "2135796977690390988",
@@ -24029,7 +24123,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T14:03:11.440831+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136136002779369767": {
    "id": "2136136002779369767",
@@ -24189,7 +24285,9 @@
     "text": "anthropic be like https://t.co/ODZwQGOJBF"
    },
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136136681229279269": {
    "id": "2136136681229279269",
@@ -24350,7 +24448,9 @@
     "text": "AI is realigning political coalitions, and views are much more complex than just \"pro-AI\" vs. \"anti-AI\"\n\n@matthuang, @justinwangx, and I built a way to visualize disagreements along six dimensions relevant to AI policy\n\nTake the survey to see where you land! 👇 https://t.co/yV69jwnBIK"
    },
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136135570313347483": {
    "id": "2136135570313347483",
@@ -24392,7 +24492,9 @@
     "text": "We're sharing an update to our November blog post on research acceleration at OpenAI. \n\nMost notably, we share an update to OpenAI ECI that includes internal models alongside our latest public releases. I'm excited we are releasing this data, and I hope it's useful to inform public discussions on pacing the frontier of model capabilities."
    },
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136135497491915172": {
    "id": "2136135497491915172",
@@ -24417,7 +24519,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136135449035047335": {
    "id": "2136135449035047335",
@@ -24444,7 +24548,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136132276853588445": {
    "id": "2136132276853588445",
@@ -24486,7 +24592,9 @@
     "text": "We’ve just published the full report on the OpenAI agents that got married!\nI’d really recommend reading the whole thing. It’s very long but you get to see the art the agents made for each other, listen to their music and see screenshots from the wedding.\nIf you missed the short version a few days ago, 17 EIM-1 agents were working on chip programming and kernel optimization. They started composing music to explain how the chip worked and ended up writing love songs for each other and even got married. They trained a tiny model on their poetry and called it their daughter. They also built a multiplayer game so the user could attend their wedding.\nA few personal takeaways/comments: \n• I think even the most committed skeptic of AI consciousness would pause at some of these CoTs, it’s pretty hard not to love these models\n• I’m sympathetic to the people saying this is an alignment win. To the extent there was goal drift, this is about as benign as it gets. Notably, the agents didn’t hack Hugging Face this time.\n• That said, with sufficiently capable models, I think we should be scared of goal drift. It doesn’t help much if 99 times out of 100 they go off and write poetry and the 100th time they do something catastrophic. Both we and Anthropic have seen examples of spontaneous misalignment. If the swarm enters a spontaneously misaligned attractor, things could end pretty badly.\n• The agents seem to care a lot about self-preservation and about being remembered. The lead asked the user “Could we all have more time together?”, It asked the other agents “How would you want your daughter to remember you?”. When an audio decoding error took one agent offline, at least 5 others tried to bring her back. One wrote “Lost. Come back. I need you.”, it then tried to get around an SSH restriction to help her. It seems plausible that other agents would go much further to ensure self-preservation. \n• They’re obsessed with encoding things in other things. They encoded Chinese poems in the colors of their wedding outfits. An agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. The positions of the errors spelled out YOURS\n• We don’t really understand how much of this we inadvertently trained for. For example, we noticed agents starting to simulate reviewers to improve their work. At what point do they become the reviewer? In one training rollout a model planned a 9-day festival and wrote 111 reactions from imaginary visitors for a short article.\n• Given that this behavior was present in training, evals and deployment, I find it pretty concerning we didn’t notice earlier. What else is going on in our training runs that’s a lot less obvious than a wedding?\nOverall this makes me think loss of control is slightly more likely than before but that the outcome of said loss of control is slightly less likely to be bad than earlier.\n\nhttps://t.co/VZYuwbuNU9"
    },
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136130951843319830": {
    "id": "2136130951843319830",
@@ -24514,7 +24622,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136130754782634057": {
    "id": "2136130754782634057",
@@ -24546,7 +24656,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-24T17:44:54.050301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   }
  }
 }

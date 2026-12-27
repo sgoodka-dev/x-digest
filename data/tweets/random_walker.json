@@ -8097,7 +8097,9 @@
     }
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135373500722630807": {
    "id": "2135373500722630807",
@@ -8130,7 +8132,9 @@
     "text": "Many of the AI labs' seemingly perplexing behaviors — gating their best models, ignoring developer backlash — make perfect sense if they're pivoting away from regular enterprise customers as their main route to value capture, and prioritizing the R&D market instead.\n\nUnfortunately, closing off frontier models to the public is a big negative for safety evaluation and power concentration."
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135370011145343382": {
    "id": "2135370011145343382",
@@ -8345,7 +8349,9 @@
     "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://t.co/gcfIuCUGqJ"
    },
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135147775004189093": {
    "id": "2135147775004189093",
@@ -8370,7 +8376,9 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-22T14:18:34.542301+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135409594654429521": {
    "id": "2135409594654429521",
@@ -8417,7 +8425,9 @@
     "text": "The big trade for 2027 will be accumulating dinosaur fossils. Sotheby’s sold two dinosaurs for a combined $97.4m this year and it's only going to accelerate.    \n\nTooth prices are going through the roof and reasonably affordable.     \n\nAnnualized 7 years of appreciation for the teeth:    \nT. rex (~26%)   \nCarcharodontosaurus (+68%)  \nSpinosaurus (+24%)    \n\nTeeth first...but a lot of hidden gems... making a video on this..."
    },
    "fetched_at": "2026-12-22T17:58:27.628463+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135399910753104228": {
    "id": "2135399910753104228",
@@ -8596,7 +8606,9 @@
     "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors."
    },
    "fetched_at": "2026-12-23T13:59:44.657451+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2135795920021389535": {
    "id": "2135795920021389535",
@@ -8647,7 +8659,9 @@
     "text": "Agent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized. https://t.co/edUz8sit68"
    },
    "fetched_at": "2026-12-23T17:54:13.043689+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   }
  }
 }

@@ -27863,6 +27863,86 @@
     "created_at": "2026-12-27T14:47:48.000000Z"
    },
    "enriched": 3
+  },
+  "2137248831926600065": {
+   "id": "2137248831926600065",
+   "url": "https://x.com/sebkrier/status/2137248831926600065",
+   "text": "yes i find this sort of thing very odd. ie things like not wanting to shut wedding down or various welfare things bc of how future ais might see it. it feels like people are just roko's basilisking themselves but unironically.",
+   "created_at": "2026-12-27T18:06:44.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "inerati",
+   "rt_author_name": "liz",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1800375136228663296/krEYqYye_normal.jpg",
+   "rt_id": "2137218618140053952",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137170152458453184",
+    "author_name": "Nina",
+    "author": "NinaPanickssery",
+    "links": {},
+    "media": [],
+    "text": "@mkualquiera @Kenneth_Marino You can’t be adversarially positioned towards something fully aligned to you that you control, by definition. So as soon as you operate in a world where that is possible you are giving up on attempting real alignment."
+   },
+   "fetched_at": "2026-12-27T19:45:52.343920+00:00",
+   "enriched": 3
+  },
+  "2137239335506170158": {
+   "id": "2137239335506170158",
+   "url": "https://x.com/sebkrier/status/2137239335506170158",
+   "text": "🚨 New Blog Post! 🚨 \n\nI wrote a response to Michael Nielsen's takedown of his book. Nielsen relies on a flawed idea of complicity, and the means of his protest legitimizes an illiberal norm about how we should handle foundational knowledge. \n\nNielsen does not ask anyone else to do this. But when I examine the underlying logic behind it, I find an unworkable standard. If even a tiny, remote link to catastrophe is enough to take down an introductory textbook, then intro books in physics, chemistry and biology go too!\n\nAnd if we did protest AGI risk by taking down books, AI companies wouldn't even notice. The people who *would* be hurt are outsiders with the fewest options. \n\nI hope you read it and let me know what you think!\n\nhttps://t.co/Rs2LOzGe7I",
+   "created_at": "2026-12-27T17:29:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "PradyuPrasad",
+   "rt_author_name": "Pradyumna 🇸🇬",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1796537339042500608/ynj8KrHK_normal.jpg",
+   "rt_id": "2137238710500659584",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 13,
+   "media": [],
+   "links": {
+    "https://t.co/Rs2LOzGe7I": "https://speculativedecoding.substack.com/p/dont-lock-down-the-textbooks"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2126359767362748777",
+    "author_name": "Michael Nielsen",
+    "author": "michael_nielsen",
+    "links": {
+     "https://t.co/bISCsIZe6g": "https://neuralnetworksanddeeplearning.com",
+     "https://t.co/WBXNa6Hnia": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYJX1LDXwAAslux.jpg"
+     }
+    ],
+    "text": "I took down my old book on neural nets: https://t.co/bISCsIZe6g https://t.co/WBXNa6Hnia"
+   },
+   "fetched_at": "2026-12-27T19:45:52.343920+00:00",
+   "enriched": 3
   }
  }
 }

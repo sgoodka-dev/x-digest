@@ -9924,7 +9924,9 @@
     "text": "We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.\n\nWith close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC"
    },
    "fetched_at": "2026-12-22T20:52:11.036287+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2136496423394795998": {
    "id": "2136496423394795998",
@@ -9984,7 +9986,20 @@
    "article": null,
    "quoted": null,
    "fetched_at": "2026-12-27T17:23:05.967403+00:00",
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "2135513287014146541",
+   "rt_reply_to": "BethMayBarnes",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2135513287014146541",
+    "author_handle": "BethMayBarnes",
+    "author_name": "Elizabeth Barnes",
+    "text": "They also redacted very little - this deserves a lot of credit! They agreed to a contract that allowed them to redact things if they determine it is sensitive commercial information (or a few other specific categories), but *not* just if it’s unflattering or they disagree with it. And in practice they allowed publication of many things that they could defensibly have claimed were commercially sensitive - for example, detailed lists of RL environments or SFT filters, info about unreleased models, descriptions of internal monitoring systems, stats about internal agent usage. They reviewed and cleared hundreds of pages of content so that we could get more fine-grained evidence out to the public.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/BethMayBarnes/status/2135513287014146541",
+    "created_at": "2026-12-22T23:10:18.000000Z"
+   }
   },
   "2137214656259424314": {
    "id": "2137214656259424314",
@@ -10094,7 +10109,9 @@
      }
     ]
    },
-   "enriched": 3
+   "enriched": 3,
+   "rt_reply_to_id": "",
+   "rt_reply_to": ""
   },
   "2137186566007120083": {
    "id": "2137186566007120083",
