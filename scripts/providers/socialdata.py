@@ -50,7 +50,8 @@ def _get(path, params=None):
 # ---------- normalising --------------------------------------------------
 
 def _text(t):
-    return (t.get("full_text") or t.get("text") or "") if isinstance(t, dict) else ""
+    import html as _h
+    return _h.unescape(t.get("full_text") or t.get("text") or "") if isinstance(t, dict) else ""
 
 
 def _media(t):

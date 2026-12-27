@@ -68,6 +68,7 @@ def body_text(s, links=None, shown_ids=(), hide_article=False):
     """Tweet text -> HTML. t.co links become their real destination; links to
     the tweet's own media or to tweets already shown inline are dropped."""
     links = links or {}
+    s = html.unescape(s or "")     # the API sends &amp; &gt; etc. already escaped
     out, last = [], 0
     for m in URL_RE.finditer(s or ""):
         out.append(esc(s[last:m.start()]))
