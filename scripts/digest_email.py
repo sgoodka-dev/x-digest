@@ -493,6 +493,21 @@ def main():
             atts.append({"filename": f"{len(atts):02d}-{name}", "url": u, "contentId": cids[u]})
         return f"src='cid:{cids[u]}'"
     body = re.sub(r"(?<=<img )([^>]*?)src='([^']+)'", lambda m: m.group(1) + to_cid(m), body)
+    # A picture the sender can't fetch would fail the whole email: check each
+    # one and put any that don't answer back as a plain link.
+    import urllib.request
+    ok = []
+    for a in atts:
+        try:
+            req = urllib.request.Request(a["url"], method="HEAD")
+            good = urllib.request.urlopen(req, timeout=15).status == 200
+        except Exception:
+            good = False
+        if good:
+            ok.append(a)
+        else:
+            body = body.replace(f"src='cid:{a['contentId']}'", f"src='{esc(a['url'])}'")
+    atts = ok
     with open(f"{out}/attachments.json", "w", encoding="utf-8") as f:
         json.dump(atts, f, ensure_ascii=False)
     open(f"{out}/body.html", "w", encoding="utf-8").write(body)
