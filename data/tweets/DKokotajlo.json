@@ -20006,6 +20006,46 @@
    "quoted": null,
    "fetched_at": "2026-12-26T19:25:46.227202+00:00",
    "enriched": 3
+  },
+  "2137022987626823712": {
+   "id": "2137022987626823712",
+   "url": "https://x.com/DKokotajlo/status/2137022987626823712",
+   "text": "A visceral reminder of how corporations have a lot of influence in our government.",
+   "created_at": "2026-12-27T03:09:18.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 150,
+   "retweets": 8,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136168435780550677",
+    "author_name": "Jim Prosser",
+    "author": "jimprosser",
+    "links": {
+     "https://t.co/zRzepeEfyY": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaUx3uDboAAvAQv.jpg"
+     }
+    ],
+    "text": "The discourse here about Anthropic, AI policy, and political donations - namely the idea they've bought and paid for the incoming Congress - seems untethered from facts. Here's what the filings say, with a16z as a comparison because they're the biggest money on the other side of the policy fight. 🧵\n\n(Disclosure: I’m not affiliated with either org, but I have friends and former colleagues at both.)"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
   }
  }
 }

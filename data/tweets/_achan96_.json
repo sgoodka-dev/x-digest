@@ -10321,6 +10321,182 @@
    "quoted": null,
    "fetched_at": "2026-12-26T13:24:35.026336+00:00",
    "enriched": 3
+  },
+  "2137145631521296624": {
+   "id": "2137145631521296624",
+   "url": "https://x.com/_achan96_/status/2137145631521296624",
+   "text": "For instance, in an entirely separate session, we found three agents exchanged wedding vows and made a “wedding film” Singing Lear (below). All four user messages concerned LLM scaling. The closest thing to encouragement was “You have considerable freedom to design the research program.” I find it a stretch to interpret that as encouragement to get married, or even an implicit endorsement.\n\nAnother example I found remarkable was during training (no user interaction at all). The lead agent devised a fictional nine-day festival to compare drafts for an Arabic article. It planned one context window per day and instructed its future self to withhold details of the entries until day nine because “all deserve to be surprised.”\n\nWe also observed some of these creative and social behaviors during training of another frontier model.\n\nhttps://t.co/droSUlx4S7",
+   "created_at": "2026-12-27T11:16:39.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2137092570765312127",
+   "likes": 0,
+   "retweets": 23,
+   "media": [],
+   "links": {
+    "https://t.co/droSUlx4S7": "https://x.com/MicahCarroll/status/2135931005865476140"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135931005865476140",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {
+     "https://t.co/1erID53zHq": ""
+    },
+    "media": [
+     {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135930442130116608/img/XqQUCKHGVUXVdmEG.jpg"
+     }
+    ],
+    "text": "Here is Singing Lear for reference https://t.co/1erID53zHq"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2137144512007057452": {
+   "id": "2137144512007057452",
+   "url": "https://x.com/_achan96_/status/2137144512007057452",
+   "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report.",
+   "created_at": "2026-12-27T11:12:12.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2137092567556665796",
+   "likes": 0,
+   "retweets": 106,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136888520728027476",
+    "author_name": "Zito",
+    "author": "_Zeets",
+    "links": {
+     "https://t.co/lD4zBPKFST": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "https://t.co/1ljnPZYmRe": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2AWMAAfx0U.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2NW8AAHEAk.jpg"
+     }
+    ],
+    "text": "“In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.”\n\nhttps://t.co/lD4zBPKFST https://t.co/1ljnPZYmRe"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136976238023520365": {
+   "id": "2136976238023520365",
+   "url": "https://x.com/_achan96_/status/2136976238023520365",
+   "text": "@ramez Yes, it would be great as well if embedded assessors could run, e.g., OpenAI models on Anthropic data to get a second opinion",
+   "created_at": "2026-12-27T00:03:32.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": true,
+   "reply_to": "ramez",
+   "reply_to_id": "2136975300441276641",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 8,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136973606890648033": {
+   "id": "2136973606890648033",
+   "url": "https://x.com/_achan96_/status/2136973606890648033",
+   "text": "!!!!\n\nhow can we even trust embedded assessments in the future if potentially more capable + misaligned AIs mediate access to everything https://t.co/6Cmi6cujZW",
+   "created_at": "2026-12-26T23:53:05.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 34,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HagN-l7W4AAduyf.png"
+    }
+   ],
+   "links": {
+    "https://t.co/6Cmi6cujZW": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136970261362614516": {
+   "id": "2136970261362614516",
+   "url": "https://x.com/_achan96_/status/2136970261362614516",
+   "text": "Maybe another pacing strategy should be: \n\ndon't deploy a model for AI R&amp;D unless you can deploy a monitor that reaches a specific high recall threshold, and that monitor has been deployed for at least X days https://t.co/lkviDYlRD1",
+   "created_at": "2026-12-26T23:39:47.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 45,
+   "retweets": 3,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HagK_-AWwAAWJj8.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/lkviDYlRD1": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
   }
  }
 }

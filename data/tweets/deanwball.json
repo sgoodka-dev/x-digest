@@ -24775,6 +24775,49 @@
     "created_at": "2026-12-26T15:57:01.000000Z"
    },
    "enriched": 3
+  },
+  "2136923480415408366": {
+   "id": "2136923480415408366",
+   "url": "https://x.com/deanwball/status/2136923480415408366",
+   "text": "@maxbodach gesamtkunstwerkers of the world unite",
+   "created_at": "2026-12-26T20:33:54.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": true,
+   "reply_to": "maxbodach",
+   "reply_to_id": "2136922981423067637",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "parent": {
+    "id": "2136922981423067637",
+    "author_handle": "maxbodach",
+    "author_name": "Max Bodach",
+    "text": "We’re hiring btw: https://t.co/f5Zv8QhcWx https://t.co/4MrGdt1nse",
+    "links": {
+     "https://t.co/f5Zv8QhcWx": "https://www.thefai.org/careers",
+     "https://t.co/4MrGdt1nse": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafgIIHXcAAlf1-.jpg"
+     }
+    ],
+    "url": "https://x.com/maxbodach/status/2136922981423067637",
+    "created_at": "2026-12-26T20:31:55.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

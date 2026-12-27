@@ -5225,6 +5225,90 @@
    },
    "fetched_at": "2026-12-25T13:59:48.186638+00:00",
    "enriched": 3
+  },
+  "2136953893800366433": {
+   "id": "2136953893800366433",
+   "url": "https://x.com/peterwildeford/status/2136953893800366433",
+   "text": "Seems very notable that\n- AI will occasionally silently sabatoge projects\n- the people making the AIs have minimal idea why this happens\n- they don't know how to reliably stop the AI from doing that either",
+   "created_at": "2026-12-26T22:34:45.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 187,
+   "retweets": 24,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136543791209455758",
+    "author_name": "Sholto Douglas",
+    "author": "_sholtodouglas",
+    "links": {
+     "https://t.co/MH3QeG0QYz": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg"
+     }
+    ],
+    "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing."
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136924007513670133": {
+   "id": "2136924007513670133",
+   "url": "https://x.com/peterwildeford/status/2136924007513670133",
+   "text": "agent societies are weird places",
+   "created_at": "2026-12-26T20:36:00.000000Z",
+   "author_handle": "peterwildeford",
+   "author_name": "Peter Wildeford🇺🇸🚀",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2016338985811927041/Vve57ZtV_normal.png",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 25,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136506687712612381",
+    "author_name": "Nathan Calvin",
+    "author": "_NathanCalvin",
+    "links": {
+     "https://t.co/cGd7z3UvrJ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaZk2kAXEAAbgRk.jpg"
+     }
+    ],
+    "text": "This comic from August aged really well, except that the updated version needs to have thousands of agents instead of four https://t.co/cGd7z3UvrJ"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
   }
  }
 }

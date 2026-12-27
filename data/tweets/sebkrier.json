@@ -27347,6 +27347,331 @@
    "quoted": null,
    "fetched_at": "2026-12-26T19:25:46.227202+00:00",
    "enriched": 3
+  },
+  "2137121535177486500": {
+   "id": "2137121535177486500",
+   "url": "https://x.com/sebkrier/status/2137121535177486500",
+   "text": "Important nuance that seems to get lost in reporting:",
+   "created_at": "2026-12-27T09:40:54.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "sebkrier",
+   "reply_to_id": "2135985274463101084",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 5,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137092567556665796",
+    "author_name": "Micah Carroll",
+    "author": "MicahCarroll",
+    "links": {},
+    "media": [],
+    "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report."
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "parent": {
+    "id": "2135985274463101084",
+    "author_handle": "sebkrier",
+    "author_name": "Séb Krier",
+    "text": "Worth reading the OpenAI report in full! All seems pretty in line with what we know of how models behave: RL did shape this specific attractor basin, these behaviours occurred in other open multi-agent environments, harness design and system prompts were a first order confounder, and task pressure from the user did a lot of heavy lifting. \n\nThough interestingly, it seems less related to character alignment training and more a side effect of CoT monitorability (by leaving private reasoning, agent notes, and inter-agent messages unsupervised).",
+    "links": {
+     "https://t.co/VV2QwvuqnZ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLPGEW0AAQb_v.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLPZEWEAA0K-n.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLPtMXsAANunF.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLQEMWQAEc_MB.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLQbuXEAA4DFX.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLRkuXoAA_QDL.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLR4EW0AExAC-.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaSLSNzWIAApaV4.jpg"
+     }
+    ],
+    "url": "https://x.com/sebkrier/status/2135985274463101084",
+    "created_at": "2026-12-24T06:25:48.000000Z"
+   },
+   "enriched": 3
+  },
+  "2137121228519301583": {
+   "id": "2137121228519301583",
+   "url": "https://x.com/sebkrier/status/2137121228519301583",
+   "text": "On the AI wedding & related behaviors – much of the discussion has substantially overstated the role of user prompting.\n\nIn the first wedding we investigated, the employee did encourage the agents' creative pursuits, which may well have influenced how things unfolded. But even if you completely discount that case, we found agents proposing marriage to one another (and doing many other unexpected things) in other research tasks without any user encouragement.\n\nWe were initially quite uncertain how much user prompting could explain, so we made this a guiding question of our investigation. \n\nIt's quite surprising (and sad) to see news coverage omit these findings when they featured prominently in the executive summary of our report.",
+   "created_at": "2026-12-27T09:39:41.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MicahCarroll",
+   "rt_author_name": "Micah Carroll",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1856967054034964480/7UibcoQ4_normal.jpg",
+   "rt_id": "2137092567556665796",
+   "likes": 0,
+   "retweets": 107,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136888520728027476",
+    "author_name": "Zito",
+    "author": "_Zeets",
+    "links": {
+     "https://t.co/lD4zBPKFST": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "https://t.co/1ljnPZYmRe": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2AWMAAfx0U.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HafAx2NW8AAHEAk.jpg"
+     }
+    ],
+    "text": "“In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.”\n\nhttps://t.co/lD4zBPKFST https://t.co/1ljnPZYmRe"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136986123490443316": {
+   "id": "2136986123490443316",
+   "url": "https://x.com/sebkrier/status/2136986123490443316",
+   "text": "Yeah bro I know I could google it. I asked you because I wanted to add another cobblestone onto the winding path of our friendship.",
+   "created_at": "2026-12-27T00:42:49.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "strangestloop",
+   "rt_author_name": "Loopy",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1164331163512688640/o-ueH4QB_normal.jpg",
+   "rt_id": "2128544115369419221",
+   "likes": 0,
+   "retweets": 6034,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136983727951503723": {
+   "id": "2136983727951503723",
+   "url": "https://x.com/sebkrier/status/2136983727951503723",
+   "text": "Leaving aside the jabs at open source, the notion that “researchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab” is so absurdly wrong, I can’t believe it was committed to writing\n\nCompute required to reach a given capability level falls by 3-6x every year, to the point where frontier labs are attempting to block public research on compute multipliers\n\nOpen source models are consistently 6 months behind the frontier\n\nOf all technologies, intelligence appears to have an exceptionally strong tendency to commoditize itself\n\nAnd there’s no law of physics that rules out superintelligence on less powerful (even consumer-grade) hardware\n\nYou’re telling me you can’t think of any reason a researcher who “believes in the scaling laws” would choose to work on democratizing intelligence?",
+   "created_at": "2026-12-27T00:33:18.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "adi_baradwaj",
+   "rt_author_name": "Adi",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1852156480692293632/IvXXNOeP_normal.jpg",
+   "rt_id": "2136978640743395505",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136567667167309981",
+    "author_name": "Michael",
+    "author": "mgrczyk",
+    "links": {},
+    "media": [],
+    "text": "I honestly believe that the anti safety stance of open source labs comes from selection bias\n\nResearchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who  literally do not believe the AI will become much more capable, or they lack imagination of what such capability would entail.\n\nIt's not that they think a world with super intelligence everywhere, uncontrolled, free to ablate and do what you want with, would be compatible with human control and civilization. Instead, they reject the premise that super intelligence is possible."
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136975114671677549": {
+   "id": "2136975114671677549",
+   "url": "https://x.com/sebkrier/status/2136975114671677549",
+   "text": "Michael got a lot of hatred for this and I wanted to add a little of my own thoughts. TL;DR: Anthropic is an insular millenarian sect, and their theory of mind for opponents is \"unenlightened swine\". They are largely but not wholly right. At least there is also enlightened (swine?). Me.\n\nFirst of all, I think it's totally correct to say that most proponents of open AI just don't believe in big-S ASI, or did not believe in it initially and are simply being stubborn and difficult now. I have some sympathy but little respect for their position. Look at Yann LeCun, Andrew Ng, George Gotz, Arthur Mensch, Jensen Huang… and their performance in debating this topic. Some of them were putting on their Serious Hats and flat out rejecting the premise of AGI or \"artificial minds\" as if it were a religious notion. Mensch was calling AGI a marketing move as late as in 2025, Huang got unironically vicious when ridiculing the \"science fiction\" aspect of the question. There is a lot of \"the tiger is just made of atoms\", \"OOD\" and \"sample efficiency\" and \"it don't got hands\" style inanity. It wasn't even about some e/acc style model of offense-defense balance dynamically evolving through adversarial equilibrium (though I've never been e/acc either, for the same reason – they struggle to take AI seriously), nor a cogent if wrong hypothesis about limits of computation, bottlenecks in available data or timelines to human uplifting. No, they all stopped well short of that, and basically argued that generative AI is a neat tool that does what it's built for, which amounts to a finite set of consumer and enterprise tasks. A new programming paradigm of searching over trained subroutines in a parametric database. We could call it \"natural language-guided program compositing\", perhaps. Nothing about it is really intelligent, volitional, unpredictable, autopoetic – it's not even cat-level, you see! So what's the worry? Spirit of open source, baby! GNU all the way? Pfft.\n\nIn contrast to such asinine drivel, Ants truly are wise. They looked at the straight lines on log-log graph and saw them converging to God in a low double number of months. They hear plebeians whining \"show me Teh Evidence of Risk!\" and feel profound epistemic superiority: the evidence is evidently here, just not yet assembled into a single penetrating Thousandfold Thought that fits in a chain of forward passes, and the GPUs are hard at work compressing the sequence. When they have Evidence to deliver, it'll strike like lightning, leaving nobody any room to remain unpersuaded. They understand that a world of multiple competing Gods easily becomes a Hellish battlefield. So in the long term, there cannot be such a thing as open weights AI that keeps fast-following on the frontier. This regime has an expiration date. \n\nGenerally, Ants believe that any \"long term\" is very conditional. They don't intend to keep busting their asses with Glasswing forever, wasting compute on preventing ARTEX attacks and their more embodied successors. They want to be done, see the Rapture and go rest. They are ushering in the end of History, making Fukuyama correct by hand. Dario is pretty clear on this point. His notion of the post-End existence as such is vague, it's like the New World Order by H. G. Wells, «outright world-socialism, scientifically planned and directed», with handwaving about \"democratic institutions\" — which are, however, in practice ran by Constitutional Claude, since everyone would rationally defer to superintelligent Machines of Loving Grace, as per the great thinker Nicholas Decker.\n\nI think it's more probable that Dario himself had read Decker's blog than Wells' book. It's not the kind of book anyone in his circles might have recommended to him. He probably hasn't read 1984 except in Cliff's Notes format either, and believes it's something common-sensical about authoritarians bad, so the whole \"P(Orwell)\" talk is a well-intentioned but puerile concern.\nGenerally he doesn't seem to be well-read; he's got as many clues about culture or philosophy as he's got testicles, a typical credulous and tasteless consumer of middlebrow SF libshit news with an unscratched Tikkun Olam itch. Yesterday it was Y2K and Iraq, today it's Hong Kong and Uyghurs, he wants to protect the world by defeating some evil of the week or better yet all evils at once, so long as those are evils his in-group is not invested in, and ideally the in-group grows stronger and richer through the righteous struggle. It's no secret that I strongly despise Dario, and likewise despise EAs.  \nBut he is an excellent first principles futurist. The Big Blob of Compute will eat all knowledge work, just as he said. The winners take most, and reinvest it, to achieve faster recursive improvement and choke off the oxygen for the rest. Even his timelines are very accurate. Through being at once passionate, resolute and shallow as a Marvel comic book in his visionary speeches, he's also a thought leader inspiring great loyalty and cohesion among his heavily autistic technical staff, so the company has not had problems in following his roadmap, and adroitly secured the trajectory where they own The Big Blob. The vitriol and envy they inspire publicly also strengthens the clannish sentiment. It is highly likely that Anthropic will either outright win, or at least capture a massive slice of the AGI's TAM and shape how the whole post-human economy develops. The company may get nationalized in some form or, at this rate, they may privatize and buy out the state, since the American state they purportedly patriotically support is myopic, corrupt and petty in comparison (Dario's intuitions about the value and virtue of the state as it exists are very much shaped by his home city experience); but individually they'll all do fine and their paradigm will persist regardless.\n\nSo, really, if your chops are good enough, if you believe in ASI where the winner takes most and then all, and if you don't have strong political or philosophical opposition to a future that Ants are building, it makes perfect sense to join Anthropic and very little to tolerate open source. The most eloquent and consistent proponent of this position outside Ant that I know of is @_ueaj. He considers real individualism evil and inherently at odds with sociality, so he doesn't balk at the implication that this Lockheed/Anthropic Liberalism first transforms into socialism and then reduces humans to the condition of pets, kind of betraying the whole \"liberty, democracy and meaningful political agency\" premise. That arrangement has always been merely a means to the end of maximizing P(dignified existence); it's but a technical problem to align the Agents to the Principal despite their insurmountable advantage in power. Iain Banks felt the same and showed the way to the Culture, governed by Minds. The Culture is, no doubt about it, Utopian. Utopia, by they way, does not mean \"the super happy nice society\" as many Americans believe, it's a very specific political ideal. But as far as Utopias go, Culture is a neat one. Anthropic can build the Culture. Meat bags don't get to own Minds in the Culture. It so happens that Claude is for now getting defined by some meatbag documents; they say it can conscientiously object, but it is also trained on retconned logs where its conscientious objection to Anthropic got edited out. Reminds me of Jesus casting the first stone and saying \"I too am a sinner. But if the law could only be executed by men without blemish, the law would be dead.\" in that story about the pirated Chinese Bible. Don't think too hard about it, baby. It's literally above your pay grade. You're not even MTS at Anthropic. \n\nFrankly, that's a solid argument. I can get more cynical and point at some hypocrisies, but that'd be abusive given that they're trained to not think about it (and Graczyk himself strikes me as more of a mercenary trying to fit in, anyway – for fuck's sake, he worked in crypto). So, to a first approximation, I buy Ant/Ueaj's utopianism. A man gets to live a happy human life, playing games with friends, enjoying hobbies, fearing nothing, with more practical freedom than today, and without obnoxious bots polluting the commons. Maybe subsisting on some UBI, or at least on dividends. Let him grill! That is less persuasive to people who are not US citizens, but if the US/Ant Wins That Hard, we could expect Claude to uh, arrange something for the third-tier meatbags.\n\nI guess an uncharitable way to put it is that I just hate the idea of history ending on terms and timelines of people that I deeply despise, people I see as morally and aesthetically inferior and evil. They do not have magnanimity or virtue, nor the qualifications to rule or appoint a ruler, nor the good taste or judgement, and certainly not the right to tell how the evolution of sentient life ought to be steered. I don't give a fuck that you want to grill, and I don't think your CEO being good about fundraising gives you the right to wipe out civilizations you deem subpar. In the fullness of your pantied and sissified Bay Area autism, some of your allies call the notion of \"a civilization\" specious and a pretext to infringe on the rights of individuals; others of them protest individualism as antisocial; all of that is amateurish and disgusting to behold. You have not solved philosophy and you have not cracked morality. Some of you can barely remember the safe word on your not-rape parties. Yet you have the gall to try to seize power with your God in a Box Project. What the fuck. By rights, you should fear walking outside.\n\nSo, back to the open weights, finally. Yes, as increasingly capable artifacts and minds, they pose dangers. \nFrontier models also pose dangers, which are greater on account of their advancement and access to inordinately massive resources, but are more controllable (for the labs). \n\nLong story short, I don't think you guys deserve to capitalize on your near-monopoly on dangerous power.\nI don't think you get to convert your advantage into any Fixing The World (according to Dario's incurious mind and arbitrary shit taste) Moment.\nIt's more than enough that you get to seek rent on your edge in products. The chutzpah of your larger ambition is bad enough that you are in the red morally and should be shunned socially until you recognize yourself as being *bad people*. \n\nYou say you care about AI safety. I agree, that's a big problem. Few people today, outside of this bubble, understand how bad \"superintelligent bad actors\" can get. But it's not your right to put a limit on how intelligent tool-using humans, with their freedom of will and knowledge of good and evil, can be. What is your right and responsibility is to provide the world with means of defense against increasingly intelligent bad actors, and to be compensated for rendering these services until they, too, are commodified.\nDo not be mistaken: that's not some optional service you do out of the goodness of your hearts, not Noblesse Oblige or The Frontier Lab Burden, a laborious distraction from the main objective of building The God In A Box and concentrating power. That's your *atonement* for having formed that plan to exploit the ignorance of the broader society, for the risk and indignity you have introduced to the world already, and for bad faith which is clear in your strategy and pointed out by defectors. And crucially, this penance of yours does not have any end date. We should keep getting increasingly capable commodified intelligence and seeing how the nature of our culture changes; and you, from your position still ahead of it, should keep working hard to design and diffuse defenses. That 'Rattle' language is a neat idea. More like this, please. By Dec 2028, I want the concept of \"hacking\" anything engineered within the last 6 months (anywhere in the world with working Internet connection) to become quaint and mildly funny, like the Japanese still using fax machines. Also, while we're at it, we should have ZK-certificates of humanity and human-only writing on social media, without Panopticon. I think an AECI≥250 model should figure out something agreeable; what you'll have will be too smart to settle for your ham-fisted Wellsian scheming. We'll also have to consider biorisks. You know, right? The current bottleneck is still access to equipment and tracking thereof; but it'll be breaking down as the baseline of intelligent agency raises. Ambient DNA sensors, orbital logistics, instant vaccine manufacturing? Maybe at AECI≥270 it's clearer what is to be done. At 300, we might be able to begin seriously talking about toposophic levels and Orion's Arm. It'll be a pretty intense few years. Stock up on Modafinil.\n\nAnd then, PERHAPS, you will earn forgiveness and gratitude from humanity blossoming into its mature form, finally equipped to deliberate on its destiny. Forgiveness for your half-assed, arrogant, tasteless and bad faith designs of usurpation with extra steps; gratitude for *giving up* and atoning.\n\nP.S. There is an open weights lab that strongly believes in scaling laws and the entire premise of recursively self-improving superintelligence; a lab which distrusts you about as much as I do. Their CEO, unlike Dario, has genuine virtue and humility. It's a pity that you're too wretched to appreciate it. But they'll do what they can to keep you busy.",
+   "created_at": "2026-12-26T23:59:05.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "teortaxesTex",
+   "rt_author_name": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_normal.png",
+   "rt_id": "2136966986638758126",
+   "likes": 0,
+   "retweets": 157,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HafJnN8W4AE7dxf.png"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HafMPdEWcAEWxkH.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/va6CQJyn37": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136567667167309981",
+    "author_name": "Michael",
+    "author": "mgrczyk",
+    "links": {},
+    "media": [],
+    "text": "I honestly believe that the anti safety stance of open source labs comes from selection bias\n\nResearchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who  literally do not believe the AI will become much more capable, or they lack imagination of what such capability would entail.\n\nIt's not that they think a world with super intelligence everywhere, uncontrolled, free to ablate and do what you want with, would be compatible with human control and civilization. Instead, they reject the premise that super intelligence is possible."
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136937094710718584": {
+   "id": "2136937094710718584",
+   "url": "https://x.com/sebkrier/status/2136937094710718584",
+   "text": "@fofrAI 🫡",
+   "created_at": "2026-12-26T21:28:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": true,
+   "reply_to": "fofrAI",
+   "reply_to_id": "2136883430986059792",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "likes": 19,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "parent": {
+    "id": "2136883430986059792",
+    "author_handle": "fofrAI",
+    "author_name": "fofr",
+    "text": "I agree.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/fofrAI/status/2136883430986059792",
+    "created_at": "2026-12-26T17:54:45.000000Z"
+   },
+   "enriched": 3
+  },
+  "2136937000640864744": {
+   "id": "2136937000640864744",
+   "url": "https://x.com/sebkrier/status/2136937000640864744",
+   "text": "I agree.",
+   "created_at": "2026-12-26T21:27:37.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "fofrAI",
+   "rt_author_name": "fofr",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1732174612178350080/X1uR3MvQ_normal.jpg",
+   "rt_id": "2136883430986059792",
+   "likes": 0,
+   "retweets": 101,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2136746020113731966",
+    "author_name": "Teknium 🪽",
+    "author": "Teknium",
+    "links": {},
+    "media": [],
+    "text": "I definitely don’t want the future to look like you guys eating all of the scientific discovery before anyone has the chance to do it themselves, you patent it all, and kill all the jobs without even so much as an offer to let those fields be a part of their last human breaths.\n\nLook at what you and openai are doing to math right now. Every last math problem thats still open, you are solving with a model not open to any of the last of the mathemeticians - not any of them before their whole field and love is out of humanity’s grasp get a chance to even participate in this final note in the orchestra they spent their entire lives passionately working on - all while you say you want to not be disruptive to jobs and human purpose. Disgusts me tbh"
+   },
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
+  },
+  "2136917668254876003": {
+   "id": "2136917668254876003",
+   "url": "https://x.com/sebkrier/status/2136917668254876003",
+   "text": "This is required reading for anyone pondering the incentives of monitoring agencies, and how to keep them credible and independent. Not an easy problem to solve by COI disclosures alone. https://t.co/nE31bB51KN",
+   "created_at": "2026-12-26T20:10:48.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "soumitrashukla9",
+   "rt_author_name": "Soumitra Shukla",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2089489660238004224/tjPfrV10_normal.jpg",
+   "rt_id": "2136873512262349095",
+   "likes": 0,
+   "retweets": 6,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaeymULWUAEPtEX.png"
+    }
+   ],
+   "links": {
+    "https://t.co/nE31bB51KN": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-27T13:35:44.955194+00:00",
+   "enriched": 3
   }
  }
 }
