@@ -5779,6 +5779,46 @@
     "created_at": "2026-12-27T07:45:48.000000Z"
    },
    "enriched": 3
+  },
+  "2137319209394741482": {
+   "id": "2137319209394741482",
+   "url": "https://x.com/ajeya_cotra/status/2137319209394741482",
+   "text": "Appreciate this thoughtful analysis of the METR assessments from @bshlgrs! I also wanted to signal boost this response https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE from @saprmarks describing the history of alignment training at Anthropic that hopefully sheds some light on the discrepancies around our descriptions of alignment training techniques in risk reports relative to what METR and we also published recently. \n\nWe hope to publish updates on our alignment techniques and scientific findings more frequently to avoid lags like this in public understanding going forward",
+   "created_at": "2026-12-27T22:46:23.000000Z",
+   "author_handle": "ajeya_cotra",
+   "author_name": "Ajeya Cotra",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1653845490885332995/GPWuOoqu_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "sprice354_",
+   "rt_author_name": "Sara Price",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2136693078966628352/yS6Wjb0V_normal.jpg",
+   "rt_id": "2137316668472705182",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 22,
+   "media": [],
+   "links": {
+    "https://t.co/cun4L4KBzY": "https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE",
+    "https://t.co/i7g7rb6Px8": "https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE"
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2135583281110499473",
+    "author_name": "Buck Shlegeris",
+    "author": "bshlgrs",
+    "links": {
+     "https://t.co/XLpqSoRavo": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+    },
+    "media": [],
+    "text": "I am really glad that METR's alignment and control assessments of Anthropic were published. I've written my thoughts here: https://t.co/XLpqSoRavo"
+   },
+   "fetched_at": "2026-12-28T16:55:21.205551+00:00",
+   "enriched": 3
   }
  }
 }
