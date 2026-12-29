@@ -10855,6 +10855,74 @@
    },
    "fetched_at": "2026-12-28T21:30:06.297485+00:00",
    "enriched": 3
+  },
+  "2137855849628324143": {
+   "id": "2137855849628324143",
+   "url": "https://x.com/_achan96_/status/2137855849628324143",
+   "text": "[1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.\n\nWe are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM",
+   "created_at": "2026-12-29T10:18:48.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cherylwoooo",
+   "rt_author_name": "Cheryl Wu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1728532460131274752/raUIZ4N0_normal.jpg",
+   "rt_id": "2137617917353050511",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 32,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/oagrJQdTHM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T15:12:14.396811+00:00",
+   "enriched": 3
+  },
+  "2137826157626003729": {
+   "id": "2137826157626003729",
+   "url": "https://x.com/_achan96_/status/2137826157626003729",
+   "text": "AI’s cybersecurity capabilities have led to a surge in disclosed software vulnerabilities, starting early this year. So far, this has not led to more major internet outages.\n\nCloudflare detected 106 this year as of December 22, with no month exceeding the peaks of 2022 to 2024.\n\nCloudflare only records large outages, mostly when a country, region, or network loses its internet connection, but also those due to failures at major cloud services. Small incidents would not appear here.",
+   "created_at": "2026-12-29T08:20:49.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "EpochAIResearch",
+   "rt_author_name": "Epoch AI",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1866142753127616512/DYcE9bN1_normal.jpg",
+   "rt_id": "2135857738601332942",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 13,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaQXS1zbUAAHElL.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/8FxCT8xnXR": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T15:12:14.396811+00:00",
+   "enriched": 3
   }
  }
 }

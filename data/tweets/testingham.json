@@ -4180,6 +4180,40 @@
     "created_at": "2026-12-24T15:54:15.000000Z"
    },
    "enriched": 3
+  },
+  "2137743796897251466": {
+   "id": "2137743796897251466",
+   "url": "https://x.com/testingham/status/2137743796897251466",
+   "text": "[1/2] @ElasticityInst has updated our RSI disclosure scorecard and will keep it updated on a webpage.\n\nWe are getting more public disclosure about internal model capabilities and research inputs. We look forward to further disclosure on algorithmic efficiency gains! https://t.co/oagrJQdTHM",
+   "created_at": "2026-12-29T02:53:33.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "cherylwoooo",
+   "rt_author_name": "Cheryl Wu",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1728532460131274752/raUIZ4N0_normal.jpg",
+   "rt_id": "2137617917353050511",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 32,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HapYBOkXEAALQrN.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/oagrJQdTHM": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T15:12:14.396811+00:00",
+   "enriched": 3
   }
  }
 }
