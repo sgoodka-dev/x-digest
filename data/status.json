@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "started": "2026-12-29T18:50:10.608821+00:00",
+  "started": "2026-12-29T21:50:33.068046+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 360
    },
    "add_hawk": {
@@ -54,7 +54,7 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 261
    },
    "ohlennart": {
@@ -79,7 +79,7 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 1114
    },
    "random_walker": {
@@ -114,8 +114,8 @@
    },
    "peterwildeford": {
     "ok": true,
-    "new": 3,
-    "total": 155
+    "new": 1,
+    "total": 156
    },
    "anton_d_leicht": {
     "ok": true,
@@ -139,8 +139,8 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 2,
-    "total": 766
+    "new": 6,
+    "total": 772
    },
    "NeelNanda5": {
     "ok": true,
@@ -148,7 +148,7 @@
     "total": 174
    }
   },
-  "new_tweets": 9,
-  "finished": "2026-12-29T18:50:53.978641+00:00"
+  "new_tweets": 7,
+  "finished": "2026-12-29T21:51:11.517643+00:00"
  }
 }
