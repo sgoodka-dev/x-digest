@@ -331,6 +331,56 @@ def inline(body):
     return re.sub(r"<a href=", f"<a style=\"{LINK}\" href=", body)
 
 
+PORTAL_URL = "https://claude.ai/artifact/6bqp2AwMhLNcnuf9MN7eqY"    # the digest portal (a claude.ai page); linked at the top of the email
+
+
+def portal_links(text, links):
+    """Real destinations of a tweet's links, in order (media links left out)."""
+    out = []
+    for u in URL_RE.findall(text or ""):
+        d = (links or {}).get(u, u)
+        if d and d not in out:
+            out.append(d)
+    return out
+
+
+def portal_tweet(x, handle_key="author_handle"):
+    """One tweet (or quoted/parent/thread tweet) as plain data for the portal."""
+    if not x:
+        return None
+    links = x.get("links") or {}
+    art = art_of(x)
+    return {
+        "id": x.get("id"), "author": x.get(handle_key) or x.get("author"),
+        "name": x.get("author_name"), "created": x.get("created_at"),
+        "text": html.unescape(re.sub(r"https?://t\.co/\w+", "", x.get("text") or "")).strip(),
+        "links": [u for u in portal_links(x.get("text"), links) if "t.co/" not in u],
+        "media": [m.get("url") for m in (x.get("media") or []) if m.get("url")],
+        "article": ({"title": art.get("title"), "blocks": art.get("blocks") or [],
+                     "preview": art.get("preview_text") or ""} if art else None),
+    }
+
+
+def portal_item(t):
+    rt = bool(t.get("is_retweet"))
+    item = portal_tweet(t)
+    if rt:
+        item["author"] = t.get("rt_author") or item["author"]
+        item["name"] = t.get("rt_author_name") or item["name"]
+        item["reposted_by"] = t.get("author_handle")
+    item.update({
+        "account": t.get("author_handle"), "url": t.get("url"),
+        "likes": int(t.get("likes") or 0), "retweets": int(t.get("retweets") or 0),
+        "kind": "repost" if rt else ("reply" if t.get("is_reply") else "post"),
+        "reply_to": t.get("rt_reply_to") if rt else t.get("reply_to"),
+        "parent": portal_tweet(t.get("parent")) if (t.get("parent") or {}).get("text") else None,
+        "quoted": portal_tweet(t.get("quoted"), "author") if (t.get("quoted") or {}).get("text") else None,
+        "linked": [portal_tweet(x) for x in (t.get("linked") or []) if x.get("text")],
+        "thread": [portal_tweet(x) for x in (t.get("thread") or [])],
+    })
+    return item
+
+
 def main():
     idx, accounts_path, out = sys.argv[1], sys.argv[2], sys.argv[3]
     now = pd(sys.argv[4]) if len(sys.argv) > 4 else datetime.datetime.now(UTC)
@@ -468,6 +518,11 @@ def main():
         f"<div style='font-size:22px;font-weight:800'>Your X digest</div>"
         f"<div style='font-size:13px;color:#536471;margin-top:2px'>{ds} &#183; "
         f"{shown_total} {tws} from {na} {acc} since {since} evening{trimmed}</div>"
+        + (f"<div style='margin:10px 0 4px'><a href='{PORTAL_URL}' style='display:inline-block;"
+           "background:#1d9bf0;color:#fff;text-decoration:none;font-weight:700;font-size:14px;"
+           "padding:8px 14px;border-radius:999px'>Open in your digest portal &#8599;</a>"
+           "<span style='font-size:12px;color:#536471;margin-left:8px'>mark hits, save to Obsidian, "
+           "ask about a tweet, make flashcards</span></div>" if PORTAL_URL else "")
         + warn + "".join(sections)
         + (inline("<div class=sec><b class=secb>&#128240; X Articles</b></div>")
            + "".join(art_parts) if art_parts else "")
@@ -511,6 +566,15 @@ def main():
     with open(f"{out}/attachments.json", "w", encoding="utf-8") as f:
         json.dump(atts, f, ensure_ascii=False)
     open(f"{out}/body.html", "w", encoding="utf-8").write(body)
+    portal = {"date": end.astimezone(LON).strftime("%Y-%m-%d"), "title": ds,
+              "since": start.astimezone(LON).isoformat(), "until": end.astimezone(LON).isoformat(),
+              "count": shown_total,
+              "accounts": [{"handle": h_, "name": by[h_][0].get("author_name") or h_,
+                            "collected": len(by[h_]),
+                            "tweets": [portal_item(t) for t in picks[h_]]}
+                           for h_ in order if h_ in picks]}
+    with open(f"{out}/portal.json", "w", encoding="utf-8") as f:
+        json.dump(portal, f, ensure_ascii=False, separators=(",", ":"))
     open(f"{out}/subj.txt", "w", encoding="utf-8").write(
         f"X digest: {shown_total} {tws} \u2014 {ds}")
     print(f"COUNT={shown_total}")
