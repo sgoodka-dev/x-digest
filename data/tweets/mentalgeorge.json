@@ -6966,6 +6966,40 @@
     "created_at": "2026-12-23T16:34:41.000000Z"
    },
    "enriched": 3
+  },
+  "2137942240261775399": {
+   "id": "2137942240261775399",
+   "url": "https://x.com/mentalgeorge/status/2137942240261775399",
+   "text": "Alignment training does not generalise https://t.co/PfePJs2GT2",
+   "created_at": "2026-12-29T16:02:05.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 35,
+   "retweets": 1,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Hat_IykaYAAln-_.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/PfePJs2GT2": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T18:50:10.608821+00:00",
+   "enriched": 3
   }
  }
 }

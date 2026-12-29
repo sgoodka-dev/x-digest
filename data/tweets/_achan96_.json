@@ -10923,6 +10923,48 @@
    "quoted": null,
    "fetched_at": "2026-12-29T15:12:14.396811+00:00",
    "enriched": 3
+  },
+  "2137961106266320962": {
+   "id": "2137961106266320962",
+   "url": "https://x.com/_achan96_/status/2137961106266320962",
+   "text": "\"Code from versions of two widely available models\" is pretty vague. Google should clarify whether or not model weights were exfiltrated.",
+   "created_at": "2026-12-29T17:17:03.000000Z",
+   "author_handle": "_achan96_",
+   "author_name": "Alan Chan",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2017566584789680128/PvrnyFwC_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Thomas_Woodside",
+   "rt_author_name": "Thomas Woodside 🫜",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1772349169484681216/xrSVla58_normal.jpg",
+   "rt_id": "2137933835673456821",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137930633947291908",
+    "author_name": "Andrew Curran",
+    "author": "AndrewCurran_",
+    "links": {
+     "https://t.co/ME2cwisjE5": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Hat0lPfbUAAHVvb.jpg"
+     }
+    ],
+    "text": "DeepMind gas been hacked. An attacker \"exploited a vulnerability involving an employee credential\" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google also says there have been a number of other exfiltration attempts \"from other AI companies.\" https://t.co/ME2cwisjE5"
+   },
+   "fetched_at": "2026-12-29T18:50:10.608821+00:00",
+   "enriched": 3
   }
  }
 }

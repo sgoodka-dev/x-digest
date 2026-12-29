@@ -30511,6 +30511,152 @@
    "quoted": null,
    "fetched_at": "2026-12-29T15:12:14.396811+00:00",
    "enriched": 3
+  },
+  "2137981478445420754": {
+   "id": "2137981478445420754",
+   "url": "https://x.com/sebkrier/status/2137981478445420754",
+   "text": "スピード感や派手さを全てそぎ落としたゲームが出来る https://t.co/2zCuKQoGgD",
+   "created_at": "2026-12-29T18:38:00.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "soundofrei",
+   "rt_author_name": "もももんが",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2003390612176011265/Z-8Lw_1P_normal.jpg",
+   "rt_id": "2137873485032771660",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 2020,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2137873023286095873/img/azB-98EbCU8IUKbR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/2zCuKQoGgD": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T18:50:10.608821+00:00",
+   "enriched": 3
+  },
+  "2137971185992573239": {
+   "id": "2137971185992573239",
+   "url": "https://x.com/sebkrier/status/2137971185992573239",
+   "text": "A pro-liberty AI safety agenda. https://t.co/C0DXcSalQD",
+   "created_at": "2026-12-29T17:57:06.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ramez",
+   "rt_author_name": "Ramez Naam",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2128510384458117120/C5xCr2dN_normal.jpg",
+   "rt_id": "2137969585361989993",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 9,
+   "media": [],
+   "links": {
+    "https://t.co/C0DXcSalQD": "https://x.com/i/article/2137957417111506944"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-29T18:50:10.608821+00:00",
+   "article_full": {
+    "title": "Safer AI for a Free Society",
+    "cover": "https://pbs.twimg.com/media/HauT5msWIAAuep9.jpg",
+    "preview_text": "AI safety policies don't have to come at the expense of civil liberties. Below are some thoughts on a set of AI safety policies - and governing principles - that can increase AI safety without",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "AI safety policies don't have to come at the expense of civil liberties. Below are some thoughts on a set of AI safety policies - and governing principles - that can increase AI safety without infringing on civil liberties or increasing the risk of power concentration or AI-fueled authoritarianism."
+     },
+     {
+      "type": "unstyled",
+      "text": "I welcome feedback on the below."
+     },
+     {
+      "type": "unstyled",
+      "text": "POLICIES"
+     },
+     {
+      "type": "unstyled",
+      "text": "1\\. Transparency. Mandatory transparency from frontier AI labs on a wide variety of measures (RSI-related, safety-related) and on AI safety, alignment, and loss of control incidents."
+     },
+     {
+      "type": "unstyled",
+      "text": "2\\. Monitoring & Control. Mandate high levels of internal AI controls, sandbox quality, and monitoring capability at frontier labs, verified by frequent red teaming and audits. Require frontier AI developers to investigate and identify root cause or contributing causes of AI safety / control incidents. Create an NTSB for AI empowered to investigate safety or control incidents, identify root causes, and publish recommendations. Require \"black box recorders\" for AI behavior during training and evaluation to facilitate investigation."
+     },
+     {
+      "type": "unstyled",
+      "text": "3\\. Collaborative & Adversarial Safety. Enable, encourage, and possibly require frontier labs to work together on AI safety and to share information that improves AI safety broadly throughout the AI industry and academia. Provide an antitrust exemption for AI safety work between labs, including voluntary frontier pacing. Encourage or even set up government testbeds to use frontier models and open weight models to adversarially test and improve each others' sandboxes, controls, monitors, alignment, etc.."
+     },
+     {
+      "type": "unstyled",
+      "text": "4\\. Cyber-Hardening and Resilience. Be much more proactive than we are now in using the best frontier models to find and fix vulnerabilities all the way through the long tail of critical software and critical infrastructure, down to the level of every local municipal 911 system, ambulance networks, police stations, water treatment facilities, etc.. We're making progress here, but could be going much faster. No one has clear responsibility for this today."
+     },
+     {
+      "type": "unstyled",
+      "text": "5\\. Bio-Threat Resilience. Do all the things we should do for pandemic resilience. Dramatically improve pathogen surveillance in waste water, water supplies, and building air, including the development of new technologies required to do this. Sanitize indoor air through existing technologies and funding for new technologies to reduce pathogen transmission. Pre-design antigens and template vaccines for every virus family on earth. Pre-build vaccine and treatment manufacturing capacity and distribute widely. Continue to develop PCANs and other technologies that can cheaply block transmission. Stockpile PPE. Monitor and restrict pathogenic DNA and RNA ordering."
+     },
+     {
+      "type": "unstyled",
+      "text": "6\\. Narrowly Tailored Capability Restrictions. Government should have the authority to restrict model capabilities that could be used as weapons of mass destruction. Government should be able to restrict the transmission of models that create a high risk of direct, immediate, and irreparable harm on a catastrophic scale. These restrictions, consistent with other restrictions on speech, should be narrowly tailored, using the least restrictive means to serve a compelling national interest."
+     },
+     {
+      "type": "unstyled",
+      "text": "PRINCIPLES OF AI GOVERNANCE"
+     },
+     {
+      "type": "unstyled",
+      "text": "The above are specific AI policy proposals. Underlying them is a set of principles we can use to guide policy."
+     },
+     {
+      "type": "unstyled",
+      "text": "A. Treat AI as an Information Technology. Recognize that AI is first and foremost an information technology, used by billions to learn, to ask questions, and to understand. As such, it should be protected by the First Amendment, with protections extending to both individuals and publishers, including the users of and publishers of open weight models. Recognize that AI chat sessions are full of personal information that should be protected by the Fourth Amendment."
+     },
+     {
+      "type": "unstyled",
+      "text": "At the same time, recognize that the First Amendment has limitations, and that laws may restrict the release of information tools that have purely criminal use or where their publication will surely result in direct, immediate, and irreparable harm to national security."
+     },
+     {
+      "type": "unstyled",
+      "text": "B. Encourage an Open, Competitive AI Ecosystem. The AI landscape is currently open and competitive. Given the importance of this technology, society has a vested interest in maintaining that situation and avoiding commercial monopolization of AI.  To do so: Continue to support the freedom to use and publish open models. Avoid policies that place a burden on new entrants or that entrench leading AI companies. Use antitrust law if needed to break up AI monopolies."
+     },
+     {
+      "type": "unstyled",
+      "text": "C. Checks & Balances on Government Power Over AI. Government has a legitimate role in regulating AI, and executive branch agencies will play an important role. At the same time, because of how powerful the technology is, we must guard against abuse and any trend towards authoritarianism.     Government usage of AI should itself be transparently reported to the people."
+     },
+     {
+      "type": "unstyled",
+      "text": "Government restrictions on AI should be required to be as narrowly tailored as possible, evidence based, transparent and public (except rare exceptions), evenly applied across companies, content and viewpoint neutral, and subject to judicial review. Restrictions should be based on criteria in law, rather than left solely up to executive branch agencies or regulators."
+     },
+     {
+      "type": "unstyled",
+      "text": "Emergency actions should be evidence-based, linked to specific criteria in law, time bounded, public, transparent, viewpoint neutral, subject to judicial review, etc..  Both AI publishers and AI users should have standing to challenge AI regulatory actions."
+     },
+     {
+      "type": "unstyled",
+      "text": "D. Favor Safety Standards Over Limits on AI Capabilities. AI technologies promise tremendous benefits for society, both in the everyday lives of users and by accelerating progress in medicine, science, engineering, product development, and a host of other domains. Advancing AI capabilities brings those benefits closer. At the same time, AI has potential safety issues."
+     },
+     {
+      "type": "unstyled",
+      "text": "Inasmuch as possible, AI laws and regulatory actions should be preferentially focused on increasing safety rather than on reducing or slowing AI capability. Restrictions on AI capabilities, resource usage, inputs, or pace should be viewed as a last resort, used only if regulations that focus on increasing safety have been tried and found to be insufficient."
+     }
+    ]
+   },
+   "enriched": 3
   }
  }
 }
