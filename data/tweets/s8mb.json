@@ -33109,6 +33109,84 @@
    },
    "fetched_at": "2026-12-30T18:27:01.630490+00:00",
    "enriched": 3
+  },
+  "2138376314243756134": {
+   "id": "2138376314243756134",
+   "url": "https://x.com/s8mb/status/2138376314243756134",
+   "text": "Join me and many other greats in Rotterdam next month!",
+   "created_at": "2026-12-30T20:46:57.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 10,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138375856477102194",
+    "author_name": "Wij Willen Groei",
+    "author": "wijwillengroei",
+    "links": {
+     "https://t.co/cAiyChI4Zc": "https://luma.com/0jrtj5g4",
+     "https://t.co/KUweMQSV27": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha0JXvDXgAAQeWY.jpg"
+     }
+    ],
+    "text": "Daarom komen we op 14 januari samen in Rotterdam. Met o.a. @s8mb, @remcodb, Jona van Loenen en een videobijdrage van @DavidDeutschOxf.\n\nMeld je aan, en neem iemand mee 👇\n\nhttps://t.co/cAiyChI4Zc https://t.co/KUweMQSV27"
+   },
+   "fetched_at": "2026-12-30T21:25:52.998513+00:00",
+   "enriched": 3
+  },
+  "2138350630007886077": {
+   "id": "2138350630007886077",
+   "url": "https://x.com/s8mb/status/2138350630007886077",
+   "text": "It’s a good thing nowhere has curtailed the use of AI to screen job applications or this could be a real problem!",
+   "created_at": "2026-12-30T19:04:53.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 32,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138330155873403347",
+    "author_name": "Mike Bird",
+    "author": "Birdyword",
+    "links": {},
+    "media": [],
+    "text": "Has anyone done any hiring recently that's kept the amount of incoming slop to a minimum? Hard to begrudge applicants taking a chance, but as far as I can tell, applications for basically anything paid are now absolutely flooded with speculative AI generated content."
+   },
+   "fetched_at": "2026-12-30T21:25:52.998513+00:00",
+   "enriched": 3
   }
  }
 }
