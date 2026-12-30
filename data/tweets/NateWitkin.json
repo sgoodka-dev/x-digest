@@ -13026,6 +13026,76 @@
    "quoted": null,
    "fetched_at": "2026-12-29T15:12:14.396811+00:00",
    "enriched": 3
+  },
+  "2138224147268542525": {
+   "id": "2138224147268542525",
+   "url": "https://x.com/NateWitkin/status/2138224147268542525",
+   "text": "This optimistic take is correct.\n\nModel capabilities have improved greatly but they still have poor long-term management, poor taste, and are bad at explaining themselves -- exactly the space where humans excel and enjoy working. There is clearly much more work to be done.\n\nAberrant model behavior, cheating, and hallucinations are being trained out. Each model release is safer and more pleasant to work with. And AI companies have billions of dollars of market incentives (as well as a highly skeptical median voter) to continue prioritizing model safety and human agency.\n\nMultiple AI labs, at different scales and with vastly different internal cultures, regularly compete for model dominance with no decisive winner. Advances happen through normal cycles of R&D, knowledge accumulation, and active knowledge sharing. Employees freely move between companies, launch new competitive startups, exit as whistleblowers, or form watchdog groups.\n\nHumans are, yet again, demonstrating our unique ability to adapt to new technology and work at higher levels of abstraction. Our ambitions are expanding, we are getting much more and more exciting work done, and the quality of the work itself is much higher.\n\nMarket competition also facilitates the resistance to AI and AI slop. Highly accurate AI detectors are widely available; including effective free/open source options. Institutions where verifiable human output is important (e.g. academia) are embracing AI detection and experimenting with their own policy innovations like AI-free work rooms and bricked devices.\n\nThere will be no handover. A year from now, humans will be in charge of models that are more capable, safer, better understood, easily detectable, and -- when desired -- easily avoidable. And each year after that.",
+   "created_at": "2026-12-30T10:42:17.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "SashaGusevPosts",
+   "rt_author_name": "Sasha Gusev",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1996974911244410880/faBrhLPl_normal.jpg",
+   "rt_id": "2137981483608391814",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 44,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137968939380391996",
+    "author_name": "Matthew Yglesias",
+    "author": "mattyglesias",
+    "links": {
+     "https://t.co/BCrpBktGUs": "https://www.slowboring.com/p/reviewing-my-2026-predictions",
+     "https://t.co/Z9IgiH5YrD": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HauXQchXUAEHZX6.png"
+     }
+    ],
+    "text": "The only optimistic takes about AI that actually sound good to me are ones where people are in practice expressing pessimism about AI capabilities and that's why humans retain significant comparative advantgae and control. \n\nhttps://t.co/BCrpBktGUs https://t.co/Z9IgiH5YrD"
+   },
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
+  },
+  "2138113496239993079": {
+   "id": "2138113496239993079",
+   "url": "https://x.com/NateWitkin/status/2138113496239993079",
+   "text": "academic 'fraud' exists, but it exists in much the same way that DOGE found fraud in federal spending, which is to say: real, but a tiny fraction of the real waste. the much more important target is extremely rigorous research that structurally never could have mattered anyway",
+   "created_at": "2026-12-30T03:22:36.000000Z",
+   "author_handle": "NateWitkin",
+   "author_name": "Nathan Witkin",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2009427954858692609/C7BUdjhB_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "owl_posting",
+   "rt_author_name": "owl",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1818121449829191680/nzZmQT_h_normal.jpg",
+   "rt_id": "2138049189099520461",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 45,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
   }
  }
 }

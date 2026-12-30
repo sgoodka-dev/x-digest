@@ -32921,6 +32921,86 @@
     "created_at": "2026-12-29T17:04:47.000000Z"
    },
    "enriched": 3
+  },
+  "2138273156779626823": {
+   "id": "2138273156779626823",
+   "url": "https://x.com/s8mb/status/2138273156779626823",
+   "text": "A summary of this strange story:\n\n1. TfL has no money to fix escalators because the Mayor has strangulated it financially with populist price caps;\n2. So at weekends it doesn't run the downward escalators at one of London's major stations, to rest them and delay their breaking down completely;\n3. In theory, people could still walk down the stationary escalators, but TfL bans this because health and safety norms mean it can't let responsible adults make their own judgement about whether to walk down a flight of stairs.",
+   "created_at": "2026-12-30T13:57:02.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "SCP_Hughes",
+   "rt_author_name": "Samuel Hughes",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1881805141059211264/D22ZUEJF_normal.jpg",
+   "rt_id": "2138253299820151178",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 60,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137927153094136082",
+    "author_name": "ianVisits",
+    "author": "ianvisits",
+    "links": {
+     "https://t.co/f3otJ1fYob": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HatxarcW0AAFPfr.jpg"
+     }
+    ],
+    "text": "Angel tube station to be exit-only from this weekend until further notice\n\n(link to article in reply below)\n\nYou won't be able to catch a train from Angel tube station from this weekend onwards, as it will be an exit-only station until further notice. https://t.co/f3otJ1fYob"
+   },
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
+  },
+  "2138252528986767586": {
+   "id": "2138252528986767586",
+   "url": "https://x.com/s8mb/status/2138252528986767586",
+   "text": "@callum_and1 @rorywoodbridge That’s great. Another tip: you can only pause the app fifteen times officially, but force closing it works too and reopening picks up where you were.",
+   "created_at": "2026-12-30T12:35:04.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "callum_and1",
+   "reply_to_id": "2138248029559738650",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138248029559738650",
+    "author_handle": "callum_and1",
+    "author_name": "Callum",
+    "text": "@s8mb @rorywoodbridge I set this up with my Dot after seeing this tweet and it just came through for me! Thanks for this.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/callum_and1/status/2138248029559738650",
+    "created_at": "2026-12-30T12:17:11.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "last_run": {
-  "started": "2026-12-29T21:50:33.068046+00:00",
+  "started": "2026-12-30T14:30:20.791271+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
@@ -24,8 +24,8 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 0,
-    "total": 162
+    "new": 1,
+    "total": 163
    },
    "DaveRBanerjee": {
     "ok": true,
@@ -34,8 +34,8 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 0,
-    "total": 667
+    "new": 3,
+    "total": 670
    },
    "dwarkesh_sp": {
     "ok": true,
@@ -54,13 +54,13 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 0,
-    "total": 261
+    "new": 2,
+    "total": 263
    },
    "ohlennart": {
     "ok": true,
-    "new": 0,
-    "total": 224
+    "new": 1,
+    "total": 225
    },
    "sayashk": {
     "ok": true,
@@ -69,8 +69,8 @@
    },
    "testingham": {
     "ok": true,
-    "new": 0,
-    "total": 185
+    "new": 1,
+    "total": 186
    },
    "slatestarcodex": {
     "ok": true,
@@ -79,8 +79,8 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 0,
-    "total": 1114
+    "new": 2,
+    "total": 1116
    },
    "random_walker": {
     "ok": true,
@@ -115,7 +115,7 @@
    "peterwildeford": {
     "ok": true,
     "new": 1,
-    "total": 156
+    "total": 157
    },
    "anton_d_leicht": {
     "ok": true,
@@ -124,8 +124,8 @@
    },
    "NateWitkin": {
     "ok": true,
-    "new": 0,
-    "total": 375
+    "new": 2,
+    "total": 377
    },
    "charnock_jacob": {
     "ok": true,
@@ -139,8 +139,8 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 6,
-    "total": 772
+    "new": 12,
+    "total": 784
    },
    "NeelNanda5": {
     "ok": true,
@@ -148,7 +148,7 @@
     "total": 174
    }
   },
-  "new_tweets": 7,
-  "finished": "2026-12-29T21:51:11.517643+00:00"
+  "new_tweets": 25,
+  "finished": "2026-12-30T14:31:08.820959+00:00"
  }
 }

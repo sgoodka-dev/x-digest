@@ -4214,6 +4214,44 @@
    "quoted": null,
    "fetched_at": "2026-12-29T15:12:14.396811+00:00",
    "enriched": 3
+  },
+  "2138045120914342101": {
+   "id": "2138045120914342101",
+   "url": "https://x.com/testingham/status/2138045120914342101",
+   "text": "I was worried about this, but now I think AI ought to improve our understanding?\n\nI think I have the ability to understand complex systems much better now because of AI? \n\nI feel like we'll have a really lucid view of exactly what's happening as it happens (at least for those people who have a sincere desire to know)",
+   "created_at": "2026-12-29T22:50:54.000000Z",
+   "author_handle": "testingham",
+   "author_name": "tom cunningham",
+   "is_reply": true,
+   "reply_to": "TomDavidsonX",
+   "reply_to_id": "2138007542571979262",
+   "avatar": "https://pbs.twimg.com/profile_images/2057221538160766976/KAtze74k_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138007542571979262",
+    "author_handle": "TomDavidsonX",
+    "author_name": "Tom Davidson",
+    "text": "The debate on whether Anthropic's AIs are aligned seems mostly focused on whether they'd strategically+ systematically undermine human control\n\nBut I'd have thought the bigger risk atm is \"slopocalypse\": AIs bullshit constantly and this undermines human understanding of capabilities and alignment, leading to catastrophe later on",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/TomDavidsonX/status/2138007542571979262",
+    "created_at": "2026-12-29T20:21:35.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

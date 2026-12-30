@@ -20298,6 +20298,132 @@
    },
    "fetched_at": "2026-12-29T15:12:14.396811+00:00",
    "enriched": 3
+  },
+  "2138273203323916364": {
+   "id": "2138273203323916364",
+   "url": "https://x.com/DKokotajlo/status/2138273203323916364",
+   "text": "@PrinceVogel I don't get how so many smart ppl were so in denial that ai could cause any issues at all basically and were so cruel to everyone who tried to flag the myriad of obvious issues and now seem shocked and super concerned and are still just unabashedly being cruel to safety folks",
+   "created_at": "2026-12-30T13:57:13.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "Grimezsz",
+   "rt_author_name": "𝖦𝗋𝗂𝗆𝖾𝗌 ⏳",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2107898917404782592/xgoGf7IX_normal.jpg",
+   "rt_id": "2137730554074386794",
+   "rt_reply_to_id": "2137716332040945936",
+   "rt_reply_to": "PrinceVogel",
+   "likes": 0,
+   "retweets": 37,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2137716332040945936",
+    "author_handle": "PrinceVogel",
+    "author_name": "Prince Vogelfrei 🐦‍⬛",
+    "text": "I have no love for Yud's philosophy and while the particulars are wrong on the bunch of fronts \n\nHe absolutely called the emergence of a world defining issue a long, long time before it popped up\n\nAnd created a whole community around it \n\nThat's a lot of doing!",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/PrinceVogel/status/2137716332040945936",
+    "created_at": "2026-12-29T01:04:25.000000Z"
+   },
+   "enriched": 3
+  },
+  "2138071769277751538": {
+   "id": "2138071769277751538",
+   "url": "https://x.com/DKokotajlo/status/2138071769277751538",
+   "text": "If Google's model weights were *not* stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \n\nAn adversary with the model weights can: \n- Use the model however they like, with no ability for it to be turned off \n- \"Finetune\" (ie customize) the model to remove safeguards, making it (much?) more useful for cyber attacks, dangerous biological research, and whatever else they want\n- Use the model to create other very capable AI models, including via unlimited distillation as well as automating other parts of the R&D loop \n\nThe possibility that adversaries (eg China) could wholesale exfiltrate cutting edge AI models has always been a gaping hole in the \"race as fast as possible to stay ahead of China\" plan. If it's happened to Google - Google, famous for having strong security! - that's very bad news.",
+   "created_at": "2026-12-30T00:36:47.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "hlntnr",
+   "rt_author_name": "Helen Toner",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/986891120104718336/cVLwrL6u_normal.jpg",
+   "rt_id": "2138042531569188966",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 354,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137966957131661434",
+    "author_name": "Girish Gupta",
+    "author": "jammastergirish",
+    "links": {
+     "https://t.co/CzBTLaH02W": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "https://t.co/eWYCrvQzwq": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm?utm_source=chatgpt.com"
+    },
+    "media": [],
+    "text": "Google's statement here is astonishingly vague.\n\nAn attacker used a Google employee's credentials to get to an AI model-testing environment. They stole \"copies of code from versions of\" Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nThe headline says \"exfiltration\", but Google's announcement of this incident does not explain what was exfiltrated. An AI model isn't code; it's a few hundred billion numbers and an architecture. If you've got that, you've got the entire model—without safeguards.\n\nDid the attacker exfiltrate some code *around* the model, perhaps even the architecture—not a huge deal—or exfiltrate the models themselves, one of the greatest heists in AI history?\n\nThe key question: Were the models taken or not?\n\nhttps://t.co/CzBTLaH02W\n\nhttps://t.co/eWYCrvQzwq"
+   },
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
+  },
+  "2138070983026077768": {
+   "id": "2138070983026077768",
+   "url": "https://x.com/DKokotajlo/status/2138070983026077768",
+   "text": "2 months ahead of schedule https://t.co/IHvPsnGLjz",
+   "created_at": "2026-12-30T00:33:40.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "felpix_",
+   "rt_author_name": "felpix",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1755027446469124096/aEHNmPVD_normal.jpg",
+   "rt_id": "2137957355891642849",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 51,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HauM4heWQAAcBI-.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/IHvPsnGLjz": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2137919339248472220",
+    "author_name": "leo 🐾",
+    "author": "synthwavedd",
+    "links": {
+     "https://t.co/goJlpo25k1": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "https://t.co/mzhtYcmedr": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HatqJiiXAAAq7QG.png"
+     }
+    ],
+    "text": "🚨 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained \"copies of code from [...] Gemini 4 Hydrogen and Gemini 4 Carbon\"\n\nhttps://t.co/goJlpo25k1 https://t.co/mzhtYcmedr"
+   },
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
   }
  }
 }

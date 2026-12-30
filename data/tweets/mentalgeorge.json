@@ -7000,6 +7000,80 @@
    "quoted": null,
    "fetched_at": "2026-12-29T18:50:10.608821+00:00",
    "enriched": 3
+  },
+  "2138281455214112905": {
+   "id": "2138281455214112905",
+   "url": "https://x.com/mentalgeorge/status/2138281455214112905",
+   "text": "METR's report on Anthropic: https://t.co/D1tsKwXjcN",
+   "created_at": "2026-12-30T14:30:00.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Hax78ylW8AAcOZh.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/D1tsKwXjcN": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "enriched": 3
+  },
+  "2138204913725575378": {
+   "id": "2138204913725575378",
+   "url": "https://x.com/mentalgeorge/status/2138204913725575378",
+   "text": "@NinaPanickssery @GuiveAssadi Nina's characterisation is accurate. \n\nThe image inspired the text; it's far from providing conclusive support for it. I also think the image is potentially illustrative of non-alignment training.",
+   "created_at": "2026-12-30T09:25:52.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "NinaPanickssery",
+   "reply_to_id": "2138164090765783052",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-30T14:30:20.791271+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138164090765783052",
+    "author_handle": "NinaPanickssery",
+    "author_name": "Nina",
+    "text": "@GuiveAssadi @mentalgeorge https://t.co/2Dvzv3xc9c",
+    "links": {
+     "https://t.co/2Dvzv3xc9c": "https://x.com/ninapanickssery/status/2138164015926771891"
+    },
+    "media": [],
+    "url": "https://x.com/NinaPanickssery/status/2138164090765783052",
+    "created_at": "2026-12-30T06:43:39.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
