@@ -33253,6 +33253,51 @@
    "quoted": null,
    "fetched_at": "2026-12-31T14:42:59.308224+00:00",
    "enriched": 3
+  },
+  "2138742129812033584": {
+   "id": "2138742129812033584",
+   "url": "https://x.com/s8mb/status/2138742129812033584",
+   "text": "@HugoGye @Rory_Naismith Wow, I would have said that too - instant buy!",
+   "created_at": "2026-12-31T21:00:34.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "HugoGye",
+   "reply_to_id": "2138693724032876680",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-31T21:24:25.712109+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138693724032876680",
+    "author_handle": "HugoGye",
+    "author_name": "Hugo Gye",
+    "text": "*Offa: King of the Mercians* by @Rory_Naismith is the best book of 2026 that I've read. A scholarly but totally readable biography of someone about whom I'd have said you could not write a biography. https://t.co/QzAtqa34bt",
+    "links": {
+     "https://t.co/QzAtqa34bt": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha4qTEhXUAAdmxY.jpg"
+     }
+    ],
+    "url": "https://x.com/HugoGye/status/2138693724032876680",
+    "created_at": "2026-12-31T17:48:13.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
