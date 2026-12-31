@@ -5833,6 +5833,143 @@
    "quoted": null,
    "fetched_at": "2026-12-28T16:55:21.205551+00:00",
    "enriched": 3
+  },
+  "2138399515161862453": {
+   "id": "2138399515161862453",
+   "url": "https://x.com/sayashk/status/2138399515161862453",
+   "text": "A worrying trend from 2026 is the increasing polarization among AI experts. One of my goals for 2027 is to find common ground on *policy*, even with those who deeply disagree with my views on the trajectory of AI.\n\nSo it seems fitting to end the year with a Washington Post op-ed coauthored with @gabriel_weil. We argue that Congress should require AI companies to carry liability insurance.\n\nGabriel and I disagree on where AI is headed. I have argued that AI is best understood as a normal technology: the latest in a long line of general-purpose technologies like electricity and the internet. Gabriel thinks future AI systems could pose a substantial risk of existential catastrophe. But we still agree on a variety of policies, and liability insurance is one of them.\n\nGiven the deep uncertainty about the future of AI, it is *essential* to find policies that are robust to these disagreements. They let us build regulatory muscle without committing to extraordinary government interventions. I look forward to continuing the conversation.",
+   "created_at": "2026-12-30T22:19:08.000000Z",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 172,
+   "retweets": 30,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha0eQE-WsAAhwnU.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/zb4uHKY4IQ": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-31T14:42:59.308224+00:00",
+   "thread": [
+    {
+     "id": "2138402670033744323",
+     "author_handle": "sayashk",
+     "author_name": "Sayash Kapoor",
+     "text": "Read the op-ed: https://t.co/YcmLpvqfP2",
+     "links": {
+      "https://t.co/YcmLpvqfP2": "https://www.washingtonpost.com/opinions/2026/12/29/how-hold-ai-companies-liable-harm-they-cause/"
+     },
+     "media": [],
+     "url": "https://x.com/sayashk/status/2138402670033744323",
+     "created_at": "2026-12-30T22:31:40.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2138410285748682878": {
+   "id": "2138410285748682878",
+   "url": "https://x.com/sayashk/status/2138410285748682878",
+   "text": "Good stuff from @sayashk and @gabriel_weil. In my view, insurance and liability definitely can't *substitute* for robust administrative regulation of frontier AI. But they could nevertheless form a helpful and important piece of the broader governance architecture. A carefully designed system of statutory liability insurance requirements is well worth considering.",
+   "created_at": "2026-12-30T23:01:56.000000Z",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "ketanrama",
+   "rt_author_name": "Ketan Ramakrishnan",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1765909343109545984/k7Ho0cmm_normal.jpg",
+   "rt_id": "2138407145716715891",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 9,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138399515161862453",
+    "author_name": "Sayash Kapoor",
+    "author": "sayashk",
+    "links": {
+     "https://t.co/zb4uHKY4IQ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha0eQE-WsAAhwnU.jpg"
+     }
+    ],
+    "text": "A worrying trend from 2026 is the increasing polarization among AI experts. One of my goals for 2027 is to find common ground on *policy*, even with those who deeply disagree with my views on the trajectory of AI.\n\nSo it seems fitting to end the year with a Washington Post op-ed coauthored with @gabriel_weil. We argue that Congress should require AI companies to carry liability insurance.\n\nGabriel and I disagree on where AI is headed. I have argued that AI is best understood as a normal technology: the latest in a long line of general-purpose technologies like electricity and the internet. Gabriel thinks future AI systems could pose a substantial risk of existential catastrophe. But we still agree on a variety of policies, and liability insurance is one of them.\n\nGiven the deep uncertainty about the future of AI, it is *essential* to find policies that are robust to these disagreements. They let us build regulatory muscle without committing to extraordinary government interventions. I look forward to continuing the conversation."
+   },
+   "fetched_at": "2026-12-31T14:42:59.308224+00:00",
+   "enriched": 3
+  },
+  "2138402670033744323": {
+   "id": "2138402670033744323",
+   "url": "https://x.com/sayashk/status/2138402670033744323",
+   "text": "Read the op-ed: https://t.co/YcmLpvqfP2",
+   "created_at": "2026-12-30T22:31:40.000000Z",
+   "author_handle": "sayashk",
+   "author_name": "Sayash Kapoor",
+   "is_reply": true,
+   "reply_to": "sayashk",
+   "reply_to_id": "2138399515161862453",
+   "avatar": "https://pbs.twimg.com/profile_images/1521238232867946496/U_GCI43e_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {
+    "https://t.co/YcmLpvqfP2": "https://www.washingtonpost.com/opinions/2026/12/29/how-hold-ai-companies-liable-harm-they-cause/"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-31T14:42:59.308224+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138399515161862453",
+    "author_handle": "sayashk",
+    "author_name": "Sayash Kapoor",
+    "text": "A worrying trend from 2026 is the increasing polarization among AI experts. One of my goals for 2027 is to find common ground on *policy*, even with those who deeply disagree with my views on the trajectory of AI.\n\nSo it seems fitting to end the year with a Washington Post op-ed coauthored with @gabriel_weil. We argue that Congress should require AI companies to carry liability insurance.\n\nGabriel and I disagree on where AI is headed. I have argued that AI is best understood as a normal technology: the latest in a long line of general-purpose technologies like electricity and the internet. Gabriel thinks future AI systems could pose a substantial risk of existential catastrophe. But we still agree on a variety of policies, and liability insurance is one of them.\n\nGiven the deep uncertainty about the future of AI, it is *essential* to find policies that are robust to these disagreements. They let us build regulatory muscle without committing to extraordinary government interventions. I look forward to continuing the conversation.",
+    "links": {
+     "https://t.co/zb4uHKY4IQ": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha0eQE-WsAAhwnU.jpg"
+     }
+    ],
+    "url": "https://x.com/sayashk/status/2138399515161862453",
+    "created_at": "2026-12-30T22:19:08.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
