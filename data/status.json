@@ -1,6 +1,6 @@
 {
  "last_run": {
-  "started": "2026-12-31T14:42:59.308224+00:00",
+  "started": "2026-12-31T18:45:56.890852+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
@@ -24,8 +24,8 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 0,
-    "total": 163
+    "new": 2,
+    "total": 165
    },
    "DaveRBanerjee": {
     "ok": true,
@@ -34,12 +34,12 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 4,
+    "new": 0,
     "total": 675
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 354
    },
    "jkcarlsmith": {
@@ -54,8 +54,8 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 0,
-    "total": 263
+    "new": 2,
+    "total": 265
    },
    "ohlennart": {
     "ok": true,
@@ -64,12 +64,12 @@
    },
    "sayashk": {
     "ok": true,
-    "new": 3,
-    "total": 237
+    "new": 2,
+    "total": 239
    },
    "testingham": {
     "ok": true,
-    "new": 8,
+    "new": 0,
     "total": 197
    },
    "slatestarcodex": {
@@ -79,7 +79,7 @@
    },
    "s8mb": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 1123
    },
    "random_walker": {
@@ -99,8 +99,8 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 3,
-    "total": 953
+    "new": 5,
+    "total": 958
    },
    "nabeelqu": {
     "ok": true,
@@ -114,7 +114,7 @@
    },
    "peterwildeford": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 160
    },
    "anton_d_leicht": {
@@ -124,7 +124,7 @@
    },
    "NateWitkin": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 380
    },
    "charnock_jacob": {
@@ -134,13 +134,13 @@
    },
    "jasminewsun": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 105
    },
    "sebkrier": {
     "ok": true,
-    "new": 40,
-    "total": 826
+    "new": 9,
+    "total": 835
    },
    "NeelNanda5": {
     "ok": true,
@@ -148,7 +148,7 @@
     "total": 174
    }
   },
-  "new_tweets": 66,
-  "finished": "2026-12-31T14:43:46.699174+00:00"
+  "new_tweets": 20,
+  "finished": "2026-12-31T18:46:41.352014+00:00"
  }
 }

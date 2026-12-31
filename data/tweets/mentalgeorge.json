@@ -7074,6 +7074,97 @@
     "created_at": "2026-12-30T06:43:39.000000Z"
    },
    "enriched": 3
+  },
+  "2138649785787634156": {
+   "id": "2138649785787634156",
+   "url": "https://x.com/mentalgeorge/status/2138649785787634156",
+   "text": "A minor critique I have of METR reports is that headings, sub-headings and appendices should be numbered and more clearly indicated \n\nAs I'm going through a report I often end up losing track of what part of the overarching argument a current paragraph speaks to",
+   "created_at": "2026-12-31T14:53:37.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 45,
+   "retweets": 1,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-31T18:45:56.890852+00:00",
+   "thread": [
+    {
+     "id": "2138652760337736177",
+     "author_handle": "mentalgeorge",
+     "author_name": "Tom Reed",
+     "text": "Here's an example: the section on whether \"worst observed behaviour underestimates the plausible worst case\".\n\nThe table of contents tells us there's 2 core arguments here: 1. Anthropic iterates against misbehaviour using methods correlated with METR's investigation; and 2: agents seem to avoid misbehaviour for fear of getting caught.\n\nBut when you scroll through the intro to this section you're not clearly being told that you're gonna be hit with 2 claims (see attached image). \n\nThe chapter then meanders through a series of headings with no indication as to their hierarchy: \"Anthropic trains and iterates against misbehaviour\"; \"Anthropic rarely finds a clear 'root cause'...\"; \"Anthropic does not train directly against deployment-time monitors\"...). You do not at any given point know whether a heading is a new claim, or nested within a higher claim. \n\nWhat we really want is something like: \n\n1. Anthropic iterates against misbehaviour using methods correlated with METR's investigation\n\nThis is because\ni.  Anthropic rarely root causes, but rather patches misbehaviour piecemeal\nii. And though they don't literally use deployment-time monitors to do this, they use methods correlated with monitors\n(a) Side-note: here are some examples of such methods (the random \"Graders and checks\" and \"Graders in Phase 2\" and following sub-headings  on pg 121 and 123 are particularly confusing here)\niii. And though they don't literally train against chains of thought, there's loads of indirect pressure\n\netc.\n\nI realise timelines for the report were probably really rushed but i think this sort of thing really improves readability",
+     "links": {
+      "https://t.co/ANQ6QNIauk": ""
+     },
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha4DclOW4AABH0-.jpg"
+      }
+     ],
+     "url": "https://x.com/mentalgeorge/status/2138652760337736177",
+     "created_at": "2026-12-31T15:05:26.000000Z"
+    }
+   ],
+   "enriched": 3
+  },
+  "2138652760337736177": {
+   "id": "2138652760337736177",
+   "url": "https://x.com/mentalgeorge/status/2138652760337736177",
+   "text": "Here's an example: the section on whether \"worst observed behaviour underestimates the plausible worst case\".\n\nThe table of contents tells us there's 2 core arguments here: 1. Anthropic iterates against misbehaviour using methods correlated with METR's investigation; and 2: agents seem to avoid misbehaviour for fear of getting caught.\n\nBut when you scroll through the intro to this section you're not clearly being told that you're gonna be hit with 2 claims (see attached image). \n\nThe chapter then meanders through a series of headings with no indication as to their hierarchy: \"Anthropic trains and iterates against misbehaviour\"; \"Anthropic rarely finds a clear 'root cause'...\"; \"Anthropic does not train directly against deployment-time monitors\"...). You do not at any given point know whether a heading is a new claim, or nested within a higher claim. \n\nWhat we really want is something like: \n\n1. Anthropic iterates against misbehaviour using methods correlated with METR's investigation\n\nThis is because\ni.  Anthropic rarely root causes, but rather patches misbehaviour piecemeal\nii. And though they don't literally use deployment-time monitors to do this, they use methods correlated with monitors\n(a) Side-note: here are some examples of such methods (the random \"Graders and checks\" and \"Graders in Phase 2\" and following sub-headings  on pg 121 and 123 are particularly confusing here)\niii. And though they don't literally train against chains of thought, there's loads of indirect pressure\n\netc.\n\nI realise timelines for the report were probably really rushed but i think this sort of thing really improves readability",
+   "created_at": "2026-12-31T15:05:26.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "mentalgeorge",
+   "reply_to_id": "2138649785787634156",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha4DclOW4AABH0-.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/ANQ6QNIauk": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2026-12-31T18:45:56.890852+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138649785787634156",
+    "author_handle": "mentalgeorge",
+    "author_name": "Tom Reed",
+    "text": "A minor critique I have of METR reports is that headings, sub-headings and appendices should be numbered and more clearly indicated \n\nAs I'm going through a report I often end up losing track of what part of the overarching argument a current paragraph speaks to",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/mentalgeorge/status/2138649785787634156",
+    "created_at": "2026-12-31T14:53:37.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
