@@ -1,6 +1,6 @@
 {
  "last_run": {
-  "started": "2026-12-31T18:45:56.890852+00:00",
+  "started": "2026-12-31T20:35:36.264395+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
@@ -24,7 +24,7 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 165
    },
    "DaveRBanerjee": {
@@ -54,7 +54,7 @@
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 265
    },
    "ohlennart": {
@@ -64,7 +64,7 @@
    },
    "sayashk": {
     "ok": true,
-    "new": 2,
+    "new": 0,
     "total": 239
    },
    "testingham": {
@@ -74,8 +74,8 @@
    },
    "slatestarcodex": {
     "ok": true,
-    "new": 0,
-    "total": 220
+    "new": 1,
+    "total": 221
    },
    "s8mb": {
     "ok": true,
@@ -99,7 +99,7 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 5,
+    "new": 0,
     "total": 958
    },
    "nabeelqu": {
@@ -139,7 +139,7 @@
    },
    "sebkrier": {
     "ok": true,
-    "new": 9,
+    "new": 0,
     "total": 835
    },
    "NeelNanda5": {
@@ -148,7 +148,7 @@
     "total": 174
    }
   },
-  "new_tweets": 20,
-  "finished": "2026-12-31T18:46:41.352014+00:00"
+  "new_tweets": 1,
+  "finished": "2026-12-31T20:36:16.146765+00:00"
  }
 }
