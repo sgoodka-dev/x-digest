@@ -33298,6 +33298,85 @@
     "created_at": "2026-12-31T17:48:13.000000Z"
    },
    "enriched": 3
+  },
+  "2138923897957322974": {
+   "id": "2138923897957322974",
+   "url": "https://x.com/s8mb/status/2138923897957322974",
+   "text": "@diz__zee @WorksInProgMag 👌",
+   "created_at": "2027-01-01T09:02:51.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "diz__zee",
+   "reply_to_id": "2138424288566722624",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138424288566722624",
+    "author_handle": "diz__zee",
+    "author_name": "jollee",
+    "text": ".@WorksInProgMag tap in guys https://t.co/6NjJwJtnxp",
+    "links": {
+     "https://t.co/6NjJwJtnxp": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha01gSEXAAAb9Gm.jpg"
+     }
+    ],
+    "url": "https://x.com/diz__zee/status/2138424288566722624",
+    "created_at": "2026-12-30T23:57:35.000000Z"
+   },
+   "enriched": 3
+  },
+  "2138919096104460424": {
+   "id": "2138919096104460424",
+   "url": "https://x.com/s8mb/status/2138919096104460424",
+   "text": "My favorite essay of 2026 ⤵️. A big dump of cold water on the idea that sortition is preferable to party-based democracy. \n\nKudos to @pietergaricano & @WorksInProgMag! https://t.co/NAgOKbEodi",
+   "created_at": "2027-01-01T08:43:46.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "CSElmendorf",
+   "rt_author_name": "Chris Elmendorf",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/912174769612636160/zLp_52d3_normal.jpg",
+   "rt_id": "2138791934860910835",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 4,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha6C24tacAAuDbj.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/NAgOKbEodi": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
   }
  }
 }

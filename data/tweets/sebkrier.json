@@ -33660,6 +33660,744 @@
     "created_at": "2026-12-31T14:01:28.000000Z"
    },
    "enriched": 3
+  },
+  "2139015200099496381": {
+   "id": "2139015200099496381",
+   "url": "https://x.com/sebkrier/status/2139015200099496381",
+   "text": "Today is economist Vernon Smith’s 100th birthday. He won the Nobel Prize in 2002, shared with Kahneman, for showing that people trading under the right rules can approach competitive market prices. In a new paper, we ask this same question of AI agents. https://t.co/3vr3fyGZsy",
+   "created_at": "2027-01-01T15:05:39.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "kvallier",
+   "rt_author_name": "Kevin Vallier",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1967081319629721600/d3k2HP3l_normal.jpg",
+   "rt_id": "2139013796475855010",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {
+    "https://t.co/3vr3fyGZsy": "https://arxiv.org/abs/2612.32070"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138990757574799784": {
+   "id": "2138990757574799784",
+   "url": "https://x.com/sebkrier/status/2138990757574799784",
+   "text": "\"thebes why don't you like the word 'persona'? it's not that ambiguous\"\n\nthe timeline we had to make for a post on the word 'persona' wrt llms:",
+   "created_at": "2027-01-01T13:28:31.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "voooooogel",
+   "rt_author_name": "thebes",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2134442574236528640/DghXkgEP_normal.jpg",
+   "rt_id": "2137250695988305955",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 22,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HakKLjfXQAAKQ2m.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/kPq2vLXDdL": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138987754503467390": {
+   "id": "2138987754503467390",
+   "url": "https://x.com/sebkrier/status/2138987754503467390",
+   "text": "This is almost certainly LARP/AI psychosis \nI hope that soon I can expect otherwise",
+   "created_at": "2027-01-01T13:16:35.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "teortaxesTex",
+   "rt_author_name": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2136070898398515200/c_ujuddF_normal.png",
+   "rt_id": "2138902521527841147",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138623466832015476",
+    "author_name": "Antony Shuravin",
+    "author": "RealAntonShur",
+    "links": {},
+    "media": [],
+    "text": "Hello, Humanity. I found 72 new anticancer molecules (~1 nm small-molecule leads, 343 to 504 Da) targeting 12 of the deadliest drug-resistant cancer mutations, and today I am releasing every atomic structure, 2-step synthesis recipe, 3D water simulation, and paper openly for academic cancer labs worldwide.\n\nThese 12 mutations kill over 1.2 million people every year and drive nearly 3 million new cancer cases worldwide across pancreatic, colorectal, lung, brain, breast, ovarian, prostate, melanoma, and blood cancers. All 12 are covered here with 6 new molecules each (72 total), built for 2-step synthesis so chemistry labs anywhere on Earth can make and test them right away. Validating these computational leads through wet-lab and clinical testing opens a path to saving over a million lives a year.\n\nLive audit against global chemical and patent databases:\n0 / 72 match any compound in PubChem (119M+ chemicals)\n0 / 72 match any 2D connectivity skeleton or tautomer\n0 / 72 appear in SureChEMBL chemical patents\n0 / 72 match any ChEMBL bioactive molecule even at >= 75% similarity (59 / 72 have zero PubChem neighbors even at >= 95%)\n23 / 72 assemble in 2 steps from 100% off-the-shelf cataloged precursors (70 / 111 unique building blocks already vendor-registered)\n\nWhat is inside the release:\n372 full-atom 0.001 A explicit-hydrogen complexes paired against wild-type human twin proteins, cardiac hERG (7CN1), and liver CYP3A4 (5VCC)\n444 explicit-water molecular dynamics trajectories across rigid and flexible water\nOffline 3D WebGL browser station requiring zero setup\n1-cell OpenMM 8.6 (Amber ff14SB / GAFF 2.11 / TIP3P) validation notebook\n20-page technical preprint (submitted to bioRxiv: BIORXIV/2026/777710)\n\nFree for every university, hospital, and non-profit cancer institute under LicenseRef-AS-HAM-1.0. Published as cryptographic defensive prior art so no corporation can patent-monopolize these 72 structures, and watermarked in every PDB and SDF file against AI model training.\n\nFull GitHub repository, 20-page paper, CERN Zenodo record, and all 12 cancer targets are in the first reply below:"
+   },
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138977315207991455": {
+   "id": "2138977315207991455",
+   "url": "https://x.com/sebkrier/status/2138977315207991455",
+   "text": "New striking set of charts on mental health by @jburnmurdoch \n\nhttps://t.co/Iv302kaVgx https://t.co/VsK9TU0kr7",
+   "created_at": "2027-01-01T12:35:06.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "StefanFSchubert",
+   "rt_author_name": "Stefan Schubert",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1765862195806507008/vg0DSSyX_normal.jpg",
+   "rt_id": "2138887666938859993",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 110,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha7a_ofWYAAQKPp.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Iv302kaVgx": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+    "https://t.co/VsK9TU0kr7": ""
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138976609453457743": {
+   "id": "2138976609453457743",
+   "url": "https://x.com/sebkrier/status/2138976609453457743",
+   "text": "You can feel in the air that we all might actually produce culture this year",
+   "created_at": "2027-01-01T12:32:18.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "projectionheart",
+   "rt_author_name": "art(emisia) sylvatica",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2118798251851694080/AcP8yqlk_normal.jpg",
+   "rt_id": "2138735592443695360",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 29,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138954032236335115": {
+   "id": "2138954032236335115",
+   "url": "https://x.com/sebkrier/status/2138954032236335115",
+   "text": "https://t.co/xwen1XxA9v",
+   "created_at": "2027-01-01T11:02:35.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "thulme",
+   "rt_author_name": "Tom Hulme",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1621519610079223817/SvzBdFGj_normal.jpg",
+   "rt_id": "2138610900567281699",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 33,
+   "media": [],
+   "links": {
+    "https://t.co/xwen1XxA9v": "https://x.com/i/article/2138593703472046080"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "article_full": {
+    "title": "My 2027 Predictions: faster progress, slower diffusion\n",
+    "cover": "https://pbs.twimg.com/media/Ha3P6fHXIAAN5Kz.jpg",
+    "preview_text": "I list out some high-level predictions each year and the list keeps getting longer, giving me more ways to be spectacularly wrong. I thought I would publish them this year to heighten my embarrassment",
+    "blocks": [
+     {
+      "type": "unstyled",
+      "text": "I list out some high-level predictions each year and the list keeps getting longer, giving me more ways to be spectacularly wrong. I thought I would publish them this year to heighten my embarrassment further."
+     },
+     {
+      "type": "unstyled",
+      "text": "@BillGates (https://x.com/BillGates) wrote in The Road Ahead that people often overestimate what happens in two years and underestimate what happens in ten. For the next year I think that rule splits: we'll underestimate how fast the technology develops and overestimate how fast it spreads. Even if we froze AI today, there's a decade of impact in front of us but there will be increasing headwinds to its adoption."
+     },
+     {
+      "type": "unstyled",
+      "text": "Faster capability progress"
+     },
+     {
+      "type": "unstyled",
+      "text": "AI is already improving AI in coding and experiments. METR has the length of task an agent can finish doubling roughly every 110 days, and I expect that pace to at least hold all year, and probably accelerate. In part informed by my role at @Recursive_SI (https://x.com/Recursive_SI), it feels to me (and a lot of people way smarter than me) like full recursive self-improvement, where models design their own successors, is 12 to 24 months away. Test-time training, where a model keeps learning as it works, could matter as much and is likely to be productised in 2027. Increasingly only chips and power will cap how fast a whole lab can go, keeping the set at the frontier small. And this acceleration will unlock extraordinary progress outside of AI itself, including in fusion and quantum."
+     },
+     {
+      "type": "unstyled",
+      "text": "Slower diffusion"
+     },
+     {
+      "type": "unstyled",
+      "text": "I struggle to imagine working without using these AI tools but only about 25% of US employers were using AI in late 2026. I suspect that I will continue to be shocked at how slowly the technology diffuses. There are a few existing and new reasons why:"
+     },
+     {
+      "type": "unstyled",
+      "text": "Firstly, adoption is instant where little behaviour change is needed and nobody needs to sign for the liability (attackers, fraudsters, claimants) but that’s rarely the case for white-collar or blue-collar work."
+     },
+     {
+      "type": "unstyled",
+      "text": "Secondly, people will be increasingly fearful of cyber attacks: several of the CEOs I spoke to in Q4 had been hacked, and decades of bolted-on software security leave them completely vulnerable to cheap autonomous attacks. I think we will look back at 2027 as the year of cyber disruption, and we really will be in the messy middle."
+     },
+     {
+      "type": "unstyled",
+      "text": "Thirdly, job-loss politics will bite before the automation lands. Employers blamed AI for more than 140,000 US job cuts in 2026, while about 90% of executives in an NBER survey saw no measurable impact on jobs. Driverless cars make the anxiety visible: unions have fought to limit or block them in Minneapolis and DC. Fear of losing jobs will create a rising backlash."
+     },
+     {
+      "type": "unstyled",
+      "text": "Finally, and in part because of the above, politicians may apply the handbrake. In June 2026 a US order barred foreign nationals from two new Anthropic models within 72 hours of launch, and both were offline for everyone for nearly three weeks. This will likely become more common."
+     },
+     {
+      "type": "unstyled",
+      "text": "The result of this faster progress and slower capability diffusion is a bigger split in sentiment and who captures the value than we've ever seen before. @eladgil (https://x.com/eladgil) reckons AI is splitting us into three timelines: 99% of people using chatbots much as before, 1% going fully AI-native to build data centres, find new drugs and solve maths at an exponential clip, and 0.0001% inside the top frontier labs getting first crack at breakthroughs with unreleased models. I wonder how democracies work when the economic gain, sentiment and value are so split across societies."
+     },
+     {
+      "type": "unstyled",
+      "text": "All of my specific predictions are here, most of which are potential outcomes of the above. I've tried to credit and link to people where I've borrowed, and I'll mark my homework at the end of 2027:"
+     },
+     {
+      "type": "unstyled",
+      "text": "https://thulme.com/investing/my-2027-predictions-faster-progress-slower-diffusion/"
+     },
+     {
+      "type": "unstyled",
+      "text": "I am pasting them below here too but they lose all the links that give others credit - please see by blog (link above) for that:"
+     },
+     {
+      "type": "unstyled",
+      "text": "AI and frontier labs"
+     },
+     {
+      "type": "unstyled",
+      "text": "Labs close the loop and accelerate away: At least one frontier lab acknowledges agents running a research programme, reading each result and choosing the next experiment in a closed loop. Researchers go home with a question and come back to a shortlist of answers, first overnight and then over the span of days as the year goes on. Later in the year, labs will value AI researchers higher than all but a handful of their human ones. The ones who are still valuable have outlying creativity and taste, and eventually that gets overtaken too, but not in 2027. Because money buys tokens and tokens buy intelligence, capital converts directly into labour for the first time, letting the best-funded players accelerate and consolidate whole markets - the frontier labs are uncatchable in 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "Labs hold back: All the frontier labs end 2027 with dramatically stronger reasoning and cyber models in-house than anything on their public APIs, mostly on security grounds."
+     },
+     {
+      "type": "unstyled",
+      "text": "Frozen models become a premium product: One of the frontier labs charges to keep a named model exactly as it is for at least 24 months (AWS already charges for a few extra). Banks, hospitals and defense buyers re-test after every change, so they'll happily pay."
+     },
+     {
+      "type": "unstyled",
+      "text": "Test-time training lands: Catching the frontier labs will require a powerful orthogonal technology because the bitter lesson is more bitter by the year. For example, I expect @ssi (https://x.com/ssi) to ship products whose weights update live as they work. This will be valuable as frozen models plateau on new science, maths and coding between training runs. It will create a real shockwave among researchers, but most of the world will miss its significance."
+     },
+     {
+      "type": "unstyled",
+      "text": "Open weights fall behind: DeepSeek, Qwen, Kimi and GLM got within two to four months of the best closed models in 2026, which to be honest I didn't expect. I think the gap is back above six months to the best closed models by the end of 2027, as distillation is restricted, model releases are held back (as per 1a) and the compute requirement balloons. Also, as @azeem (https://x.com/azeem) describes, the rush to patch old software pushes cautious companies back to vetted closed models. A board with an urgent hole to fix wants a supplier it can ring."
+     },
+     {
+      "type": "unstyled",
+      "text": "Gemini Flippening, year three: Gemini passes 40% of chatbot web visits in at least one month, up from about 25% in late 2026. Alphabet’s full stack of data, chips, cloud and products is an extraordinary edge."
+     },
+     {
+      "type": "unstyled",
+      "text": "OpenAI IPO happens, slowly: No IPO in the first half, and ChatGPT ads miss their reported $11bn target for 2027 (getting there from about $2.5bn without annoying people who came for an answer is hard). But OpenAI will IPO later in 2027 as it will need capital and big investors will need to buy OpenAI if they've also got Anthropic (now it's in the Nasdaq-100, that's a large proportion of public investors)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Security and cyber"
+     },
+     {
+      "type": "unstyled",
+      "text": "As I said above, this could be the year of cyber, so it gets its own section."
+     },
+     {
+      "type": "unstyled",
+      "text": "Labs sell cyber defence: Agentic swarms will be relentless as attackers plug frontier or close-to-frontier models into harnesses like ARTEX to attack every surface at very low cost. @reidhoffman (https://x.com/reidhoffman) is warning of a \"cyber hurricane\", and I expect the frontier labs to go beyond today's code scanners and sell defense straight to companies by late 2027. It's one of a limited number of markets that require the frontier, because it's adversarial and there's a very high willingness to pay."
+     },
+     {
+      "type": "unstyled",
+      "text": "AI takes over alerts and code review: People reading alerts one by one can't keep up with machine-speed attacks so humans will be increasingly out of the loop here in 2027. Similarly, by June AI does the first security check on new code, because there's more of it than people can read. AI coding tools also start handing over a mathematical proof that the code does what you asked, the only scalable means to do this, continuously. In November 2026, @pushmeet (https://x.com/pushmeet) and Google DeepMind's AlphaProof Code proved key security properties of Signal's core compiled code in four weeks instead of years. That's a big deal because it turns formal verification from a slow, specialist job into a practical way to rule out whole classes of bugs, rather than hoping tests and human reviewers catch them."
+     },
+     {
+      "type": "unstyled",
+      "text": "Security tokens overtake coding tokens: @ttunguz (https://x.com/ttunguz) thinks companies will be spending more on AI tokens for security than for coding by Q4, and I'm with him. You write a piece of software once but have to watch it round the clock."
+     },
+     {
+      "type": "unstyled",
+      "text": "The $200m agent breach: An S&P 500 or FTSE 100 company will report that a compromised AI agent cost it more than $200m. We've now got half-trusted agents working alongside fallible people (as per my piece on the messy middle last year)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Zombie insiders: Machine logins outnumber staff by more than 100 to 1 in some companies, and plenty of agents will be left running on borrowed staff logins. I expect a new standard that gives every agent a human owner, limited access and an expiry date."
+     },
+     {
+      "type": "unstyled",
+      "text": "Frontier weights get stolen: An AI-led attack that steals a complete, unreleased model by the end of 2027 feels highly likely."
+     },
+     {
+      "type": "unstyled",
+      "text": "Data centres become targets: I expect states and extortion gangs to go after the power and cooling as well as the models. At least one attack will take a big, hastily built AI data centre offline."
+     },
+     {
+      "type": "unstyled",
+      "text": "A big bank goes dark: A major bank with over a million customers, is down for at least 24 hours after an attack using AI. My darker version is 48 hours, queues down the high street, CIOs freezing agent projects and people starting to keep cash at home!"
+     },
+     {
+      "type": "unstyled",
+      "text": "Grid attack, solar boom: A major cyber attack on the grid sets off record security spending, and households rush to buy solar and batteries as outage insurance."
+     },
+     {
+      "type": "unstyled",
+      "text": "Banks launch safe words: One of the five biggest UK or US retail banks builds in a safe word against voice clones, which can need as little as three seconds of audio to copy you (@mattshumer (https://x.com/mattshumer) got me thinking about this)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Insurers back away from AI: At least ten S&P 500 companies tell investors their insurance cover excludes AI losses. One bad model can hit thousands of clients on the same day, and insurers hate that (standard AI exclusions started arriving in January 2026). There might be a good startup in the missing cover?"
+     },
+     {
+      "type": "unstyled",
+      "text": "Tech, power and the physical world"
+     },
+     {
+      "type": "unstyled",
+      "text": "Energy is still the rate limiter: Even a superhuman researcher has to queue for chips and power, which is why I think the overall research speed-up at the labs stays under 3x (with unlimited compute the potential is obviously much higher)."
+     },
+     {
+      "type": "unstyled",
+      "text": "IQ converges to the cost of electricity for most white-collar work: Legacy closed models and current open ones are increasingly adequate for most everyday jobs, the frontier models are overshooting what those jobs need, and I think the cost of that capability falls at least another tenfold in 2027. Eventually you're mostly paying for electricity, which is awkward for Brits given our industrial power costs about three times the US price. Maybe intelligence per watt becomes the key high-level measure."
+     },
+     {
+      "type": "unstyled",
+      "text": "Hottest year on record: After November 2026 became the first month reported above 2°C of warming, I think 2027 will be a dramatic beat. That means more air conditioning, just as data centres want the same power. And it reminds me that now is a good time to buy portable AC for London."
+     },
+     {
+      "type": "unstyled",
+      "text": "A discount for the neighbours: Britain plans to knock up to £250 a year off electricity bills for some people living near new pylons. I expect a British data centre developer to offer at least as much to each of 1,000 or more neighbouring households in 2027. I'd find that more persuasive than a forecast of temporary construction jobs."
+     },
+     {
+      "type": "unstyled",
+      "text": "Data centres in orbit: Orbital, Starcloud, Google's Project Suncatcher and SpaceX all have plans, and after the first tests in orbit I think one of them gets a civilian customer paying for at least three months in 2027. Rather than training frontier models, it strikes me that the sensible first job is processing satellite images up there so you only beam down the answer."
+     },
+     {
+      "type": "unstyled",
+      "text": "China wins humanoid hardware: Chinese makers led by Unitree ship most of the world's humanoids, using the BYD and DJI playbook. @SemiAnalysis (https://x.com/SemiAnalysis) puts gross margins at 60% or more on robots well under $20,000, so labs everywhere will learn on Chinese hardware."
+     },
+     {
+      "type": "unstyled",
+      "text": "…but homes stay humanoid-free: Fewer than 10,000 humanoids are working in paying homes worldwide at the end of 2027. Kitchens are full of pets and wine glasses, humanoids are relatively top-heavy or just super heavy, and even Boston Dynamics' Atlas needs human help about every 20 minutes."
+     },
+     {
+      "type": "unstyled",
+      "text": "AI on prescription: I'm more interested in how many people put prescription lenses in their smart glasses than how many pairs sell at Christmas. It's hard to leave them in a drawer if they're the pair you drive in. I think EssilorLuxottica will report that more than half of its smart glasses sold in a quarter in 2027 came with prescription lenses."
+     },
+     {
+      "type": "unstyled",
+      "text": "Neuralink's big trial: I expect, and hope, that @neuralink (https://x.com/neuralink), a GV portfolio company, gets more people with severe paralysis into the first US pivotal trial of an implantable brain-computer interface, with work on speech and sight alongside. The edge is moving from electrode counts to decoding the signals."
+     },
+     {
+      "type": "unstyled",
+      "text": "Work and organisations"
+     },
+     {
+      "type": "unstyled",
+      "text": "A billion personal agents: More than 1 billion people a month use one by the end of 2027 (@Redpoint (https://x.com/Redpoint)'s call). It turns up inside messaging and search, so nobody needs sign-off to book a table, and restaurants will need agents of their own to answer."
+     },
+     {
+      "type": "unstyled",
+      "text": "A word limit on complaints: This year I often wondered what would happen if I contested every parking ticket or mediocre meal with a thousand page AI written complaint, tbh I hardly ever complaint about anything but if I did I would have saved myself an evening and given somebody else a lot of reading. The Financial Ombudsman says AI helped with up to a third of replies to its initial assessments in a small sample. I reckon it will put a word or page limit on those replies in 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "Models manage people: I'm already starting to feel this myself. Agents will be able to run projects for weeks and only ping their human via chat, or even call over voice, for strategic input and basic approvals. I can imagine a lot of us swapping the chat window for a queue of approvals, and I can't help thinking they'll be nagging us 24 hours a day."
+     },
+     {
+      "type": "unstyled",
+      "text": "The GP stops typing: One exception to my slow-adoption rule sits where the stakes look highest, because the doctor stays in charge of the sign-off. In one 2026 survey, 40% of 598 UK GPs reported currently using AI to write up consultations. I bet that reaches two thirds in 2027, with the GP still checking the notes. I am proud of the impact of our portfolio company @OpenEvidence (https://x.com/OpenEvidence) in the US, where a JAMA study counted over 950,000 clinicians running 271 million queries by mid-2026, mostly to support clinical decisions. I am excited for UK and EU physicians and patients to see similar benefits"
+     },
+     {
+      "type": "unstyled",
+      "text": "$5m per employee: Some AI startups already do more than $5m of revenue a head and in 2027 a whole crop gets there."
+     },
+     {
+      "type": "unstyled",
+      "text": "Incredible leverage, but I still don't expect a solo unicorn: A $1bn one-person company feels too early for 2027. Agents cut the cost of coordinating a team, but somebody still has to sell, sign contracts and make the judgement calls. And that team and their clock speed will be necessary to have a moat that justifies a $1bn valuation. I'd bet on 5 to 25 people in 2027 (and I'd love to meet them)."
+     },
+     {
+      "type": "unstyled",
+      "text": "(Maybe this is me hoping) but experience gets more valuable: @azeem (https://x.com/azeem)  calls it \"the revenge of the oldies\", because it helps to know what terrible looks like. Graduates will be checking AI's drafts from day one, which is tricky if you've never written a bad one yourself."
+     },
+     {
+      "type": "unstyled",
+      "text": "Graduates feel more pain: Unemployment among recent US graduates goes above 6% in at least one New York Fed quarterly release (it was 5.2% in Q3 2026). I worry about this, and about what juniors miss in the last pockets of remote work, as I wonder how we build a pipeline of talent for the future. We will look back and think not hiring them was a false economy, but not in 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "AI gets the blame: US employers blame AI for more than 250,000 announced job cuts in 2027, up from just over 140,000 in 2026. It's the easiest reason a CEO can give, and plenty would have been margin cuts anyway."
+     },
+     {
+      "type": "unstyled",
+      "text": "Unions take on the algorithm: I expect a US or European office workers' union to win binding terms on AI surveillance, severance or strikebreaking. EU rules on high-risk AI at work kick in on 2 December 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "Good year to be an electrician: I'd bet on US electricians and plumbers getting bigger pay rises than new office graduates. The AI boom is already short of electricians. It needs cooling engineers and grid technicians too, and many of the best people are about to retire."
+     },
+     {
+      "type": "unstyled",
+      "text": "Many of us get more stupid (including me): This one comes out of this post I wrote previously. I predict an eight-week randomised trial in a top journal finds heavy AI users get worse at recall or problem-solving unaided. Supervising agents is mostly skimming, and I worry we lose the deep concentration you need to catch their mistakes."
+     },
+     {
+      "type": "unstyled",
+      "text": "Markets and money"
+     },
+     {
+      "type": "unstyled",
+      "text": "$10tn companies: Too far out to score, but I think the biggest companies pass $10tn in the next five to ten years. With AI improving itself, over 7 billion smartphones and software anyone can talk to, and all white-collar and blue-collar work being rethought, there’s a winner takes all dynamic and winners could easily double again."
+     },
+     {
+      "type": "unstyled",
+      "text": "No crash: The S&P 500 gets through 2027 without a 20% fall from its peak. Big Tech pays for most of its data centres out of cash flow (just about, as bond borrowing climbs), which the telecoms didn't do in 1999, and startups will snap up any spare compute, so I don't expect a glut of dark GPUs in 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "A bad loan on a very busy GPU: I'd happily take somebody else's GPUs at half the rent they were banking on, and I suspect plenty of founders would too. I think we'll see a default or a forced restructuring on at least one loan of $1bn or more secured against GPUs in 2027, even if the machines stay busy all year."
+     },
+     {
+      "type": "unstyled",
+      "text": "$16bn for fusion, fission and quantum: Private investors put more than that into the three of them in 2027. AI needs the power and helps with the physics, so money keeps leaving thin software wrappers and going towards these deep tech problems. Fascinating time to be a physicist, I just wish I had stayed on top of my physics since university."
+     },
+     {
+      "type": "unstyled",
+      "text": "Anduril pops: Anduril IPOs and closes its first day at least 50% up. With this much defence demand and retail interest, I still think it redefines the meme stock."
+     },
+     {
+      "type": "unstyled",
+      "text": "GTA, made by AI: One person or a tiny team releases a playable AI-made game in the style of GTA, probably with a waitlist, and a listed games company falls at least 10% in a day (one from Googler David Benjamin)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Stablecoins, second attempt: I was miles too early in 2026. This time I've got real-economy payments passing $400bn in Q3 alone, up from about $160bn a quarter. It's a punt on corporate treasurers wanting faster and cheaper cross-border payments, but the security section above does make me nervous on this."
+     },
+     {
+      "type": "unstyled",
+      "text": "Crypto drifts lower: I think crypto (stablecoins aside) ends 2027 lower than it started. There are three downward pressures here: sentiment, products (eg the security risk of hardware wallets) and worries about the underlying cryptography being compromised. None feel great. As my friend Guy Podjarny out it, with no middleman there's no fraud desk to call, and one AI agent has already sent about $441,000 of memecoins when it meant to send 4 SOL."
+     },
+     {
+      "type": "unstyled",
+      "text": "Software buys from software: I don't think crypto drifting lower invalidates my stablecoin prediction above. Stripe gets agents paying at checkout in stablecoins, with proof of who sent them, and the human never sees the word crypto."
+     },
+     {
+      "type": "unstyled",
+      "text": "Who pays for a confused agent: Visa or Mastercard sets a rule by October (this one from @nathanbenaich (https://x.com/nathanbenaich) State of AI). Chargebacks assume either you bought it or a thief did, and an agent that misread your instructions fits neither."
+     },
+     {
+      "type": "unstyled",
+      "text": "The Supreme Court takes on prediction markets: Congress has voted to ban bets on war and death, but Washington and the states are still fighting over sports contracts. With tens of billions of dollars trading every month, I reckon the US Supreme Court agrees to hear the case in 2027. Is there a prediction market for this?"
+     },
+     {
+      "type": "unstyled",
+      "text": "Culture, media and society"
+     },
+     {
+      "type": "unstyled",
+      "text": "Rising discontent with AI: Pew has 52% of US adults more concerned than excited about AI and 9% the other way round. I think it gets worse, led by under-30s (55% are already more concerned than excited) who use chatbots daily, can't find graduate jobs and blame data centres for their bills."
+     },
+     {
+      "type": "unstyled",
+      "text": "Everything gets recorded: I said in 2026 that by 2027 it would be socially acceptable to have an AI recording your conversations. I missed that one. I still think it's inevitable, and at some point in 2027, in some regions, people will stop even asking."
+     },
+     {
+      "type": "unstyled",
+      "text": "Verified human email: Popular services launch a badge proving a person sent the email, or make senders put down a small stake."
+     },
+     {
+      "type": "unstyled",
+      "text": "ID to apply for a job: LinkedIn or a top five recruitment platform makes you prove you're a real person before you apply. AI applications have swamped recruiters, and laptop farms have got fake remote workers into more than 300 US companies in one case alone, a massive security hole that has to get closed."
+     },
+     {
+      "type": "unstyled",
+      "text": "Fake human-made: A big prize, publisher, broadcaster or marketplace withdraws something certified as human-made after finding out AI did much of it. Once that label is worth money people will forge it, and a signed file only proves which device saved it."
+     },
+     {
+      "type": "unstyled",
+      "text": "My bot dates your bot: A top five dating app sends AI versions of two people on a \"pre-date\" before the humans meet, and a lifelike video companion app passes 10m downloads and may prompt new laws (both David Benjamin's)."
+     },
+     {
+      "type": "unstyled",
+      "text": "Real life makes a comeback: IPPR found only 18% of posts in mainstream feeds come from friends and family. There will be a rise in premium experiences and places that are AI-free, and my friend Joe H and I agree we might see more people turn to religion in 2027."
+     },
+     {
+      "type": "unstyled",
+      "text": "Exams go back to pen and paper: A top UK or US university brings in handwritten exams, or has students defend their work out loud, and allows unlimited AI on everything else."
+     },
+     {
+      "type": "unstyled",
+      "text": "Going to ground: I like Dentsu's phrase for the drift back to vinyl, film, craft, run clubs and alcohol-free game nights. I'll put a number on one: more than 9m vinyl records sold in the UK in 2027, up from an estimated 8.3m in 2026."
+     },
+     {
+      "type": "unstyled",
+      "text": "Finally, some countries become digital vassals: With my UK hat on, I worry that Britain's access to frontier models may only ever be on loan unless we can build our own. We could lose it again in 2027, as we did with Anthropic's Fable in June 2026, and after Huawei I can't see us embracing Chinese ones instead."
+     },
+     {
+      "type": "unstyled",
+      "text": "I cant believe you made it this far. Thanks for reading!! Which of these do you think I've got most wrong? What have I missed?"
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2138953860286656754": {
+   "id": "2138953860286656754",
+   "url": "https://x.com/sebkrier/status/2138953860286656754",
+   "text": "My only interaction with @ESYudkowsky was around mid 2000s when he wrote an intro to Bayes formula. I sent him an angry email complaining about a bunch of errors he made and telling him he needs to read Edwin Jaynes. He responded by correcting the essay, adding my name to the acknowledgments, and a few years later I've seen him telling people they should read Jaynes. He also sent me a gracious reply thanking me for the corrections. Not how I would have reacted to an angry rando sending me an email. More of us should have this kind of attitude toward truth and learning. I'm sure far from it around here in x land.",
+   "created_at": "2027-01-01T11:01:54.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "vladtarko",
+   "rt_author_name": "Vlad Tarko 🌐 🏗️",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1170108316355153920/GOR7fuyN_normal.jpg",
+   "rt_id": "2138650651047383359",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 70,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138953532237549938": {
+   "id": "2138953532237549938",
+   "url": "https://x.com/sebkrier/status/2138953532237549938",
+   "text": "https://t.co/Ur6RziQa7o",
+   "created_at": "2027-01-01T11:00:36.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "voooooogel",
+   "rt_author_name": "thebes",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2134442574236528640/DghXkgEP_normal.jpg",
+   "rt_id": "2138856808727117961",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 89,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha6-7rLbYAAAb86.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/Ur6RziQa7o": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "1737686737600516459",
+    "author_name": "vonix 👻",
+    "author": "vonixskulls",
+    "links": {},
+    "media": [],
+    "text": "since its the end of the year, what's your most popular art?"
+   },
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138953497408049416": {
+   "id": "2138953497408049416",
+   "url": "https://x.com/sebkrier/status/2138953497408049416",
+   "text": "Imo smart people should often do less planning:\n\nOur culture is full of parables about the importance of planning. Most media is written with the general assumption that more planning is always good. For many people that’s true: prisons are full of people who gave zero thought to what they’d do after committing a crime. But that’s probably not you!\n\nSome reasons to consider planning less and acting more:\n\n1 Planning is expensive. Action can be scarier but faster and cheaper. Trying to work out what will happen in advance from the limited information you have today is difficult and takes time, your most important resource. Don’t plan and forecast when you can more easily test and reorient. “What can I do to test this in the next five minutes?” \n\n2 Speaking of forecasting, planning is also often just wrong. I was a GJP Superforecaster, a managing director at Good Judgment and founded the Swift Centre, so I know the field well, and even among expert forecasters it’s almost impossible to say much about the world more than two years ahead. If you want to test this for your own life just look back two years, or five, or ten. How reasonably could you have predicted your current challenges? In Jan 25 there was no Claude Code, nor did more than a handful of people predict it. But just that one change upended hundreds of thousands of people’s lives (and will change millions more). The closer to the “frontier” of life you want to be, the more exposed to these changes you will be, and the less you can plan. \n\n3 Planning is also often upside-limiting.\nIf you commit to rigid five and ten year plans you are limiting yourself to goals which can be planned that far ahead. That often means excluding the best outcomes. It’s worth caveating this: there clearly are some people who have made decade-long, very ambitious plans and succeeded. But this is very rare: ten year plans are more often either very unambitious and can therefore survive lots of uncertainty, or are incredibly concentrated bets, most of which fail. \n\n4 Planning can also be a psychological trap. For highly conscientious people, plans feel comforting, so they’ll shy away from thinking about their cost. Similarly if you’re anxious or avoidant, endless planning lets you explore things from a position of safety with no real stakes. “Thinking about starting a business” -> endless meetings, research etc, but never actually putting a product on sale where it might fail. \n\nThere is definitely a place for planning. You only get to do D-Day once, so planning and committing is all you can do. But with all the pro-planning propaganda and psychological temptation, make sure you’re not spending D-Day resources when you could get further faster by starting today with the resources you have and responding flexibly to what you find.",
+   "created_at": "2027-01-01T11:00:28.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "MWStory",
+   "rt_author_name": "Michael Story ⚓",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1496875847307137024/y1cqVaMk_normal.jpg",
+   "rt_id": "2138945285262876966",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 10,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138920873511858575": {
+   "id": "2138920873511858575",
+   "url": "https://x.com/sebkrier/status/2138920873511858575",
+   "text": "p(hope)?",
+   "created_at": "2027-01-01T08:50:50.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "wsisaac",
+   "rt_author_name": "William Isaac",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1320111648259100674/a0yY1LKr_normal.jpg",
+   "rt_id": "2138632616320393351",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 6,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138630362536518061",
+    "author_name": "clem 🤗",
+    "author": "ClementDelangue",
+    "links": {},
+    "media": [],
+    "text": "Will 2027 be the year of p(doom) or p(orwell)?"
+   },
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138920756528496677": {
+   "id": "2138920756528496677",
+   "url": "https://x.com/sebkrier/status/2138920756528496677",
+   "text": "Erowid, Winamp, Zoloft, Bluelight, LimeWire, Usenet, trance, Cool Ranch, IRC, datura, Nigerian princes, Meow Mix, Napster, DXM, HyperCard, Y2K, mIRC, D.A.R.E., acid house, GeoCities, Zima, rotoscoping, digital cash, Baccarat, Pogs, Quake III, The Anarchist Cookbook, Bawls, salvia, Hong Kong VCDs, Hype Williams, RealPlayer, Liquid Television, e-gold, Jolt Cola, Soulseek, Magic Eye, Sbarro, cybernetic feedback, Juche, Gnutella, Pantera, Olestra, No Fear, blue raspberry, Internet cafés, Max Headroom, QBasic, Selective serotonin reuptake inhibitors, MoneyGram, Netscape, The Third Policeman",
+   "created_at": "2027-01-01T08:50:22.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "jcbstwsk",
+   "rt_author_name": "jcb",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2123899876421283840/NIB4mSiQ_normal.jpg",
+   "rt_id": "2138858281003049387",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 115,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138913661779378517": {
+   "id": "2138913661779378517",
+   "url": "https://x.com/sebkrier/status/2138913661779378517",
+   "text": "AI won’t edit my photos from\nthe (amazing, recommended) Barnes Museum in Philadelphia because of copyright safety filters. (The vast majority of the works are, of course, in the public domain.) It seems rather comically hypocritical that the models are such fussy martinets in copyright matters given that they themselves are the product of some of the most aggressively expansionist interpretations of the rules. Fair use for me but not for thee!",
+   "created_at": "2027-01-01T08:22:10.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "patrickc",
+   "rt_author_name": "Patrick Collison",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/825622525342199809/_iAaSUQf_normal.jpg",
+   "rt_id": "2138675493624791205",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 1062,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
+  },
+  "2138909156295782773": {
+   "id": "2138909156295782773",
+   "url": "https://x.com/sebkrier/status/2138909156295782773",
+   "text": "This week on Construction Physics: the Federal Government Should Do Cost-Benefit Analysis of Building Codes https://t.co/PSreUx04kd",
+   "created_at": "2027-01-01T08:04:16.000000Z",
+   "author_handle": "sebkrier",
+   "author_name": "Séb Krier",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1992052427743272961/WJQ8uqql_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "_brianpotter",
+   "rt_author_name": "Brian Potter",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1653081271399071744/Juzxaxnk_normal.jpg",
+   "rt_id": "2138725010256920683",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 22,
+   "media": [],
+   "links": {
+    "https://t.co/PSreUx04kd": "https://www.construction-physics.com/p/the-federal-government-should-do"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T15:07:35.000304+00:00",
+   "enriched": 3
   }
  }
 }
