@@ -7241,6 +7241,55 @@
     "created_at": "2026-12-31T23:12:39.000000Z"
    },
    "enriched": 3
+  },
+  "2139052639300030922": {
+   "id": "2139052639300030922",
+   "url": "https://x.com/mentalgeorge/status/2139052639300030922",
+   "text": "In the terminology of Dario's Big Bloc of Compute essay: what is the \"high-level commonality\" that Anthropic's alignment-relevant data contains for models? Do these envs even contain a coherent lesson for Claude?  \n\nA pessimistic provisional answer is: yes, but it's score seeking, a more general strategy that dominates alignment (as per @TomDavidsonX)",
+   "created_at": "2027-01-01T17:34:25.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 8,
+   "retweets": 0,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha9wFnXXkAAXmSR.jpg"
+    }
+   ],
+   "links": {
+    "https://t.co/EnrOL20ZqD": ""
+   },
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138436267553767566",
+    "author_name": "1a3orn",
+    "author": "1a3orn",
+    "links": {
+     "https://t.co/3E1at7i7qf": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha1AFOoboAE4GDR.jpg"
+     }
+    ],
+    "text": "Modern failures in alignment have a  big \"awayness can't aim\" vibe, to me, from @Malcolm_Ocean's blog on the same.\n\nLike you're trying to smush down a hundred bad behaviors you want to avoid; do you have a coherent vision of what you actually want, though? https://t.co/3E1at7i7qf"
+   },
+   "fetched_at": "2027-01-01T18:52:06.743571+00:00",
+   "enriched": 3
   }
  }
 }

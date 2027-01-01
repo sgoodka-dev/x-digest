@@ -20729,6 +20729,73 @@
     "created_at": "2026-12-31T20:06:09.000000Z"
    },
    "enriched": 3
+  },
+  "2139060347851976910": {
+   "id": "2139060347851976910",
+   "url": "https://x.com/DKokotajlo/status/2139060347851976910",
+   "text": "@jomulr The AIs came up with the term swarm for themselves, humans adopted it. Direct your complaints to phaseone64h, leader of the AIs that named themselves swarm.",
+   "created_at": "2027-01-01T18:05:03.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "gayestgaymer1",
+   "rt_author_name": "gayestgaymer",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1474155332410568704/U9wNcRqI_normal.jpg",
+   "rt_id": "2138390883045409216",
+   "rt_reply_to_id": "2138359981422600581",
+   "rt_reply_to": "jomulr",
+   "likes": 0,
+   "retweets": 2,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T18:52:06.743571+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138359981422600581",
+    "author_handle": "jomulr",
+    "author_name": "Jonas Mueller",
+    "text": "My one wish for 2027 is that the AI industry stops naming things like a sci-fi villain would.\n\nDoing better isn't hard, eg: Agent Swarm → Agent Team\n\nWhy do we have such catchier names for hypothetical dystopias (eg. Permanent Underclass) than for better futures we could build?  \nProbably for the same reason News headlines engineer anxiety.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/jomulr/status/2138359981422600581",
+    "created_at": "2026-12-30T19:42:03.000000Z"
+   },
+   "enriched": 3
+  },
+  "2139051827924795454": {
+   "id": "2139051827924795454",
+   "url": "https://x.com/DKokotajlo/status/2139051827924795454",
+   "text": "Hakeem Jeffries calls for pause of advanced AI models https://t.co/0NUfNf1wC0",
+   "created_at": "2027-01-01T17:31:12.000000Z",
+   "author_handle": "DKokotajlo",
+   "author_name": "Daniel Kokotajlo",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1797990060878356480/G2zm1i8G_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "FT",
+   "rt_author_name": "Financial Times",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/931156393108885504/EqEMtLhM_normal.jpg",
+   "rt_id": "2139027874011083176",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 79,
+   "media": [],
+   "links": {
+    "https://t.co/0NUfNf1wC0": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1&utm_campaign=mrf-twitter-FT&utm_source=twitter&utm_medium=social&mrfcid=202701016b2c6081d24b0101174a3f26"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T18:52:06.743571+00:00",
+   "enriched": 3
   }
  }
 }

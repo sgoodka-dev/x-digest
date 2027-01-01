@@ -33377,6 +33377,51 @@
    "quoted": null,
    "fetched_at": "2027-01-01T15:07:35.000304+00:00",
    "enriched": 3
+  },
+  "2139042675412091110": {
+   "id": "2139042675412091110",
+   "url": "https://x.com/s8mb/status/2139042675412091110",
+   "text": "@Michael_J_Hil I love this band. Jealous of you getting to experience them for the first time.",
+   "created_at": "2027-01-01T16:54:49.000000Z",
+   "author_handle": "s8mb",
+   "author_name": "Sam Bowman",
+   "is_reply": true,
+   "reply_to": "Michael_J_Hil",
+   "reply_to_id": "2139010004057534620",
+   "avatar": "https://pbs.twimg.com/profile_images/1713244259954937856/BnnCvI4S_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 1,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-01T18:52:06.743571+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2139010004057534620",
+    "author_handle": "Michael_J_Hil",
+    "author_name": "Michael Hill",
+    "text": "My New Year's Resolution is to widen my musical knowledge. My mum suggested these guys to me. Really enjoying them so far and I strongly recommend you check them out! https://t.co/TR0nMZh8QP",
+    "links": {
+     "https://t.co/TR0nMZh8QP": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaduF_VXYAISsmo.jpg"
+     }
+    ],
+    "url": "https://x.com/Michael_J_Hil/status/2139010004057534620",
+    "created_at": "2027-01-01T14:45:00.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
