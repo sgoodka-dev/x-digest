@@ -26247,6 +26247,44 @@
     "created_at": "2026-12-31T23:34:33.000000Z"
    },
    "enriched": 3
+  },
+  "2139347212240883723": {
+   "id": "2139347212240883723",
+   "url": "https://x.com/deanwball/status/2139347212240883723",
+   "text": "@almmaasoglu they published a flagship paper with ai made up results",
+   "created_at": "2027-01-02T13:04:57.000000Z",
+   "author_handle": "deanwball",
+   "author_name": "Dean W. Ball",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/2105689039508480000/xQHvndTF_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "natolambert",
+   "rt_author_name": "Nathan Lambert",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_normal.jpg",
+   "rt_id": "2139111283631001949",
+   "rt_reply_to_id": "2139110458036748766",
+   "rt_reply_to": "almmaasoglu",
+   "likes": 0,
+   "retweets": 7,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2139110458036748766",
+    "author_handle": "almmaasoglu",
+    "author_name": "Alim",
+    "text": "@natolambert Can someone explain this in young newbiew researcher terms",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/almmaasoglu/status/2139110458036748766",
+    "created_at": "2027-01-01T21:24:10.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

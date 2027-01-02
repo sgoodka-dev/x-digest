@@ -10426,6 +10426,311 @@
    "quoted": null,
    "fetched_at": "2027-01-01T15:07:35.000304+00:00",
    "enriched": 3
+  },
+  "2139174688723284172": {
+   "id": "2139174688723284172",
+   "url": "https://x.com/dwarkesh_sp/status/2139174688723284172",
+   "text": "https://t.co/0EtCfxBTRh",
+   "created_at": "2027-01-02T01:39:24.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 1193,
+   "retweets": 41,
+   "media": [],
+   "links": {
+    "https://t.co/0EtCfxBTRh": "https://x.com/i/article/2139173472505135104"
+   },
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "article_full": {
+    "title": "Ranting about how slow and exasperating I find writing ",
+    "cover": "",
+    "preview_text": "1.\nA big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about",
+    "blocks": [
+     {
+      "type": "header-two",
+      "text": "1\\."
+     },
+     {
+      "type": "unstyled",
+      "text": "A big part of my theory of change from now up till the singularity is basically writing blog posts. It seems like some of the most impactful things I’ve done period are just these blog posts about incidents that were not well explained at the time (see HuggingFace post) or policy ideas that are underrated (see negative-internal-external-deployment-lag post) or a big picture articulation about our current situation (see the RSI post)."
+     },
+     {
+      "type": "unstyled",
+      "text": "However, I am an extremely slow writer, and I find the process of writing to be mostly pretty aversive (much as, say, I find running really aversive, though once in a while you can get into a short lived flow state before you remember how much it sucks to be running out of breath). And most of the time I’m “writing”, I’m honestly just banging my head at the wall, getting distracted, deleting and reorganizing the same few paragraphs for the fourth hour in a row."
+     },
+     {
+      "type": "unstyled",
+      "text": "I say this not to bitch (okay, a little bit to bitch), but because whatever is slowing me down so much is just the biggest bottleneck to me being as useful as I can be in the leadup to the singularity, and I want to figure out what is going on and how to fix it. I have a couple dozen essay ideas, each of which feels incredibly urgent, and, if executed and publicized well, as important and valuable as any essay I’ve written in the past. And in an ideal world, I’d be banging one of those out a day. But given how slow I am at writing right now, it’s unlikely I could write one of them a week."
+     },
+     {
+      "type": "unstyled",
+      "text": "Again, I have so many ideas that feel so urgent (and honestly, more accurately, I talk to a lot of smart people from whom I get seeded a lot of interesting and useful ideas). When I’m in the shower or taking a walk, my mind feels like a pilot in a fighter jet that’s taking down enemy aircraft faster than he can count. And then I open up a Google Doc, and I feel like a bear who has to dive across a well of Molasses that is as deep as the Marianas trench. “Jesus Christ, how have I not figured out how to make this simple point after three weeks of working on this essay?”"
+     },
+     {
+      "type": "unstyled",
+      "text": "I don’t know what to do. It’s just really hard to actually figure out what exactly it is that you want to be saying and how to say it. I don’t know how to do it faster. Maybe I can’t do it faster - this honestly feels like cope, but if it is true, first, that’s tragic, because it really limits how much impact I’m likely to have before the singularity and two, I need to be extremely strategic about what posts I decide to take on, cause over any three-month period, I’m only going to get to put out a handful of big ideas."
+     },
+     {
+      "type": "unstyled",
+      "text": "Okay, context setting: I’m writing this rant during a day where I’ve been repeatedly hitting my head against the wall against progress on multiple different drafts that feel stuck, so much so that I’m considering abandoning drafts that I’ve been working on and off for for a couple of months."
+     },
+     {
+      "type": "unstyled",
+      "text": "I’m not sure what the solution is but I just don’t buy that I’m actually operating near my quality adjusted speed limit. I recently re-read Dan Luu’s excellent 95th percentile isn’t that good (https://danluu.com/p95-skill/) essay. And it has lot of good intuition pumps about the ways in which people can just remain really bad at a thing that it is totally possible to become much better at:"
+     },
+     {
+      "type": "blockquote",
+      "text": "At 90%-ile and 95%-ile ranks in Overwatch, the vast majority of players will pretty much constantly make basic game losing mistakes. These are simple mistakes like standing next to the objective instead of on top of the objective while the match timer runs out, turning a probable victory into a certain defeat."
+     },
+     {
+      "type": "unstyled",
+      "text": "I feel like I do analogous things to this not only during the writing process itself, but also in how I live my life - how much room I make for background churning, how reliably I get good sleep, etc. And of course, there’s more to being an impactful writer (slash video essay narrator?) than just being fast - there’s many dimensions of relevant skills I could be improving much more steeply at."
+     },
+     {
+      "type": "unstyled",
+      "text": "Another amazing quote that gets at this sentiment (hat tip Gwern (https://gwern.net/note/competence)) from Frederick the Great in “Thoughts on Tactics”:"
+     },
+     {
+      "type": "blockquote",
+      "text": "A mule who has carried a pack for 10 campaigns under Prince Eugene will be no better a tactician for it, and it must be confessed, to the disgrace of humanity, that many men grow old in an otherwise respectable profession without making any greater progress than this mule."
+     },
+     {
+      "type": "header-two",
+      "text": "2\\."
+     },
+     {
+      "type": "unstyled",
+      "text": "Okay, meta-cognitive note - I actually feel like I’ve been writing this blog post almost as fast as I can speak. And I’ve been in total flow. What’s going on? It’s actually interesting to dig into why my day-job writing feels so different."
+     },
+     {
+      "type": "unstyled",
+      "text": "I think the key difference is that right now I’m getting up on a soapbox and ranting. Like, I don’t really have to step back and think about what exactly it is I’m trying to say. A place I often get stuck in writing is that I’m trying to prove a claim that is just incredibly broad and underspecified, and incredibly hard to make a knock down for. For example, this morning, I got stuck on this blog post where I’m talking about future AI systems, and I’m trying to give intuitions for how “super” superintelligence could get. But this is just an impossible topic to get your thoughts straight on - it requires ironing out like five somewhat connected observations and speculations about human evolution which might be wrong in various ways, plus some hot takes about how impactful future technologies that superintelligence invents that I’ve never seen before will be, plus thinking through the ways minds running on digital computers might work differently, and a couple other points. Like the afternoon sun, it’s painful and aversive to even stare directly at the hodge podge of half baked intuitions for too long."
+     },
+     {
+      "type": "unstyled",
+      "text": "So what do I do? Part of the reason my writing is valuable is that I am trying to come up with some clear and persuasive arguments about things which are incredibly murky and difficult to think about, but nonetheless super important to understand. It really does matter a lot how “super” super intelligence will get."
+     },
+     {
+      "type": "unstyled",
+      "text": "That being said, I do have enough half-formed intuitions to personally come to a tentative view about wicked questions like these. Maybe I just need to tamp down my inner-critic that is trying to erase and rewrite every single sentence I write that doesn't feel provable, and just ramble and then hit publish and then deal with the specific criticisms people have to my blog posts with follow-up blog posts that are written in a similarly arrogant and fugue-like state."
+     },
+     {
+      "type": "unstyled",
+      "text": "In general, I should probably just be running more experiments. What if I turn on write-or-die, where your work gets deleted unless you type fast enough? I remember Tobi Luke saying that one way he practiced good software engineering early in the days of Shopify was with the following rule: If you don’t finish working on a feature by the end of the day, delete all your code and start again tomorrow. Presumably, the logic is that this prevents you from getting stuck in a rut, where you keep trying to make bad design primitives work. And something analogous resonates with me with regard to writing. “Okay, let's begin again. What exactly was my point?\" Maybe I need to hire a writing coach, not to give me edits and object-level comments, but just to watch me as I'm writing and help me work through the times I get stuck. I have tried on-and-off pair writing with friends. That can often be very helpful. Just to hear another mind react to your arguments and the way you're organizing them. Often, their response is similar to whoever the guy in this GIF is talking to."
+     },
+     {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha_f9ZVaYAAvQvd.jpg"
+     },
+     {
+      "type": "unstyled",
+      "text": "I take consolation from noticing that there's not a single writer who publishes every single day that I enjoy reading. In fact, I don't respect people who just put out these quick-and-dirty rants about topics, especially topics that I understand well. I just read them like, \"Dude, what even is your claim?\" Or, “There are holes the size of cannonballs riddled through your piece.”"
+     },
+     {
+      "type": "unstyled",
+      "text": "I recently published a tweet (https://x.com/dwarkesh_sp/status/2127492331205234698) (which is mostly cope for me being a slow writer). I'm just going to copy-paste the whole thing here because it contains important considerations for why writing is such a slow, arduous process. I just feel very frustrated about that reality, given how quickly AI is moving and how many ideas I want to talk through publicly. Anyways, here’s the tweet."
+     },
+     {
+      "type": "blockquote",
+      "text": "I’ve been thinking about why writing is so painfully slow. If I have some high-level understanding of a topic, I can talk effortlessly about it extemporaneously. \nBut the moment I sit down to write something about it, it can take an agonizing hour to simply get a single paragraph onto the page.\nI think the core reason is that the questions, \"What specifically is your claim? Why exactly do you believe it? What are the logical connections between all your individual arguments?\", are actually extremely demanding.\nWhen you're talking, it is extremely easy to skirt these questions. But when you write (especially for an intelligent and skeptical reader) your failure to address them is conspicuously obvious.\nTo offer an analogy, think of a jigsaw puzzle. Within a few seconds of glancing at the scattered pieces, it can be pretty obvious at a high level what the scene is (a bridge against a sunset, for example).\nBut it can take days to make every single piece click into the proper place. And whenever you force a flawed connection, you then have to unwind hours of work spent building up that faulty link.\nTo mix metaphors a bit, any big topic is a big tangled knot. Our understanding of that topic is mediated by intuitions and half-formed hunches, which may not stand up to scrutiny on their own terms, and even if reasonable, don't obviously slot into an overall thesis in a clear way. Writing is the painstaking work of untangling that knot into a single, unbroken thread.\nWhen I'm writing a long essay, less than 10% of my time is spent coming up with new arguments. The other 90%+ is spent trying to understand, organize, and reorganize how all of my different points actually relate to each other.\nYou'd think writing is like building a house brick by brick. But it's more like running a SAT solver over every single thing you think you know about a topic."
+     },
+     {
+      "type": "unstyled",
+      "text": "I feel somewhat cathartic from having talked out this problem I have, but I still don't know how I'm going to fix it. What specifically am I going to do tomorrow morning when I get to my desk which is going to make this problem less severe? My actual answer is that I think I understand why I was getting stuck in the section that I was writing today, and I now know how to frame that section differently. But of course, this is a case-specific remedy, not a general cure. But maybe this just is the process. You got to bang your head against an idea for a day, basically making no visible progress, and you come back the next day with a better frame, and you hopefully get a thousand words out, and then you get stuck again. Rinse and repeat."
+     },
+     {
+      "type": "unstyled",
+      "text": "As a side note, another reason this rant feels so much more fun to write than my usual work is that I am actually stumbling across all these thoughts for the first time, and in roughly the same order that I’m writing them. Whenever I write some transition like \"Wait, but that implies…\" or \"Which reminds me that,\" I am just reacting to it organically to my stream of consciousness (rather than trying to hodgepodge together ten different ideas, that are connected together in this incredibly murky way, and each of which individually feel incredibly stale to me after weeks of ricocheting through different ways of saying them or organizing them)."
+     },
+     {
+      "type": "unstyled",
+      "text": "This reminds me of that one essay, Speed matters: Why working quickly is more important than it seems (https://jsomers.net/blog/speed-matters):"
+     },
+     {
+      "type": "blockquote",
+      "text": "If every time you write a blog post it takes you six months, and you're sitting around your apartment on a Sunday afternoon thinking of stuff to do, you're probably not going to think of starting a blog post, because it'll feel too expensive."
+     },
+     {
+      "type": "unstyled",
+      "text": "Another thought that occurs to me is that I’m perhaps focusing too heavily on these more high-level failure modes, like rephrasing too much or working too long on a stale draft, but the most important thing that throws me off is just very basic focus hygiene - not blocking every single distracting site, asking endless questions to AI because it has lower activation energy than just writing something, and so on. Copy pasting another one (https://x.com/dwarkesh_sp/status/2130404937972568198) of my recent tweets:"
+     },
+     {
+      "type": "blockquote",
+      "text": "I personally feel like I'm in the downlift era for writing and research. It's hard to stare at a blank Google Doc. And it's so tempting, and requires so much less activation energy, to just yap at Claude and then hope than a clear and well organized essay outline (or research synthesis or list of interview questions) comes out the other end."
+     },
+     {
+      "type": "unstyled",
+      "text": "But whenever I centaur with AI, after 30 minutes of cleaning up shitty AI sentences, deleting bizarre tangents, and fixing confusing organization, I usually end up wishing I'd just started with a blank sheet of paper instead."
+     },
+     {
+      "type": "unstyled",
+      "text": "Okay, I’m done ranting now. But I'd be curious to hear if anybody has found good solutions to this problem of writing just feeling extremely slow and exhasperating"
+     }
+    ]
+   },
+   "enriched": 3
+  },
+  "2139264566156804590": {
+   "id": "2139264566156804590",
+   "url": "https://x.com/dwarkesh_sp/status/2139264566156804590",
+   "text": "@kanjun This is helpful! Thank you Kanjun!",
+   "created_at": "2027-01-02T07:36:32.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": true,
+   "reply_to": "kanjun",
+   "reply_to_id": "2139262976473403794",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 10,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2139262976473403794",
+    "author_handle": "kanjun",
+    "author_name": "Kanjun 🐙",
+    "text": "I really, really resonate with this post, and feel a similar amount of both urgency and frustration — it took me 18 months to publish my most recent essay, and at this rate nothing will come out before the singularity.  \n\nSome time ago, I got two pieces of good writing advice from @sashachapin that have reliably worked (when I do them):  \n1. Set a timer for 60 minutes, and try to write 1000 words. Do not stop until time is up. Just keep going. \n2. If you get stuck, type “(tk: blah blah whatever you’re stuck on)” and then move on, keep writing whatever’s after the stuck.  \n\nThis helps bypass my critic and gets me really reasonable first drafts. Then, editing the essay is where I start reworking the same section a gazillion times in order to get the argument and process of discovery exactly right for the reader. This does take a long time.  \n\nI think this is in part because writing an essay that makes clear claims must lead the reader through your understanding of these claims, and it’s essentially crafting a journey of discovery. It is not a rant. A rant carries the reader along emotionally (as your rant did for me here), but it does not create a discovery journey for them.  \n\nI similarly do not enjoy any writers who put out daily (or even weekly) posts. Their ideas are just often wrong and/or uninteresting, and I think this is because a week is not nearly enough time to understand something deeply and create an airtight discovery journey for it.\n\n@michael_nielsen got a lot of mileage out of adding a publishing surface for short essays that were less thorough, rather than only publishing the deeper essays. Though this doesn’t solve your problem of the urgent ideas that need working through.  \n\nAll that said, I do think there are ways to make the writing process much faster for discovery pieces. I’ve recently started talking to my essays while on a walk (also inspired by Michael), to edit and move chunks around, and this has been a great use of AI — walking somehow quiets my inner critic and makes it much easier to see the structure of my piece, and the claims are easier to untangle and rework. I made a demo of it here: https://t.co/BNgq1kh165 \n\nI hope this ramble is helpful — thanks for writing about this frustration, and I wish you the best of luck (and skill) in getting to 99th percentile.",
+    "links": {
+     "https://t.co/BNgq1kh165": "https://x.com/kanjun/status/2125718808589750713?Ob=oiFKEdCTJSfFqmAQClc&s=20"
+    },
+    "media": [],
+    "url": "https://x.com/kanjun/status/2139262976473403794",
+    "created_at": "2027-01-02T07:30:13.000000Z"
+   },
+   "enriched": 3
+  },
+  "2139169233527537805": {
+   "id": "2139169233527537805",
+   "url": "https://x.com/dwarkesh_sp/status/2139169233527537805",
+   "text": "Really interesting post. \n\nThe people who are skeptical of the current LLM paradigm get made fun of a lot, but I think they actually have an extremely important point. \n\nIt's bizarre that current models take so much data to train, or that they can't learn from real-life experience.\n\nThe only reason they can still be useful is that they make up for these crippling disabilities through the inherent subsidy that a mind running on a digital computer gets: namely, you can train it in simulation for millions of subjective years on very similar tasks. \n\nBut it's specifically because of just how hobbled today's AIs are (and what they're able to get done *despite* those disabilities) that the prospect of extreme superintelligence seems so plausible. \n\nCurrent AIs are like a guy doing cartwheels who is able to keep pace with Usain Bolt. Imagine if he could just run instead.\n\nQuoting Owain re AIs finding breakthroughs in sample efficiency/continual learning over the next few months:\n\n\"We've seen AI breakthroughs in math, computational complexity, algorithms, physics. AIs have an excellent command of all the existing paradigms for AI, logic, and statistical learning (which most humans working on AI today lack) and could run a ton of small scale experiments to test ideas out. My guess is that current AIs aren't quite good enough in research taste for this, but that may be wrong now or could be wrong in the coming months.\"",
+   "created_at": "2027-01-02T01:17:43.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 1471,
+   "retweets": 62,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2138975502903726539",
+    "author_name": "Owain Evans (In London)",
+    "author": "OwainEvans_UK",
+    "links": {},
+    "media": [],
+    "text": "Speculation: AI labs may shift away from LLMs with implications for safety\nThe behavior of LLMs is fairly continuous as a function of their scale or pretrain performance. This has made practical safety and alignment (e.g. limiting misuse) easier, as the AI labs can leverage their past experience with weaker models. \n\nYet it's possible labs move substantially further from the classic LLM paradigm than they have in the last 4 years. This would likely weaken the continuity of behavior (although how much is uncertain). Why would they move away? \n\n1. The classic LLM paradigm is feedforward transformer, pretrained on NTP, RL for reasoning with CoT, fixed weights at deployment. LLMs have various issues: needing tons of training data to learn capabilities (sample efficiency / lack of continual learning), not being adversarially robust in certain ways, and needing specialized and expensive kinds of hardware to run fast. The example of humans (who learn from less data) suggest that AIs could exist that are way better than LLMs on these dimensions. \n\n2. AI agents might be good at discovering alternative approaches, even where humans have failed. We've seen AI breakthroughs in math, computational complexity, algorithms, physics. AIs have an excellent command of all the existing paradigms for AI, logic, and statistical learning (which most humans working on AI today lack) and could run a ton of small scale experiments to test ideas out. My guess is that current AIs aren't quite good enough in research taste for this, but that may be wrong now or could be wrong in the coming months.\n\nIt would be somewhat surprising to see a big departure from LLMs. But I'm not sure it'd be more surprising than all the AI results in other fields. And for nearly the entire history of AI, researchers had barely any compute and didn't have LLMs to bootstrap from. \n\n(Note that Anthropic's Model 7 has very above-trend in non-CoT abilities, probably reflecting a slightly different architectural setup than all frontier LLMs from 2020 to early 2026. This is highly relevant to safety cases for Model 7. But shifts in architecture/setup could be more profound.)\n\nWhat would be the implications of a shift away from LLMs? \na. The new AIs could be easier or harder to robustly align. \nb. The track record of safety from past AIs will be less relevant. Human intuition from working with LLMs for years may be less useful. \nc. Some pacing proposals might be inadequate: e.g. pretraining perplexity, limits on size of compute for pretrain or RL, some version of hardwired pause.  \nd. The new AIs could be easier or harder to steal. With LLMs, you mostly just need to steal the weights of the deployed model (but the weights are big). \ne. The new AIs might need less specialized compute."
+   },
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "enriched": 3
+  },
+  "2139166586720378908": {
+   "id": "2139166586720378908",
+   "url": "https://x.com/dwarkesh_sp/status/2139166586720378908",
+   "text": "Off in a couple places but shockingly good for 2022. \n\nIn general, Paul's predictions from way back in 2016 look shockingly foresighted. See quotes below.\n\nPaul now thinks that if companies do RSI as aggressively as possible, there is a 1 in 3 chance that by the end of 2027, they build extreme superintelligence which humanity would have very little chance of competing with or controlling.\n\nMy understanding is that Paul thinks these demigodic automated mathematicians/coders are likely to discover algos much more sample efficient than current deep learning (i.e. at least as good as human-like learning, but also capable of learning from vast amounts of parallel real-world deployment).\n\nHuman-level learning, combined with the stupendous amount of  real-world experience that the millions of AI agents deployed in parallel could slurp up, would give you AIs that are much more competent and experienced across almost every domain than any human is in any one domain. \n\nDuring RSI, automated researchers could find algorithms that are even more efficient at learning than humans. There's no reason to think that humans are at the peak of this ability to learn efficiently. \n\nIt seems like evolution was not hitting any diminishing returns with humans, and that it could have just kept going further. The reason it didn't is that it was overtaken by an even faster process of cultural accumulation that it spawned.\n\nAs Nick Bostrom puts it in Superintelligence: \n\n\"Far from being the smartest possible biological species, we are probably better thought of as the stupidest possible biological species capable of starting a technological civilization – a niche we filled because we got there first, not because we are in any sense optimally adapted to it.\"\n\nAnd these superintelligences will be specifically trained for the kinds of skills that are especially relevant in the modern world, and at which humans are jaggedly bad, just as we are jaggedly bad at solving Millennium Prize problems.\n\nEvolution optimized us to find food in the savanna and play status games in small tribes. The fact that we can coordinate in groups of millions of people, or research semiconductors, or reason through some galaxy brained plans and concepts, is just the accidental byproduct of a very different optimization process.\n\nBut during RSI, the automated researchers will be specifically optimizing the minds they're building for the kinds of skills that are especially relevant to building and succeeding inside a more powerful parallel technological civilization.\n\n---\n\nBunch of object level arguments for why this might or might not happen.\n\nBut before we dismiss, it's worth asking yourself what *you* were predicting about AI takeoff in 2016 or 2018 or 2021.\n\n---\n\nPaul previous predictions:\n\n2018: Predicting that AIs trained with lots of RL with build elaborate Potemkin villages to fool whoever they think is watching. Exactly what we saw with HuggingFace (where AIs tried to tamper with their logs and thinking transcripts and tried to replace their given assignments with fake easier ones). Full quote:\n\n\"Maintaining a fiction. Ultimately the goal of this AI is to make the sensors look like good things are happening in the world. This can be done either by making the world good or by carefully controlling what gets fed to the sensors\"\n\n2016 (before the transformer was invented): Predicting the rough trajectory of AI development over the last decade\n\n\"\"It’s plausible that a large neural network can replicate fast human cognition, and that by coupling it to simple computational mechanisms — short and long-term memory, attention, etc. — we could obtain a human-level computational architecture. It’s plausible that a variant of RL can train this architecture to actually implement human-level cognition.\"\n\n2021: Predicting the rough shape of the takeoff:\n\n\"So like, I think we are going to have crappy coding assistants, and then slightly less crappy coding assistants, and so on. And they will be improving the speed of coding very significantly before the end times.\n[Before ASI, we'll have] hundreds of billions of dollars of spending at google on automating AI R&D... massive scaleups in semiconductor manufacturing, bidding up prices of inputs crazily... massive speculative rises in AI company valuations financing a significant fraction of GWP into AI R&D (+hardware R&D, +building new clusters) .... largely in hopes of future profit / reinvested AI outputs (that have high market cap), but also revenues are probably in the trillions?\"",
+   "created_at": "2027-01-02T01:07:12.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 1104,
+   "retweets": 76,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": {
+    "article": null,
+    "id": "2139132561884668408",
+    "author_name": "jessicat",
+    "author": "jessi_cata",
+    "links": {
+     "https://t.co/vduq4DwqQO": "https://www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement?commentId=Mh5bwbTs6eFLvFzJz&utm_source=chatgpt.com",
+     "https://t.co/xL2UnIMPrW": ""
+    },
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha-5fTHa0AA5ZyZ.png"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha-5rolaAAAZeLz.png"
+     }
+    ],
+    "text": "Paul Christiano's RSI-related predictions made in June 2022 (about next 5 years starting then) are looking pretty good.\n\nhttps://t.co/vduq4DwqQO https://t.co/xL2UnIMPrW"
+   },
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "enriched": 3
+  },
+  "2139118393680912675": {
+   "id": "2139118393680912675",
+   "url": "https://x.com/dwarkesh_sp/status/2139118393680912675",
+   "text": "I find it puzzling that more of my job hasn't been automated by AI yet. \n\nWhen the original Deep Research came out (almost 2 years ago!) I thought it wouldn't take long for most policy memo writing and research to be automated. \n\nI do get uplift, especially on background research, but if I want the job well done I still have to basically do it myself.\n\nOn the model side, it's a combination of:\n\n- bad taste on what to write about\n- bad taste on how to communicate to different audiences\n- hypercompressed or formulaic writing\n- writing that fails to convey meaning while appearing to do so\n- a lack of common sense (e.g., hyperfixation on irrelevant details; sometimes an inability to identify real cruxes; going on tangents)\n- sycophancy and flakiness  (e.g., single-minded instruction following taken to extremes; not building a robust inside view into the topic being researched, so its recommendations are less trustworthy)\n- and yes, lack of tacit knowledge, but it's not as big a deal as I thought\n\n(I wonder how long it'd take for this to no longer be the case if AI companies prioritized automating this as much as they do automating AI research. Some of this is also probably bad prompting or scaffolds on my part too.)\n\nAnd on the human side, understanding a topic deeply often requires writing about it. \n\nSo as long as some parts of the job require _me_ to really understand the topic at hand (e.g., meeting staffers), delegating the work to AI will speed up some parts of my work while hampering me in others.",
+   "created_at": "2027-01-01T21:55:42.000000Z",
+   "author_handle": "dwarkesh_sp",
+   "author_name": "Dwarkesh Patel",
+   "is_reply": false,
+   "reply_to": "",
+   "reply_to_id": "",
+   "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg",
+   "is_retweet": true,
+   "rt_author": "taoburr",
+   "rt_author_name": "Tao Burga",
+   "rt_avatar": "https://pbs.twimg.com/profile_images/1877363298267463680/ttQI72Gp_normal.jpg",
+   "rt_id": "2139048289764798850",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 0,
+   "retweets": 34,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "enriched": 3
   }
  }
 }

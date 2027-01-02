@@ -1,6 +1,6 @@
 {
  "last_run": {
-  "started": "2027-01-01T21:41:58.558607+00:00",
+  "started": "2027-01-02T13:53:06.591366+00:00",
   "accounts": {
    "_achan96_": {
     "ok": true,
@@ -24,8 +24,8 @@
    },
    "curl_justin": {
     "ok": true,
-    "new": 0,
-    "total": 165
+    "new": 1,
+    "total": 166
    },
    "DaveRBanerjee": {
     "ok": true,
@@ -34,13 +34,13 @@
    },
    "DKokotajlo": {
     "ok": true,
-    "new": 0,
-    "total": 680
+    "new": 5,
+    "total": 685
    },
    "dwarkesh_sp": {
     "ok": true,
-    "new": 0,
-    "total": 356
+    "new": 5,
+    "total": 361
    },
    "jkcarlsmith": {
     "ok": true,
@@ -49,13 +49,13 @@
    },
    "Lewis_Bollard": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 141
    },
    "mentalgeorge": {
     "ok": true,
-    "new": 0,
-    "total": 268
+    "new": 1,
+    "total": 269
    },
    "ohlennart": {
     "ok": true,
@@ -74,13 +74,13 @@
    },
    "slatestarcodex": {
     "ok": true,
-    "new": 1,
+    "new": 0,
     "total": 225
    },
    "s8mb": {
     "ok": true,
-    "new": 3,
-    "total": 1130
+    "new": 4,
+    "total": 1134
    },
    "random_walker": {
     "ok": true,
@@ -99,8 +99,8 @@
    },
    "deanwball": {
     "ok": true,
-    "new": 13,
-    "total": 983
+    "new": 1,
+    "total": 984
    },
    "nabeelqu": {
     "ok": true,
@@ -119,13 +119,13 @@
    },
    "anton_d_leicht": {
     "ok": true,
-    "new": 1,
-    "total": 170
+    "new": 2,
+    "total": 172
    },
    "NateWitkin": {
     "ok": true,
-    "new": 0,
-    "total": 380
+    "new": 1,
+    "total": 381
    },
    "charnock_jacob": {
     "ok": true,
@@ -134,13 +134,13 @@
    },
    "jasminewsun": {
     "ok": true,
-    "new": 0,
-    "total": 106
+    "new": 1,
+    "total": 107
    },
    "sebkrier": {
     "ok": true,
-    "new": 2,
-    "total": 855
+    "new": 20,
+    "total": 875
    },
    "NeelNanda5": {
     "ok": true,
@@ -148,7 +148,7 @@
     "total": 174
    }
   },
-  "new_tweets": 21,
-  "finished": "2027-01-01T21:42:41.169313+00:00"
+  "new_tweets": 41,
+  "finished": "2027-01-02T13:53:54.073434+00:00"
  }
 }

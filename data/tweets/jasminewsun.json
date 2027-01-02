@@ -3637,6 +3637,47 @@
     "created_at": "2026-12-31T20:30:04.000000Z"
    },
    "enriched": 3
+  },
+  "2139139336625098859": {
+   "id": "2139139336625098859",
+   "url": "https://x.com/jasminewsun/status/2139139336625098859",
+   "text": "Just to clarify things if you plan to write on it, but I think we mainly disagree on three things here:\n\n1) I think I’m accurately characterizing public opinion vs dishonestly steelmanning it. The public does have specific AI fears (especially on jobs + safety) beyond general technophobia. I think people correctly notice AI’s generality and that it is more pervasive and has broader threat vectors than narrow tech, with more limited consumer benefits. (Public opinion issue polling is super noisy so it’s hard to resolve these arguments beyond vibes; we could both pull numbers in either direction.)\n\n2) I don’t think the fact of a public backlash is the most compelling reason *why* anyone should oppose AI. I am just pointing out that in this case people’s fears are more rational than e.g. on waymos. \n\n3) I broadly place a higher value on understanding public opinion than you do. This is partly strategic — we live in a polity! — and partly that, yes, I do think there’s often a “deep truth” to people’s political emotions even if the resulting populist policy solutions don’t always work. I think this is more true for higher-salience issues (now including AI) and less true for low-salience ones where people haven’t thought about it and are randomly guessing. Maybe this is our biggest disagreement.",
+   "created_at": "2027-01-01T23:18:55.000000Z",
+   "author_handle": "jasminewsun",
+   "author_name": "jasmine sun",
+   "is_reply": true,
+   "reply_to": "slatestarcodex",
+   "reply_to_id": "2138806934950289870",
+   "avatar": "https://pbs.twimg.com/profile_images/2037713921318977536/wMVGhc0D_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 6,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2138806934950289870",
+    "author_handle": "slatestarcodex",
+    "author_name": "Scott Alexander",
+    "text": "I naturally disagree that this is a strawman:\n\n1. I'm not accusing you or Nate of actually being against lab-grown meat or self-driving cars. I am saying that, since you don't agree with the public's disapproval of other technologies, it's unclear why you consider it compelling that the public also disapproves with AI, or think we need to make a steelman case that the public's disapproval must be meaningful. You've already decided you can ignore the public's tech opinions when you disagree with them; why can't AI boosters do the same?\n\n2. I am referring to polls like https://t.co/tUR0CieCPD , which say that 93% of Chinese say AI will mostly help (as opposed to harm) people in their country, compared to 36% of Americans who say the same - or that positive emotions toward AI outweigh negative ones in 90% of Chinese. You know more about China than I do, so maybe there is context I am missing, but this doesn't seem to me like they're just saying that it's inevitable.\n\n3. The public had the same negative/positive expectation balance with AI as with self-driving cars in the one poll I could find on the topic (https://t.co/JeHiAwZbwg , April 2026), and in the same poll, equally many people said that regulating lab-grown meat was important as regulating AI. I expect that a bit more would be pro-regulating AI compared to pro-regulating meat if you asked today, but I think this argues against turning this into some kind of vast difference in kind that you're hinging important moral judgments upon.\n\nI'm not claiming there's no value in trying to understand public opinion on AI, I'm claiming that we should treat it as a normal, natural outgrowth of Americans' general public opinion on tech and growth vs. degrowth - something we frequently disagree with the public on and consider disagreement to be fine and normal - rather than some protected category where we have to treat them as inherently wise and troubling to disagree with.",
+    "links": {
+     "https://t.co/tUR0CieCPD": "https://news.gallup.com/poll/714593/optimism-globally-widespread-despite-uneven.aspx",
+     "https://t.co/JeHiAwZbwg": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Emerging_Technology_poll_results_VUSnl87.pdf"
+    },
+    "media": [],
+    "url": "https://x.com/slatestarcodex/status/2138806934950289870",
+    "created_at": "2027-01-01T01:18:05.000000Z"
+   },
+   "enriched": 3
   }
  }
 }

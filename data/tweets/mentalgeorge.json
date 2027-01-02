@@ -7290,6 +7290,44 @@
    },
    "fetched_at": "2027-01-01T18:52:06.743571+00:00",
    "enriched": 3
+  },
+  "2139294883345019373": {
+   "id": "2139294883345019373",
+   "url": "https://x.com/mentalgeorge/status/2139294883345019373",
+   "text": "@Kwathomas0 @sudoraohacker @panickssery @_NathanCalvin Ok but once the 225 eci model has full control of the lab - what will it do?\n\nStrikes me that the model may be capable of controlling a lab before it can either (1) do catastrophe; or (2) intelligence explode further",
+   "created_at": "2027-01-02T09:37:01.000000Z",
+   "author_handle": "mentalgeorge",
+   "author_name": "Tom Reed",
+   "is_reply": true,
+   "reply_to": "Kwathomas0",
+   "reply_to_id": "2139217696403386676",
+   "avatar": "https://pbs.twimg.com/profile_images/1810244508061249537/KtVReF2F_normal.jpg",
+   "is_retweet": false,
+   "rt_author": "",
+   "rt_author_name": "",
+   "rt_avatar": "",
+   "rt_id": "",
+   "rt_reply_to_id": "",
+   "rt_reply_to": "",
+   "likes": 3,
+   "retweets": 0,
+   "media": [],
+   "links": {},
+   "article": null,
+   "quoted": null,
+   "fetched_at": "2027-01-02T13:53:06.591366+00:00",
+   "parent_tries": 1,
+   "parent": {
+    "id": "2139217696403386676",
+    "author_handle": "Kwathomas0",
+    "author_name": "Thomas Kwa",
+    "text": "At the fast end of current projections, capabilities could get to ~200 ECI by end of April, where there's (wild guess) a ~0.2% chance of a black swan takeover before full ASI. No discrete jump necessary.\n\nWhy? OpenAI has said their safety cases are not as rigorous as in safety-critical industries like nuclear. The rest of the industry is no closer; e.g. Anthropic said in their December risk report that they wouldn't be able to detect a rogue deployment by Claude, and it could basically bypass their control mechanisms if it used its full intelligence and were fully misaligned. This essentially means that alignment is becoming a single point of failure.\n\nIt's hard to get risk below 0.2% from systems this complex. The Space Shuttle had a much better safety case, NASA thought they achieved 0.01% to 0.1% p(failure), and it still exploded twice in 135 flights, a 1.5% rate. This was due to single points of failure in the SRB (Challenger disaster) and thermal protection system (Columbia disaster).\n\nNow, at current capability levels, an AI would have to be way more misaligned and skilled at covering its tracks to take over its lab than any AI we've seen before, and they probably wouldn't be able to take over the world from there. But by 200 ECI, the single point of failure will be much more likely, and I'd guess that by ~225 ECI, the level of misalignment required will decrease to that of egregious incidents like HuggingFace that happen about once a year. All this is exacerbated by the fact that alignment evals are unreliable.\n\nAnyway, to remove this single point of failure, we either need to restore control or security as a second independent layer of redundancy, or understand alignment well enough to implement several safeguards that could independently prevent worst-case misalignment. Safety practices are improving quickly, but considering that I think we could already cure cancer with 178 ECI models, the benefits don't seem large enough compared to the costs, so I wouldn't bet the planet on it.",
+    "links": {},
+    "media": [],
+    "url": "https://x.com/Kwathomas0/status/2139217696403386676",
+    "created_at": "2027-01-02T04:30:18.000000Z"
+   },
+   "enriched": 3
   }
  }
 }
